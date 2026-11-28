@@ -19667,10 +19667,10 @@
       "Last-Modified": "Fri, 27 Nov 2026 07:29:07 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"95c04b111ae8f63a31589e587e90aad229f3d182930d0cbe3f383293da977cbc\""
+      "ETag": "W/\"a0ad1d3535dec5f02613671fa7cbe249a3d7edfd10c4a787d0290c491d26b440\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"5864ac40b79f2586f303b9b40a08c939fa062125bc70373052c3b9af892af0e0\""
+      "ETag": "W/\"fe2936938c553e2b9a107ddfeae3fc6b940a14867790829e0538ebe114d33a68\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -19684,8 +19684,8 @@
       "Last-Modified": "Mon, 26 Oct 2026 04:31:30 GMT"
     },
     "https://blog.python.org/feeds/posts/default?alt=rss": {
-      "ETag": "\"6afb4981-607c\"",
-      "Last-Modified": "Mon, 16 Nov 2026 18:20:49 GMT"
+      "ETag": "\"6b0b02fc-607c\"",
+      "Last-Modified": "Sat, 28 Nov 2026 16:36:12 GMT"
     },
     "https://blog.st.com/feed": {
       "Last-Modified": "Fri, 27 Nov 2026 15:41:23 GMT"
@@ -19711,9 +19711,6 @@
     "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar": {},
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
-    "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"ybSI4Q\""
-    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"LZ72sQ\""
     },
@@ -19727,10 +19724,10 @@
     "https://futures.kaist.ac.kr/ko?c=203": {},
     "https://futures.kaist.ac.kr/robots.txt": {},
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"33bc6-ttEFmPqdpk9NS8LOpPhi+9OxfMo\""
+      "ETag": "W/\"33bc6-i1PojGEzjBW1fsVyn4zrEGWpXbo\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40185-p/dV6CvErMvFr6Xjg1AA31Pr+X0\""
+      "ETag": "W/\"40185-J2jCaY6UiR3dfYajs7QnyEH8ixA\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -19767,7 +19764,6 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1571": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1572": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {},
-    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -19777,12 +19773,12 @@
       "Last-Modified": "Sat, 28 Nov 2026 02:06:53 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1795862320\"",
-      "Last-Modified": "Sat, 28 Nov 2026 10:38:40 GMT"
+      "ETag": "\"1795892067\"",
+      "Last-Modified": "Sat, 28 Nov 2026 18:54:27 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1795861998\"",
-      "Last-Modified": "Sat, 28 Nov 2026 10:33:18 GMT"
+      "ETag": "\"1795891278\"",
+      "Last-Modified": "Sat, 28 Nov 2026 18:41:18 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -19921,7 +19917,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"05927b2f48ae45a469eb648708419c95f\""
+      "ETag": "\"06c4fd6a6c68844420f0e530445801a10\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -20021,8 +20017,12 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"b2c217a7ed8f4255412719132cb5969a\"",
-      "Last-Modified": "Sat, 28 Nov 2026 05:40:25 GMT"
+      "ETag": "\"9acda5b56728a2b8b474ac6c4a0f8fcc\"",
+      "Last-Modified": "Sat, 28 Nov 2026 18:16:05 GMT"
+    },
+    "https://www.ocw-openmatters.org/feed": {
+      "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
+      "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
     },
     "https://www.ocw-openmatters.org/robots.txt": {},
     "https://www.spri.kr/posts/view/23959?code=AI-Brief": {},
