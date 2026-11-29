@@ -543,6 +543,7 @@
     "products:https://blogs.nvidia.co.kr/blog/eclypsium-trusted-safe-secure-ai-infrastructure": "products:https://blogs.nvidia.co.kr/blog/eclypsium-trusted-safe-secure-ai-infrastructure",
     "products:https://blogs.nvidia.co.kr/blog/europe-earth-2-open-models-weather-climate-prediction": "products:https://blogs.nvidia.co.kr/blog/europe-earth-2-open-models-weather-climate-prediction",
     "products:https://blogs.nvidia.co.kr/blog/firebird-ai-factory-armenia-blackwell-rubin-dsx": "products:https://blogs.nvidia.co.kr/blog/firebird-ai-factory-armenia-blackwell-rubin-dsx",
+    "products:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams": "products:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams",
     "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26": "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26",
     "products:https://blogs.nvidia.co.kr/blog/korea-physical-ai-ecosystem": "products:https://blogs.nvidia.co.kr/blog/korea-physical-ai-ecosystem",
     "products:https://blogs.nvidia.co.kr/blog/korea-secure-agentic-ai": "products:https://blogs.nvidia.co.kr/blog/korea-secure-agentic-ai",
@@ -13896,6 +13897,27 @@
           "update": false,
           "url": "https://blogs.nvidia.co.kr/blog/firebird-ai-factory-armenia-blackwell-rubin-dsx/"
         }
+      ],
+      "2026-11-30": [
+        {
+          "acquired_at": "2026-11-29T18:09:30.065505+00:00",
+          "acquisition_method": "공식 한국어 블로그 RSS의 제목·소개",
+          "author": "NVIDIA Korea",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-11-29T11:19:30+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-11-29T18:08:16.580297+00:00",
+          "group": "products",
+          "homepage": "https://blogs.nvidia.co.kr/",
+          "key": "products:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams",
+          "source_name": "NVIDIA 한국어 블로그",
+          "source_url": "https://blogs.nvidia.co.kr/feed/",
+          "summary_ko": "소아 연구부터 스마트 병원까지, AI는 의료진이 반복 업무는 줄이고 환자와 함께하는 시간을 늘리도록 돕고 있습니다.",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "AI, 의료진이 환자에게 적절한 치료를 더 빨리 제공하도록 돕다",
+          "update": false,
+          "url": "https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams/"
+        }
       ]
     },
     "reports": {
@@ -18840,6 +18862,10 @@
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/firebird-ai-factory-armenia-blackwell-rubin-dsx"
     },
+    "https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams": {
+      "group": "products",
+      "key": "products:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams"
+    },
     "https://blogs.nvidia.co.kr/blog/ian-buck-sc26": {
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26"
@@ -19667,10 +19693,10 @@
       "Last-Modified": "Fri, 27 Nov 2026 07:29:07 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"64175dfda21275653ef1462dc923e07d6e2528ffbaed82bfbb885f06daea9030\""
+      "ETag": "W/\"f47d63ded7c6aff6d2c6e902fd4eccfa126b44d5be19ae3a833a863745eb48e3\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"4e6a83eadc037d11650929eacd447d8e139aba50235bc424042cf75fa2e7c900\""
+      "ETag": "W/\"66eaaa1e6c4a0e2ea42a07d7cc2b0902a56c39786cb372ffb2b76ddce579edc9\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -19696,8 +19722,8 @@
     "https://blogs.nvidia.co.kr/blog/rubin-hpc": {},
     "https://blogs.nvidia.co.kr/blog/slurm-quantum-computing-supercomputing": {},
     "https://blogs.nvidia.co.kr/feed": {
-      "ETag": "\"33d3f5c97b91b6086dbdcad1882e5fb7-gzip\"",
-      "Last-Modified": "Fri, 27 Nov 2026 05:31:58 GMT"
+      "ETag": "\"046bbcd42773e69d274dbf28a840404a-gzip\"",
+      "Last-Modified": "Sun, 29 Nov 2026 11:19:30 GMT"
     },
     "https://blogs.nvidia.co.kr/robots.txt": {
       "ETag": "\"168f-65ed3880e5f63-gzip\"",
@@ -19711,9 +19737,6 @@
     "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar": {},
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
-    "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"AKFFNg\""
-    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"NCylLg\""
     },
@@ -19727,10 +19750,10 @@
     "https://futures.kaist.ac.kr/ko?c=203": {},
     "https://futures.kaist.ac.kr/robots.txt": {},
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"33bc7-HY1BXqWaFu3RDCxfoF7waUfXHK0\""
+      "ETag": "W/\"33bc5-J7S63F0CY9YWtYO7C//B75EfHvM\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40185-PqleBxL702fpnm/wXi3QtJAlmeY\""
+      "ETag": "W/\"40185-2XD+X2eHEnDlIvNebWieYWKW2GU\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -19767,6 +19790,7 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1571": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1572": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -19776,12 +19800,12 @@
       "Last-Modified": "Sun, 29 Nov 2026 00:41:44 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1795942547\"",
-      "Last-Modified": "Sun, 29 Nov 2026 08:55:47 GMT"
+      "ETag": "\"1795975601\"",
+      "Last-Modified": "Sun, 29 Nov 2026 18:06:41 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1795942256\"",
-      "Last-Modified": "Sun, 29 Nov 2026 08:50:56 GMT"
+      "ETag": "\"1795975196\"",
+      "Last-Modified": "Sun, 29 Nov 2026 17:59:56 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -19920,7 +19944,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0ae02f056e31d7a8106c592eb287aa639\""
+      "ETag": "\"0d29c679d76212e3b23ad209d95e51249\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -20020,8 +20044,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"9ee423415e10547691c18e66916aa09c\"",
-      "Last-Modified": "Sun, 29 Nov 2026 05:40:34 GMT"
+      "ETag": "\"127c03db926dc1bec1f870dea2e5ea32\"",
+      "Last-Modified": "Sun, 29 Nov 2026 17:31:03 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -20091,7 +20115,7 @@
       "rules": "User-agent: *\r\nAllow: /\r\nDisallow:/webdata"
     },
     "https://ksp.etri.re.kr/robots.txt": {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "rules": "Sitemap: https://ksp.etri.re.kr/ksp/sitemap.xml\n\nUser-agent: *\nDisallow: /ksp/funding/\nDisallow: /ksp/edr/\nDisallow: /ksp/rcp/\nDisallow: /ksp/git/\n\nUser-agent: Mediapartners-Google*\nDisallow: /\n\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: fast\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\n\n"
     },
     "https://news.mit.edu/robots.txt": {
@@ -26861,6 +26885,10 @@
       "list_fingerprint": "76bd237592b22accdb8bfcf4cfe831a94950afea9bdc741bf90cc2ead4d2c836",
       "status": "posted"
     },
+    "nvidia-korea:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams": {
+      "list_fingerprint": "92a51e379879b27955c21e4f3f119ede483160fe842be9a4ff2abc687ccb9120",
+      "status": "posted"
+    },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/ian-buck-sc26": {
       "list_fingerprint": "835493e8cd5720e59c3b49b5dd4cef7974361ad58ba0a5f764618ab0ef0e58e0",
       "status": "posted"
@@ -30704,6 +30732,12 @@
       "first_seen": "2026-11-27T10:02:04.122671+00:00",
       "language": "ko",
       "url": "https://blogs.nvidia.co.kr/blog/firebird-ai-factory-armenia-blackwell-rubin-dsx/"
+    },
+    "products:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams": {
+      "fingerprint": "92a51e379879b27955c21e4f3f119ede483160fe842be9a4ff2abc687ccb9120",
+      "first_seen": "2026-11-29T18:08:16.580297+00:00",
+      "language": "ko",
+      "url": "https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams/"
     },
     "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26": {
       "fingerprint": "835493e8cd5720e59c3b49b5dd4cef7974361ad58ba0a5f764618ab0ef0e58e0",
