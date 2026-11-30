@@ -1,14 +1,22 @@
 # 국내 주요뉴스
 
-갱신: 2026-11-30 09:17 KST
+갱신: 2026-11-30 17:41 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
+
+## \[속보\] 법관대표회의 '탄핵 의견표명' 재석 109명 중 94명 찬성
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008870528&plink=RSSLINK&cooper=RSSREADER>) · 2026-11-30 17:13 KST · 작성·제공: newsservice@sbs.co.kr\(SBS\)
 
 ## 싱싱하다고 날로 먹었다간…"1분 넘게 익혀라" 경고
 
 > 겨울철 굴, 조개 등 싱싱하다고 그냥 먹었다가는 대표 감염병 노로바이러스에 걸릴 확률이 높습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008868988&plink=RSSLINK&cooper=RSSREADER>) · 2026-11-30 08:53 KST · 작성·제공: jdono@sbs.co.kr\(조제행 기자\)
+
+## \[속보\] 전국법관대표회의, '대법원장 탄핵' 관련 의견 표명키로
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261130150100004>) · 2026-11-30 17:08 KST · 작성·제공: 이영섭
 
 ## "핵심지역 부동산, 놀라울 정도로 하락"
 
@@ -21,6 +29,38 @@
 > 40대는 후드티 금지, 이건 또 무슨 말일까요?
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008868987&plink=RSSLINK&cooper=RSSREADER>) · 2026-11-30 09:03 KST · 작성·제공: jdono@sbs.co.kr\(조제행 기자\)
+
+## 법관대표회의서 '대법원장 탄핵' 관련 안건 상정…표결 예정\(종합\)
+
+> 전국 법관 대표들이 30일 오후 여권의 조희대 대법원장 탄핵 추진과 관련한 안건을 논의하고 있다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261130144951004>) · 2026-11-30 17:03 KST · 작성·제공: 이영섭
+
+## '똥값 빌라' 15채 매수한 '비법'…96년생 자랑에 "사기" 뭇매
+
+> 1996년생 남성이 본인 돈을 거의 들이지 않고 주택 15채를 구매했다는 내용의 영상을 올려 이른바 '전세 사기' 논란이 일고 있…
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008870074&plink=RSSLINK&cooper=RSSREADER>) · 2026-11-30 16:33 KST · 작성·제공: sha@sbs.co.kr\(손형안\)
+
+## \[속보\] 법관대표회의서 '대법원장 탄핵' 관련 안건 상정
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261130142500004>) · 2026-11-30 16:27 KST · 작성·제공: 이영섭
+
+## 경찰 "세종 중학교 흉기 피습 심정지 교직원, 의식 회복"
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008870165&plink=RSSLINK&cooper=RSSREADER>) · 2026-11-30 16:03 KST · 작성·제공: young12\(이기영 에디터\)
+
+## 단일 실업팀서 2027 복싱 대표 5명 배출…성남시청 5체급 우승
+
+> 성남시청 복싱팀이 제80회 전국복싱선수권대회 겸 2027년 국가대표 선수 선발대회에서 5개 체급 정상을 차지하...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261130133200007>) · 2026-11-30 16:00 KST · 작성·제공: 이대호
+
+## 법관대표회의서 '대법원장 탄핵' 관련 안건 상정…표결 예정
+
+> 전국 법관 대표들이 30일 여권의 조희대 대법원장 탄핵 추진과 관련한 안건을 논의하기로 했다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261130144900004>) · 2026-11-30 16:43 KST · 작성·제공: 이영섭
 
 ## DS증권 "러우전쟁 전장 확대…韓무기 매력도 더 높아져"
 
@@ -49,6 +89,18 @@
 ## \[속보\] 코스피, 2%대 오르며 '5천피' 탈환 출발
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261130030300008>) · 2026-11-30 09:03 KST · 작성·제공: 황철환
+
+## 與·진보야당, 曺 탄핵소추단 첫 회의…"이른 시일 내 내용검토"
+
+> 더불어민주당과 조국혁신당, 진보당, 기본소득당, 사회민주당 등 진보 야당은 30일 조희대 대법원장에 대...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261130130600001>) · 2026-11-30 15:58 KST · 작성·제공: 오규진
+
+## 평창·인제서 1t 트럭 전도 사고 잇따라…2명 숨져
+
+> 30일 강원 인제와 평창에서 차량 전도로 인한 교통 사망사고가 잇따랐다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261130155900062>) · 2026-11-30 17:31 KST · 작성·제공: 강태현
 
 ## '2027 대한민국 해상풍력대전' 내년 6월 인천 송도서 개최
 
