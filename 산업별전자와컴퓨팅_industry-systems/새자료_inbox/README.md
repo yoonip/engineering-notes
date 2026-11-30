@@ -1,22 +1,50 @@
 # 산업 기술 새 자료
 
-반영: 2026-11-27 09:46 KST
+반영: 2026-11-30 19:28 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## \(참고\) ESS 중앙계약시장 14개소 선정
+## 우주항공정책 인사이트 Vol.8
 
-> ▷ ESS 중앙계약시장, 전남·전북·충남 및 제주 등에 ESS 14개소 구축 추진 기후에너지환경부\(장관 김성환, 이하 기후부\)와 전력거래소는 11월 26일 제3차 ESS…
+> 목차: OECD 「The Space Economy at a Glance 2026」 주요 내용과 시사점 / 백기태
 
-출처: [기후에너지환경부 에너지·전력 발표](<https://www.mcee.go.kr/>) · [원문](<https://www.mcee.go.kr/home/web/board/read.do;jsessionid=LGX0B3a_nfXJsZNYtvZ-6tBr7_uPmeZKRoa8Virt.mehome2?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1910800>) · RSS·Atom 발행 시각: 2026-11-26 19:00 KST
+출처: [한국항공우주연구원 우주항공정책 인사이트](<https://www.kari.re.kr/kor/>) · [원문](<https://www.kari.re.kr/attach/e42ba5868963299b3c881f24f19540a1/9a9db098b587ee18b321c826f3707a49>) · 공식 페이지 표기일: 2026-11-30
 
-RSS·Atom 표기 작성자: 김유범
+가져온 시각: 2026-11-30 19:28:22 KST
 
-가져온 시각: 2026-11-27 09:45:57 KST
+수집 경로: [공식 목록·피드](<https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH>) · 방법: 공식 발간물 목록의 작성일·목차·첨부 원문 링크
 
-수집 경로: [공식 목록·피드](<https://www.mcee.go.kr/home/web/board/rss.do?menuId=10598&boardMasterId=939>) · 방법: 공식 보도자료 RSS; 제목의 에너지·전력 기술 주제로 선택
+자료 유형: 기관 발간물 첨부파일
+
+개요: 공식 한국어 소개 발췌
+
+## 우주항공정책 인사이트 Vol.7
+
+> 목차: 제63차 UN COPUOS STSC를 통해 바라본 글로벌 우주 활동의 흐름 / 남기원, 윤나영, 윤아미
+
+출처: [한국항공우주연구원 우주항공정책 인사이트](<https://www.kari.re.kr/kor/>) · [원문](<https://www.kari.re.kr/attach/b0a02e3a49cea50b46bbe2d6c8230b3d/9a9db098b587ee18b321c826f3707a49>) · 공식 페이지 표기일: 2026-11-30
+
+가져온 시각: 2026-11-30 19:28:22 KST
+
+수집 경로: [공식 목록·피드](<https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH>) · 방법: 공식 발간물 목록의 작성일·목차·첨부 원문 링크
+
+자료 유형: 기관 발간물 첨부파일
+
+개요: 공식 한국어 소개 발췌
+
+## 우주항공정책 인사이트 Vol.9
+
+> 목차: 파리 국제우주정상회의 쟁점과 정책적 시사점 / 신상우
+
+출처: [한국항공우주연구원 우주항공정책 인사이트](<https://www.kari.re.kr/kor/>) · [원문](<https://www.kari.re.kr/attach/3181da6980fb4c8de5e62b07facc651a/9a9db098b587ee18b321c826f3707a49>) · 공식 페이지 표기일: 2026-11-30
+
+가져온 시각: 2026-11-30 19:28:22 KST
+
+수집 경로: [공식 목록·피드](<https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH>) · 방법: 공식 발간물 목록의 작성일·목차·첨부 원문 링크
+
+자료 유형: 기관 발간물 첨부파일
 
 개요: 공식 한국어 소개 발췌
 
