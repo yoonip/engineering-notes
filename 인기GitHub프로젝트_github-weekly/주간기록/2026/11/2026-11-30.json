@@ -1,0 +1,2069 @@
+{
+  "schema_version": 1,
+  "label": "2026년 11월 5주차",
+  "week_start": "2026-11-30",
+  "collected_at": "2026-11-30T17:42:51+09:00",
+  "source_url": "https://github.com/trending?since=weekly",
+  "source_sha256": "e0027412b04a639046c240ae309fb8bff1b16ed993ec24a0cf4e62cfbcbf8f22",
+  "selection": "GitHub Trending, all languages, since=weekly, first 10 in displayed order",
+  "run_url": "https://github.com/yoonip/engineering-notes/actions/runs/46383955459",
+  "items": [
+    {
+      "rank": 1,
+      "requested_full_name": "backnotprop/plannotator",
+      "weekly_stars": 1370,
+      "repository": {
+        "id": 1123956658,
+        "full_name": "backnotprop/plannotator",
+        "html_url": "https://github.com/backnotprop/plannotator",
+        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+        "language": "TypeScript",
+        "stargazers_count": 15761,
+        "forks_count": 1428,
+        "topics": [
+          "agents",
+          "claude-code",
+          "code-review",
+          "codex",
+          "obsidian",
+          "opencode",
+          "pi-mono",
+          "plan-mode",
+          "skills"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/backnotprop/plannotator"
+      },
+      "introduction": {
+        "text": "루프에 머물기 위해 작업 공간과 에이전트의 상단에 - 모양, 결정, 계획, 주석, 검토 코드, 팀과 공유, 그리고 하나의 클릭으로 에이전트에 모든 피드백을 보냅니다.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/backnotprop/plannotator"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "37dd08f8338aaae04820f0becda7736884600413",
+        "commit": "34f3e6073d004522b77b0c6411796f42234d149c",
+        "path": "README.md",
+        "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+        "fetched_at": "2026-11-30T08:42:54.494053+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "37dd08f8338aaae04820f0becda7736884600413",
+        "repository_id": 1123956658,
+        "features": [
+          {
+            "heading": "Plannotator",
+            "original": "⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay in the loop. Works with all coding agents and personal assistants.",
+            "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+            "text": "⭐️ NEW : Plannotator Inbox는 당신과 멀티 시약 작업 사이에 누락 된 검토 층입니다. 그것은 표면 결정, 프로토 타입, 변형, 계획, 그리고 당신이 루프에 머물 필요가 모든. 모든 코딩 에이전트 및 개인 조수와 함께 작동합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Install",
+            "original": "One installer covers almost every agent. It installs the plannotator binary, auto-detects your installed agents, and configures hooks, skills, and slash commands for each:",
+            "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+            "text": "1명의 설치자는 거의 각 대리인을 포함합니다. 그것은 plannotator 바이너리를 설치, 자동 감지 설치 에이전트, 및 구성 Hooks, 기술, 그리고 각 슬래시 명령:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [],
+        "install_code": {
+          "language": "bash",
+          "code": "# macOS / Linux / WSL\ncurl -fsSL https://plannotator.ai/install.sh | bash",
+          "context": "One installer covers almost every agent. It installs the plannotator binary, auto-detects your installed agents, and configures hooks, skills, and slash commands for each:",
+          "heading": "Install",
+          "heading_path": [
+            "Plannotator",
+            "Install"
+          ],
+          "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+          "context_translation": {
+            "text": "1명의 설치자는 거의 각 대리인을 포함합니다. 그것은 plannotator 바이너리를 설치, 자동 감지 설치 에이전트, 및 구성 Hooks, 기술, 그리고 각 슬래시 명령:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (34f3e6073d00)",
+            "url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+          "repository_id": 1123956658,
+          "readme_sha": "37dd08f8338aaae04820f0becda7736884600413",
+          "advantages": [
+            {
+              "heading": "Plannotator",
+              "original": "⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay in the loop. Works with all coding agents and personal assistants.",
+              "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+              "text": "⭐️ NEW : Plannotator Inbox는 당신과 멀티 시약 작업 사이에 누락 된 검토 층입니다. 그것은 표면 결정, 프로토 타입, 변형, 계획, 그리고 당신이 루프에 머물 필요가 모든. 모든 코딩 에이전트 및 개인 조수와 함께 작동합니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Plannotator"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "단지 이진과 다른 것을 원하십니까? Pass --minimal (또는 내보내기 PLANNOTATOR MINIMAL=1) 을 설치하여 plannotator 바이너리만 ~/.local/bin에 설치하여 모든 기술, 후크, 슬래시 명령, 과 시약 구성을 건너 뛸 수 있습니다.",
+              "original": "Want just the binary and nothing else? Pass --minimal (or export PLANNOTATOR_MINIMAL=1) to install only the plannotator binary to ~/.local/bin, skipping every skill, hook, slash command, and per-agent config:",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Install",
+              "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md"
+            },
+            {
+              "text": "계획 검토는 전혀 명령이 없습니다. 다음 시간 당신의 에이전트는 계획을 제안, 그것은 자동으로 브라우저에서 열립니다.",
+              "original": "Plan review needs no command at all. The next time your agent proposes a plan, it opens in your browser automatically.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Try it",
+              "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+              "sha": "37dd08f8338aaae04820f0becda7736884600413",
+              "commit": "34f3e6073d004522b77b0c6411796f42234d149c",
+              "bytes": 29492
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+              "nonempty_lines": 2
+            }
+          ],
+          "excerpts_checked": 5,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+              "section": "Plannotator",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+              "section": "Install",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+              "section": "Plannotator",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+              "section": "Install",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/backnotprop/plannotator/blob/34f3e6073d004522b77b0c6411796f42234d149c/README.md",
+              "section": "Try it",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "requested_full_name": "google-labs-code/stitch-skills",
+      "weekly_stars": 2387,
+      "repository": {
+        "id": 1135847870,
+        "full_name": "google-labs-code/stitch-skills",
+        "html_url": "https://github.com/google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "stargazers_count": 14549,
+        "forks_count": 1763,
+        "topics": [],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/google-labs-code/stitch-skills"
+      },
+      "introduction": {
+        "text": "Stitch MCP 서버에 작업하도록 설계된 Agent Skills 라이브러리. 각 기술에 따라 에이전트 스킬 개방 표준, Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와 호환.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/google-labs-code/stitch-skills"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "e04cc601676a772474a023ba30e7064e6cf23dab",
+        "commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+        "path": "README.md",
+        "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+        "fetched_at": "2026-11-30T08:42:55.776874+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "e04cc601676a772474a023ba30e7064e6cf23dab",
+        "repository_id": 1135847870,
+        "features": [
+          {
+            "heading": "Stitch Design Skills",
+            "original": "A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (manual install).",
+            "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+            "text": "Agent Skills open standard를 따르는 Google Stitch의 에이전트 기술 및 플러그인 컬렉션. Codex, Antigravity, Gemini CLI, Claude Code, Cursor 및 OpenCode (manual install)와 같은 코딩 에이전트와 호환됩니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "1. Install Plugins (Recommended)",
+            "original": "The fastest way to set up the full Stitch plugin suite globally.",
+            "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+            "text": "전 세계 Stitch 플러그인 제품군을 설정하는 가장 빠른 방법.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Codex",
+            "original": "Add the Stitch Skills marketplace, then install the plugins you need.",
+            "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+            "text": "Stitch Skills Marketplace를 추가하면 필요한 플러그인을 설치합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [],
+        "install_code": {
+          "language": "bash",
+          "code": "codex plugin marketplace add google-labs-code/stitch-skills --ref main \\\n  --sparse .agents/plugins \\\n  --sparse plugins/stitch-design \\\n  --sparse plugins/stitch-build \\\n  --sparse plugins/stitch-utilities",
+          "context": "The fastest way to set up the full Stitch plugin suite globally. Add the Stitch Skills marketplace, then install the plugins you need.",
+          "heading": "Codex",
+          "heading_path": [
+            "Stitch Design Skills",
+            "Quick Start",
+            "1. Install Plugins (Recommended)",
+            "Codex"
+          ],
+          "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+          "context_translation": {
+            "text": "전 세계 Stitch 플러그인 제품군을 설정하는 가장 빠른 방법. Stitch Skills Marketplace를 추가하면 필요한 플러그인을 설치합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (39e9ba2941c6)",
+            "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+          "repository_id": 1135847870,
+          "readme_sha": "e04cc601676a772474a023ba30e7064e6cf23dab",
+          "advantages": [
+            {
+              "heading": "Stitch Design Skills",
+              "original": "A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (manual install).",
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+              "text": "Agent Skills open standard를 따르는 Google Stitch의 에이전트 기술 및 플러그인 컬렉션. Codex, Antigravity, Gemini CLI, Claude Code, Cursor 및 OpenCode (manual install)와 같은 코딩 에이전트와 호환됩니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Stitch Design Skills"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "Stitch Skills Marketplace를 추가하면 필요한 플러그인을 설치합니다.",
+              "original": "Add the Stitch Skills marketplace, then install the plugins you need.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Codex",
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md"
+            },
+            {
+              "text": "[!팁] > --sparse 플래그는 선택 사항입니다 - 그들은 체크 아웃 만 제한 > 빠른 클론을위한 목록 경로. 전체 저장소를 끌어 들일 수 있습니다.",
+              "original": "[!TIP] > The --sparse flags are optional — they limit the checkout to only the > listed paths for a faster clone. Omit them to pull the entire repository.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Codex",
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+              "sha": "e04cc601676a772474a023ba30e7064e6cf23dab",
+              "commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+              "bytes": 11380
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+              "nonempty_lines": 5
+            }
+          ],
+          "excerpts_checked": 6,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+              "section": "Stitch Design Skills",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+              "section": "1. Install Plugins (Recommended)",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+              "section": "Codex",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+              "section": "Stitch Design Skills",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+              "section": "Codex",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/README.md",
+              "section": "Codex",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "requested_full_name": "GoogleChrome/modern-web-guidance-src",
+      "weekly_stars": 1662,
+      "repository": {
+        "id": 1143633223,
+        "full_name": "GoogleChrome/modern-web-guidance-src",
+        "html_url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+        "description": "Keep your coding agent up to date with the latest web best practices",
+        "language": "TypeScript",
+        "stargazers_count": 11842,
+        "forks_count": 808,
+        "topics": [],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/GoogleChrome/modern-web-guidance-src"
+      },
+      "introduction": {
+        "text": "최신 웹 모범 사례로 최신 상태로 코딩 에이전트 유지",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "1516c3810b563a3685e9e06e499201e4e197476c",
+        "commit": "f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0",
+        "path": "README.md",
+        "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+        "fetched_at": "2026-11-30T08:42:57.281991+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "1516c3810b563a3685e9e06e499201e4e197476c",
+        "repository_id": 1143633223,
+        "features": [
+          {
+            "heading": "JavaScript & APIs (87 features)",
+            "original": "privacy: Action-oriented guidelines for web developers to implement privacy by design, data minimization, third-party audits, and secure data handling. Use this skill when designing applications, integrating third-party services, handling user data, or configuring security headers.",
+            "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+            "text": "개인 정보 보호: 웹 개발자를위한 행동 중심 지침은 디자인, 데이터 최소화, 타사 감사 및 보안 데이터 처리에 의해 개인 정보를 구현합니다. 응용 프로그램을 설계 할 때이 기술을 사용하여 타사 서비스를 통합하거나 사용자 데이터를 처리하거나 보안 헤더를 구성합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Quickstart",
+            "original": "This command runs an interactive wizard to install Modern Web Guidance. See Alternative Installation Methods below. Requires Node.js 22 or later.",
+            "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+            "text": "이 명령은 현대 웹 안내서를 설치하기 위해 대화 형 마법사를 실행합니다. 아래의 대안 설치 방법을 참조하십시오. Node.js 22 이상이 필요합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [],
+        "install_code": {
+          "language": "shell",
+          "code": "npx modern-web-guidance@latest install",
+          "context": "",
+          "heading": "Quickstart",
+          "heading_path": [
+            "Modern Web Guidance (Source)",
+            "Quickstart"
+          ],
+          "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md"
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (f5f5ea4e2fad)",
+            "url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+          "repository_id": 1143633223,
+          "readme_sha": "1516c3810b563a3685e9e06e499201e4e197476c",
+          "advantages": [
+            {
+              "heading": "JavaScript & APIs (87 features)",
+              "original": "privacy: Action-oriented guidelines for web developers to implement privacy by design, data minimization, third-party audits, and secure data handling. Use this skill when designing applications, integrating third-party services, handling user data, or configuring security headers.",
+              "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+              "text": "개인 정보 보호: 웹 개발자를위한 행동 중심 지침은 디자인, 데이터 최소화, 타사 감사 및 보안 데이터 처리에 의해 개인 정보를 구현합니다. 응용 프로그램을 설계 할 때이 기술을 사용하여 타사 서비스를 통합하거나 사용자 데이터를 처리하거나 보안 헤더를 구성합니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "JavaScript & APIs (87 features)"
+            }
+          ],
+          "limitations": [],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+              "sha": "1516c3810b563a3685e9e06e499201e4e197476c",
+              "commit": "f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0",
+              "bytes": 112050
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+              "nonempty_lines": 1
+            }
+          ],
+          "excerpts_checked": 3,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+              "section": "JavaScript & APIs (87 features)",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+              "section": "Quickstart",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/README.md",
+              "section": "JavaScript & APIs (87 features)",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "requested_full_name": "n8n-io/nod",
+      "weekly_stars": 2065,
+      "repository": {
+        "id": 1387586059,
+        "full_name": "n8n-io/nod",
+        "html_url": "https://github.com/n8n-io/nod",
+        "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+        "language": "TypeScript",
+        "stargazers_count": 5384,
+        "forks_count": 790,
+        "topics": [
+          "agents",
+          "ai-agent",
+          "ai-assistant",
+          "anthropic",
+          "automation",
+          "browser-automation",
+          "computer-use",
+          "electron",
+          "llm",
+          "local-first",
+          "mcp",
+          "n8n",
+          "openai",
+          "personal-agent",
+          "personal-assistant",
+          "privacy",
+          "self-hosted",
+          "telegram-bot",
+          "typescript",
+          "whatsapp-bot"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/n8n-io/nod"
+      },
+      "introduction": {
+        "text": "자체 컴퓨터를 가진 근원 개인 대리인을 여십시오. 그것은 청구서를 추적, 실제 웹 사이트에 통화 및 취소 재판을 미리, 그리고 그것은 작동하기 전에 요청. 당신이 선택하는 모형을 가진 당신의 기계에 달리십시오. 으로 n8n.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/n8n-io/nod"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+        "commit": "423f170786cc9ce47085ef446795ae709e3ae573",
+        "path": "README.md",
+        "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+        "fetched_at": "2026-11-30T08:42:58.690122+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+        "repository_id": 1387586059,
+        "features": [
+          {
+            "heading": "Introduction",
+            "original": "It runs on your machine with the model you choose, and asks before it acts for you.",
+            "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+            "text": "그것은 당신이 선택하는 모형을 가진 당신의 기계에 달리고, 당신을 위해 행동하기 전에 요구합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Introduction",
+            "original": "It learns about you only from your own messages, never from the pages or emails it reads.",
+            "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+            "text": "그것은 당신의 자신의 메시지 만에 대해 배울, 페이지 또는 이메일에서 절대 읽습니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [],
+        "examples": [],
+        "install_code": null,
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (423f170786cc)",
+            "url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+          "repository_id": 1387586059,
+          "readme_sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+          "advantages": [
+            {
+              "heading": "Introduction",
+              "original": "It runs on your machine with the model you choose, and asks before it acts for you.",
+              "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+              "text": "그것은 당신이 선택하는 모형을 가진 당신의 기계에 달리고, 당신을 위해 행동하기 전에 요구합니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Introduction"
+            },
+            {
+              "heading": "Introduction",
+              "original": "It learns about you only from your own messages, never from the pages or emails it reads.",
+              "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+              "text": "그것은 당신의 자신의 메시지 만에 대해 배울, 페이지 또는 이메일에서 절대 읽습니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Introduction"
+            }
+          ],
+          "limitations": [],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 0,
+          "sources": [
+            {
+              "url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+              "sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+              "commit": "423f170786cc9ce47085ef446795ae709e3ae573",
+              "bytes": 19311
+            }
+          ],
+          "command_checks": [],
+          "excerpts_checked": 4,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+              "section": "Introduction",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+              "section": "Introduction",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+              "section": "Introduction",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md",
+              "section": "Introduction",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "requested_full_name": "alibaba/open-code-review",
+      "weekly_stars": 1958,
+      "repository": {
+        "id": 1241960226,
+        "full_name": "alibaba/open-code-review",
+        "html_url": "https://github.com/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "stargazers_count": 57343,
+        "forks_count": 4654,
+        "topics": [
+          "agent",
+          "agent-skills",
+          "code-review",
+          "code-review-assistant",
+          "harness",
+          "repository-level-context"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/alibaba/open-code-review"
+      },
+      "introduction": {
+        "text": "안전한, 빠르고, 능률, Alibaba의 가늠자에 전투 시험해. 하이브리드 아키텍처 코드 검토 도구 : deterministic 파이프라인 + LLM 에이전트, 정확한 라인 레벨 의견, 내장 다국어 규칙 (NPE, 스레드 안전, XSS, SQL 주입), OpenAI 및 Anthropic 호환.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/alibaba/open-code-review"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "14678eef5a9e6b854d74fcd7c0f19e0c347c6caa",
+        "commit": "92c488526dee9b9c80ed1fa475222095bcfbbea7",
+        "path": "README.md",
+        "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+        "fetched_at": "2026-11-30T08:43:05.804202+00:00",
+        "documents": [
+          {
+            "sha": "c478273e1fb63348239848446d556121c1aef814",
+            "path": "plugins/open-code-review/README.md",
+            "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/plugins/open-code-review/README.md"
+          }
+        ]
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "14678eef5a9e6b854d74fcd7c0f19e0c347c6caa",
+        "repository_id": 1241960226,
+        "features": [
+          {
+            "heading": "Introduction",
+            "original": "English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt",
+            "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+            "text": "English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt",
+            "method": "공식 한국어 원문"
+          },
+          {
+            "heading": "What is Open Code Review?",
+            "original": "Visit the official website for more details.",
+            "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+            "text": "자세한 내용은 공식 웹 사이트를 방문하십시오.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Prerequisites",
+            "original": "Operating system: Windows, macOS, or Linux. - Git >= 2.41 — Open Code Review relies on Git for diff generation, code search, and repository operations.",
+            "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+            "text": "운영 체제 : Windows, macOS 또는 Linux. - Git > = 2.41 - 오픈 코드 검토는 diff 생성, 코드 검색 및 저장소 작업을 위해 Git에 의존합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [
+          {
+            "heading": "2. Choose a Review Mode",
+            "original": "For native mode, configure a provider once with ocr config provider and ocr config model. Authentication depends on the provider; see Configuration.",
+            "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+            "text": "네이티브 모드의 경우, ocr config 공급자와 ocr config 모델로 한 공급자를 구성합니다. 인증은 공급자에 달려 있습니다; 윤곽을 보십시오.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "install_code": {
+          "language": "bash",
+          "code": "npx skills add alibaba/open-code-review",
+          "context": "Use the skills in Claude Code, Codex, Cursor, Kimi Code, or another agent that supports Agent Skills and can run local commands. Both modes require Git >= 2.41 and the ocr CLI; only native mode requires an OCR model provider. Run in the project you want to review, then select the skills you need and your agent in the installer:",
+          "heading": "1. Install the Skills",
+          "heading_path": [
+            "How to Use",
+            "Agent Skills",
+            "1. Install the Skills"
+          ],
+          "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+          "context_translation": {
+            "text": "Claude Code, Codex, Cursor, Kimi Code, 또는 Agent Skills를 지원하는 또 다른 에이전트를 사용하여 로컬 명령을 실행할 수 있습니다. 두 모드는 Git > = 2.41 및 ocr CLI가 필요합니다. 네이티브 모드는 OCR 모델 공급자가 필요합니다. 검토하려는 프로젝트에서 실행, 다음 당신이 필요로하는 기술을 선택하고 설치자에 에이전트:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (92c488526dee)",
+            "url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md"
+          },
+          {
+            "title": "plugins/open-code-review/README.md",
+            "url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/plugins/open-code-review/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+          "repository_id": 1241960226,
+          "readme_sha": "14678eef5a9e6b854d74fcd7c0f19e0c347c6caa",
+          "advantages": [
+            {
+              "heading": "Introduction",
+              "original": "English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt",
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "text": "English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt",
+              "method": "공식 한국어 원문",
+              "section": "Introduction"
+            },
+            {
+              "heading": "What is Open Code Review?",
+              "original": "Visit the official website for more details.",
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "text": "자세한 내용은 공식 웹 사이트를 방문하십시오.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "What is Open Code Review?"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "검토하려는 프로젝트에서 실행, 다음 당신이 필요로하는 기술을 선택하고 설치자에 에이전트:",
+              "original": "Run in the project you want to review, then select the skills you need and your agent in the installer:",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "1. Install the Skills",
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md"
+            },
+            {
+              "text": "Delegation Mode를 사용하지 않고 코드를 검토하기 전에 LLM을 구성해야 합니다.",
+              "original": "You must configure an LLM before reviewing code, unless you use Delegation Mode.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Quick Start",
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 2,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "sha": "14678eef5a9e6b854d74fcd7c0f19e0c347c6caa",
+              "commit": "92c488526dee9b9c80ed1fa475222095bcfbbea7",
+              "bytes": 16723
+            },
+            {
+              "url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/plugins/open-code-review/README.md",
+              "sha": "c478273e1fb63348239848446d556121c1aef814",
+              "commit": "92c488526dee9b9c80ed1fa475222095bcfbbea7",
+              "bytes": 4573
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "nonempty_lines": 1
+            }
+          ],
+          "excerpts_checked": 8,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "section": "Introduction",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "section": "What is Open Code Review?",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "section": "Prerequisites",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "section": "2. Choose a Review Mode",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "section": "Introduction",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "section": "What is Open Code Review?",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "section": "1. Install the Skills",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/alibaba/open-code-review/blob/92c488526dee9b9c80ed1fa475222095bcfbbea7/README.md",
+              "section": "Quick Start",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "requested_full_name": "mvanhorn/last30days-skill",
+      "weekly_stars": 4898,
+      "repository": {
+        "id": 1140843380,
+        "full_name": "mvanhorn/last30days-skill",
+        "html_url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "language": "Python",
+        "stargazers_count": 77771,
+        "forks_count": 6987,
+        "topics": [
+          "agent-skills",
+          "artificial-intelligence",
+          "automation",
+          "bot",
+          "command-line",
+          "data-science",
+          "dsh",
+          "dsh-plugin",
+          "golang",
+          "instagram",
+          "llms",
+          "nlp",
+          "osint",
+          "polymarket",
+          "python3",
+          "reddit",
+          "terminal",
+          "tiktok",
+          "twitter",
+          "youtube"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/mvanhorn/last30days-skill"
+      },
+      "introduction": {
+        "text": "Reddit, X, YouTube, HN, Polymarket 및 웹 전반에 걸쳐 모든 주제를 연구하는 AI 에이전트 기술 - 그 후 지상 요약을 합성",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
+        "commit": "2107c767942af0e3b15c387f6ef3509179c5e91d",
+        "path": "README.md",
+        "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+        "fetched_at": "2026-11-30T08:43:07.376969+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
+        "repository_id": 1140843380,
+        "features": [
+          {
+            "heading": "/last30days",
+            "original": "English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский",
+            "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+            "text": "",
+            "method": "원문 병기"
+          },
+          {
+            "heading": "/last30days",
+            "original": "An AI agent-led search engine scored by upvotes, likes, and real money - not editors.",
+            "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+            "text": "AI Agent-led search engine scored by upvotes, likes, and real money - 편집기가 아닙니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Claude Code (recommended)",
+            "original": "If you'd rather use the agent-skills install path on Claude Code, that's also supported:",
+            "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+            "text": "에이전트-skills를 사용하면 Claude Code의 경로를 설치하면 지원됩니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Quick Try-Link",
+            "original": "Try Last30Days Research Skill in Telegram or WhatsApp",
+            "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+            "text": "Telegram 또는 WhatsApp에 Last30Days 연구 기술 사용",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [],
+        "install_code": {
+          "language": "",
+          "code": "/plugin marketplace add mvanhorn/last30days-skill",
+          "context": "",
+          "heading": "Claude Code (recommended)",
+          "heading_path": [
+            "/last30days",
+            "Install",
+            "Claude Code (recommended)"
+          ],
+          "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md"
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (2107c767942a)",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+          "repository_id": 1140843380,
+          "readme_sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
+          "advantages": [
+            {
+              "heading": "/last30days",
+              "original": "English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский",
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "text": "",
+              "method": "원문 병기",
+              "section": "/last30days"
+            },
+            {
+              "heading": "/last30days",
+              "original": "An AI agent-led search engine scored by upvotes, likes, and real money - not editors.",
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "text": "AI Agent-led search engine scored by upvotes, likes, and real money - 편집기가 아닙니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "/last30days"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "기본 플러그인과 npx 기술 설치는 coexist 할 수 있습니다. Claude Code가 설치 방법에 따라 dedupe가되지 않습니다. 마켓 플레이스 플러그인과 npx 기술 복사 활성이 있다면 /last30days는 두 항목이 표시됩니다. 기계 당 1개의 설치 방법을 사용하십시오.",
+              "original": "The native plugin and the npx skills install can coexist. Note that Claude Code does not dedupe across install methods: if you have both the marketplace plugin and the npx skills copy active, /last30days will show two entries. Use one install method per machine.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Quick Try-Link",
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
+              "commit": "2107c767942af0e3b15c387f6ef3509179c5e91d",
+              "bytes": 36102
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "nonempty_lines": 1
+            }
+          ],
+          "excerpts_checked": 7,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "section": "/last30days",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "section": "/last30days",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "section": "Claude Code (recommended)",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "section": "Quick Try-Link",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "section": "/last30days",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "section": "/last30days",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/README.md",
+              "section": "Quick Try-Link",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "requested_full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "weekly_stars": 1061,
+      "repository": {
+        "id": 1054793726,
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "stargazers_count": 59881,
+        "forks_count": 4834,
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp"
+      },
+      "introduction": {
+        "text": "크롬 DevTools 코딩 에이전트",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "9f9a0ad37bb7b454e2ae14c0f253dfd8e66ce6d2",
+        "commit": "5b17907f1fd0786fce52b937d38bc331e56feed1",
+        "path": "README.md",
+        "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+        "fetched_at": "2026-11-30T08:43:08.716233+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "9f9a0ad37bb7b454e2ae14c0f253dfd8e66ce6d2",
+        "repository_id": 1054793726,
+        "features": [],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Requirements",
+            "original": "Node.js LTS version. - Chrome current stable version or newer. - npm",
+            "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+            "text": "Node.js LTS 버전. - Chrome 현재 안정되어 있는 버전 또는 더 새로운. - 시간",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Getting started",
+            "original": "Add the following config to your MCP client:",
+            "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+            "text": "MCP 클라이언트에 다음 설정 추가:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [
+          {
+            "heading": "Usage statistics",
+            "original": "Google collects usage statistics (such as tool invocation success rates, latency, and environment information) to improve the reliability and performance of Chrome DevTools MCP.",
+            "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+            "text": "Google은 Chrome DevTools MCP의 신뢰성과 성능을 향상시키기 위해 사용 통계를 수집합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "install_code": {
+          "language": "json",
+          "code": "{\n  \"mcpServers\": {\n    \"chrome-devtools\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]\n    }\n  }\n}",
+          "context": "Add the following config to your MCP client:",
+          "heading": "Getting started",
+          "heading_path": [
+            "Chrome DevTools for agents",
+            "Getting started"
+          ],
+          "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+          "context_translation": {
+            "text": "MCP 클라이언트에 다음 설정 추가:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": {
+          "language": "json",
+          "code": "\"args\": [\"-y\", \"chrome-devtools-mcp@latest\", \"--no-usage-statistics\"]",
+          "context": "Data collection is enabled by default. You can opt-out by passing the --no-usage-statistics flag when starting the server:",
+          "heading": "Usage statistics",
+          "heading_path": [
+            "Chrome DevTools for agents",
+            "Usage statistics"
+          ],
+          "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+          "context_translation": {
+            "text": "Data 수집은 기본적으로 활성화됩니다. 서버를 시작할 때 --no-usage-statistics 플래그를 전달하여 옵트 아웃 할 수 있습니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "sources": [
+          {
+            "title": "공식 README (5b17907f1fd0)",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+          "repository_id": 1054793726,
+          "readme_sha": "9f9a0ad37bb7b454e2ae14c0f253dfd8e66ce6d2",
+          "advantages": [],
+          "limitations": [
+            {
+              "text": "[공지] MCP 서버는 MCP 클라이언트가 실행 브라우저 인스턴스를 요구하는 도구를 사용하여 브라우저를 자동으로 시작합니다. 자체에서 Chrome DevTools MCP 서버에 연결하면 브라우저를 자동으로 시작할 수 없습니다.",
+              "original": "[!NOTE] > The MCP server will start the browser automatically once the MCP client uses a tool that requires a running browser instance. Connecting to the Chrome DevTools MCP server on its own will not automatically start the browser.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Your first prompt",
+              "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md"
+            },
+            {
+              "text": "에이전트가 플러그인을 지원하지 않으면 에이전트의 기술 디렉토리에 기술 폴더를 복사합니다. npm 패키지는 기술을 포함합니다:",
+              "original": "If your agent does not support plugins, copy the skill folders into the skills directory of your agent. The npm package contains the skills:",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Install skills manually",
+              "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 2,
+          "sources": [
+            {
+              "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+              "sha": "9f9a0ad37bb7b454e2ae14c0f253dfd8e66ce6d2",
+              "commit": "5b17907f1fd0786fce52b937d38bc331e56feed1",
+              "bytes": 9792
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+              "nonempty_lines": 8
+            },
+            {
+              "field": "example_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+              "nonempty_lines": 1
+            }
+          ],
+          "excerpts_checked": 5,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+              "section": "Requirements",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+              "section": "Getting started",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+              "section": "Usage statistics",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+              "section": "Your first prompt",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/5b17907f1fd0786fce52b937d38bc331e56feed1/README.md",
+              "section": "Install skills manually",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "requested_full_name": "tradermonty/claude-trading-skills",
+      "weekly_stars": 1220,
+      "repository": {
+        "id": 1079356098,
+        "full_name": "tradermonty/claude-trading-skills",
+        "html_url": "https://github.com/tradermonty/claude-trading-skills",
+        "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+        "language": "Python",
+        "stargazers_count": 9142,
+        "forks_count": 1548,
+        "topics": [],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/tradermonty/claude-trading-skills"
+      },
+      "introduction": {
+        "text": "주식 투자자 및 상인을위한 클로드 코드 기술 - 시장 분석, 기술 차트, 경제 달력, 심사 및 거래 전략 개발.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/tradermonty/claude-trading-skills"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "197542cc6997989e9cb46292af1f0e4b61235379",
+        "commit": "4575d44819bd9420b2f9462c23e268c233d031c4",
+        "path": "README.md",
+        "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+        "fetched_at": "2026-11-30T08:43:10.066116+00:00",
+        "documents": [
+          {
+            "sha": "1e8cf08f30c1fb5b8b617571e6e92d4ea352b25d",
+            "path": "docs/en/offline-quickstart.md",
+            "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/docs/en/offline-quickstart.md"
+          },
+          {
+            "sha": "e9605808d41048f0b1e8dac830ff5efa586095db",
+            "path": "docs/dev/skill-automation.md",
+            "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/docs/dev/skill-automation.md"
+          }
+        ]
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "197542cc6997989e9cb46292af1f0e4b61235379",
+        "repository_id": 1079356098,
+        "features": [
+          {
+            "heading": "Claude Trading Skills",
+            "original": "Data handling: Privacy policy · Security policy",
+            "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+            "text": "Data Handling: 개인정보 보호정책 · 보안 정책",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Claude Trading Skills",
+            "original": "Claude Trading Skills started as a personal project to use AI to improve my own trading process.",
+            "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+            "text": "Claude Trading Skills는 자체 거래 프로세스를 개선하기 위해 AI를 사용하는 개인 프로젝트로 시작되었습니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [
+          {
+            "heading": "Who This Is For",
+            "original": "This repository is designed for:",
+            "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+            "text": "이 저장소는을 위해 디자인됩니다:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Who This Is For",
+            "original": "It is not designed for fully automated trading, signal outsourcing, or short-term scalping.",
+            "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+            "text": "완전히 자동화된 무역, 신호 아웃소싱, 또는 단기적인 확장을 위해 디자인되지 않습니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "installation": [
+          {
+            "heading": "Getting Started",
+            "original": "First time here? Read the FAQ for plan, cost, safety, and scope answers.",
+            "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+            "text": "처음이신가요? 계획, 비용, 안전 및 범위 답변에 대한 FAQ를 읽으십시오.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "API Requirements",
+            "original": "Several skills require API keys for data access:",
+            "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+            "text": "몇몇 기술은 자료 접근을 위한 API 열쇠를 요구합니다:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [
+          {
+            "heading": "See Example Outputs",
+            "original": "Select a preview to open the full-size SVG; on a phone, zoom after opening.",
+            "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+            "text": "전체 크기의 SVG를 열 수있는 미리보기를 선택하십시오. 전화, 개방 후 급상승.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "install_code": {
+          "language": "bash",
+          "code": "  export ALPACA_API_KEY=\"your_api_key_id\"\n  export ALPACA_SECRET_KEY=\"your_secret_key\"\n  export ALPACA_PAPER=\"true\"  # or \"false\" for live trading",
+          "context": "Several skills require API keys for data access: Alpaca Trading API: - Free paper trading account available - Sign up: https://alpaca.markets/ - Requires Alpaca MCP Server configuration - Set environment variables:",
+          "heading": "API Setup",
+          "heading_path": [
+            "Claude Trading Skills",
+            "API Requirements",
+            "API Setup"
+          ],
+          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+          "context_translation": {
+            "text": "몇몇 기술은 자료 접근을 위한 API 열쇠를 요구합니다: Alpaca 무역 API: - 유효한 자유로운 서류상 무역 계정 - 위로 서명하십시오: https://alpaca.markets/ - Alpaca MCP를 요구하는 Server Configuration - 환경 변수 설정:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (4575d44819bd)",
+            "url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md"
+          },
+          {
+            "title": "docs/en/offline-quickstart.md",
+            "url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/docs/en/offline-quickstart.md"
+          },
+          {
+            "title": "docs/dev/skill-automation.md",
+            "url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/docs/dev/skill-automation.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+          "repository_id": 1079356098,
+          "readme_sha": "197542cc6997989e9cb46292af1f0e4b61235379",
+          "advantages": [
+            {
+              "heading": "Claude Trading Skills",
+              "original": "Data handling: Privacy policy · Security policy",
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "text": "Data Handling: 개인정보 보호정책 · 보안 정책",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Claude Trading Skills"
+            },
+            {
+              "heading": "Claude Trading Skills",
+              "original": "Claude Trading Skills started as a personal project to use AI to improve my own trading process.",
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "text": "Claude Trading Skills는 자체 거래 프로세스를 개선하기 위해 AI를 사용하는 개인 프로젝트로 시작되었습니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Claude Trading Skills"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "몇몇 기술은 자료 접근을 위한 API 열쇠를 요구합니다:",
+              "original": "Several skills require API keys for data access:",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "API Requirements",
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md"
+            },
+            {
+              "text": "Alpaca Trading API : - 무료 용지 거래 계정 - 가입 : https://alpaca.markets/ - Alpaca MCP를 요구합니다 Server Configuration - 환경 변수 설정:",
+              "original": "Alpaca Trading API: - Free paper trading account available - Sign up: https://alpaca.markets/ - Requires Alpaca MCP Server configuration - Set environment variables:",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "API Setup",
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [
+            {
+              "text": "이 저장소는을 위해 디자인됩니다:",
+              "original": "This repository is designed for:",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Who This Is For"
+            },
+            {
+              "text": "Time-constrained 개별 투자자 - 훈련 된 스윙 등급을 원하는 장기 투자자 - 구조 된 포트폴리오 검토를 원하는 디비엔드 및 ETF 투자자 - 무역 후보를 찾기 전에 위험을 관리하려는 상인 - 저널을하고 결정을 개선하려는 투자자",
+              "original": "Time-constrained individual investors - Long-term investors who also want disciplined swing-trading upside - Dividend and ETF investors who want structured portfolio review - Traders who want to manage risk before finding trade candidates - Investors who want to journal and improve their decision process",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Who This Is For"
+            }
+          ],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 3,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "sha": "197542cc6997989e9cb46292af1f0e4b61235379",
+              "commit": "4575d44819bd9420b2f9462c23e268c233d031c4",
+              "bytes": 45074
+            },
+            {
+              "url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/docs/dev/skill-automation.md",
+              "sha": "e9605808d41048f0b1e8dac830ff5efa586095db",
+              "commit": "4575d44819bd9420b2f9462c23e268c233d031c4",
+              "bytes": 10520
+            },
+            {
+              "url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/docs/en/offline-quickstart.md",
+              "sha": "1e8cf08f30c1fb5b8b617571e6e92d4ea352b25d",
+              "commit": "4575d44819bd9420b2f9462c23e268c233d031c4",
+              "bytes": 7504
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "nonempty_lines": 3
+            }
+          ],
+          "excerpts_checked": 13,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Claude Trading Skills",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Claude Trading Skills",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Who This Is For",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Who This Is For",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Getting Started",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "API Requirements",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "See Example Outputs",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Claude Trading Skills",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Claude Trading Skills",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "API Requirements",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "API Setup",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Who This Is For",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+              "section": "Who This Is For",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "requested_full_name": "ag-ui-protocol/ag-ui",
+      "weekly_stars": 1035,
+      "repository": {
+        "id": 979392131,
+        "full_name": "ag-ui-protocol/ag-ui",
+        "html_url": "https://github.com/ag-ui-protocol/ag-ui",
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "language": "TypeScript",
+        "stargazers_count": 22209,
+        "forks_count": 2125,
+        "topics": [
+          "ag-ui-protocol",
+          "agent-frontend",
+          "agent-ui",
+          "agentic-workflow",
+          "ai-agents"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/ag-ui-protocol/ag-ui"
+      },
+      "introduction": {
+        "text": "AG-UI: 에이전트-사용자 상호 작용 프로토콜. 프론트엔드에 에이전트를 가져옵니다.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/ag-ui-protocol/ag-ui"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "511991757bea32ccb96348a311469f0fd345c88b",
+        "commit": "93d5833531cfa62ce5eb596dbea53ae01dbe3b80",
+        "path": "README.md",
+        "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+        "fetched_at": "2026-11-30T08:43:12.179231+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "511991757bea32ccb96348a311469f0fd345c88b",
+        "repository_id": 979392131,
+        "features": [
+          {
+            "heading": "Features: what you can build",
+            "original": "Each building block maps to events in the spec, and each has a live demo in the AG-UI Dojo.",
+            "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+            "text": "각 건물 블록 맵은 spec에서 이벤트에, 각각은 AG-UI Dojo에서 라이브 데모를 가지고 있습니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Quick start",
+            "original": "Start a new app. The CLI scaffolds a frontend (CopilotKit on Next.js, or a terminal client) wired to the agent framework you pick:",
+            "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+            "text": "새로운 앱을 시작하세요. CLI 비계 (CopilotKit on Next.js, 또는 터미널 클라이언트)가 선택한 에이전트 프레임 워크에 유선 :",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [],
+        "install_code": {
+          "language": "bash",
+          "code": "npx create-ag-ui-app@latest",
+          "context": "Start a new app. The CLI scaffolds a frontend (CopilotKit on Next.js, or a terminal client) wired to the agent framework you pick:",
+          "heading": "Quick start",
+          "heading_path": [
+            "Quick start"
+          ],
+          "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+          "context_translation": {
+            "text": "새로운 앱을 시작하세요. CLI 비계 (CopilotKit on Next.js, 또는 터미널 클라이언트)가 선택한 에이전트 프레임 워크에 유선 :",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (93d5833531cf)",
+            "url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+          "repository_id": 979392131,
+          "readme_sha": "511991757bea32ccb96348a311469f0fd345c88b",
+          "advantages": [
+            {
+              "heading": "Features: what you can build",
+              "original": "Each building block maps to events in the spec, and each has a live demo in the AG-UI Dojo.",
+              "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+              "text": "각 건물 블록 맵은 spec에서 이벤트에, 각각은 AG-UI Dojo에서 라이브 데모를 가지고 있습니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Features: what you can build"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "1. 대리인 (Python). 파이썬 3.9+가 필요합니다.",
+              "original": "1. The agent (Python). Requires Python 3.9+.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Quick start",
+              "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+              "sha": "511991757bea32ccb96348a311469f0fd345c88b",
+              "commit": "93d5833531cfa62ce5eb596dbea53ae01dbe3b80",
+              "bytes": 19476
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+              "nonempty_lines": 1
+            }
+          ],
+          "excerpts_checked": 4,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+              "section": "Features: what you can build",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+              "section": "Quick start",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+              "section": "Features: what you can build",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/93d5833531cfa62ce5eb596dbea53ae01dbe3b80/README.md",
+              "section": "Quick start",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 10,
+      "requested_full_name": "meta/astryx",
+      "weekly_stars": 1803,
+      "repository": {
+        "id": 1131202426,
+        "full_name": "meta/astryx",
+        "html_url": "https://github.com/meta/astryx",
+        "description": "An open source design system that's fully customizable and agent ready",
+        "language": "TypeScript",
+        "stargazers_count": 33979,
+        "forks_count": 2651,
+        "topics": [],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/meta/astryx"
+      },
+      "introduction": {
+        "text": "완전히 customizable 및 대리인 준비되어 있는 열려있는 근원 디자인 체계",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/meta/astryx"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "8dbd1010e751f17398d4fdbb1139016669937900",
+        "commit": "75fd858db17fc80325de8a8c72e8285abe5dcd0a",
+        "path": "README.md",
+        "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+        "fetched_at": "2026-11-30T08:43:13.533189+00:00",
+        "documents": [
+          {
+            "sha": "6c83e15268ec000274d9cd5ed7086314d8227947",
+            "path": "packages/core/README.md",
+            "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/packages/core/README.md"
+          }
+        ]
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+        "checked_at": "2026-11-30",
+        "readme_sha": "8dbd1010e751f17398d4fdbb1139016669937900",
+        "repository_id": 1131202426,
+        "features": [
+          {
+            "heading": "Overview",
+            "original": "What makes Astryx different:",
+            "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+            "text": "Astryx는 무엇을 다른:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Getting Started",
+            "original": "Astryx requires React 19 or later (react and react-dom are peer dependencies of @astryxdesign/core).",
+            "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+            "text": "Astryx는 React 19 이상(react and react-dom은 @astryxdesign/core의 피어 의존성)을 요구합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Getting Started",
+            "original": "Install Astryx, a theme, and its peer dependencies:",
+            "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+            "text": "Astryx, 테마 및 피어 의존성을 설치하십시오.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [],
+        "install_code": {
+          "language": "bash",
+          "code": "# npm\nnpm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nnpm install -D @astryxdesign/cli\n\n# pnpm\npnpm add @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\npnpm add -D @astryxdesign/cli\n\n# yarn\nyarn add @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nyarn add -D @astryxdesign/cli",
+          "context": "Install Astryx, a theme, and its peer dependencies:",
+          "heading": "Getting Started",
+          "heading_path": [
+            "Astryx",
+            "Getting Started"
+          ],
+          "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+          "context_translation": {
+            "text": "Astryx, 테마 및 피어 의존성을 설치하십시오.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (75fd858db17f)",
+            "url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md"
+          },
+          {
+            "title": "packages/core/README.md",
+            "url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/packages/core/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-11-30",
+          "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+          "repository_id": 1131202426,
+          "readme_sha": "8dbd1010e751f17398d4fdbb1139016669937900",
+          "advantages": [
+            {
+              "heading": "Overview",
+              "original": "What makes Astryx different:",
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+              "text": "Astryx는 무엇을 다른:",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Overview"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "Astryx는 React 19 이상(react and react-dom은 @astryxdesign/core의 피어 의존성)을 요구합니다.",
+              "original": "Astryx requires React 19 or later (react and react-dom are peer dependencies of @astryxdesign/core).",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Getting Started",
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md"
+            },
+            {
+              "text": "Astryx는 React 19 이상(react and react-dom >= 19.0.0은 피어 의존성)을 요구합니다.",
+              "original": "Astryx requires React 19 or later (react and react-dom >= 19.0.0 are peer dependencies).",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Quick Start",
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/packages/core/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 2,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+              "sha": "8dbd1010e751f17398d4fdbb1139016669937900",
+              "commit": "75fd858db17fc80325de8a8c72e8285abe5dcd0a",
+              "bytes": 9614
+            },
+            {
+              "url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/packages/core/README.md",
+              "sha": "6c83e15268ec000274d9cd5ed7086314d8227947",
+              "commit": "75fd858db17fc80325de8a8c72e8285abe5dcd0a",
+              "bytes": 15727
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+              "nonempty_lines": 9
+            }
+          ],
+          "excerpts_checked": 6,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+              "section": "Overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+              "section": "Getting Started",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+              "section": "Getting Started",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+              "section": "Overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/README.md",
+              "section": "Getting Started",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/meta/astryx/blob/75fd858db17fc80325de8a8c72e8285abe5dcd0a/packages/core/README.md",
+              "section": "Quick Start",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    }
+  ]
+}
