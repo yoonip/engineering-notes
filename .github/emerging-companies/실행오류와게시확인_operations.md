@@ -32,6 +32,8 @@
 
 2026년 12월 2일(한국시간) 실행은 원문 목록 3곳을 확인한 뒤 5곳의 기업을 분석하려고 시도했습니다. 후보 하나의 본문이 한국어 검사에서 `model_format_error`로 처리됐고 나머지 후보들도 설명 길이 또는 원문 크기 제한을 통과하지 못했습니다. `result.json`의 상태는 `operational_failure`, 본문 준비 수는 0입니다. 이후 `publish`는 조사 상태 파일을 커밋했습니다. 이처럼 두 작업의 결과가 다를 때는 최초 오류와 게시 커밋의 변경 파일을 함께 확인합니다. [실행 46679135174](https://github.com/yoonip/engineering-notes/actions/runs/46679135174), [상태 커밋 08678cd2](https://github.com/yoonip/engineering-notes/commit/08678cd2)
 
+같은 날 수정본으로 수동 재검사한 실행은 원문 목록 3곳을 확인하고 후보 두 곳을 시도했습니다. 한 곳은 모델이 사업 단계의 근거가 부족하다고 판단했고, 다른 한 곳은 대상 사이트의 `robots.txt` 정책으로 원문을 가져오지 못했습니다. 두 작업은 성공했고, 결과에는 `no_publishable_analysis`, 운영 오류 0건, 준비된 본문 0건이 기록됐습니다. 상태 파일을 갱신한 경우입니다. [실행 46741792429](https://github.com/yoonip/engineering-notes/actions/runs/46741792429), [상태 커밋 76dfb2f5](https://github.com/yoonip/engineering-notes/commit/76dfb2f5)
+
 ## 수동 재검사와 게시 확인
 
 1. 수정 커밋이 `main`에 반영된 것을 확인하고 해당 워크플로의 Run workflow에서 `main`을 선택합니다. `limit`은 우선 `1`로 설정합니다. [GitHub Actions 수동 실행](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
