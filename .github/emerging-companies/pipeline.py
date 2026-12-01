@@ -361,6 +361,12 @@ def retry_due(attempt, day):
     return (datetime.strptime(day,'%Y-%m-%d')-datetime.strptime(last,'%Y-%m-%d')).days>=delay
 
 
+def retry_company_id(value):
+    if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9-]{1,80}',value):
+        raise argparse.ArgumentTypeError('Company ID must use ASCII letters, digits and hyphens')
+    return value.casefold()
+
+
 def main(argv=None) -> int:
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root',type=Path,default=Path.cwd())
@@ -368,6 +374,8 @@ def main(argv=None) -> int:
     parser.add_argument('--publish-ready',action='store_true')
     parser.add_argument('--limit',type=int,default=3,choices=(1,2,3))
     parser.add_argument('--auto-research',action='store_true')
+    parser.add_argument('--retry-company',type=retry_company_id,default=None,
+                        help='Retry only this company before its cooldown expires; all publication gates remain required')
     args=parser.parse_args(argv)
     root=args.root.resolve()
     output=args.output.resolve()
@@ -394,6 +402,7 @@ def main(argv=None) -> int:
             source_errors.append({'source':source['url'],'error':type(exc).__name__,'kind':kind,'reason':str(exc)[:160]})
     existing_entries=json_load(root/CATEGORY/'기업목록_companies.json')['entries']
     known={r['id'].casefold() for r in existing_entries}
+    published={ident.casefold() for ident in state.get('published_ids',[])}
     known_names,known_hosts=identity_sets(existing_entries)
     records=load_ready(root,known,set(state.get('published_ids',[])),args.limit)
     verify_reviewed_sources(records)
@@ -405,15 +414,18 @@ def main(argv=None) -> int:
         registry=json_load(root/CONTROL/'research_candidates.json',{'companies':[]})
         attempts=state.setdefault('auto_attempts',{})
         def eligible(c):
-            if c.get('id','').casefold() in known or is_duplicate(c,known_names,known_hosts):return False
-            return retry_due(attempts.get(c.get('id'),{}),day)
+            ident=c.get('id','').casefold()
+            if ident in known or ident in published or is_duplicate(c,known_names,known_hosts):return False
+            return ident==args.retry_company or retry_due(attempts.get(c.get('id'),{}),day)
         available=[c for c in registry['companies'] if eligible(c)]
         automatic=[]
         dynamic_added=False
         while len(automatic)+len(records)<args.limit and attempted<args.limit+2:
             if not available and not dynamic_added:
                 discovered=sorted(candidates.values(),key=lambda r:(r.get('first_seen_on',''),r['url']),reverse=True)
-                proposals,proposal_errors=propose_candidates(discovered,set(known)|{k.casefold() for k,v in attempts.items() if not retry_due(v,day)},limit=args.limit-len(records)-len(automatic))
+                excluded=set(known)|published|{k.casefold() for k,v in attempts.items()
+                    if k.casefold()!=args.retry_company and not retry_due(v,day)}
+                proposals,proposal_errors=propose_candidates(discovered,excluded,limit=args.limit-len(records)-len(automatic))
                 proposed+=len(proposals)
                 available.extend(c for c in proposals if eligible(c))
                 research_errors.extend(proposal_errors)
@@ -470,6 +482,7 @@ def main(argv=None) -> int:
             'reviewed_ready':len(records),'prepared_analyses':len(records) if args.publish_ready else 0,
             'successful_source_checks':source_successes,'attempted_analyses':attempted,'proposed_candidates':proposed,
             'execution_outcome':execution_outcome,'operational_error_count':len(operational_errors),
+            'retry_company':args.retry_company,
             'publication_outcome':'articles_prepared' if records and args.publish_ready else 'state_only',
             'source_errors':source_errors,'research_errors':research_errors,'checked_on':day,
             'human_reviewed':False if args.auto_research else None,

@@ -34,7 +34,7 @@ class RunOutcomeTests(unittest.TestCase):
         target.parent.mkdir(parents=True,exist_ok=True)
         target.write_text(json.dumps(value),encoding='utf-8')
 
-    def run_pipeline(self,*,research=None,proposals=None,fetch_error=None,limit=1):
+    def run_pipeline(self,*,research=None,proposals=None,fetch_error=None,limit=1,retry_company=None):
         kwargs={'side_effect':fetch_error} if fetch_error else {'return_value':{'text':'source'}}
         with patch.object(p,'fetch',**kwargs),patch.object(p,'extract_candidates',return_value=[]), \
              patch.object(p,'load_ready',return_value=[]),patch.object(p,'verify_reviewed_sources'), \
@@ -43,8 +43,10 @@ class RunOutcomeTests(unittest.TestCase):
              patch.object(llm,'propose_candidates',return_value=proposals or ([],[])) as proposer, \
              patch.dict(os.environ,{'GITHUB_STEP_SUMMARY':str(self.output/'summary.md')}), \
              contextlib.redirect_stdout(io.StringIO()),contextlib.redirect_stderr(io.StringIO()):
-            exit_code=p.main(['--root',str(self.root),'--output',str(self.output),
-                '--auto-research','--publish-ready','--limit',str(limit)])
+            argv=['--root',str(self.root),'--output',str(self.output),
+                '--auto-research','--publish-ready','--limit',str(limit)]
+            if retry_company is not None:argv.extend(['--retry-company',retry_company])
+            exit_code=p.main(argv)
         result=json.loads((self.output/'result.json').read_text(encoding='utf-8'))
         state=json.loads((self.output/p.CONTROL/'state.json').read_text(encoding='utf-8'))
         manifest=json.loads((self.output/'manifest.json').read_text(encoding='utf-8'))
@@ -220,6 +222,64 @@ class RunOutcomeTests(unittest.TestCase):
         self.assertNotIn('oldsize',excluded)
         self.assertIn('currentsize',excluded)
         self.assertIn('quality',excluded)
+
+    def test_manual_retry_runs_only_matching_held_registry_candidate(self):
+        yesterday=(datetime.strptime(self.day,'%Y-%m-%d')-timedelta(days=1)).strftime('%Y-%m-%d')
+        other_attempt={'last_attempt_on':yesterday,'status':'rejected','reason':'Other evidence missing','attempts':3}
+        self.write(p.CONTROL+'/research_candidates.json',{'companies':[
+            self.candidate,{'id':'Other','company':'Other','sources':[]}]})
+        self.write(p.CONTROL+'/state.json',{'published_ids':[],'source_candidates':[],
+            'auto_attempts':{'Example':{'last_attempt_on':yesterday,'status':'rejected','attempts':1},
+                             'Other':other_attempt}})
+        rejection=llm.ResearchRejected('Evidence still missing',{'status':'rejected','stage':'evidence'})
+        code,result,state,runner,prepare=self.run_pipeline(research=rejection,retry_company='EXAMPLE')
+        self.assertEqual(code,0)
+        runner.assert_called_once()
+        self.assertEqual(runner.call_args.args[0]['id'],'Example')
+        self.assertEqual(result['retry_company'],'example')
+        self.assertEqual(state['auto_attempts']['Other'],other_attempt)
+        self.assertEqual(state['auto_attempts']['Example']['attempts'],2)
+        self.assertEqual(result['prepared_analyses'],0)
+        prepare.assert_not_called()
+
+    def test_manual_retry_cannot_bypass_published_id_name_or_domain(self):
+        cases=[
+            ({'entries':[]},['EXAMPLE'],self.candidate),
+            ({'entries':[{'id':'EXAMPLE','company':'Previously listed'}]},[],self.candidate),
+            ({'entries':[{'id':'Different','company':'EXAMPLE'}]},[],self.candidate),
+            ({'entries':[{'id':'Different','company':'Different','sources':[{'url':'https://company.example/about'}]}]},[],
+             dict(self.candidate,sources=[{'url':'https://company.example/product'}])),
+        ]
+        for entries,published,candidate in cases:
+            with self.subTest(entries=entries,published=published):
+                self.write(p.CATEGORY+'/기업목록_companies.json',entries)
+                self.write(p.CONTROL+'/research_candidates.json',{'companies':[candidate]})
+                self.write(p.CONTROL+'/state.json',{'published_ids':published,'source_candidates':[],
+                    'auto_attempts':{'Example':{'last_attempt_on':self.day,'status':'rejected'}}})
+                code,result,state,runner,prepare=self.run_pipeline(retry_company='Example')
+                self.assertEqual(code,0)
+                self.assertEqual(result['attempted_analyses'],0)
+                runner.assert_not_called();prepare.assert_not_called()
+
+    def test_dynamic_manual_retry_omits_only_requested_id_from_waiting_exclusions(self):
+        attempts={'Example':{'last_attempt_on':self.day,'status':'rejected','attempts':2},
+                  'Other':{'last_attempt_on':self.day,'status':'rejected','attempts':5}}
+        self.write(p.CONTROL+'/research_candidates.json',{'companies':[]})
+        self.write(p.CONTROL+'/state.json',{'published_ids':[],'source_candidates':[],
+                                         'auto_attempts':attempts})
+        code,result,state,runner,prepare=self.run_pipeline(retry_company='example')
+        self.assertEqual(code,0)
+        excluded=self.proposer.call_args.args[1]
+        self.assertNotIn('example',excluded)
+        self.assertIn('other',excluded)
+        self.assertEqual(state['auto_attempts'],attempts)
+        runner.assert_not_called();prepare.assert_not_called()
+
+    def test_manual_retry_id_rejects_paths_controls_and_non_ascii(self):
+        for value in ('../Example','Example/name','Example\\name','Example:one','한글','Example\nname','A','A'*82):
+            with self.subTest(value=value),contextlib.redirect_stderr(io.StringIO()),self.assertRaises(SystemExit) as caught:
+                p.main(['--retry-company',value])
+            self.assertEqual(caught.exception.code,2)
 
 
 if __name__=='__main__':unittest.main()

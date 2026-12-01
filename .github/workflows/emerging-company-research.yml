@@ -14,6 +14,10 @@ on:
         description: '검사를 통과한 자동 분석과 조사 상태를 게시합니다.'
         type: boolean
         default: false
+      retry_company:
+        description: '코드·설정 수정 후 미게시 후보 하나를 다시 검사할 때 기업 ID를 입력합니다.'
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -34,6 +38,7 @@ jobs:
       LOCAL_MODEL_ID: Qwen/Qwen3-4B-GGUF:Q4_K_M
       LOCAL_MODEL_REVISION: bc640142c66e1fdd12af0bd68f40445458f3869b
       RESEARCH_LIMIT: ${{ inputs.limit || '3' }}
+      RETRY_COMPANY: ${{ inputs.retry_company || '' }}
     steps:
       - name: 조사 코드와 현재 기업 목록 읽기
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -58,7 +63,13 @@ jobs:
         run: python3 .github/emerging-companies/smoke_runtime.py
       - name: 신규 원문 조사·생성·별도 자동 검토
         id: pipeline
-        run: python3 .github/emerging-companies/pipeline.py --root . --output research-output --auto-research --limit "$RESEARCH_LIMIT" --publish-ready
+        shell: bash
+        run: |
+          args=(--root . --output research-output --auto-research --limit "$RESEARCH_LIMIT" --publish-ready)
+          if [[ -n "$RETRY_COMPANY" ]]; then
+            args+=(--retry-company "$RETRY_COMPANY")
+          fi
+          python3 .github/emerging-companies/pipeline.py "${args[@]}"
       - name: 결과·런타임 확인 정보 보존
         id: output_state
         if: always()

@@ -192,7 +192,7 @@ class ResearchFailureTests(unittest.TestCase):
                     llm.research(self.candidate,fetcher=self.source_fetch,completion=completion,checked_on='2026-11-15')
                 self.assertEqual(caught.exception.audit['status'],'model_format_error')
                 self.assertEqual(caught.exception.audit['stage'],'deterministic_evidence_checks')
-                completion.assert_called_once()
+                self.assertEqual(completion.call_count,2)
                 render.assert_not_called()
 
     def test_evidence_mismatch_remains_rejected_without_article(self):
@@ -205,7 +205,7 @@ class ResearchFailureTests(unittest.TestCase):
             self.assertEqual(caught.exception.audit['status'],'rejected')
             self.assertEqual(caught.exception.audit['stage'],'deterministic_evidence_checks')
             self.assertIn('quote is not present',str(caught.exception))
-            completion.assert_called_once()
+            self.assertEqual(completion.call_count,2)
             render.assert_not_called()
 
     def test_unexpected_program_error_is_not_a_content_rejection(self):
