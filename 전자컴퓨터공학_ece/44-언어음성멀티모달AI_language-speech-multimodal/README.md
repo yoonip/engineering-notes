@@ -28,6 +28,8 @@ BERT, T5, GPT, Whisper, wav2vec, CLIP, LLaVA, Transformers, torchaudio, Sentence
 [기초부터 읽기](../../공학기초_foundations/README.md)
 
 - [Attention: 필요한 정보를 가중합으로 모으기](해설_notes/어텐션의수식과가중합_attention-from-equations.md)
+- [Windows 오디오 캡처와 WAV](해설_notes/윈도우오디오캡처와WAV_windows-audio-capture-wav.md)
+- [멀티모달 요청의 첨부와 취소](해설_notes/멀티모달요청의첨부와취소_multimodal-attachments-cancellation.md)
 
 ## English
 
@@ -51,6 +53,8 @@ For Korean, English, and other languages, tokenizer efficiency, register and hon
 [Foundations reading guide](../../공학기초_foundations/README.md#english)
 
 - [Attention from equations to implementation](해설_notes/어텐션의수식과가중합_attention-from-equations.md#english)
+- [Windows audio capture and WAV](해설_notes/윈도우오디오캡처와WAV_windows-audio-capture-wav.md#english)
+- [Attachments and cancellation in multimodal requests](해설_notes/멀티모달요청의첨부와취소_multimodal-attachments-cancellation.md#english)
 
 
 ## 심화 해설 | Advanced article
