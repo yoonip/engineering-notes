@@ -1,6 +1,6 @@
 # I²S 원형 DMA와 버퍼 재사용 마감 | I²S Circular DMA and Buffer Reuse Deadlines
 
-[펌웨어와 RTOS](../README.md) · [I²S DMA 메모리의 PCM 배치](../../20-인터페이스통신_interfaces-communications/해설_notes/I2SDMA메모리의PCM배치_i2s-dma-pcm-layout.md) · [English](#english)
+[펌웨어와 RTOS](../README.md) · [I²S DMA 메모리의 PCM 배치](../../20-인터페이스통신_interfaces-communications/해설_notes/I2SDMA메모리의PCM배치_i2s-dma-pcm-layout.md) · [캐시 잔류와 버퍼 덮어쓰기](I2SDMA캐시잔류와덮어쓰기_i2s-dma-cache-vs-reuse.md) · [English](#english)
 
 I²S 선에서 해석한 값이 맞는데 녹음 데이터에 이전 값과 새 값이 섞여 있을 수 있습니다. DMA가 채운 메모리의 주소를 작업 큐에 넣어 두고 늦게 읽으면, 그사이에 DMA가 같은 주소를 다시 사용하기 때문입니다. 반쪽 버퍼가 채워졌다는 알림은 읽을 수 있는 시간의 시작을 알려 줍니다. 그 시간 안에 샘플을 쓰거나 보관할 곳으로 옮겨야 합니다.
 

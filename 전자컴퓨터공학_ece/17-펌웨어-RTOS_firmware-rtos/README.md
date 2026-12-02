@@ -139,3 +139,4 @@ An eight-bit example gives `(3 - 250) & 255 = 9`. This elapsed-time calculation 
 
 - [뮤텍스 대기와 우선순위 상속](해설_notes/우선순위역전_priority-inheritance.md) · [English](해설_notes/우선순위역전_priority-inheritance.md#english)
 - [I²S 원형 DMA와 버퍼 재사용 마감](해설_notes/I2S원형DMA와버퍼재사용_i2s-dma-buffer-deadlines.md) · [English](해설_notes/I2S원형DMA와버퍼재사용_i2s-dma-buffer-deadlines.md#english)
+- [I²S DMA에서 캐시에 남은 샘플과 덮어쓴 버퍼 구분하기](해설_notes/I2SDMA캐시잔류와덮어쓰기_i2s-dma-cache-vs-reuse.md) · [English](해설_notes/I2SDMA캐시잔류와덮어쓰기_i2s-dma-cache-vs-reuse.md#english)
