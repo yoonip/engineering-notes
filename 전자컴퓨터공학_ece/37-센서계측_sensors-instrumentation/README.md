@@ -103,3 +103,4 @@ SCPI defines instrument commands. VISA and PyVISA provide instrument communicati
 ## 심화 해설 | Advanced article
 
 - [직선 교정의 불확도: 기울기와 절편을 함께 다루기](해설_notes/직선교정의불확도_linear-calibration.md) · [English](해설_notes/직선교정의불확도_linear-calibration.md#english)
+- [K형 열전대와 냉접점 보상](해설_notes/K형열전대와냉접점보상_type-k-cold-junction-compensation.md) · [English](해설_notes/K형열전대와냉접점보상_type-k-cold-junction-compensation.md#english)
