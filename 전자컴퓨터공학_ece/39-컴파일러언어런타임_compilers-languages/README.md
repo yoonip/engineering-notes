@@ -59,3 +59,4 @@ The JVM, CPython, and Julia runtimes provide object, memory, and execution model
 ## 심화 해설 | Advanced article
 
 - [작은 수식 언어 만들기: 우선순위에서 stack bytecode까지](해설_notes/수식에서바이트코드_expression-bytecode.md) · [English](해설_notes/수식에서바이트코드_expression-bytecode.md#english)
+- [ELF 섹션 제거와 등록표 보존](해설_notes/ELF섹션제거와등록표보존_elf-section-gc-and-registry.md) · [English](해설_notes/ELF섹션제거와등록표보존_elf-section-gc-and-registry.md#english)
