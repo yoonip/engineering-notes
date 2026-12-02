@@ -150,3 +150,4 @@ Reconstructing one missing XOR member assumes consistent surviving data and pari
 ## 심화 해설 | Advanced article
 
 - [SRAM을 읽을 때 저장 노드가 올라가는 이유](해설_notes/SRAM읽기교란_read-disturb.md) · [English](해설_notes/SRAM읽기교란_read-disturb.md#english)
+- [캐시 미스와 미해결 요청](해설_notes/캐시미스와미해결요청_cache-mshr.md) · [English](해설_notes/캐시미스와미해결요청_cache-mshr.md#english)
