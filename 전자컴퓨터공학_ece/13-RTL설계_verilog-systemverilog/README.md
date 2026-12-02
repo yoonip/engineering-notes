@@ -47,6 +47,7 @@ Verilog, SystemVerilog, VHDL, Verilog-A/AMS, Chisel, SpinalHDL, Amaranth, HLS
 [기초부터 읽기](../../공학기초_foundations/README.md)
 
 - [FSM과 FIFO: 요청과 실제 전송을 구분하기](해설_notes/FSM과FIFO_synchronous-fifo-invariants.md)
+- [비동기 펄스와 이벤트 전달](해설_notes/비동기펄스와이벤트전달_async-pulse-and-event-transfer.md)
 
 ## English
 
@@ -70,6 +71,7 @@ VHDL is another HDL. Chisel, SpinalHDL, and Amaranth build hardware using other 
 [Foundations reading guide](../../공학기초_foundations/README.md#english)
 
 - [Synchronous FIFO state and invariants](해설_notes/FSM과FIFO_synchronous-fifo-invariants.md#english)
+- [Asynchronous pulse and event transfer](해설_notes/비동기펄스와이벤트전달_async-pulse-and-event-transfer.md#english)
 
 
 ## 심화 해설 | Advanced article
