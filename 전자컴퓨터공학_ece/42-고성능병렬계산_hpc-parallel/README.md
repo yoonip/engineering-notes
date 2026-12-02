@@ -53,3 +53,4 @@ Speedup is `baseline execution time / parallel execution time`. Holding total pr
 ## 심화 해설 | Advanced article
 
 - [Parallel prefix scan: 누적합으로 위치를 배정하기](해설_notes/트리누적합과압축_parallel-prefix.md) · [English](해설_notes/트리누적합과압축_parallel-prefix.md#english)
+- [부동소수점 합산의 순서와 오차](해설_notes/부동소수점합산과순서_floating-point-sum-order.md) · [English](해설_notes/부동소수점합산과순서_floating-point-sum-order.md#english)
