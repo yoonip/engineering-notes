@@ -66,3 +66,4 @@ Related technologies include SAR and delta-sigma ADCs, DACs, PLLs, DLLs, CDR, Sp
 
 - [전이 전압으로 읽는 ADC 선형성: DNL과 INL](해설_notes/전이전압의오차_adc-linearity.md) · [English](해설_notes/전이전압의오차_adc-linearity.md#english)
 - [ADC 개구 지터와 SNR](해설_notes/ADC개구지터와SNR_adc-aperture-jitter.md) · [English](해설_notes/ADC개구지터와SNR_adc-aperture-jitter.md#english)
+- [SAR ADC 기준 전압의 강하와 회복](해설_notes/SAR기준전압의강하와회복_sar-reference-droop.md) · [English](해설_notes/SAR기준전압의강하와회복_sar-reference-droop.md#english)
