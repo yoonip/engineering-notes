@@ -144,3 +144,4 @@ An eight-bit example gives `(3 - 250) & 255 = 9`. This elapsed-time calculation 
 - [I²S DMA 디스크립터의 주소·길이와 소유권 공개 순서](해설_notes/I2SDMA디스크립터와공개순서_i2s-dma-descriptor-publication.md) · [English](해설_notes/I2SDMA디스크립터와공개순서_i2s-dma-descriptor-publication.md#english)
 - [I²S DMA 완료 길이와 CPU의 읽기 순서](해설_notes/I2SDMA완료길이와읽기순서_i2s-dma-completion-order.md) · [English](해설_notes/I2SDMA완료길이와읽기순서_i2s-dma-completion-order.md#english)
 - [고정 우선순위 시스템의 최악 응답 시간](해설_notes/공유자원과최악응답시간_fixed-priority-response-time.md) · [English](해설_notes/공유자원과최악응답시간_fixed-priority-response-time.md#english)
+- [I²S DMA 링 재사용과 완료 세대 번호](해설_notes/I2SDMA링재사용과세대번호_i2s-dma-ring-generation.md) · [English](해설_notes/I2SDMA링재사용과세대번호_i2s-dma-ring-generation.md#english)

@@ -1,6 +1,6 @@
 # I²S DMA 완료 길이와 CPU의 읽기 순서 | I²S DMA Completion, Length, and CPU Read Order
 
-[펌웨어와 RTOS](../README.md) · [디스크립터를 장치에 넘기는 순서](I2SDMA디스크립터와공개순서_i2s-dma-descriptor-publication.md) · [English](#english)
+[펌웨어와 RTOS](../README.md) · [디스크립터를 장치에 넘기는 순서](I2SDMA디스크립터와공개순서_i2s-dma-descriptor-publication.md) · [링 재사용과 완료 세대 번호](I2SDMA링재사용과세대번호_i2s-dma-ring-generation.md) · [English](#english)
 
 오디오 수신 버퍼에 최대 128프레임을 담을 수 있고, 이번에는 112프레임이 도착했다고 가정합니다. 완료 알림을 받고 버퍼를 열었을 때 앞부분의 샘플은 새것인데 64프레임만 보이거나, 프레임 수는 맞는데 소리가 이전 전송과 같을 수 있습니다. 어느 값이 이전 전송에 속하는지 먼저 확인하면 길이를 읽는 순서와 샘플 캐시의 문제를 따로 조사할 수 있습니다.
 
