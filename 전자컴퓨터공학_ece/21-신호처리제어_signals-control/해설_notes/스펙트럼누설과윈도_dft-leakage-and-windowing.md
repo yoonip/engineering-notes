@@ -64,6 +64,8 @@ python -B 예제_examples/공학기초_foundations/dft-windowing/windowing.py --
 
 로컬 Python에서 윈도의 진폭 보정, 잡음 대역폭, DC와 나이퀴스트 빈, 제로 패딩 전후의 공통 빈을 확인했습니다. 진폭 표와 그림도 같은 가상 표본에서 계산했습니다. 실물 센서나 ADC를 측정한 결과는 포함하지 않습니다.
 
+개별 톤의 진폭을 읽은 뒤 대역 전체의 잡음을 구하려면 [잡음의 전력 스펙트럼 밀도와 Welch 평균](잡음밀도와Welch평균_noise-psd-and-welch.md)에서 PSD를 대역 RMS로 환산하는 계산을 이어서 볼 수 있습니다.
+
 ## English
 
 A short DFT record samples frequency on a fixed grid. An off-grid tone leaks into neighboring bins. A periodic Hann window lowers distant sidelobes but widens the main lobe, and amplitude calibration differs from noise-density scaling. The Python experiment compares an on-grid tone, an off-grid tone, and a weak second tone, and checks the DC, Nyquist, and zero-padding cases.
