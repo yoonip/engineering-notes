@@ -52,3 +52,4 @@ Arbitration decides the order of competing requests; QoS controls service requir
 
 - [멀리 있는 버퍼를 넘치지 않게 쓰기: credit flow control](해설_notes/크레딧으로흐름제어_credit-flow.md) · [English](해설_notes/크레딧으로흐름제어_credit-flow.md#english)
 - [AXI4-Lite 쓰기 주소·데이터와 바이트 마스크](해설_notes/AXILite쓰기주소데이터와바이트마스크_axi-lite-write-and-byte-strobes.md) · [English](해설_notes/AXILite쓰기주소데이터와바이트마스크_axi-lite-write-and-byte-strobes.md#english)
+- [스키드 버퍼로 READY 경로 끊기](해설_notes/스키드버퍼와READY경로_skid-buffer-and-ready-path.md) · [English](해설_notes/스키드버퍼와READY경로_skid-buffer-and-ready-path.md#english)
