@@ -1,6 +1,6 @@
 # I²S DMA의 캐시 라인 공유와 버퍼 소유권 | Cache Line Sharing and I²S DMA Buffer Ownership
 
-[펌웨어와 RTOS](../README.md) · [캐시 잔류와 버퍼 덮어쓰기](I2SDMA캐시잔류와덮어쓰기_i2s-dma-cache-vs-reuse.md) · [English](#english)
+[펌웨어와 RTOS](../README.md) · [캐시 잔류와 버퍼 덮어쓰기](I2SDMA캐시잔류와덮어쓰기_i2s-dma-cache-vs-reuse.md) · [디스크립터의 주소·길이와 소유권 순서](I2SDMA디스크립터와공개순서_i2s-dma-descriptor-publication.md) · [English](#english)
 
 오디오 수신 버퍼 뒤에 상태 카운터를 붙여 두면 DMA는 오디오 영역만 쓰고 CPU는 카운터만 수정합니다. 바이트 주소가 겹치지 않아도 두 영역이 같은 캐시 라인에 있으면, CPU의 캐시 관리가 이웃 값까지 바꿀 수 있습니다. 수신 뒤 무효화하면 카운터가 예전 값으로 돌아갈 수 있고, 수정된 라인을 RAM에 쓰면 방금 받은 오디오가 예전 값으로 돌아갈 수 있습니다. Linux DMA 가이드도 CPU와 DMA가 같은 라인의 서로 다른 위치에 쓸 때 값 하나가 덮일 수 있다고 설명합니다. [Linux 6.12 DMA 매핑 지침, What memory is DMA-able?](https://docs.kernel.org/6.12/core-api/dma-api-howto.html#what-memory-is-dma-able)
 

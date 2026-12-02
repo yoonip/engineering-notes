@@ -141,3 +141,4 @@ An eight-bit example gives `(3 - 250) & 255 = 9`. This elapsed-time calculation 
 - [I²S 원형 DMA와 버퍼 재사용 마감](해설_notes/I2S원형DMA와버퍼재사용_i2s-dma-buffer-deadlines.md) · [English](해설_notes/I2S원형DMA와버퍼재사용_i2s-dma-buffer-deadlines.md#english)
 - [I²S DMA에서 캐시에 남은 샘플과 덮어쓴 버퍼 구분하기](해설_notes/I2SDMA캐시잔류와덮어쓰기_i2s-dma-cache-vs-reuse.md) · [English](해설_notes/I2SDMA캐시잔류와덮어쓰기_i2s-dma-cache-vs-reuse.md#english)
 - [I²S DMA의 캐시 라인 공유와 버퍼 소유권](해설_notes/I2SDMA캐시라인공유와소유권_i2s-dma-cache-line-ownership.md) · [English](해설_notes/I2SDMA캐시라인공유와소유권_i2s-dma-cache-line-ownership.md#english)
+- [I²S DMA 디스크립터의 주소·길이와 소유권 공개 순서](해설_notes/I2SDMA디스크립터와공개순서_i2s-dma-descriptor-publication.md) · [English](해설_notes/I2SDMA디스크립터와공개순서_i2s-dma-descriptor-publication.md#english)
