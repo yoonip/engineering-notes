@@ -1,40 +1,68 @@
-# Post-Silicon 검증 실습 | Post-Silicon Validation Lab
+# Post-Silicon 검증 기초와 실무 | Post-Silicon Validation Foundations and Practice
 
-제작된 칩이나 보드에서 요구사항이 실제로 지켜지는지 확인하는 방법을 공부합니다. x86-64 Ubuntu 호스트와 Cortex-A9 기반 Zynq-7000 보드를 예로 들어 부팅, 장치 인식, 데이터 이동, 응용 결과 확인을 차례로 따라갑니다. AX7015B는 PS(Processing System)와 PL(Programmable Logic)을 함께 관찰할 수 있는 학습 장비입니다. 양산 칩에서 다루는 전압·온도별 특성 평가, 생산 검사, 출시 판정은 [검증 계획](06-검증계획과실패분석_validation-methodology.md)에서 별도로 소개합니다.
+컴퓨터는 입력을 받아 저장한 프로그램의 명령을 실행하고, 메모리나 입출력 장치에 결과를 남기는 시스템입니다. 이 학습 과정은 비트와 논리 회로에서 출발해 CPU·메모리·운영체제가 프로그램을 실행하는 원리를 설명하고, 제작된 칩이 사양대로 동작하는지 확인하는 실무로 이어집니다.
 
-## 보드와 호스트에서 보는 것
+Post-Silicon Validation에서는 출시 전에 칩과 보드의 기능, 호환성, 성능, 전력과 동작 여유를 시험합니다. 같은 실패도 회로, 펌웨어, 커널, 시험 프로그램, 계측 조건 중 어디에서 시작했는지에 따라 재현과 해결이 달라집니다. [검증 계획과 실패 분석](기초와실무_core/08-시험설계와실패분석_test-design-and-debug.md) · [특성 평가와 양산 검증](기초와실무_core/09-PVT와제품검증_characterization-and-qualification.md)
 
 ```mermaid
 flowchart LR
-  H["x86-64 Ubuntu 호스트<br/>검증 프로그램·커널 드라이버"]
-  PL["Zynq PL<br/>예시 PCIe Endpoint·DMA"]
-  PS["Zynq PS<br/>Cortex-A9·DDR 제어기"]
-  H <-->|PCIe| PL
-  PL <-->|AXI| PS
-  H <-->|이더넷| PS
-  U["디버그 PC<br/>UART 로그·JTAG 디버거"]
-  U -->|UART·JTAG| PS
+  B["비트·게이트·클록"] --> C["CPU·메모리·입출력"]
+  C --> O["펌웨어·운영체제·프로그램"]
+  C --> D["RTL·칩과 보드"]
+  O --> T["실리콘 시험·실패 분석"]
+  D --> T
+  T --> M["기능·성능·전력·신뢰성 증거"]
 ```
 
-학습용 구성입니다. PCIe와 DMA는 해당 Endpoint가 구현된 비트스트림과 호스트 드라이버를 전제로 합니다. JTAG는 PS뿐 아니라 보드 구성에 따라 PL 다운로드와 디버깅에도 사용합니다. PS와 PL 사이에 트래픽이 지나가는 포트와 DDR 주소는 설계에서 확인합니다. [ALINX AX7015B 예제 저장소](https://github.com/alinxalinx/AX7015B_2023.1) · [AMD Zynq-7000 기술 참조 설명서](https://docs.amd.com/r/en-US/ug585-zynq-7000-SoC-TRM)
+## 컴퓨터는 어떻게 동작하나요
 
-![중앙에 Xilinx Zynq 칩이 보이고 가장자리에 여러 커넥터가 배치된 ZedBoard 실물](그림과사진_figures/zedboard-photo-cc0.jpg)
+| 글 | 읽고 나서 설명할 수 있는 것 |
+| --- | --- |
+| [01 컴퓨터의 구성과 프로그램](기초와실무_core/01-컴퓨터의구성과프로그램_computer-fundamentals.md) | 비트가 수와 명령을 나타내는 법, 논리 회로와 클록, CPU·메모리·저장장치, 저장 프로그램 |
+| [02 명령어와 프로세서](기초와실무_core/02-명령어와프로세서_cpu-architecture.md) | x86-64·Arm·RISC-V, ISA와 구현, 파이프라인, 분기·예외, SIMD와 멀티코어 |
+| [03 메모리 계층과 주소](기초와실무_core/03-메모리계층과주소_memory-systems.md) | SRAM·DRAM·DDR, 캐시, 가상·물리·DMA 주소, TLB·MMU·IOMMU, NUMA·ECC |
+| [04 운영체제와 펌웨어](기초와실무_core/04-운영체제와펌웨어_os-and-firmware.md) | PC·서버·임베디드의 부팅, UEFI·ACPI·Devicetree, 시스템 호출과 스케줄링, 커널 드라이버 |
+| [13 시스템 C와 바이너리 읽기](기초와실무_core/13-시스템C와바이너리_systems-c-and-binaries.md) | 포인터와 정수 폭, 엔디언, ELF, 교차 컴파일 확인, 비트 연산과 장치 접근 |
 
-위 사진은 Digilent ZedBoard입니다. 중앙의 Zynq 패키지와 주변 커넥터가 한 기판에 놓이는 모습을 보실 수 있습니다. AX7015B의 실물 사진, 커넥터 배치와 PCIe 확장 기판은 ALINX 사용자 매뉴얼에서 확인합니다. ZedBoard 사진은 Thomas Springer(Ordercrazy)의 원본을 크기만 조정했습니다. [ZedBoard 사진 원본](https://commons.wikimedia.org/wiki/File:Embedded_World_2014_Xilinx_ZedBoard_Developer_Board.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [ALINX AX7015B 사용자 매뉴얼](https://ax7015b-20231-v101.readthedocs.io/zh-cn/latest/AX7015B_UserManual_CN/AX7015B_UserManual.html) · [ALINX 제품 안내](https://www.alinx.com/public/upload/file/2023_FPGA_Product_Manual.pdf#page=18)
+## 칩과 주변 장치는 어떻게 연결되나요
 
-## 학습 순서
+| 글 | 읽고 나서 설명할 수 있는 것 |
+| --- | --- |
+| [05 SoC와 인터페이스](기초와실무_core/05-SoC와인터페이스_soc-and-interfaces.md) | 온칩의 AMBA·AXI·NoC, MMIO·DMA, PCIe·CXL·USB·NVMe·이더넷과 저속 주변 장치 버스 |
+| [06 디지털 회로와 칩 설계](기초와실무_core/06-디지털회로와칩설계_digital-and-chip-design.md) | 게이트·플립플롭·상태기계, RTL에서 칩까지, setup·hold, CDC·RDC, DFT |
+| [10 병렬 컴퓨팅과 가속기](기초와실무_core/10-병렬컴퓨팅과가속기_parallel-and-accelerators.md) | CPU 병렬화·GPU·NPU·DSP, 큐와 데이터 이동, 수치 비교와 성능 상한 |
+| [14 전력·클록·열과 절전 상태](기초와실무_core/14-전력클록과열관리_power-clocks-thermals.md) | 전력과 에너지, 전원과 클록의 제어, DVFS·절전·복귀, 전압 강하와 온도 제한 |
 
-| 순서 | 주제 | 읽고 나서 해볼 일 |
-| --- | --- | --- |
-| 1 | [컴퓨터 구조와 메모리](01-컴퓨터구조와메모리_computer-architecture.md) | CPU와 ISA, 캐시와 DDR, 가상·물리·DMA 주소를 한 장에 그립니다. |
-| 2 | [Linux 커널과 드라이버](02-리눅스커널과드라이버_linux-kernel-drivers.md) | 시스템 호출부터 드라이버까지 따라가고 `/proc`, `/sys`, `/dev`에서 확인할 항목을 고릅니다. |
-| 3 | [보드 부팅과 디버깅](03-보드부팅과디버깅_board-bringup.md) | 전원·리셋부터 첫 UART 로그까지 단계별 증거를 정리합니다. JTAG와 UART의 역할을 설명합니다. |
-| 4 | [PCIe·DMA·캐시와 데이터 가시성](04-PCIe와DMA및캐시_pcie-dma-cache.md) | 장치 열거, DMA 완료, 수신 데이터 일치를 각각 시험합니다. |
-| 5 | [이더넷과 동시 부하](05-이더넷과동시부하_ethernet-concurrent-load.md) | 링크·드라이버·소켓·응용의 카운터를 대조해 지연과 누락이 생긴 구간을 좁힙니다. |
-| 6 | [검증 계획과 실패 분석](06-검증계획과실패분석_validation-methodology.md) | 요구사항·입력·예상 상태·판정 기준을 한 줄씩 대응시킵니다. |
-| 7 | [성능과 AI 결과 검증](07-성능과AI결과검증_performance-and-model-validation.md) | 처리량과 꼬리 지연을 계산하고, 기준 구현 일치율과 라벨 기반 정확도를 따로 계산합니다. |
-| 8 | [Linux 실습과 기술 면접 연습](08-리눅스실습과면접연습_linux-lab-and-interview.md) | 읽기 전용 관측과 C 비트 연산을 연습하고, 실패 사례를 90초로 설명합니다. |
+## 제작한 칩은 어떻게 검증하나요
 
-처음이라면 1~3장에서 시스템 지도를 그린 뒤 4~5장에서 데이터 경로를 따라가 보세요. 그다음 6~8장에서 같은 요청 ID를 기준으로 입력·출력·시간·판정을 묶어 기록하면, 읽은 내용을 스스로 설명하는 연습까지 할 수 있습니다.
+| 글 | 읽고 나서 할 수 있는 일 |
+| --- | --- |
+| [07 첫 실리콘과 계측](기초와실무_core/07-첫실리콘과계측_first-silicon-and-instrumentation.md) | 전원·클록·리셋부터 첫 로그까지 확인하고, 오실로스코프·프로토콜 분석기·JTAG의 관측 범위를 구분합니다. |
+| [08 시험 설계와 실패 분석](기초와실무_core/08-시험설계와실패분석_test-design-and-debug.md) | 사양을 시험으로 바꾸고 기대값·경계 조건·첫 실패 기록을 준비합니다. |
+| [09 PVT와 제품 검증](기초와실무_core/09-PVT와제품검증_characterization-and-qualification.md) | 전압·온도·개체 변화, 슈무 플롯, 통계와 측정 오차를 읽고 특성 평가·양산 시험·신뢰성 평가를 구분합니다. |
+| [11 검증 자동화와 측정 데이터](기초와실무_core/11-검증자동화와측정데이터_validation-automation.md) | 실험을 다시 실행할 수 있게 기록하고 미제출·시간 초과·지연·데이터 불일치를 나누어 판정합니다. |
+| [12 제품별 검증 경로와 종합 연습](기초와실무_core/12-제품별검증경로와종합연습_product-tracks-and-capstone.md) | PC·서버·임베디드·가속기·메모리·스토리지·차량 제어기에서 필요한 시험과 증거를 고릅니다. |
 
-[현장 계측과 검증](../현장계측과검증_measurement-validation/README.md) · [설계와 검증 사례](../설계와검증사례_engineering-cases/README.md) · [전체 목차](../분야별목차_CATALOG.md)
+## 제품에 따라 더 깊게 공부할 주제
+
+| 글 | 읽고 나서 설명할 수 있는 것 |
+| --- | --- |
+| [15 가상화와 부팅 신뢰](기초와실무_core/15-가상화와부팅신뢰_virtualization-and-boot-trust.md) | 게스트의 가상 장치·IOMMU·SR-IOV, 이미지 검증과 측정 부팅 |
+| [16 저장장치와 파일시스템](기초와실무_core/16-저장장치와파일시스템_storage-and-persistence.md) | OS 쓰기에서 NVMe 완료까지, 파일의 지속성과 중단 복구 시험 |
+| [17 실시간 시스템과 복구](기초와실무_core/17-실시간시스템과복구_realtime-and-recovery.md) | 인터럽트에서 마감까지, 우선순위 역전, 워치독과 실제 진행 조건 |
+
+## 처음 공부할 때
+
+1. 01~04장을 읽고 C 프로그램의 덧셈과 파일 읽기가 CPU·메모리·커널을 어떻게 거치는지 각각 그려 보세요. 13장의 C 예제를 실행하면 소스, 기계어, 레지스터 비트를 연결할 수 있습니다.
+2. 05~07장에서 I/O 요청 하나와 부팅 단계 하나를 골라, 하드웨어에서 어떤 신호를 보고 소프트웨어에서 어떤 기록을 볼지 적습니다.
+3. 08~09장과 11~12장에서 정상·경계·오류 입력을 설계하고, 통과와 실패를 가를 기준을 한 줄로 써 봅니다. 10장과 14장은 성능이 낮아지는 이유를 데이터 이동, 전력과 온도에 연결할 때 참고합니다.
+
+## 장비 실습과 더 읽을 자료
+
+[AX7015B와 Ubuntu 보드 실습](AX7015B실습_zynq-lab.md)은 공통 개념을 특정 장비에 적용한 예입니다. 실제 장비가 없어도 위 과정의 비트 연산과 판정 예제, 가상 측정표를 따라갈 수 있습니다.
+
+[전자·컴퓨터공학](../전자컴퓨터공학_ece/README.md) · [공학 기초](../공학기초_foundations/README.md) · [반도체 설계](../반도체설계_semiconductor-design/README.md) · [현장 계측과 검증](../현장계측과검증_measurement-validation/README.md) · [설계와 검증 사례](../설계와검증사례_engineering-cases/README.md)
+
+## English summary
+
+Start with bits, logic, CPUs, memory, and operating systems, then move through interfaces, chip design, lab measurements, characterization, and failure analysis. The main course is platform independent. AX7015B and Ubuntu provide a worked example alongside tracks for client, server, embedded, accelerator, and other products.

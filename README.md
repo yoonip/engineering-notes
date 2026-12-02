@@ -32,7 +32,7 @@
 | --- | --- |
 | [현장 계측과 검증](현장계측과검증_measurement-validation/README.md) | 오실로스코프·DMM·SMU·로직 분석기·전원/전자부하·LCR·스펙트럼·네트워크 분석기, DMA·고장 추적·PVT·통신·자동화 |
 | [설계와 검증 사례](설계와검증사례_engineering-cases/README.md) | C/C++·RTOS·인터럽트·DMA·통신·저장장치·파일시스템·RTL·칩·AI·데이터의 오류 분석: 실제 코드, 오류 재현, 원인·해결과 날짜별 검증 기록 |
-| [Post-Silicon 검증 실습](PostSilicon검증_post-silicon-validation/README.md) | 컴퓨터 구조와 Linux 커널부터 Zynq 보드 부팅, PCIe·DMA·캐시, 이더넷 동시 부하와 검증 결과 판정까지 |
+| [Post-Silicon 검증 기초와 실무](PostSilicon검증_post-silicon-validation/README.md) | 컴퓨터·CPU·메모리·운영체제부터 SoC와 인터페이스, 첫 실리콘 구동, 계측·PVT·실패 분석과 자동화까지 |
 
 C/C++·펌웨어·컴퓨터구조·칩 검증·AI·Python 구현은 [업무별 읽기 경로](현장계측과검증_measurement-validation/README.md#업무별-읽기-경로)로 찾아보실 수 있습니다.
 
@@ -105,7 +105,7 @@ These notes connect circuits, semiconductors, RTL, firmware, systems software, G
 - Learning: [Learning sites and channels](학습사이트와채널_learning-resources/README.md), [Engineering foundations](공학기초_foundations/README.md#english), [electrical and computer engineering](전자컴퓨터공학_ece/README.md), [semiconductor fabrication](반도체제조공정_semiconductor-fabrication/README.md), [semiconductor design](반도체설계_semiconductor-design/README.md), [reading and argument reasoning](언어이해와추리논증_reading-reasoning/README.md), [foreign languages and technical English](외국어와기술영어_foreign-languages/README.md), [humanities](인문사회_humanities/README.md).
 - Analysis: [Paper studies](논문해설_papers/README.md), [technology landscape](기술동향_technology/README.md), [product and technology analyses](제품기술분석_product-technology/README.md), [AI models and numerical experiments](AI모델과수치실험_ai-models/README.md).
 - Model releases and outlooks: [AI model releases and analysis](AI모델동향_ai-model-updates/README.md), [future and economic outlooks](미래경제보고서_future-economic-reports/README.md).
-- Practical work: [Roles and engineering practice](직무와실무기술_job-practice/README.md), [measurement and debugging](현장계측과검증_measurement-validation/README.md), [engineering cases and dated checks](설계와검증사례_engineering-cases/README.md), [post-silicon validation lab](PostSilicon검증_post-silicon-validation/README.md).
+- Practical work: [Roles and engineering practice](직무와실무기술_job-practice/README.md), [measurement and debugging](현장계측과검증_measurement-validation/README.md), [engineering cases and dated checks](설계와검증사례_engineering-cases/README.md), [post-silicon validation foundations and practice](PostSilicon검증_post-silicon-validation/README.md).
 
 - Implementations: [Projects](프로젝트_projects/README.md), [examples](예제_examples/README.md), [Programmers solutions](programmers/README.md), [hardware coding practice](하드웨어코딩_hardware-coding/README.md).
 - Background: [Research](연구_research/README.md), [author](소개_about/README.md), [contact](소개_about/연락_CONTACT.md), [tools](도구와환경_tools/README.md), [references](참고자료_references/README.md), [contributing](기여안내_contributing/README.md).

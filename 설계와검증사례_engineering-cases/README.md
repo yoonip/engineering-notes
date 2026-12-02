@@ -2,7 +2,7 @@
 
 요구사항과 실제 코드를 연결하고, 같은 입력에서 잘못된 조건과 해결한 조건을 비교합니다. 각 사례의 본문에서 원인·대안·수정 방법을 읽고, 날짜별 기록에서 환경·명령·관측값을 확인하실 수 있습니다.
 
-컴퓨터 구조에서 보드 부팅과 데이터 이동까지 순서대로 공부하려면 [Post-Silicon 검증 실습](../PostSilicon검증_post-silicon-validation/README.md)을 이용하실 수 있습니다.
+컴퓨터의 구성과 프로그램 실행부터 칩의 첫 구동·계측·실패 분석까지 공부하려면 [Post-Silicon 검증 기초와 실무](../PostSilicon검증_post-silicon-validation/README.md)를 이용하실 수 있습니다.
 
 ## C·C++·펌웨어
 

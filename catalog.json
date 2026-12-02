@@ -1857,34 +1857,39 @@
     {
       "number": 73,
       "slug": "PostSilicon검증_post-silicon-validation",
-      "title": "Post-Silicon 검증 실습",
-      "english_title": "Post-Silicon Validation Lab",
+      "title": "Post-Silicon 검증 기초와 실무",
+      "english_title": "Post-Silicon Validation Foundations and Practice",
       "sections": [
-        "컴퓨터 구조와 메모리·Linux 커널과 드라이버",
-        "Zynq 보드 부팅과 초기 디버깅",
-        "PCIe·DMA·캐시와 이더넷 동시 부하",
-        "검증 계획·첫 실패 분석·성능과 AI 결과 판정",
-        "Linux 장비 관측과 C 실습"
+        "컴퓨터의 구성·CPU·메모리·운영체제·시스템 C",
+        "디지털 회로와 칩 설계·SoC 인터페이스·가속기",
+        "전원·클록·열·첫 실리콘과 계측",
+        "시험 설계·실패 분석·PVT 특성 평가와 양산 검증",
+        "검증 자동화와 제품별 학습 경로",
+        "가상화·부팅 신뢰·저장 지속성·실시간 시스템",
+        "AX7015B와 Ubuntu 보드 실습"
       ],
-      "keywords": "post-silicon, validation, Zynq, AX7015B, Cortex-A9, Linux, PCIe, DMA, cache, Ethernet, JTAG, UART, benchmark, C",
+      "keywords": "post-silicon, validation, computer architecture, x86-64, Arm, RISC-V, CPU, OS, firmware, digital logic, SoC, RTL, DFT, DDR, PCIe, CXL, DMA, GPU, instrumentation, characterization, PVT, ATE, RAS, C, Python, AX7015B",
       "path": "PostSilicon검증_post-silicon-validation/README.md",
       "references": [
-        "https://github.com/alinxalinx/AX7015B_2023.1",
-        "https://docs.amd.com/r/en-US/ug585-zynq-7000-SoC-TRM",
-        "https://docs.kernel.org/PCI/pci.html",
-        "https://docs.kernel.org/core-api/dma-api-howto.html"
+        "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/",
+        "https://docs.riscv.org/reference/isa/v20260120/unpriv/intro",
+        "https://www.arm.com/architecture/system-architectures/amba/amba-specifications",
+        "https://docs.kernel.org/core-api/dma-api-howto.html",
+        "https://www.itl.nist.gov/div898/handbook/"
       ],
       "english_sections": [
-        "Computer architecture, memory, Linux internals and drivers",
-        "Zynq board bring-up and early debugging",
-        "PCIe, DMA, cache visibility and concurrent Ethernet load",
-        "Test planning, first-failure analysis, performance and model validation",
-        "Linux observations and C practice"
+        "Computer fundamentals, processors, memory, operating systems and systems C",
+        "Digital logic, chip design, SoC interfaces and accelerators",
+        "Power, clocks, thermals, first silicon and instrumentation",
+        "Test design, failure analysis, PVT characterization and production tests",
+        "Test automation and product-specific study tracks",
+        "Virtualization, boot trust, storage persistence and real-time systems",
+        "AX7015B and Ubuntu lab"
       ],
-      "summary_ko": "Ubuntu 호스트와 Zynq-7000 보드에서 명령 실행, 부팅, 장치 인식, 데이터 전송, 성능 측정과 판정까지 따라갑니다.",
-      "summary_en": "Follows command execution, boot, device discovery, transfers, performance measurements and test decisions on an Ubuntu host and a Zynq-7000 board.",
-      "category_ko": "Post-Silicon 검증 실습",
-      "category_en": "Post-Silicon Validation Lab"
+      "summary_ko": "컴퓨터가 프로그램을 실행하는 원리에서 칩 초기 구동, 계측, 실패 분석, 특성 평가와 자동화로 이어지는 범용 학습 과정입니다.",
+      "summary_en": "A platform-independent learning path from program execution to first-silicon bring-up, measurements, failure analysis, characterization, and automation.",
+      "category_ko": "Post-Silicon 검증 기초와 실무",
+      "category_en": "Post-Silicon Validation Foundations and Practice"
     }
   ],
   "providers": [
@@ -2155,8 +2160,8 @@
   ],
   "navigation": [
     {
-      "title_ko": "Post-Silicon 검증 실습",
-      "title_en": "Post-Silicon Validation Lab",
+      "title_ko": "Post-Silicon 검증 기초와 실무",
+      "title_en": "Post-Silicon Validation Foundations and Practice",
       "area_numbers": [
         73
       ]
