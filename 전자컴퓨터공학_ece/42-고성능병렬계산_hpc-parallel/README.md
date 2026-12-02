@@ -26,6 +26,7 @@ OpenMP, MPI, OpenACC, SIMD, AVX/NEON, NCCL, Slurm, Ray, Dask, perf
 ## 기초 해설
 
 - [병렬 계산의 분할, reduction, 통신 비용](해설_notes/병렬계산의분할reduction통신비용_partition-reduction-and-communication.md)
+- [캐시 라인과 거짓 공유](해설_notes/캐시라인과거짓공유_cache-lines-and-false-sharing.md)
 
 ## English
 
@@ -46,6 +47,7 @@ Speedup is `baseline execution time / parallel execution time`. Holding total pr
 ### Foundation article
 
 - [병렬 계산의 분할, reduction, 통신 비용](해설_notes/병렬계산의분할reduction통신비용_partition-reduction-and-communication.md#english)
+- [Cache lines and false sharing](해설_notes/캐시라인과거짓공유_cache-lines-and-false-sharing.md#english)
 
 
 ## 심화 해설 | Advanced article
