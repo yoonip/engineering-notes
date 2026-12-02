@@ -1867,6 +1867,9 @@
         "검증 자동화와 제품별 학습 경로",
         "가상화·부팅 신뢰·저장 지속성·실시간 시스템",
         "CPU·메모리·인터페이스 심화 검증과 계측 사례",
+        "펌웨어 시작 코드·드라이버·RTOS·이미지 업데이트",
+        "회로도·보드 구동·제조 검사·FPGA",
+        "시험 계획·치구·장애 인계·회귀와 통합 실습",
         "AX7015B와 Ubuntu 보드 실습"
       ],
       "keywords": "post-silicon, validation, computer architecture, x86-64, Arm, RISC-V, CPU, OS, firmware, digital logic, SoC, RTL, DFT, DDR, PCIe, CXL, DMA, GPU, instrumentation, characterization, PVT, ATE, RAS, C, Python, AX7015B",
@@ -1886,6 +1889,9 @@
         "Test automation and product-specific study tracks",
         "Virtualization, boot trust, storage persistence and real-time systems",
         "Advanced CPU, memory, interface, and instrumentation cases",
+        "Firmware startup, drivers, RTOS, and updates",
+        "Schematics, board bring-up, manufacturing tests, and FPGA",
+        "Test plans, fixtures, failure handoffs, regression, and integration",
         "AX7015B and Ubuntu lab"
       ],
       "summary_ko": "컴퓨터가 프로그램을 실행하는 원리에서 칩 초기 구동, 계측, 실패 분석, 특성 평가와 자동화로 이어지는 범용 학습 과정입니다.",

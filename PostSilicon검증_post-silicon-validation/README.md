@@ -61,6 +61,14 @@ flowchart LR
 
 [Post-Silicon 심화 검증](심화검증_advanced/README.md)에서 CPU·DDR·PCIe와 장치 오류, 저전력 복귀와 계측, 부하 시험, 가상 플랫폼과 실장비의 결과를 대조하는 방법을 더 자세히 살펴봅니다.
 
+## 펌웨어·하드웨어·검증 업무
+
+| 실무 경로 | 연결하는 작업 |
+| --- | --- |
+| [펌웨어 실무](펌웨어실무_firmware-practice/README.md) | 시작 코드와 링커 맵, 레지스터·IRQ, RTOS, 업데이트와 호스트 드라이버 |
+| [하드웨어 실무](하드웨어실무_hardware-practice/README.md) | 회로도와 BOM, 보드 첫 전원, 레벨·ADC, 기판 제조 검사와 FPGA |
+| [검증 업무](검증업무_validation-workflow/README.md) | 요구서와 시험 설계, 치구, 최초 실패 분석과 팀 간 인계, 회귀와 통합 실습 |
+
 ## 장비 실습과 더 읽을 자료
 
 [AX7015B와 Ubuntu 보드 실습](AX7015B실습_zynq-lab.md)은 공통 개념을 특정 장비에 적용한 예입니다. 실제 장비가 없어도 위 과정의 비트 연산과 판정 예제, 가상 측정표를 따라갈 수 있습니다.
@@ -69,4 +77,4 @@ flowchart LR
 
 ## English summary
 
-Start with bits, logic, CPUs, memory, and operating systems, then move through interfaces, chip design, lab measurements, characterization, and failure analysis. The main course is platform independent. AX7015B and Ubuntu provide a worked example alongside tracks for client, server, embedded, accelerator, and other products.
+Start with bits, logic, CPUs, memory, and operating systems, then move through interfaces, chip design, lab measurements, characterization, and failure analysis. The practical tracks cover firmware development, board bring-up, and validation workflow. AX7015B and Ubuntu provide a worked example alongside tracks for client, server, embedded, accelerator, and other products.

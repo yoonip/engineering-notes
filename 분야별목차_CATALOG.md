@@ -56,6 +56,8 @@
 
 [Post-Silicon 검증 기초와 실무](PostSilicon검증_post-silicon-validation/README.md)는 비트·논리 회로·CPU·메모리와 운영체제에서 시작해 SoC 인터페이스, 실리콘 첫 구동, 계측, PVT 특성 평가와 양산 검증, 자동화로 이어집니다. 제품별 학습 경로와 장비 없이 따라 할 수 있는 연습도 있습니다.
 
+[펌웨어 실무](PostSilicon검증_post-silicon-validation/펌웨어실무_firmware-practice/README.md)에서는 시작 코드부터 RTOS와 호스트 계약까지 봅니다. [하드웨어 실무](PostSilicon검증_post-silicon-validation/하드웨어실무_hardware-practice/README.md)는 회로도, 첫 전원, 제조 검사와 FPGA를 다룹니다. [검증 업무](PostSilicon검증_post-silicon-validation/검증업무_validation-workflow/README.md)에는 시험 계획, 치구, 실패 인계와 회귀 시험의 예제 및 양식이 있습니다.
+
 [현장 계측과 검증](현장계측과검증_measurement-validation/README.md)은 계측기의 특성과 사용 절차, DMA·캐시, Cortex-M 예외, PVT·shmoo, CAN·EtherCAT·Modbus, SCPI 자동화를 다룹니다. [업무별 읽기 경로](현장계측과검증_measurement-validation/README.md#업무별-읽기-경로)는 C/C++·펌웨어·RTL·AI·Python의 기존 구현으로 이어집니다.
 
 [설계와 검증 사례](설계와검증사례_engineering-cases/README.md)는 C/C++의 길이·소유권, 펌웨어 공개 순서, RTOS 동시성, 인터럽트·DMA·캐시, CAN·SPI·I2C·UART·이더넷, 워치독·리셋, USB·PCIe, 부트로더·업데이트, NVMe·eMMC·SD, 저널 복구, NAND 관리, FTL 매핑, 파일시스템 복구, 백업 복원, RAID, I/O 재시도, ECC, DDR, RTL·CDC와 기준 모델, 칩 산술·시험 ID·자동화, AI 배포·평가와 경보 정밀도, FPGA·SQLite의 오류와 설계 판단을 실제 코드·원인·해결·실행 기록으로 설명합니다. 장비 사양·구성한 계산·로컬 실행·실측의 범위는 각 본문에 구분해 두었습니다.
