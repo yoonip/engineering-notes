@@ -9,6 +9,7 @@
 | [Keysight DSOX1204G 오실로스코프](계측기_instruments/오실로스코프로신호와리플관측_keysight-dsox1204g.md) | 프로브 보정과 부하, 대역폭·샘플링·트리거, 디지털 에지와 전원 리플의 관측 조건 |
 | [Keysight 34461A 정밀 멀티미터](계측기_instruments/정밀전압과낮은저항측정_keysight-34461a.md) | 범위와 정확도, 적분 시간·예열, 2선·4선 저항 측정과 오차 계산 |
 | [Keithley 2450 SMU](계측기_instruments/전압전류인가와소자특성측정_keithley-2450.md) | 전압·전류 인가와 측정, compliance, local·remote sense, 소자 I–V의 해석 |
+| [저저항 측정과 전류 반전](계측기_instruments/저저항과전류반전_low-resistance-current-reversal.md) | 열기전력, 두 점 전류 반전과 세 점 델타, 자가 발열과 측정 불확도 |
 | [Saleae Logic Pro 8 로직 분석기](계측기_instruments/디지털타이밍과통신해석_saleae-logic-pro8.md) | 임계값과 디지털 샘플링, UART·I²C 해석, 파형과 디코더의 판단 차이 |
 | [Keysight E36312A 전원·Rigol DL3021 전자부하](계측기_instruments/전원과전자부하의전압전류제어_keysight-e36312a-rigol-dl3021.md) | CV·CC·OCP, remote sense, 부하 slew와 전원 과도 응답 |
 | [Keysight E4980AL LCR 미터](계측기_instruments/주파수에따른소자특성측정_keysight-e4980al.md) | 시험 주파수·레벨, 직렬·병렬 등가회로, 4TP와 치구 보정 |
@@ -96,3 +97,5 @@
 ## English
 
 This collection covers named instruments, Cortex-M firmware debugging, silicon characterization, industrial communications and SCPI automation. Each note connects preparation, configuration, observation, interpretation and record keeping. Reading routes lead to existing C/C++, firmware, architecture, RTL, AI and Python implementations. Manufacturer specifications, constructed examples, local software checks and physical measurements are identified separately.
+
+- [Low-resistance measurement and current reversal](계측기_instruments/저저항과전류반전_low-resistance-current-reversal.md#english)
