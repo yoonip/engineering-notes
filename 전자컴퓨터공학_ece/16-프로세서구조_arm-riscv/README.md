@@ -80,3 +80,4 @@ Renode models MCUs and peripherals; Spike simulates the RISC-V ISA. The Arm exer
 ## 심화 해설 | Advanced article
 
 - [페이지 안에서 캐시를 찾기: VIPT와 alias 조건](해설_notes/페이지안의캐시인덱스_vipt.md) · [English](해설_notes/페이지안의캐시인덱스_vipt.md#english)
+- [TLB와 원격 무효화](해설_notes/TLB와원격무효화_tlb-shootdown.md) · [English](해설_notes/TLB와원격무효화_tlb-shootdown.md#english)
