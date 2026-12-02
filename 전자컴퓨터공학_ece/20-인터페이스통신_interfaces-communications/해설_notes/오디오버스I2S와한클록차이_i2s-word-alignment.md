@@ -69,7 +69,7 @@ python -B -m unittest -v  # -m으로 검사 모듈을 실행해 시나리오별 
 
 Python 3.13.14에서 [검사 7개](../../../예제_examples/공학기초_foundations/i2s-word-alignment/test_i2s_decode.py)를 통과했습니다. 손으로 만든 CSV로 WS와 마지막 비트가 겹치는 경계를 확인했고, 따로 만든 왼쪽 정렬 입력에서도 기대하는 값을 복원했습니다. 8비트 정수 256개는 네 가지 슬롯 폭과 두 가지 패딩 비트 조합에서 모두 확인했습니다. 잘린 캡처, 중간 슬롯의 에지 누락, CSV 번호 건너뜀도 검사했습니다. 결과는 합성 캡처와 호스트 계산에서 얻었습니다. [그림 생성 코드](../../../예제_examples/공학기초_foundations/i2s-word-alignment/plot_i2s_timing.py)
 
-메모리로 받은 PCM을 파일로 저장하는 단계는 [Windows 오디오 캡처와 WAV](../../44-언어음성멀티모달AI_language-speech-multimodal/해설_notes/윈도우오디오캡처와WAV_windows-audio-capture-wav.md)에서 이어서 살펴봅니다.
+수신 레지스터와 DMA 버퍼에서 바이트를 해석하는 단계는 [I²S에서 DMA 메모리까지의 PCM 배치](I2SDMA메모리의PCM배치_i2s-dma-pcm-layout.md)에서 다룹니다. 메모리로 받은 PCM을 파일로 저장하는 단계는 [Windows 오디오 캡처와 WAV](../../44-언어음성멀티모달AI_language-speech-multimodal/해설_notes/윈도우오디오캡처와WAV_windows-audio-capture-wav.md)에서 이어서 살펴봅니다.
 
 ## English
 
