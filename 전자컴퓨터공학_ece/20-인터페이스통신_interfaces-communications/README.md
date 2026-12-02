@@ -120,3 +120,4 @@ In a constructed IPv4/UDP example without options or fragmentation, four applica
 ## 심화 해설 | Advanced article
 
 - [I2C 레지스터 읽기: repeated START와 마지막 NACK](해설_notes/I2C묶음전송_i2c-combined-transactions.md) · [English](해설_notes/I2C묶음전송_i2c-combined-transactions.md#english)
+- [I²S의 채널 경계와 PCM 비트 정렬](해설_notes/오디오버스I2S와한클록차이_i2s-word-alignment.md) · [English](해설_notes/오디오버스I2S와한클록차이_i2s-word-alignment.md#english)
