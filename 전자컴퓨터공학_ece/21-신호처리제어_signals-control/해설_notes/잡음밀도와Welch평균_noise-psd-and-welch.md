@@ -72,6 +72,8 @@ python -B 예제_examples/공학기초_foundations/welch-psd/noise_psd.py  # -B�
 python -B 예제_examples/공학기초_foundations/welch-psd/noise_psd.py --plot welch-noise-local.png  # --plot으로 그림 저장 경로를 지정합니다.
 ```
 
+측정에서 일정한 주파수의 간섭을 확인했다면 [IIR 노치 필터와 블록 사이의 상태](IIR노치필터와블록상태_iir-notch-and-stream-state.md)에서 그 성분을 줄일 때 인접 신호와 블록 경계에 생기는 변화를 확인할 수 있습니다.
+
 ## English
 
 A voltage PSD states mean-square voltage per unit bandwidth. Integrating the one-sided PSD over a band gives its mean-square voltage, whose square root is the band RMS. The NumPy lab checks DC, Nyquist, and window scaling against time-domain values. On one synthetic record, Welch averaging gives a smoother noise estimate, while its shorter segments merge two nearby tones that the full record resolves.

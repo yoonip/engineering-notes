@@ -31,6 +31,7 @@ FFT, FIR/IIR, PID, State Space, LQR/LQG, MPC, Kalman/EKF/UKF, System Identificat
 - [샘플링과 aliasing: 숫자로 바꾼 뒤에는 되돌릴 수 없는 정보](해설_notes/샘플링과aliasing_sampling-aliasing.md)
 - [DFT의 스펙트럼 누설과 윈도 함수](해설_notes/스펙트럼누설과윈도_dft-leakage-and-windowing.md)
 - [잡음의 전력 스펙트럼 밀도와 Welch 평균](해설_notes/잡음밀도와Welch평균_noise-psd-and-welch.md)
+- [IIR 노치 필터와 블록 사이의 상태](해설_notes/IIR노치필터와블록상태_iir-notch-and-stream-state.md)
 
 ## English
 
@@ -55,6 +56,7 @@ A state-space model relates internal states, inputs, and outputs. LQR minimizes 
 - [Sampling and aliasing](해설_notes/샘플링과aliasing_sampling-aliasing.md#english)
 - [DFT leakage and window functions](해설_notes/스펙트럼누설과윈도_dft-leakage-and-windowing.md#english)
 - [Noise power spectral density and Welch averaging](해설_notes/잡음밀도와Welch평균_noise-psd-and-welch.md#english)
+- [IIR notch filters and state across blocks](해설_notes/IIR노치필터와블록상태_iir-notch-and-stream-state.md#english)
 
 
 ## 심화 해설 | Advanced article
