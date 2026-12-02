@@ -11,9 +11,10 @@
 | [레벨 변환과 아날로그 입력](03-레벨변환과아날로그입력_level-shifting-and-analog-inputs.md) | 디지털 임계값과 풀업, 전원 도메인, ADC 입력의 안정화와 오차 |
 | [기판 변경과 제조 검사](04-기판변경과제조검사_pcb-revisions-and-manufacturing-test.md) | 기판과 실장 이력, AOI·ICT·기능 검사의 적용 범위, 치구 및 검사 판본 |
 | [FPGA 회로와 검증 단계](05-FPGA회로와검증단계_fpga-lab-and-rtl.md) | RTL·비트스트림·타이밍 보고서, 테스트벤치에서 확인한 역압과 리셋 |
+| [부품 대체와 공차 검토](06-부품대체와공차검토_component-substitution-and-margins.md) | 핀 호환성, 실효 용량과 전압 강하 계산, 대체 부품 승인 근거 |
 
 장비 표시나 케이블 순서가 의심되는 경우에는 [치구와 계측 자동화](../검증업무_validation-workflow/02-치구와계측자동화_fixtures-and-instrument-control.md)의 선행 확인을 봅니다. 배선과 패키지 수준의 실패는 [패키지와 보드 고장 분석](../심화검증_advanced/44-패키지와보드고장분석_package-board-failure-analysis.md)에서 이어집니다.
 
 ## English summary
 
-Read schematics and datasheets, bring up a board, check I/O and analog inputs, and connect board revisions and manufacturing checks to evidence. A SystemVerilog exercise illustrates the relationship between an RTL contract, simulation, and board observation.
+Read schematics and datasheets, bring up a board, check I/O and analog inputs, and connect board revisions and manufacturing checks to evidence. A SystemVerilog exercise connects an RTL contract to simulation and board observation. The component substitution case shows how to calculate electrical margins and compare candidate parts.
