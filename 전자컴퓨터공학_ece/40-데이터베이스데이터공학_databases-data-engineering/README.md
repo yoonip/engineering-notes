@@ -127,3 +127,4 @@ A staging directory separates partial restoration from the final destination. A 
 
 - [SQLite WAL에서 snapshot과 낙관적 갱신을 관찰하기](해설_notes/WAL스냅샷과버전충돌_wal-snapshots.md) · [English](해설_notes/WAL스냅샷과버전충돌_wal-snapshots.md#english)
 - [블룸 필터와 SST 조회](해설_notes/블룸필터와SST조회_bloom-filters-and-sst-lookups.md) · [English](해설_notes/블룸필터와SST조회_bloom-filters-and-sst-lookups.md#english)
+- [스냅샷 격리와 쓰기 왜곡](해설_notes/스냅샷격리와쓰기왜곡_snapshot-isolation-write-skew.md) · [English](해설_notes/스냅샷격리와쓰기왜곡_snapshot-isolation-write-skew.md#english)
