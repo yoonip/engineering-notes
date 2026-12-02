@@ -59,7 +59,7 @@ flowchart LR
 
 ## 심화 검증
 
-[Post-Silicon 심화 검증](심화검증_advanced/README.md)에서 CPU 명령어와 PMU, DDR 훈련과 오류, 신호 무결성, 저전력 복귀, Linux 로그 대조를 더 자세히 살펴봅니다.
+[Post-Silicon 심화 검증](심화검증_advanced/README.md)에서 CPU·DDR·PCIe와 장치 오류, 저전력 복귀와 계측, 부하 시험, 가상 플랫폼과 실장비의 결과를 대조하는 방법을 더 자세히 살펴봅니다.
 
 ## 장비 실습과 더 읽을 자료
 

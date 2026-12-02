@@ -1866,6 +1866,7 @@
         "시험 설계·실패 분석·PVT 특성 평가와 양산 검증",
         "검증 자동화와 제품별 학습 경로",
         "가상화·부팅 신뢰·저장 지속성·실시간 시스템",
+        "CPU·메모리·인터페이스 심화 검증과 계측 사례",
         "AX7015B와 Ubuntu 보드 실습"
       ],
       "keywords": "post-silicon, validation, computer architecture, x86-64, Arm, RISC-V, CPU, OS, firmware, digital logic, SoC, RTL, DFT, DDR, PCIe, CXL, DMA, GPU, instrumentation, characterization, PVT, ATE, RAS, C, Python, AX7015B",
@@ -1884,6 +1885,7 @@
         "Test design, failure analysis, PVT characterization and production tests",
         "Test automation and product-specific study tracks",
         "Virtualization, boot trust, storage persistence and real-time systems",
+        "Advanced CPU, memory, interface, and instrumentation cases",
         "AX7015B and Ubuntu lab"
       ],
       "summary_ko": "컴퓨터가 프로그램을 실행하는 원리에서 칩 초기 구동, 계측, 실패 분석, 특성 평가와 자동화로 이어지는 범용 학습 과정입니다.",
