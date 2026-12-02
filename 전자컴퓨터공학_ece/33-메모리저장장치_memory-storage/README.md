@@ -151,3 +151,4 @@ Reconstructing one missing XOR member assumes consistent surviving data and pari
 
 - [SRAM을 읽을 때 저장 노드가 올라가는 이유](해설_notes/SRAM읽기교란_read-disturb.md) · [English](해설_notes/SRAM읽기교란_read-disturb.md#english)
 - [캐시 미스와 미해결 요청](해설_notes/캐시미스와미해결요청_cache-mshr.md) · [English](해설_notes/캐시미스와미해결요청_cache-mshr.md#english)
+- [버스트 오류와 비트 인터리빙](해설_notes/버스트오류와비트인터리빙_burst-errors-and-bit-interleaving.md) · [English](해설_notes/버스트오류와비트인터리빙_burst-errors-and-bit-interleaving.md#english)
