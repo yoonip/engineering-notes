@@ -73,6 +73,7 @@ SCPI, PyVISA, Sigrok, PulseView, LabVIEW, NI DAQ, Oscilloscope, VNA
 [기초부터 읽기](../../공학기초_foundations/README.md)
 
 - [계측: 숫자를 읽는 것에서 믿을 수 있는 결과로](해설_notes/계측_measurement-loading-uncertainty.md)
+- [브리지 센서와 비율 계측](해설_notes/브리지센서와비율계측_bridge-sensors-and-ratiometric-measurement.md)
 
 ## English
 
@@ -96,6 +97,7 @@ SCPI defines instrument commands. VISA and PyVISA provide instrument communicati
 [Foundations reading guide](../../공학기초_foundations/README.md#english)
 
 - [Measurement, probe loading and uncertainty](해설_notes/계측_measurement-loading-uncertainty.md#english)
+- [Bridge sensors and ratiometric measurement](해설_notes/브리지센서와비율계측_bridge-sensors-and-ratiometric-measurement.md#english)
 
 
 ## 심화 해설 | Advanced article
