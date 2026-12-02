@@ -119,3 +119,4 @@ A battery management system monitors voltage, current, and temperature, estimate
 
 - [부하가 갑자기 바뀔 때: buck의 평균 과도모델](해설_notes/부하변화의과도응답_buck-transient.md) · [English](해설_notes/부하변화의과도응답_buck-transient.md#english)
 - [돌입 전류와 전원 상승률](해설_notes/돌입전류와전원상승률_inrush-current-and-slew-rate.md) · [English](해설_notes/돌입전류와전원상승률_inrush-current-and-slew-rate.md#english)
+- [LDO 드롭아웃과 입력 여유 전압](해설_notes/LDO드롭아웃과헤드룸_ldo-dropout-and-headroom.md) · [English](해설_notes/LDO드롭아웃과헤드룸_ldo-dropout-and-headroom.md#english)
