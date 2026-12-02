@@ -1,6 +1,6 @@
 # I²S DMA 재시작 뒤의 늦은 완료와 쓰기 | Delayed Completions and Writes Across an I²S DMA Restart
 
-[펌웨어와 RTOS](../README.md) · [링 재사용과 완료 세대 번호](I2SDMA링재사용과세대번호_i2s-dma-ring-generation.md) · [English](#english)
+[펌웨어와 RTOS](../README.md) · [링 재사용과 완료 세대 번호](I2SDMA링재사용과세대번호_i2s-dma-ring-generation.md) · [완료 알림 재활성화와 큐 재확인](I2SDMA완료알림재활성화_i2s-dma-notification-rearm.md) · [English](#english)
 
 오디오 수신이 멈춰 DMA 큐를 재시작한 뒤 첫 블록에서 이전 소리가 들리는 경우를 생각해 봅니다. 이미 끝난 전송의 후속 작업이 나중에 실행될 수도 있고, 이전 DMA가 아직 같은 메모리에 쓰고 있을 수도 있습니다. 첫 번째는 완료를 어느 요청에 돌려주느냐의 문제입니다. 두 번째는 버퍼를 언제 다시 써도 되느냐의 문제입니다. 두 경로를 한 이벤트 기록에 넣어 구별합니다.
 
