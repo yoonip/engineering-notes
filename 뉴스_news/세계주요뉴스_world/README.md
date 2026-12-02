@@ -1,95 +1,66 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-01 20:52 KST
+갱신: 2026-12-02 19:54 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
-## \[속보\] "시진핑·김정은 정상회담 종료" &lt;中CCTV&gt;
+## 인니 뉴기니섬 '파푸아 독립선언일'에 폭동…최소 7명 사망
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261201187300083>) · 2026-12-01 19:55 KST · 작성·제공: 한종구
+> 인도네시아의 뉴기니섬 파푸아 지역 등지에서 '파푸아 독립선언' 기념일과 관련해 방화 등 폭동과 폭력 충돌이...
 
-## \[속보\] 시진핑 "원활한 인적·물적 왕래 위해 국경 인프라 건설 추진"
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261202183900084>) · 2026-12-02 19:49 KST · 작성·제공: 박진형
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261201188900083>) · 2026-12-01 20:35 KST · 작성·제공: 정성조
+## 美 해상봉쇄 속 카스피해 이란 항구서 러시아산 옥수수 벌크선 침몰
 
-## \[속보\] 시진핑 "北中 공동이익·양호한 전략환경 수호 결심 불변"
+> 미국의 이란 항만에 대한 해상 봉쇄가 계속되는 가운데 러시아에서 수입한 옥수수를 실은 화물선이 카스피해 이...
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261201188800083>) · 2026-12-01 20:34 KST · 작성·제공: 정성조
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261202168700079>) · 2026-12-02 17:45 KST · 작성·제공: 김상훈
 
-## EU, 美에 '반도체 장비 수출 통제' 법안 우려 전달
+## 교황, 이스라엘 정착민의 서안 교회 방화 규탄
 
-> 유럽연합\(EU\) 통상장관들이 30일\(현지시간\) 벨기에 브뤼셀에서 열린 회의에서 제이미슨 그리어 미국 무역대...
+> 레오 14세 교황은 2일\(현지시간\) 이스라엘 극단주의 정착촌 운동가들의 요르단강 서안 성당·수도원 방화 공...
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261201004400098>) · 2026-12-01 04:41 KST · 작성·제공: 현윤경
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261202181900109>) · 2026-12-02 19:35 KST · 작성·제공: 민경락
 
-## "경유값 내려라"…볼리비아 운송노조 총파업에 당국 21명 체포
+## 김정은 방문 유력한 톈진은…북한 최고지도자 '단골 코스'
 
-> 경유 가격 연동제에 반발한 볼리비아 운송노조가 무기한 총파업과 도로 봉쇄에 돌입하자 정부가 대규모 군경...
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008874841&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-02 18:53 KST · 작성·제공: minpyo@sbs.co.kr\(김민표\)
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261201009700087>) · 2026-12-01 06:25 KST · 작성·제공: 송광호
+## 북중 밀착 부각한 북한, 중국에 대한 ‘신뢰·의존’ 메시지는 뺐다
 
-## 美, 미중정상회담 2주 앞두고 자국 기업에 '중국 주의보' 발령
+> 북한이 김정은 국무위원장과 시진핑 중국 국가주석의 정상회담 결과를 대대적으로 보도하면서도 중국 측 발표에 담긴 핵심 발언과 구체적인 협력 내용은 상당 부분 생략했다.
 
-> 도널드 트럼프 미국 행정부가 미중정상회담을 2주 앞두고 중국 내 사업환경 악화를 경고하는 주의보를 발령했다...
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/02/north-korea/>) · 2026-12-02 16:54 KST · 작성·제공: 서울-김지수 kimjis@rfa.org
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261201008000071>) · 2026-12-01 06:19 KST · 작성·제공: 백나리
+## 미 상원, 우크라 종전 협상 비공개 브리핑...나토 "우크라 가입 합의 없어"
 
-## 페이호 총선 승리에 미국 "스페인과 새로운 장" 기대
+> 도널드 트럼프 대통령의 특사들이 우크라이나 전쟁 종식을 위한 새로운 협상을 앞두고 의회에 협상 진행 상황을 설명할 예정입니다.
 
-> 스페인 총선에서 보수 성향 국민당이 집권 사회당을 누르고 승리하면서 미국과 스페인의 관계에도 변화가 예상됩니다.
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-russia-ukraine-120126/8230021.html>) · 2026-12-02 04:42 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8229626.html>) · 2026-12-01 07:14 KST
+## 김정은, ‘중 권력 심장부’ 중난하이 방문…“초강대국 지도자와 동일한 반열”
 
-## 가자지구 평화위원회 특사, 최근 성과 “영구적인 것 아냐” 경고
+> 중국을 국빈 방문 중인 김정은 북한 국무위원장이 2일 시진핑 중국 국가주석과 중난하이에서 차담회를 가졌다.
 
-> 가자지구 휴전 이후에도 이스라엘과 하마스 간 충돌과 긴장이 이어지는 가운데, 가자지구 평화위원회 특사가 휴전의 성과가 영구적인 것은 아니라며 추가적인 안보 조치의 필요성을 강조했습니다.
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/02/kim-jong-un-xi-jinping-zhongnanhai-tea-meeting/>) · 2026-12-02 18:09 KST · 작성·제공: 서울-이용인 yiy@rfa.org
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/board-of-peace/8229624.html>) · 2026-12-01 07:08 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+## \[소리로 만나는 세상\] 60년 김장달인, 어머님들의 수다
 
-## 두테르테 전 필리핀 대통령, 무죄 주장…국제형사재판 시작
+> 남한의 김장 문화와 북한의 김치 담그기 풍속이 모두 유네스코 인류무형문화유산에 나란히 이름을 올렸죠.
 
-> 국제형사재판소\(ICC\)에서 로드리고 두테르테 전 필리핀 대통령에 대한 재판이 시작됐습니다. ‘마약과의 전쟁’ 과정에서 발생한 대규모 살해 사건과 관련해 반인도적 범죄 혐의를 받고 있는 두테르테 전 대통령은…
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/02/kimjang-masters-60-years-of-tradition/>) · 2026-12-02 17:04 KST · 작성·제공: 서울-이예진 nk@rfa.org
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/icc-duterte/8229535.html>) · 2026-12-01 02:53 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+## 교전으로 콩고 에볼라 확산 차단 노력 차질…사망자 6천 명 넘어
 
-## 김정은, 단둥 통과…오후 베이징 도착 전망
+> 콩고민주공화국 동부에서 에볼라가 발생해 6천여명이 사망한 가운데, 보건 인력에 대한 공격과 치안 불안으로 질병 확산을 막기 위한 노력이 차질을 빚고 있습니다.
 
-> 중국을 처음 국빈 방문하는 김정은 북한 국무위원장의 전용 열차가 오늘 새벽 중국 단둥을 통과해 오후에는 베이징에 도착할 전망입니다.
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/ebola-congo-120126/8229974.html>) · 2026-12-02 03:31 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
-출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008870955&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-01 07:10 KST · 작성·제공: cacao@sbs.co.kr\(한상우\)
+## 이란 국영 세파은행 영국 자회사 파산…제재 여파
 
-## 김정은 첫 국빈 방중…시진핑, 환영식 이어 정상회담
+> 이란의 군부와 항공우주 산업과 연계된 혐의로 제재를 받은 이란 은행의 영국 자회사가 파산했다고 영국 재무부가 발표했습니다.
 
-> 김정은 북한 국무위원장이 1일 오후 전용열차로 중국 베이징에 도착한 뒤 환영 행사 참석 및 시진핑 중국 국가주석과의 회담 등 국빈 방중의 첫째날 일정을 소화했다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit/>) · 2026-12-01 16:34 KST · 작성·제공: 서울-이용인 yiy@rfa.org
-
-## 김정은 방중이 이례적인 세가지 이유
-
-> 김정은 북한 국무위원장의 이번 중국 방문은 시기와 형식, 공개 방식 등 여러 측면에서 이례적이라는 평가가 나온다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/01/kim-jong-un-visit-china-unusal-aspects/>) · 2026-12-01 17:20 KST · 작성·제공: 서울-김지수 kimjis@rfa.org
-
-## 스카프 한 장이 깨운 600년 시장
-
-> 스카프 가게 하나에서 시작된 열풍이 600년 역사의 서울 남대문시장을 깨웠다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/11/30/namdaemun-market-scarf-boom/>) · 2026-11-30 22:59 KST · 작성·제공: 서울-이애리 nk@rfa.org
-
-## 미 전문가들, 김정은 전격 방중에 엇갈린 해석
-
-> 김정은 북한 국무위원장이 집권 후 첫 중국 국빈 방문에 나섰다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/11/30/north-korea-kim-china-state-visit/>) · 2026-12-01 08:34 KST · 작성·제공: 워싱턴-자민 앤더슨 andersonj@rfa.org
-
-## 다른 매체의 원문
-
-- [Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity](<https://abcnews.com/International/wireStory/duterte-defense-tells-international-criminal-court-drug-war-138558126>) · ABC News 미국
-- [Under US pressure, Israel approves multinational forces for Gaza](<https://www.csmonitor.com/World/Middle-East/2026/1130/gaza-isf-israel-peace-security-hamas?icid=rss>) · The Christian Science Monitor
-- [Russian aerial attack on Kyiv and other areas of Ukraine kills 5, wounds more than 20 others](<https://abcnews.com/International/wireStory/russia-fires-drones-ukraine-zelenskyy-warns-ballistic-missile-138557086>) · ABC News 미국
-- [U.N. says it believes Israel may have committed crimes against humanity in Lebanon](<https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon>) · NPR
-- [North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China](<https://abcnews.com/International/wireStory/north-koreas-kim-heads-china-state-visit-138547654>) · ABC News 미국
-- [Puma Shen lost Taipei. But he may have shifted the needle on Taiwan politics.](<https://www.csmonitor.com/World/Asia-Pacific/2026/1130/Taiwan-elections-DPP-KMT-Puma-Shen?icid=rss>) · The Christian Science Monitor
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/uk-branch-of-state-owned-iran-bank-collapses-under-sanctions-120126/8229969.html>) · 2026-12-02 03:20 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
