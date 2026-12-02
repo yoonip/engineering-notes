@@ -1,6 +1,6 @@
 # I²S DMA 링 재사용과 완료 세대 번호 | I²S DMA Ring Reuse and Completion Generations
 
-[펌웨어와 RTOS](../README.md) · [DMA 완료 길이와 CPU 읽기 순서](I2SDMA완료길이와읽기순서_i2s-dma-completion-order.md) · [English](#english)
+[펌웨어와 RTOS](../README.md) · [DMA 완료 길이와 CPU 읽기 순서](I2SDMA완료길이와읽기순서_i2s-dma-completion-order.md) · [재시작 뒤 늦은 완료와 쓰기](I2SDMA재시작과늦은완료_i2s-dma-restart-boundary.md) · [English](#english)
 
 I²S로 받는 오디오를 DMA가 여러 버퍼에 번갈아 쓰면 CPU는 한 버퍼를 읽는 동안 장치에 다음 버퍼를 맡길 수 있습니다. 마지막 슬롯을 지나 첫 슬롯으로 돌아오면 메모리 주소가 같아집니다. 이때 슬롯에 남은 `DONE=1`만 보고 처리하면 이전 오디오 블록을 한 번 더 넘기고 실제로 다음에 도착한 블록을 건너뛸 수 있습니다.
 
