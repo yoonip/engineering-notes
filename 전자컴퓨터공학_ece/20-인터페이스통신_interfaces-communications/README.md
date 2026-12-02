@@ -123,3 +123,4 @@ In a constructed IPv4/UDP example without options or fragmentation, four applica
 - [I²S의 채널 경계와 PCM 비트 정렬](해설_notes/오디오버스I2S와한클록차이_i2s-word-alignment.md) · [English](해설_notes/오디오버스I2S와한클록차이_i2s-word-alignment.md#english)
 - [I²S에서 DMA 메모리까지의 PCM 배치](해설_notes/I2SDMA메모리의PCM배치_i2s-dma-pcm-layout.md) · [English](해설_notes/I2SDMA메모리의PCM배치_i2s-dma-pcm-layout.md#english)
 - [UART 표본 시점과 보드레이트 오차](해설_notes/UART표본시점과보드레이트오차_uart-sampling-and-baud-error.md) · [English](해설_notes/UART표본시점과보드레이트오차_uart-sampling-and-baud-error.md#english)
+- [분수 분주와 누적 타이밍 오차](해설_notes/분수분주와누적타이밍오차_fractional-clock-divider.md) · [English](해설_notes/분수분주와누적타이밍오차_fractional-clock-divider.md#english)
