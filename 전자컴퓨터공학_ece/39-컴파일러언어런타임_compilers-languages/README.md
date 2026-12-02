@@ -29,6 +29,7 @@ LLVM, MLIR, GCC, Clang, Rust, Go, Java/JVM, CPython, Julia, Tcl, SKILL
 [기초부터 읽기](../../공학기초_foundations/README.md)
 
 - [C 코드가 실행되기까지: 컴파일, 링크, 리셋과 main](해설_notes/C코드가실행되기까지_reset-to-main-and-toolchain.md)
+- [ELF 세그먼트와 Linux 프로세스 메모리](해설_notes/ELF세그먼트와프로세스메모리_elf-segments-and-process-memory.md)
 
 ## English
 
@@ -52,6 +53,7 @@ The JVM, CPython, and Julia runtimes provide object, memory, and execution model
 [Foundations reading guide](../../공학기초_foundations/README.md#english)
 
 - [From reset to main: ABI, ELF and linking](해설_notes/C코드가실행되기까지_reset-to-main-and-toolchain.md#english)
+- [ELF segments and Linux process memory](해설_notes/ELF세그먼트와프로세스메모리_elf-segments-and-process-memory.md#english)
 
 
 ## 심화 해설 | Advanced article
