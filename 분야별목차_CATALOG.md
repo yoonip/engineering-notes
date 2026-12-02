@@ -54,6 +54,8 @@
 
 ## 계측·디버깅·설계 검증 | Measurement, debugging and validation
 
+[Post-Silicon 검증 실습](PostSilicon검증_post-silicon-validation/README.md)은 Ubuntu 호스트와 Zynq-7000 보드를 예로 들어 컴퓨터 구조·Linux 커널, 보드 부팅과 초기 디버깅, PCIe·DMA·캐시, 이더넷 동시 부하를 연결합니다. 검증 계획, 첫 실패 분석, 성능과 AI 결과 판정, Linux 관측과 C 실습도 다룹니다.
+
 [현장 계측과 검증](현장계측과검증_measurement-validation/README.md)은 계측기의 특성과 사용 절차, DMA·캐시, Cortex-M 예외, PVT·shmoo, CAN·EtherCAT·Modbus, SCPI 자동화를 다룹니다. [업무별 읽기 경로](현장계측과검증_measurement-validation/README.md#업무별-읽기-경로)는 C/C++·펌웨어·RTL·AI·Python의 기존 구현으로 이어집니다.
 
 [설계와 검증 사례](설계와검증사례_engineering-cases/README.md)는 C/C++의 길이·소유권, 펌웨어 공개 순서, RTOS 동시성, 인터럽트·DMA·캐시, CAN·SPI·I2C·UART·이더넷, 워치독·리셋, USB·PCIe, 부트로더·업데이트, NVMe·eMMC·SD, 저널 복구, NAND 관리, FTL 매핑, 파일시스템 복구, 백업 복원, RAID, I/O 재시도, ECC, DDR, RTL·CDC와 기준 모델, 칩 산술·시험 ID·자동화, AI 배포·평가와 경보 정밀도, FPGA·SQLite의 오류와 설계 판단을 실제 코드·원인·해결·실행 기록으로 설명합니다. 장비 사양·구성한 계산·로컬 실행·실측의 범위는 각 본문에 구분해 두었습니다.

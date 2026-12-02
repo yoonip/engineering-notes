@@ -9,3 +9,5 @@
 [사이버보안과 시스템 방어](사이버보안과시스템방어_cybersecurity/README.md)에서 위협 모델링과 암호의 기초부터 웹·클라우드·펌웨어·AI 보안까지 살펴보실 수 있습니다.
 
 [신생기업과 기술사업](신생기업과기술사업_emerging-companies/README.md)은 국내외 신생·전문 기술기업의 문제·원리·제품·실증·고객·사업 위험과 창업 학습 경로를 다룹니다.
+
+[Post-Silicon 검증 실습](PostSilicon검증_post-silicon-validation/README.md)에서는 컴퓨터 구조와 Linux 커널의 기초를 Zynq 보드 초기 구동, 데이터 전송, 부하 시험과 연결합니다.

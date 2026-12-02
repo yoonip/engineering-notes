@@ -1853,6 +1853,38 @@
       "summary_en": "Connects threat modeling and security foundations with web, operating system, cloud and firmware defense, AI-enabled threats, and protection of AI systems. Authored offline examples and executed checks are documented with sources and scope.",
       "category_ko": "소프트웨어·보안·서비스",
       "category_en": "Software, security and services"
+    },
+    {
+      "number": 73,
+      "slug": "PostSilicon검증_post-silicon-validation",
+      "title": "Post-Silicon 검증 실습",
+      "english_title": "Post-Silicon Validation Lab",
+      "sections": [
+        "컴퓨터 구조와 메모리·Linux 커널과 드라이버",
+        "Zynq 보드 부팅과 초기 디버깅",
+        "PCIe·DMA·캐시와 이더넷 동시 부하",
+        "검증 계획·첫 실패 분석·성능과 AI 결과 판정",
+        "Linux 장비 관측과 C 실습"
+      ],
+      "keywords": "post-silicon, validation, Zynq, AX7015B, Cortex-A9, Linux, PCIe, DMA, cache, Ethernet, JTAG, UART, benchmark, C",
+      "path": "PostSilicon검증_post-silicon-validation/README.md",
+      "references": [
+        "https://github.com/alinxalinx/AX7015B_2023.1",
+        "https://docs.amd.com/r/en-US/ug585-zynq-7000-SoC-TRM",
+        "https://docs.kernel.org/PCI/pci.html",
+        "https://docs.kernel.org/core-api/dma-api-howto.html"
+      ],
+      "english_sections": [
+        "Computer architecture, memory, Linux internals and drivers",
+        "Zynq board bring-up and early debugging",
+        "PCIe, DMA, cache visibility and concurrent Ethernet load",
+        "Test planning, first-failure analysis, performance and model validation",
+        "Linux observations and C practice"
+      ],
+      "summary_ko": "Ubuntu 호스트와 Zynq-7000 보드에서 명령 실행, 부팅, 장치 인식, 데이터 전송, 성능 측정과 판정까지 따라갑니다.",
+      "summary_en": "Follows command execution, boot, device discovery, transfers, performance measurements and test decisions on an Ubuntu host and a Zynq-7000 board.",
+      "category_ko": "Post-Silicon 검증 실습",
+      "category_en": "Post-Silicon Validation Lab"
     }
   ],
   "providers": [
@@ -2122,6 +2154,13 @@
     "en"
   ],
   "navigation": [
+    {
+      "title_ko": "Post-Silicon 검증 실습",
+      "title_en": "Post-Silicon Validation Lab",
+      "area_numbers": [
+        73
+      ]
+    },
     {
       "title_ko": "산업별 전자와 컴퓨팅",
       "title_en": "Electronics and computing across industries",
