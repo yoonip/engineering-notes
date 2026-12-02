@@ -12,9 +12,11 @@
 | [기판 변경과 제조 검사](04-기판변경과제조검사_pcb-revisions-and-manufacturing-test.md) | 기판과 실장 이력, AOI·ICT·기능 검사의 적용 범위, 치구 및 검사 판본 |
 | [FPGA 회로와 검증 단계](05-FPGA회로와검증단계_fpga-lab-and-rtl.md) | RTL·비트스트림·타이밍 보고서, 테스트벤치에서 확인한 역압과 리셋 |
 | [부품 대체와 공차 검토](06-부품대체와공차검토_component-substitution-and-margins.md) | 핀 호환성, 실효 용량과 전압 강하 계산, 대체 부품 승인 근거 |
+| [기준 클록과 지터 측정](07-기준클록과지터측정_reference-clocks-and-jitter.md) | PLL 잠금과 실제 출력, 주파수 오차·지터·SSC, 프로브와 계측기 시간축 |
+| [전원 시퀀스와 리셋 해제 판정](08-전원시퀀스와리셋해제_power-sequencing-and-reset-release.md) | 전원 안정과 PGOOD, 리셋 해제 기한, 가상 파형과 Python 판정 |
 
 장비 표시나 케이블 순서가 의심되는 경우에는 [치구와 계측 자동화](../검증업무_validation-workflow/02-치구와계측자동화_fixtures-and-instrument-control.md)의 선행 확인을 봅니다. 배선과 패키지 수준의 실패는 [패키지와 보드 고장 분석](../심화검증_advanced/44-패키지와보드고장분석_package-board-failure-analysis.md)에서 이어집니다.
 
 ## English summary
 
-Read schematics and datasheets, bring up a board, check I/O and analog inputs, and connect board revisions and manufacturing checks to evidence. A SystemVerilog exercise connects an RTL contract to simulation and board observation. The component substitution case shows how to calculate electrical margins and compare candidate parts.
+Read schematics and datasheets, check I/O and analog inputs, and connect board revisions and manufacturing checks to evidence. Exercises cover RTL simulation, electrical margins, reference-clock measurements, and power and reset timing.
