@@ -54,3 +54,4 @@ Filters select frequency components. Oscillators use supplied energy to sustain 
 ## 심화 해설 | Advanced article
 
 - [회로를 행렬로 풀기: Modified Nodal Analysis](해설_notes/회로를행렬로풀기_mna.md) · [English](해설_notes/회로를행렬로풀기_mna.md#english)
+- [비교기의 히스테리시스와 임계값](해설_notes/비교기의히스테리시스와임계값_comparator-hysteresis-and-thresholds.md) · [English](해설_notes/비교기의히스테리시스와임계값_comparator-hysteresis-and-thresholds.md#english)
