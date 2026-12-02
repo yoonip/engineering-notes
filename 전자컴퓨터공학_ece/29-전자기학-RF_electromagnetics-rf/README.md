@@ -56,3 +56,4 @@ HFSS, CST, Sonnet, and openEMS support electromagnetic analysis. ADS and AWR sup
 ## 심화 해설 | Advanced article
 
 - [사분파장 정합: 선로 길이로 임피던스 바꾸기](해설_notes/사분파장정합_quarter-wave.md) · [English](해설_notes/사분파장정합_quarter-wave.md#english)
+- [두 톤으로 읽는 상호변조와 IP3](해설_notes/두톤과삼차상호변조_two-tone-im3-and-ip3.md) · [English](해설_notes/두톤과삼차상호변조_two-tone-im3-and-ip3.md#english)
