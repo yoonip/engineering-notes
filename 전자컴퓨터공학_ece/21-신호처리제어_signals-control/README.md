@@ -29,6 +29,7 @@ FFT, FIR/IIR, PID, State Space, LQR/LQG, MPC, Kalman/EKF/UKF, System Identificat
 
 - [피드백 제어: 오차를 줄이는 힘의 한계](해설_notes/피드백제어_feedback-discrete-model.md)
 - [샘플링과 aliasing: 숫자로 바꾼 뒤에는 되돌릴 수 없는 정보](해설_notes/샘플링과aliasing_sampling-aliasing.md)
+- [DFT의 스펙트럼 누설과 윈도 함수](해설_notes/스펙트럼누설과윈도_dft-leakage-and-windowing.md)
 
 ## English
 
@@ -51,6 +52,7 @@ A state-space model relates internal states, inputs, and outputs. LQR minimizes 
 
 - [Feedback and discrete-time models](해설_notes/피드백제어_feedback-discrete-model.md#english)
 - [Sampling and aliasing](해설_notes/샘플링과aliasing_sampling-aliasing.md#english)
+- [DFT leakage and window functions](해설_notes/스펙트럼누설과윈도_dft-leakage-and-windowing.md#english)
 
 
 ## 심화 해설 | Advanced article
