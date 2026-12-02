@@ -75,3 +75,4 @@ Unknown labels leave all label-dependent cohort metrics and losses unestablished
 ## 심화 해설 | Advanced article
 
 - [Macro·micro 지표와 평가의 불확실성](해설_notes/평가지표와불확실성_metrics-uncertainty.md) · [English](해설_notes/평가지표와불확실성_metrics-uncertainty.md#english)
+- [정밀도·재현율 곡선과 점수 동점](해설_notes/정밀도재현율과동점_precision-recall-and-ties.md) · [English](해설_notes/정밀도재현율과동점_precision-recall-and-ties.md#english)
