@@ -67,7 +67,7 @@ flowchart LR
 | --- | --- |
 | [펌웨어 실무](펌웨어실무_firmware-practice/README.md) | 시작 코드와 링커 맵, 레지스터·IRQ, RTOS, 업데이트와 호스트 드라이버 |
 | [하드웨어 실무](하드웨어실무_hardware-practice/README.md) | 회로도와 BOM, 보드 첫 전원, 레벨·ADC, 기판 제조 검사와 FPGA |
-| [검증 업무](검증업무_validation-workflow/README.md) | 요구서와 시험 설계, 치구, 최초 실패 분석과 팀 간 인계, 회귀와 통합 실습 |
+| [검증 업무](검증업무_validation-workflow/README.md) | 요구서와 시험 설계, 치구, 최초 실패 분석과 팀 간 인계, 회귀와 부팅 장애 교차 진단 |
 
 ## 장비 실습과 더 읽을 자료
 

@@ -1,0 +1,56 @@
+{
+  "limits_ms": [20, 20, 50, 16, 15, 25],
+  "captures": [
+    {
+      "name": "normal", "capture_end_ms": 125, "coverage": "continuous", "profile": "P1",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20, "train_done": 54, "probe_pass": 65, "handoff_call": 75, "next_enter": 94},
+      "expected": ["complete", null, null]
+    },
+    {
+      "name": "training_explicit_failure", "capture_end_ms": 125, "coverage": "continuous", "profile": "P1",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20, "train_fail": 40},
+      "first_phy_error": {"channel": "CH1", "rank": "R0", "stage": "read gate"},
+      "expected": ["training_failed", "train_done", 40]
+    },
+    {
+      "name": "training_stalled", "capture_end_ms": 125, "coverage": "continuous", "profile": "P1",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20},
+      "expected": ["milestone_missing", "train_done", 70]
+    },
+    {
+      "name": "probe_mismatch", "capture_end_ms": 125, "coverage": "continuous", "profile": "P1",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20, "train_done": 54, "probe_fail": 65},
+      "expected": ["probe_failed", "probe_pass", 65]
+    },
+    {
+      "name": "handoff_marker_missing", "capture_end_ms": 125, "coverage": "continuous", "profile": "P1",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20, "train_done": 54, "probe_pass": 65, "handoff_call": 75},
+      "expected": ["milestone_missing", "next_enter", 100]
+    },
+    {
+      "name": "handoff_partial_capture", "capture_end_ms": 83, "coverage": "continuous", "profile": "P1",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20, "train_done": 54, "probe_pass": 65, "handoff_call": 75},
+      "expected": ["insufficient_capture", "next_enter", 100]
+    },
+    {
+      "name": "handoff_recorder_gap", "capture_end_ms": 125, "coverage": "gap", "profile": "P1",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20, "train_done": 54, "probe_pass": 65, "handoff_call": 75},
+      "expected": ["ambiguous_coverage_gap", null, null]
+    },
+    {
+      "name": "debug_reset_during_training", "capture_end_ms": 125, "coverage": "continuous", "profile": "P1",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20, "debug_reset": 39},
+      "expected": ["debug_perturbed", null, 39]
+    },
+    {
+      "name": "handoff_at_deadline", "capture_end_ms": 125, "coverage": "continuous", "profile": "P0",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20, "train_done": 54, "probe_pass": 65, "handoff_call": 75, "next_enter": 100},
+      "expected": ["complete", null, null]
+    },
+    {
+      "name": "handoff_after_deadline", "capture_end_ms": 125, "coverage": "continuous", "profile": "P0",
+      "events": {"reset_release": 0, "onchip_enter": 10, "train_start": 20, "train_done": 54, "probe_pass": 65, "handoff_call": 75, "next_enter": 101},
+      "expected": ["milestone_late", "next_enter", 100]
+    }
+  ]
+}
