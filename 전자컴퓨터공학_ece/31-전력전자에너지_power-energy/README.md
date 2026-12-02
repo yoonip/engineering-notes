@@ -118,3 +118,4 @@ A battery management system monitors voltage, current, and temperature, estimate
 ## 심화 해설 | Advanced article
 
 - [부하가 갑자기 바뀔 때: buck의 평균 과도모델](해설_notes/부하변화의과도응답_buck-transient.md) · [English](해설_notes/부하변화의과도응답_buck-transient.md#english)
+- [돌입 전류와 전원 상승률](해설_notes/돌입전류와전원상승률_inrush-current-and-slew-rate.md) · [English](해설_notes/돌입전류와전원상승률_inrush-current-and-slew-rate.md#english)
