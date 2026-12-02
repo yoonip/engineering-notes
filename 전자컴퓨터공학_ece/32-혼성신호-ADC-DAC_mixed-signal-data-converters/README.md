@@ -31,6 +31,7 @@ SAR ADC, Delta-Sigma, DAC, PLL, DLL, CDR, Spectre, Verilog-AMS
 [기초부터 읽기](../../공학기초_foundations/README.md)
 
 - [ADC 양자화: 비트 수와 정확도를 구분하기](해설_notes/ADC양자화_adc-quantization.md)
+- [SAR ADC의 획득 시간과 채널 전환](해설_notes/SAR획득시간과채널전환_sar-acquisition-and-mux-settling.md)
 
 ## English
 
@@ -58,6 +59,7 @@ Related technologies include SAR and delta-sigma ADCs, DACs, PLLs, DLLs, CDR, Sp
 [Foundations reading guide](../../공학기초_foundations/README.md#english)
 
 - [ADC quantization and resolution](해설_notes/ADC양자화_adc-quantization.md#english)
+- [SAR acquisition time and channel switching](해설_notes/SAR획득시간과채널전환_sar-acquisition-and-mux-settling.md#english)
 
 
 ## 심화 해설 | Advanced article
