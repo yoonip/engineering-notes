@@ -83,6 +83,7 @@ C, C++, Python, Rust, Go, Java, C#, JavaScript/TypeScript, Julia, R, Tcl, Lua, A
 [기초부터 읽기](../../공학기초_foundations/README.md)
 
 - [비트에서 수까지: 정수, 부동소수점, 고정소수점](해설_notes/비트에서수까지_numbers-and-quantization.md)
+- [C++ 자원 소유권과 RAII](해설_notes/자원소유권과RAII_resource-ownership-and-raii.md)
 
 ## English
 
@@ -116,6 +117,7 @@ Rust uses ownership and borrowing for memory safety; Go is common in services an
 [Foundations reading guide](../../공학기초_foundations/README.md#english)
 
 - [Integer, floating-point and fixed-point representation](해설_notes/비트에서수까지_numbers-and-quantization.md#english)
+- [C++ resource ownership and RAII](해설_notes/자원소유권과RAII_resource-ownership-and-raii.md#english)
 
 
 ## 심화 해설 | Advanced article
