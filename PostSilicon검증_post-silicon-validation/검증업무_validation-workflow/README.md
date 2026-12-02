@@ -11,6 +11,7 @@
 | [장애 분석과 팀 간 인계](03-장애분석과팀간인계_failure-triage-and-handoff.md) | 최초 실패, 최소 재현, 가설과 반증, 다른 팀이 받을 자료 |
 | [검증 벤치 운영과 회귀](04-검증벤치운영과회귀_bench-operations-and-regression.md) | 장비 슬롯의 상태, 스모크·회귀 시험의 범위, 재시도와 집계 |
 | [가상 센서 보드 통합 실습](05-가상센서보드통합실습_sensor-board-acceptance.md) | 시간과 데이터의 독립 판정, 관측 범위가 부족한 결과의 보류 |
+| [현장 불량과 반송품 분석](06-현장불량과반송품분석_field-returns-and-reproduction.md) | 입고 상태와 현장 기록, 기준품 교차 시험, 재현 조건과 수리 재검증 |
 
 ## 복사해 쓰는 양식
 
@@ -21,4 +22,4 @@
 
 ## English summary
 
-Turn an incoming test request into a repeatable experiment, preserve the first failure, hand off defensible evidence, and connect the retest to the original requirement. A sensor-board exercise and reusable forms show how to record the work.
+Turn an incoming test request into a repeatable experiment, preserve the first failure, hand off defensible evidence, and connect the retest to the original requirement. A sensor-board exercise, a field-return case, and reusable forms show how to record evidence from the first run through the follow-up.
