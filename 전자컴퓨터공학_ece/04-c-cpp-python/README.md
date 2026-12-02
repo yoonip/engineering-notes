@@ -123,3 +123,4 @@ Rust uses ownership and borrowing for memory safety; Go is common in services an
 ## 심화 해설 | Advanced article
 
 - [C의 고정 크기 ring buffer: 경계와 소유권부터](해설_notes/고정크기링버퍼_bounded-ring-buffer.md) · [English](해설_notes/고정크기링버퍼_bounded-ring-buffer.md#english)
+- [조건변수로 기다리고 작업 큐 닫기](해설_notes/조건변수와작업종료_condition-variables-and-shutdown.md) · [English](해설_notes/조건변수와작업종료_condition-variables-and-shutdown.md#english)
