@@ -62,3 +62,4 @@ A state-space model relates internal states, inputs, and outputs. LQR minimizes 
 ## 심화 해설 | Advanced article
 
 - [이산 PI 제어: 표본 주기, 안정성과 적분 포화](해설_notes/이산PI와적분포화_sampled-pi-antiwindup.md) · [English](해설_notes/이산PI와적분포화_sampled-pi-antiwindup.md#english)
+- [CIC 필터로 표본율 낮추기](해설_notes/CIC와표본율낮추기_cic-decimation.md) · [English](해설_notes/CIC와표본율낮추기_cic-decimation.md#english)
