@@ -56,6 +56,7 @@ PyTorch, TensorFlow/Keras, JAX, scikit-learn, XGBoost, LightGBM, CatBoost, Huggi
 [기초부터 읽기](../../공학기초_foundations/README.md)
 
 - [미분에서 학습까지: 모델이 바뀌는 이유](해설_notes/미분에서학습까지_gradients-and-learning.md)
+- [분류 확률의 보정과 Brier 점수](해설_notes/분류확률의보정과Brier점수_probability-calibration-and-brier.md)
 
 ## English
 
@@ -83,6 +84,7 @@ These examples compute a local scalar derivative without updating parameters. Py
 [Foundations reading guide](../../공학기초_foundations/README.md#english)
 
 - [Gradients, backpropagation and learning](해설_notes/미분에서학습까지_gradients-and-learning.md#english)
+- [Probability calibration and the Brier score](해설_notes/분류확률의보정과Brier점수_probability-calibration-and-brier.md#english)
 
 
 ## 심화 해설 | Advanced article
