@@ -49,6 +49,7 @@ UVM, SVA, cocotb, Verilator, Icarus Verilog, GTKWave, Questa, Xcelium, VCS, Symb
 ## 기초 해설
 
 - [Assertion·coverage·formal의 검증 범위](해설_notes/검증에서무엇을확인했는가_assertions-coverage-formal.md)
+- [PRBS와 링크 오류 검사](해설_notes/PRBS와링크오류검사_prbs-and-link-checking.md)
 
 ## English
 
@@ -71,6 +72,7 @@ In the constructed ready/valid contract, reset takes priority and a transaction 
 ### Foundation article
 
 - [Assertion·coverage·formal의 검증 범위](해설_notes/검증에서무엇을확인했는가_assertions-coverage-formal.md#english)
+- [PRBS and link error checking](해설_notes/PRBS와링크오류검사_prbs-and-link-checking.md#english)
 
 
 ## 심화 해설 | Advanced article
