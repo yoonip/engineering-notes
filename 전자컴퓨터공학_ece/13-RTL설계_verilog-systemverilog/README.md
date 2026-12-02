@@ -77,3 +77,4 @@ VHDL is another HDL. Chisel, SpinalHDL, and Amaranth build hardware using other 
 ## 심화 해설 | Advanced article
 
 - [고정소수점 곱셈: 비트 폭, 반올림, 포화를 따로 결정하기](해설_notes/고정소수점의경계_fixed-point.md) · [English](해설_notes/고정소수점의경계_fixed-point.md#english)
+- [Gray 포인터의 배선 지연과 클록 경계](해설_notes/Gray포인터의배선스큐_gray-pointer-bus-skew.md) · [English](해설_notes/Gray포인터의배선스큐_gray-pointer-bus-skew.md#english)
