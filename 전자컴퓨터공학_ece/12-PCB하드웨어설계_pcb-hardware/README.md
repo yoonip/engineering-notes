@@ -48,3 +48,4 @@ Board bring-up works through power, clocks, reset, and communication to establis
 ## 심화 해설 | Advanced article
 
 - [커패시터를 더 달았는데 왜 전원 임피던스가 커질까](해설_notes/커패시터사이의공진_pdn-antiresonance.md) · [English](해설_notes/커패시터사이의공진_pdn-antiresonance.md#english)
+- [인접 PCB 배선의 정전 결합](해설_notes/인접배선과정전결합_capacitive-crosstalk.md) · [English](해설_notes/인접배선과정전결합_capacitive-crosstalk.md#english)
