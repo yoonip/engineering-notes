@@ -29,6 +29,7 @@ Cadence Virtuoso, Spectre, ADE, SKILL, OCEAN, Synopsys Custom Compiler, HSPICE, 
 ## 기초 해설
 
 - [동작점에서 주파수 응답까지: 소신호와 AC 해석](해설_notes/동작점에서주파수응답까지_small-signal-ac-operating-point.md)
+- [연산증폭기의 입력 범위와 출력 스윙](해설_notes/연산증폭기의입력범위와출력스윙_op-amp-input-range-and-output-swing.md)
 
 ## English
 
@@ -51,6 +52,7 @@ DRC checks manufacturing rules, LVS compares schematic and layout devices and co
 ### Foundation article
 
 - [동작점에서 주파수 응답까지: 소신호와 AC 해석](해설_notes/동작점에서주파수응답까지_small-signal-ac-operating-point.md#english)
+- [Op-amp input range and output swing](해설_notes/연산증폭기의입력범위와출력스윙_op-amp-input-range-and-output-swing.md#english)
 
 
 ## 심화 해설 | Advanced article
