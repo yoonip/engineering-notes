@@ -91,6 +91,7 @@ PLECS, PSIM, LTspice, Simulink, Buck/Boost, LLC, BMS, PMIC
 ## 기초 해설
 
 - [스위칭으로 낮은 전압 만들기: buck의 CCM과 ripple](해설_notes/스위칭으로낮은전압만들기_buck-ccm-ripple.md)
+- [하이사이드 게이트와 부트스트랩](해설_notes/하이사이드게이트와부트스트랩_high-side-gate-and-bootstrap.md)
 
 ## English
 
@@ -111,6 +112,7 @@ A battery management system monitors voltage, current, and temperature, estimate
 ### Foundation article
 
 - [스위칭으로 낮은 전압 만들기: buck의 CCM과 ripple](해설_notes/스위칭으로낮은전압만들기_buck-ccm-ripple.md#english)
+- [High-side gate drive and bootstrap supply](해설_notes/하이사이드게이트와부트스트랩_high-side-gate-and-bootstrap.md#english)
 
 
 ## 심화 해설 | Advanced article
