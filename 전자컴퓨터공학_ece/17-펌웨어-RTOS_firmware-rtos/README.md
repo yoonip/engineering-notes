@@ -55,6 +55,7 @@ RTOS는 작업을 task로 나누고 우선순위에 따라 실행을 관리합�
 [기초부터 읽기](../../공학기초_foundations/README.md)
 
 - [CPU와 장치가 같은 데이터를 다룰 때: MMIO, 인터럽트, DMA](해설_notes/CPU와장치가같은데이터를다룰때_mmio-interrupt-dma.md)
+- [주기 작업의 시작 시각과 마감](해설_notes/주기작업과마감_periodic-release-and-overruns.md)
 
 ## 시간 카운터가 한 바퀴 돌아갈 때
 
@@ -127,6 +128,7 @@ In the ESP32 example, a UART receive loop parses commands and sends them to a qu
 [Foundations reading guide](../../공학기초_foundations/README.md#english)
 
 - [MMIO, interrupts, DMA and cache ownership](해설_notes/CPU와장치가같은데이터를다룰때_mmio-interrupt-dma.md#english)
+- [Periodic releases and deadline overruns](해설_notes/주기작업과마감_periodic-release-and-overruns.md#english)
 
 
 ### Wrapping ticks and task progress
