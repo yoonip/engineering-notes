@@ -1,6 +1,6 @@
 # I²S DMA 디스크립터의 주소·길이와 소유권 공개 순서 | I²S DMA Descriptor Publication and Ownership
 
-[펌웨어와 RTOS](../README.md) · [캐시 라인 공유와 버퍼 소유권](I2SDMA캐시라인공유와소유권_i2s-dma-cache-line-ownership.md) · [English](#english)
+[펌웨어와 RTOS](../README.md) · [캐시 라인 공유와 버퍼 소유권](I2SDMA캐시라인공유와소유권_i2s-dma-cache-line-ownership.md) · [완료 길이와 CPU의 읽기 순서](I2SDMA완료길이와읽기순서_i2s-dma-completion-order.md) · [English](#english)
 
 오디오를 버퍼 B에 128프레임 받을 예정이었는데, 완료 알림 뒤에도 B가 그대로이고 이전 버퍼 A가 바뀌는 경우를 생각해 봅니다. CPU가 소스 코드에서 새 주소와 길이를 먼저 적었어도, DMA가 소유권 비트부터 읽으면 같은 디스크립터의 이전 주소와 길이를 가져갈 수 있습니다. 캐시 동기화를 한 뒤에도 B가 그대로인 이유는 장치가 처음부터 B에 쓰지 않았기 때문입니다. [Linux 6.12 DMA 매핑 지침, Types of DMA mappings](https://docs.kernel.org/6.12/core-api/dma-api-howto.html#types-of-dma-mappings)
 
