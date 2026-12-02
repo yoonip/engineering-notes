@@ -95,3 +95,4 @@ CPU general-purpose registers hold values and addresses. Peripheral registers ho
 ## 심화 해설 | Advanced article
 
 - [바퀴 속도 PI 제어: 포화된 모터에 적분을 계속 더하면](해설_notes/속도PI와포화_speed-pi-anti-windup.md) · [English](해설_notes/속도PI와포화_speed-pi-anti-windup.md#english)
+- [엔코더 A/B 신호와 누락된 상태](해설_notes/엔코더AB상태와누락_quadrature-encoder-and-missed-states.md) · [English](해설_notes/엔코더AB상태와누락_quadrature-encoder-and-missed-states.md#english)
