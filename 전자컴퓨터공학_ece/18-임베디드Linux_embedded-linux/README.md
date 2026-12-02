@@ -96,3 +96,4 @@ Receiving an image, verifying stored bytes, selecting a trial slot and confirmin
 ## 심화 해설 | Advanced article
 
 - [Embedded Linux의 readiness: 바이트를 끝까지 읽는 상태](해설_notes/준비이벤트와레코드_poll-record-streams.md) · [English](해설_notes/준비이벤트와레코드_poll-record-streams.md#english)
+- [epoll의 LT·ET 알림과 파이프 읽기](해설_notes/epoll상태와변화_epoll-level-and-edge.md) · [English](해설_notes/epoll상태와변화_epoll-level-and-edge.md#english)
