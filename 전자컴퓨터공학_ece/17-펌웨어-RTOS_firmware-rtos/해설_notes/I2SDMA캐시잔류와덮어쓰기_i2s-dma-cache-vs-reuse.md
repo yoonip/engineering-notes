@@ -1,6 +1,6 @@
 # I²S DMA에서 캐시에 남은 샘플과 덮어쓴 버퍼 구분하기 | Stale Cache Reads and Overwritten I²S DMA Buffers
 
-[펌웨어와 RTOS](../README.md) · [I²S 원형 DMA와 버퍼 재사용 마감](I2S원형DMA와버퍼재사용_i2s-dma-buffer-deadlines.md) · [English](#english)
+[펌웨어와 RTOS](../README.md) · [I²S 원형 DMA와 버퍼 재사용 마감](I2S원형DMA와버퍼재사용_i2s-dma-buffer-deadlines.md) · [캐시 라인 공유와 버퍼 소유권](I2SDMA캐시라인공유와소유권_i2s-dma-cache-line-ownership.md) · [English](#english)
 
 I²S 선에서 확인한 샘플이 맞는데 CPU에선 같은 소리 조각이 반복되거나 블록 앞부분만 갑자기 튈 수 있습니다. 장치가 RAM에 올바른 샘플을 썼어도 CPU가 캐시에 남은 바이트를 읽으면 예전 값이 나옵니다. CPU가 늦은 경우에는 RAM 자체가 다음 블록으로 바뀝니다. 두 현상은 동시에 생길 수 있으므로, 같은 블록의 예정된 순번과 실제 재사용 시각을 먼저 확인한 뒤 CPU가 읽은 값과 메모리에 남은 값을 비교합니다.
 
