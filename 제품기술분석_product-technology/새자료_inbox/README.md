@@ -1,178 +1,190 @@
 # 제품·기술 새 자료
 
-반영: 2026-12-02 20:11 KST
+반영: 2026-12-03 22:45 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## NVIDIA, 파트너사와 미국 내 제조 역량 확대해 일자리 창출 및 인재 양성 투자 강화
+## NVIDIA Ian Buck 부사장 “미국 초지능 인프라, 자국 내 구축 넘어 우주로 확장”
 
-> 협력 사업들로 30만 개 이상의 미국 제조업 일자리를 위한 컴퓨팅 인프라…
+> NVIDIA가 GTC 워싱턴 D.C.에서 SpaceX와 협력해 개발한 Vera Rubin 시스템 NVIDIA Kyber…
 
-출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers/>) · RSS·Atom 발행 시각: 2026-12-02 17:47 KST
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/ian-buck-gtc-dc-26/>) · RSS·Atom 발행 시각: 2026-12-03 17:13 KST
 
 RSS·Atom 표기 작성자: NVIDIA Korea
 
-가져온 시각: 2026-12-02 20:11:41 KST
+가져온 시각: 2026-12-03 22:45:34 KST
 
 수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
 
 개요: 공식 한국어 소개 발췌
 
-## NVIDIA, 오픈 모델로 엔터프라이즈·산업 전반의 AI 혁신을 가속하다
+## NVIDIA Kari Briski 부사장 “오픈 모델로 소프트웨어 개발·구축 방식의 근본적 변화 주도”
 
-> NVIDIA Nemotron 4 제품군은 기업용 에이전트를 위한 Nemotron 4 Super를 시작으로 출시되며, 금융 서비스, 자율주행, 헬스케어를 위한…
+> NVIDIA 오픈 모델·소프트웨어 부문 부사장 Kari Briski가 GTC 워싱턴 D.C. 스포트라이트 세션에서 Nemotron…
 
-출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/nvidia-open-models-advance-frontier-for-enterprises-and-industries/>) · RSS·Atom 발행 시각: 2026-12-02 17:40 KST
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/gtc-washington-dc-kari-briski-open-models/>) · RSS·Atom 발행 시각: 2026-12-03 17:12 KST
 
 RSS·Atom 표기 작성자: NVIDIA Korea
 
-가져온 시각: 2026-12-02 20:11:41 KST
+가져온 시각: 2026-12-03 22:45:34 KST
 
 수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
 
 개요: 공식 한국어 소개 발췌
 
-## NVIDIA, Cerebras와 협력해 에이전틱 추론 가속하다
+## NVIDIA Justin Boitano 부사장 “글로벌 기술 선도 기업들과 AI 에이전트의 안전·보안 기술 기반 구축”
 
-> 이번 협력을 통해 NVIDIA의 가속 컴퓨팅과 Cerebras의 웨이퍼 스케일 엔진이 결합되어 다양한 컴퓨팅 워크로드를 위한 차별화된 서비스를 제공합니다.
+> NVIDIA 엔터프라이즈 부문 부사장 Justin Boitano가 GTC 워싱턴 D.C.에서 OpenShell과 Groq…
 
-출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference/>) · RSS·Atom 발행 시각: 2026-12-02 17:37 KST
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/gtc-washington-dc-justin-boitano-agents-security/>) · RSS·Atom 발행 시각: 2026-12-03 17:11 KST
 
 RSS·Atom 표기 작성자: NVIDIA Korea
 
-가져온 시각: 2026-12-02 20:11:41 KST
+가져온 시각: 2026-12-03 22:45:34 KST
 
 수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
 
 개요: 공식 한국어 소개 발췌
 
-## NVIDIA, SpaceX와 협력해 Vera Rubin NVL72 기반 스페이스 컴퓨팅 플랫폼 출시하다
+## NVIDIA와 헬스케어 선도 기업의 연구 가속으로 치료제 개발과 전문 의료 접근성이 확대되다
 
-> 새로운 NVIDIA Kyber Galaxy 인프라는 지구 너머로 컴퓨팅을 확장하고 에이전트 기반 지리공간 정보 분석을…
+> 실험을 이끄는 에이전트부터 환자에게 전문적인 치료를 제공하는 의료 로봇까지, NVIDIA와 헬스케어 리더들이 협력해…
 
-출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex/>) · RSS·Atom 발행 시각: 2026-12-02 16:10 KST
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/healthcare-leaders-patients-better-treatments-speed-research/>) · RSS·Atom 발행 시각: 2026-12-03 17:10 KST
 
 RSS·Atom 표기 작성자: NVIDIA Korea
 
-가져온 시각: 2026-12-02 20:11:41 KST
+가져온 시각: 2026-12-03 22:45:34 KST
 
 수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
 
 개요: 공식 한국어 소개 발췌
 
-## NVIDIA, 에너지·로보틱스·헬스케어·양자 분야 인프라 확대로 미국의 기술 리더십을 강화하다
+## NVIDIA GTC 워싱턴 D.C.: 미국 기술의 미래를 만들다
 
-> NVIDIA가 미국의 생산성과 연구 역량을 높이고, 에너지 관리, 로보틱스, 무선 센싱, 핵융합 연구, 헬스케어, 양자 컴퓨팅…
+> NVIDIA가 11월 30일부터 12월 3일까지 워싱턴 D.C.에서 개발자, 연구자, 업계 리더, 공공 부문과 함께 기술의 미래를 선보입니다.
 
-출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research/>) · RSS·Atom 발행 시각: 2026-12-02 16:09 KST
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/gtc-washington-dc-2026-news/>) · RSS·Atom 발행 시각: 2026-12-03 15:28 KST
 
 RSS·Atom 표기 작성자: NVIDIA Korea
 
-가져온 시각: 2026-12-02 20:11:41 KST
+가져온 시각: 2026-12-03 22:45:34 KST
 
 수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
 
 개요: 공식 한국어 소개 발췌
 
-## 미국 주요 기술 기업과 협력해 AI 에이전트 속도·안전성 강화하는 NVIDIA
+## NVIDIA, 무선 네트워크 기반 피지컬 AI 구현을 가속하다
 
-> NVIDIA 인프라와 소프트웨어는 에이전트가 사용하는 도구를 가속하고 산업, 공공, 개인 사용자를 위한 에이전트 운영 거버넌스와…
+> 새로운 NVIDIA Aerial Sense 오픈소스 포트폴리오와 파트너 AI-RAN 프로젝트는 무선 센싱 및 AI 컴퓨팅 기술을 정부 운영,…
 
-출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/nvidia-and-us-technology-leaders-make-agents-faster-and-safer/>) · RSS·Atom 발행 시각: 2026-12-02 16:08 KST
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/wireless-networks-physical-ai/>) · RSS·Atom 발행 시각: 2026-12-03 14:31 KST
 
 RSS·Atom 표기 작성자: NVIDIA Korea
 
-가져온 시각: 2026-12-02 20:11:41 KST
+가져온 시각: 2026-12-03 22:45:34 KST
 
 수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
 
 개요: 공식 한국어 소개 발췌
 
-## Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX
+## NVIDIA GeoNeMo, 지상에서 우주 궤도까지 지리공간 인텔리전스 가속
 
-NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 코딩·에이전트·도구 사용·보안·비용·실행 효율 주제를 다룹니다.
+> 신규 오픈 툴킷 GeoNeMo는 산불 탐지, 환경 모니터링, 재난 대응과 같은 임무를 신속하게 수행하기 위해 위성에서 직접…
 
-출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/>) · RSS·Atom 발행 시각: 2026-12-02 04:58 KST
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/geonemo-open-toolkit/>) · RSS·Atom 발행 시각: 2026-12-03 14:25 KST
 
-RSS·Atom 표기 작성자: Seth Weidman
+RSS·Atom 표기 작성자: NVIDIA Korea
 
-가져온 시각: 2026-12-02 20:11:40 KST
+가져온 시각: 2026-12-03 22:45:34 KST
 
-수집 경로: [공식 목록·피드](<https://developer.nvidia.com/blog/feed/>) · 방법: 공식 기술 블로그 Atom의 제목·소개
+수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
 
-개요: 제목·공개 정보에 따른 한국어 안내
+개요: 공식 한국어 소개 발췌
 
-## NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents
+## NVIDIA, 신에너지원 발굴 촉진 위한 신규 핵융합 기술로 제네시스 미션 협력 확대
 
-NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 에이전트·도구 사용·우주·항공 시스템 주제를 다룹니다.
+> NVIDIA는 핵융합 연구, 소재, 기초 물리학 전반에서 협력하고 있으며, 여기에는 자기장·방사선 환경의 플라스마…
 
-출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/>) · RSS·Atom 발행 시각: 2026-12-02 04:40 KST
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/genesis-mission-fusion-research/>) · RSS·Atom 발행 시각: 2026-12-03 14:09 KST
 
-RSS·Atom 표기 작성자: May Casterline
+RSS·Atom 표기 작성자: NVIDIA Korea
 
-가져온 시각: 2026-12-02 20:11:40 KST
+가져온 시각: 2026-12-03 22:45:34 KST
 
-수집 경로: [공식 목록·피드](<https://developer.nvidia.com/blog/feed/>) · 방법: 공식 기술 블로그 Atom의 제목·소개
+수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
 
-개요: 제목·공개 정보에 따른 한국어 안내
+개요: 공식 한국어 소개 발췌
 
-## Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture
+## NVIDIA Groq 3 LPX 기반 양자 오류 정정 기술 혁신으로 강화된 미국 양자 컴퓨팅 리더십
 
-NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 에이전트·도구 사용 주제를 다룹니다.
+> 추론용으로 설계된 프로세서는 더 빠르고 정확한 양자 디코딩을 제공하며, 물리…
 
-출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/>) · RSS·Atom 발행 시각: 2026-12-02 04:00 KST
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/us-quantum-groq-3-lpx-error-correction/>) · RSS·Atom 발행 시각: 2026-12-03 13:14 KST
 
-RSS·Atom 표기 작성자: Hiral Jasani
+RSS·Atom 표기 작성자: NVIDIA Korea
 
-가져온 시각: 2026-12-02 20:11:40 KST
+가져온 시각: 2026-12-03 22:45:34 KST
 
-수집 경로: [공식 목록·피드](<https://developer.nvidia.com/blog/feed/>) · 방법: 공식 기술 블로그 Atom의 제목·소개
+수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
 
-개요: 제목·공개 정보에 따른 한국어 안내
+개요: 공식 한국어 소개 발췌
 
-## NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks
+## NVIDIA, AI 모델 안전성 위험 평가·완화 위한 ‘Model Risk Bench’ 공개
+
+> Microsoft와 공동 개발한 위험 관리, 평가 체계 및 Open Secure AI Alliance 파트너들의 기여를…
+
+출처: [NVIDIA 한국어 블로그](<https://blogs.nvidia.co.kr/>) · [원문](<https://blogs.nvidia.co.kr/blog/open-model-risk-management-framework/>) · RSS·Atom 발행 시각: 2026-12-03 13:12 KST
+
+RSS·Atom 표기 작성자: NVIDIA Korea
+
+가져온 시각: 2026-12-03 22:45:34 KST
+
+수집 경로: [공식 목록·피드](<https://blogs.nvidia.co.kr/feed/>) · 방법: 공식 한국어 블로그 RSS의 제목·소개
+
+개요: 공식 한국어 소개 발췌
+
+## Boost Protein Expression and Predict Variant Effects with CodonFM 5B
 
 NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다.
 
-출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/>) · RSS·Atom 발행 시각: 2026-12-02 04:00 KST
+출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/>) · RSS·Atom 발행 시각: 2026-12-03 03:00 KST
 
-RSS·Atom 표기 작성자: Cindy Goh
+RSS·Atom 표기 작성자: TJ Chen
 
-가져온 시각: 2026-12-02 20:11:40 KST
+가져온 시각: 2026-12-03 22:45:33 KST
 
 수집 경로: [공식 목록·피드](<https://developer.nvidia.com/blog/feed/>) · 방법: 공식 기술 블로그 Atom의 제목·소개
 
 개요: 제목·공개 정보에 따른 한국어 안내
 
-## Update: VB1943, awards, and robotics: When AI is in the eye \(or CMOS sensor\) of the beholder
+## Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX
 
-기존 자료의 소개 내용이 갱신되었습니다.
+NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 추론·비용·실행 효율 주제를 다룹니다.
 
-STMicroelectronics 기술 블로그에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 로봇·모빌리티 주제를 다룹니다.
+출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/>) · RSS·Atom 발행 시각: 2026-12-03 00:10 KST
 
-출처: [STMicroelectronics 기술 블로그](<https://blog.st.com/>) · [원문](<https://blog.st.com/vb1943/>) · RSS·Atom 발행 시각: 2026-12-02 01:12 KST
+RSS·Atom 표기 작성자: Shane Caldwell
+
+가져온 시각: 2026-12-03 22:45:33 KST
+
+수집 경로: [공식 목록·피드](<https://developer.nvidia.com/blog/feed/>) · 방법: 공식 기술 블로그 Atom의 제목·소개
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Neuromorphic tactile systems, a glimpse into a research paper from ST and universities on artificial skins
+
+STMicroelectronics 기술 블로그에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.
+
+출처: [STMicroelectronics 기술 블로그](<https://blog.st.com/>) · [원문](<https://blog.st.com/neuromorphic-tactile-systems-artifical-skins/>) · RSS·Atom 발행 시각: 2026-12-02 23:16 KST
 
 RSS·Atom 표기 작성자: David Civera
 
-가져온 시각: 2026-12-02 20:11:42 KST
+가져온 시각: 2026-12-03 22:45:35 KST
 
 수집 경로: [공식 목록·피드](<https://blog.st.com/feed/>) · 방법: 공식 기술 블로그 RSS의 제목·소개
-
-개요: 제목·공개 정보에 따른 한국어 안내
-
-## What’s New for Game Developers: AI Animation and RTX Tools
-
-NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 이미지·영상 처리 주제를 다룹니다.
-
-출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/>) · RSS·Atom 발행 시각: 2026-11-25 02:00 KST
-
-RSS·Atom 표기 작성자: Phillip Singh
-
-가져온 시각: 2026-12-02 20:11:40 KST
-
-수집 경로: [공식 목록·피드](<https://developer.nvidia.com/blog/feed/>) · 방법: 공식 기술 블로그 Atom의 제목·소개
 
 개요: 제목·공개 정보에 따른 한국어 안내
 
