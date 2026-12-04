@@ -15,6 +15,7 @@
     "industry:https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module": "industry:https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module",
     "industry:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team": "industry:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team",
     "industry:https://www.nasa.gov/news-release/nasa-announces-ka-band-satellite-relay-awards-for-space-communications": "industry:https://www.nasa.gov/news-release/nasa-announces-ka-band-satellite-relay-awards-for-space-communications",
+    "industry:https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions": "industry:https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
     "learning:https://news.mit.edu/2026/learner-prabha-jha-collaborates-with-mit-peers-to-develop-book-of-ai-insights-1027": "learning:https://news.mit.edu/2026/learner-prabha-jha-collaborates-with-mit-peers-to-develop-book-of-ai-insights-1027",
     "learning:https://www.kmooc.kr/view/course/detail/11495": "learning:https://www.kmooc.kr/view/course/detail/11495",
     "learning:https://www.kmooc.kr/view/course/detail/14760": "learning:https://www.kmooc.kr/view/course/detail/14760",
@@ -742,6 +743,7 @@
     "products:https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages": "products:https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages",
     "products:https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory": "products:https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory",
     "products:https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension": "products:https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension",
+    "products:https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": "products:https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
     "products:https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations": "products:https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations",
     "products:https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform": "products:https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform",
     "products:https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling": "products:https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling",
@@ -753,6 +755,7 @@
     "products:https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one": "products:https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one",
     "products:https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine": "products:https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine",
     "products:https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control": "products:https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control",
+    "products:https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization": "products:https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
     "products:https://developer.nvidia.com/blog/memory-enforced-gpu-sharing-in-kubernetes-with-nvidia-cuda-13-4": "products:https://developer.nvidia.com/blog/memory-enforced-gpu-sharing-in-kubernetes-with-nvidia-cuda-13-4",
     "products:https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks": "products:https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
     "products:https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support": "products:https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support",
@@ -1222,6 +1225,27 @@
           "title": "우주항공정책 인사이트 Vol.8",
           "update": false,
           "url": "https://www.kari.re.kr/attach/e42ba5868963299b3c881f24f19540a1/9a9db098b587ee18b321c826f3707a49"
+        }
+      ],
+      "2026-12-05": [
+        {
+          "acquired_at": "2026-12-04T18:17:52.750729+00:00",
+          "acquisition_method": "공식 기술 분야 RSS의 제목·발행일·소개",
+          "author": "Katherine Schauer",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T15:01:22+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T18:16:44.455767+00:00",
+          "group": "industry",
+          "homepage": "https://www.nasa.gov/technology/",
+          "key": "industry:https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+          "source_name": "NASA 기술 자료",
+          "source_url": "https://www.nasa.gov/technology/feed/",
+          "summary_ko": "NASA 기술 자료에서 공개한 산업 기술 자료입니다. 공개 제목·소개에서 우주·항공 시스템 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+          "update": false,
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
         }
       ]
     },
@@ -17798,6 +17822,46 @@
           "update": false,
           "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
         }
+      ],
+      "2026-12-05": [
+        {
+          "acquired_at": "2026-12-04T18:17:57.679913+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Rajath Narasimha",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T17:49:23+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T18:16:44.455767+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 추론·비용·실행 효율 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+        },
+        {
+          "acquired_at": "2026-12-04T18:17:57.679913+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Connor Pedersen",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T16:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T18:16:44.455767+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 비용·실행 효율·GPU·가속기 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
+        }
       ]
     },
     "reports": {
@@ -23929,6 +23993,10 @@
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension"
     },
+    "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models"
+    },
     "https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations"
@@ -23972,6 +24040,10 @@
     "https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control"
+    },
+    "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization"
     },
     "https://developer.nvidia.com/blog/memory-enforced-gpu-sharing-in-kubernetes-with-nvidia-cuda-13-4": {
       "group": "products",
@@ -24725,6 +24797,10 @@
       "group": "industry",
       "key": "industry:https://www.nasa.gov/news-release/nasa-announces-ka-band-satellite-relay-awards-for-space-communications"
     },
+    "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions": {
+      "group": "industry",
+      "key": "industry:https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions"
+    },
     "https://www.spri.kr/posts/view/24031?code=AI-Brief": {
       "group": "technology",
       "key": "technology:https://www.spri.kr/posts/view/24031?code=AI-Brief"
@@ -24752,10 +24828,10 @@
       "Last-Modified": "Fri, 27 Nov 2026 07:29:07 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"d805326bef05434f6aa416439bf71f9413482759986e8dd22ca3856308dd0356\""
+      "ETag": "W/\"231359f22581be262b16e4936ba32076e94af365be1f20738fe32c005908056c\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"ce134a22fc77ea0a3ab0c832c3ce82b5d3c49fe096892aef84fe64e9347aaf1b\""
+      "ETag": "W/\"45d8eb0cce1599212ee363db62b6b75ed2b60aa2cc8ce038aef9534c23c7066b\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -24769,8 +24845,8 @@
       "Last-Modified": "Mon, 26 Oct 2026 04:31:30 GMT"
     },
     "https://blog.python.org/feeds/posts/default?alt=rss": {
-      "ETag": "\"6b0eda24-607c\"",
-      "Last-Modified": "Tue, 01 Dec 2026 14:31:00 GMT"
+      "ETag": "\"6b0eda27-607c\"",
+      "Last-Modified": "Tue, 01 Dec 2026 14:31:03 GMT"
     },
     "https://blog.st.com/feed": {
       "Last-Modified": "Wed, 02 Dec 2026 14:16:50 GMT"
@@ -24801,8 +24877,8 @@
       "ETag": "\"BgWiDQ\""
     },
     "https://developer.nvidia.com/blog/feed": {
-      "ETag": "\"73d29f8682be9e12bfc3c5807f3846c8\"",
-      "Last-Modified": "Thu, 03 Dec 2026 22:22:58 GMT"
+      "ETag": "\"474be527fc845c034e1cdfa35755a0f1\"",
+      "Last-Modified": "Fri, 04 Dec 2026 17:49:28 GMT"
     },
     "https://developer.nvidia.com/robots.txt": {
       "ETag": "W/\"a221012ed37e844af211105107cd5154\""
@@ -24813,10 +24889,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"34599-7MmCkeCfQAG90KWE8g/kilVQBFU\""
+      "ETag": "W/\"345a8-hQwIJgCd6FNWsLERrsRXMaZsgAw\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40188-yFsPg2PZjKS5MVkc8AzOxRcSLBA\""
+      "ETag": "W/\"40188-qHD61foqq9i89J2uoFg/bVNQExM\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -24863,12 +24939,12 @@
       "Last-Modified": "Fri, 04 Dec 2026 08:37:27 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1796373551\"",
-      "Last-Modified": "Fri, 04 Dec 2026 08:39:11 GMT"
+      "ETag": "\"1796408046\"",
+      "Last-Modified": "Fri, 04 Dec 2026 18:14:06 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1796373377\"",
-      "Last-Modified": "Fri, 04 Dec 2026 08:36:17 GMT"
+      "ETag": "\"1796408147\"",
+      "Last-Modified": "Fri, 04 Dec 2026 18:15:47 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -25021,7 +25097,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"007899e8f53156949a017489a7d4229b8\""
+      "ETag": "\"0a1a85172c1c3a1c29c3bc8bd242b86c2\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -25136,8 +25212,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"db8eb3902947f89e7675dbb1495967a7\"",
-      "Last-Modified": "Fri, 04 Dec 2026 07:42:18 GMT"
+      "ETag": "\"9edf8486519c74bb52965509f983e1cf\"",
+      "Last-Modified": "Fri, 04 Dec 2026 17:48:54 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -32139,6 +32215,12 @@
       "language": "en",
       "url": "https://www.nasa.gov/news-release/nasa-announces-ka-band-satellite-relay-awards-for-space-communications/"
     },
+    "industry:https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions": {
+      "fingerprint": "9b62107593c02a7f6553b79869ab96c690bcbee3b444ac7333d206de8151ce04",
+      "first_seen": "2026-12-04T18:16:44.455767+00:00",
+      "language": "en",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+    },
     "kaist-future:https://futures.kaist.ac.kr/ko?c=203&gbn=view&ix=1144": {
       "list_fingerprint": "35d666ea3e9c699ad94442d361f23a259476e6fe72685bbdb80a85008611830f",
       "status": "older_material"
@@ -33527,6 +33609,10 @@
       "list_fingerprint": "49b87a6eaecb843a0019e2c7ed6399de026897e8fa2cb5b6fac6434f4f3f6816",
       "status": "posted"
     },
+    "nasa-technology:https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions": {
+      "list_fingerprint": "9b62107593c02a7f6553b79869ab96c690bcbee3b444ac7333d206de8151ce04",
+      "status": "posted"
+    },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/20-years-cuda": {
       "list_fingerprint": "0a4e2bcbe3f9fe0c2d73710401a2198a8baf6e09b64acbcf2d8e6f9a292641ce",
       "status": "posted"
@@ -34039,6 +34125,10 @@
       "list_fingerprint": "34d3d6cc83212d2e5b2f4754acba8e08cfb848c121a543c83e02c158c485aa0c",
       "status": "bootstrap_skipped"
     },
+    "nvidia-technical:https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": {
+      "list_fingerprint": "2e635d13bfbf4709b97ac4b4e04959a18f0b5ad96c44ed3ca41c90dd4777b7d8",
+      "status": "posted"
+    },
     "nvidia-technical:https://developer.nvidia.com/blog/how-nvidia-nvlink-6-delivers-multi-layer-resiliency-for-ai-factories": {
       "list_fingerprint": "72fd4f363bde4ac27bd5e86cf6ec303077e994a447f4794c28d5dac178cbb8c9",
       "status": "bootstrap_skipped"
@@ -34142,6 +34232,10 @@
     "nvidia-technical:https://developer.nvidia.com/blog/maximizing-ai-factory-performance-per-watt-with-nvidia-dsx-maxlps": {
       "list_fingerprint": "66eb7450c3df554bc4993ab6f335bd7bff7479780919c1e7b974b9164cb321e7",
       "status": "older_material"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization": {
+      "list_fingerprint": "e5d2e3e8edc3a2d9de2c3f54f5356227050ad2283aa389e5d856bec9e4c90c86",
+      "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/memory-enforced-gpu-sharing-in-kubernetes-with-nvidia-cuda-13-4": {
       "list_fingerprint": "80f5dd22c00bcca471384a380ef2e805821c52005ec498f35db3831bfe6499b0",
@@ -38699,6 +38793,12 @@
       "language": "en",
       "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/"
     },
+    "products:https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": {
+      "fingerprint": "2e635d13bfbf4709b97ac4b4e04959a18f0b5ad96c44ed3ca41c90dd4777b7d8",
+      "first_seen": "2026-12-04T18:16:44.455767+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+    },
     "products:https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations": {
       "fingerprint": "80b5f13f329bf66896f64a2f3154821a34267ffc90da707e060e253a6c559933",
       "first_seen": "2026-11-05T00:29:14.015283+00:00",
@@ -38764,6 +38864,12 @@
       "first_seen": "2026-11-26T05:21:26.641739+00:00",
       "language": "en",
       "url": "https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control/"
+    },
+    "products:https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization": {
+      "fingerprint": "e5d2e3e8edc3a2d9de2c3f54f5356227050ad2283aa389e5d856bec9e4c90c86",
+      "first_seen": "2026-12-04T18:16:44.455767+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
     },
     "products:https://developer.nvidia.com/blog/memory-enforced-gpu-sharing-in-kubernetes-with-nvidia-cuda-13-4": {
       "fingerprint": "80f5dd22c00bcca471384a380ef2e805821c52005ec498f35db3831bfe6499b0",
