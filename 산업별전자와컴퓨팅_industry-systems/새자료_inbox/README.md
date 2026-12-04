@@ -1,51 +1,23 @@
 # 산업 기술 새 자료
 
-반영: 2026-11-30 19:28 KST
+반영: 2026-12-05 03:18 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## 우주항공정책 인사이트 Vol.8
+## NASA Volunteers Tracked Artemis II, Could Help Future Missions
 
-> 목차: OECD 「The Space Economy at a Glance 2026」 주요 내용과 시사점 / 백기태
+NASA 기술 자료에서 공개한 산업 기술 자료입니다. 공개 제목·소개에서 우주·항공 시스템 주제를 다룹니다.
 
-출처: [한국항공우주연구원 우주항공정책 인사이트](<https://www.kari.re.kr/kor/>) · [원문](<https://www.kari.re.kr/attach/e42ba5868963299b3c881f24f19540a1/9a9db098b587ee18b321c826f3707a49>) · 공식 페이지 표기일: 2026-11-30
+출처: [NASA 기술 자료](<https://www.nasa.gov/technology/>) · [원문](<https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/>) · RSS·Atom 발행 시각: 2026-12-05 00:01 KST
 
-가져온 시각: 2026-11-30 19:28:22 KST
+RSS·Atom 표기 작성자: Katherine Schauer
 
-수집 경로: [공식 목록·피드](<https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH>) · 방법: 공식 발간물 목록의 작성일·목차·첨부 원문 링크
+가져온 시각: 2026-12-05 03:17:52 KST
 
-자료 유형: 기관 발간물 첨부파일
+수집 경로: [공식 목록·피드](<https://www.nasa.gov/technology/feed/>) · 방법: 공식 기술 분야 RSS의 제목·발행일·소개
 
-개요: 공식 한국어 소개 발췌
-
-## 우주항공정책 인사이트 Vol.7
-
-> 목차: 제63차 UN COPUOS STSC를 통해 바라본 글로벌 우주 활동의 흐름 / 남기원, 윤나영, 윤아미
-
-출처: [한국항공우주연구원 우주항공정책 인사이트](<https://www.kari.re.kr/kor/>) · [원문](<https://www.kari.re.kr/attach/b0a02e3a49cea50b46bbe2d6c8230b3d/9a9db098b587ee18b321c826f3707a49>) · 공식 페이지 표기일: 2026-11-30
-
-가져온 시각: 2026-11-30 19:28:22 KST
-
-수집 경로: [공식 목록·피드](<https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH>) · 방법: 공식 발간물 목록의 작성일·목차·첨부 원문 링크
-
-자료 유형: 기관 발간물 첨부파일
-
-개요: 공식 한국어 소개 발췌
-
-## 우주항공정책 인사이트 Vol.9
-
-> 목차: 파리 국제우주정상회의 쟁점과 정책적 시사점 / 신상우
-
-출처: [한국항공우주연구원 우주항공정책 인사이트](<https://www.kari.re.kr/kor/>) · [원문](<https://www.kari.re.kr/attach/3181da6980fb4c8de5e62b07facc651a/9a9db098b587ee18b321c826f3707a49>) · 공식 페이지 표기일: 2026-11-30
-
-가져온 시각: 2026-11-30 19:28:22 KST
-
-수집 경로: [공식 목록·피드](<https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH>) · 방법: 공식 발간물 목록의 작성일·목차·첨부 원문 링크
-
-자료 유형: 기관 발간물 첨부파일
-
-개요: 공식 한국어 소개 발췌
+개요: 제목·공개 정보에 따른 한국어 안내
 
 원문을 대조한 한국어 소개와 자동으로 작성한 주제 안내는 항목별로 구분합니다. 공식 한국어 소개를 발췌한 경우에는 인용문으로 표시합니다. 원문 전체를 번역하거나 새로운 분석을 작성한 글과는 구분합니다.
