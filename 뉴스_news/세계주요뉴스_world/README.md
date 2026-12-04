@@ -1,68 +1,68 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-03 22:27 KST
+갱신: 2026-12-04 17:38 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
-## 후티와 분쟁중인 사우디서 시리아군 장교들 사망…"훈련 중 사고"
+## \[영상\] 에콰도르서 홍수로 생긴 초대형 싱크홀에 버스 추락…2명 사망
 
-> 예멘의 친이란 반군 후티와 무력 분쟁 중인 사우디아라비아에서 시리아군 장교 4명이 사망했다고 AFP 통신이...
+> \(서울=연합뉴스\) 2일\(현지시간\) 오전 5시 30분께 에콰도르 산토도밍고에서 승객을 태우고 달리던 버스가 지반 침하로 생긴 대형 싱크홀에 추락하...
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261203195200079>) · 2026-12-03 21:45 KST · 작성·제공: 김상훈
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261204122300704>) · 2026-12-04 15:37 KST · 작성·제공: 임동근
 
-## 가자 국제안정화군 "60일 내 최대 500명 배치"…라파에 기지 건설
+## \[영상\] 이스탄불 3년 살아보니…튀르키예 의외의 속사정
 
-> 미국의 중재로 체결된 휴전 합의에 따라 창설된 가자지구 다국적 평화유지군인 국제안정화군\(ISF\)이 향후 6...
+> 20년 넘게 튀르키예를 이끌어온 레제프 타이이프 에르도안 대통령이 다음 대선에 또 도전할 것으로 예상됩니다.
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261203194200079>) · 2026-12-03 21:15 KST · 작성·제공: 김상훈
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261204150700797>) · 2026-12-04 17:21 KST · 작성·제공: 이정진
 
-## 네팔 정부, 대홍수 99일만에 실종자 3천915명를 사망자로 판정
+## 日키옥시아 18조원대 자사주 매입…美증시 상장 서류 제출
 
-> 네팔 정부의 국가재난위험경감관리청\(재난관리청\)이 3일\(현지시간\) 지난 8월 대홍수 때 실종된 3천915명을...
+> 일본의 대표 메모리 반도체 기업인 키옥시아홀딩스가 4일 최대 2조2천억엔\(약 18조1천200억원\) 규모의 자...
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261203176800084>) · 2026-12-03 17:31 KST · 작성·제공: 박진형
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261204142100073>) · 2026-12-04 17:04 KST · 작성·제공: 조성미
 
-## "북미회담 간절하진 않아"…북중 밀착에 속도 조절
+## 쇼핑몰 털레털레 들어온 20대 남성…임신부 사망 '비극'
 
-> 트럼프 행정부가 이번 북중 정상회담을 계기로 제기된 북미 정상회담 관측에 선을 그었습니다.
+> 현지시간 3일 오후 4시쯤, 태국 중부 수판부리주 므앙 지역의 한 유명 쇼핑몰.
 
-출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008876804&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-03 21:28 KST · 작성·제공: bn@sbs.co.kr\(전병남\)
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008878120&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-04 17:01 KST · 작성·제공: sha@sbs.co.kr\(손형안\)
 
-## 미 전쟁부, VOA에 “중국, 미국 국가안보 위협하는 우주 기반 무기 개발 중”
+## 북 핵잠 외형 건조 ‘마무리’ 평가…“조기 전력화한 듯 기만 가능성”
 
-> 중국이 미국의 국가안보를 위협할 수 있는 우주 기반 무기를 개발하고 있다는 미 전쟁부의 평가가 나왔습니다.
+> 전문가들은 북한이 핵잠의 조기 전력화라는 ‘연출’을 통해 핵 전력을 과시하고 이를 핵 보유국 지위 인정 등을 위한 외교 카드로 활용할 것이라는 분석을 내놓고 있다.
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8230504.html>) · 2026-12-03 06:37 KST
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/04/ssbn-nuclear-warheads-slbm-russia/>) · 2026-12-04 16:31 KST · 작성·제공: 서울-목용재 moky@rfa.org
 
-## 사상 최악 에볼라 확산 민주콩고, 전용 백신 임상시험 시작
+## 젠슨 황, 미 상원 청문회서 "AI 칩 공급망 밀반입 가능성 있지만 고의성 없어"
 
-> 분디부조 에볼라 바이러스 감염을 예방하기 위해 특별히 개발된 백신의 첫 접종이 콩고민주공화국에서 임상시험의 일환으로 이뤄졌습니다.
+> 미국의 수출 통제를 피해 엔비디아의 첨단 AI 반도체가 중국으로 유입됐다는 의혹이 일고 있는 가운데, 젠슨 황 엔비디아 CEO가 의회 청문회에서 공개 해명에 나섰습니다.
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/ebola-vaccine-120226/8230489.html>) · 2026-12-03 05:38 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/nvidia-congress/8230804.html>) · 2026-12-04 02:12 KST
 
-## 관광 콘텐츠·도시 현대화…김정은 ‘톈진 구상’ 나오나
+## 전국 약국 재고를 한눈에?… 의약품 정보 플랫폼 ‘륭성’ 실효성 의문
 
-> 김정은 북한 국무위원장의 텐진 방문은 김 위원장의 관심사와 직결돼 있는 것으로 보인다.
+> 북한에서 전국 약국의 의약품 재고를 확인하고 제품의 이용자 평가까지 살펴볼 수 있는 온라인 의약품 플랫폼 ‘륭성 1.0’ 운영을 시작한다고 노동신문이 최근 보도했다.
 
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/03/kim-jung-un-visit-tianjin-city-china/>) · 2026-12-03 18:21 KST · 작성·제공: 서울-김지수 kimjis@rfa.org
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/04/north-korea-launches-online-medicine-platform-amid-public-indifference/>) · 2026-12-04 12:59 KST · 작성·제공: 서울-김지은 nk@rfa.org 및 목용재 moky@rfa.org
 
-## “중국, 44년 전 김일성 땐 개혁개방 권유…김정은엔 장기집권 지지”
+## 러시아 공습으로 우크라이나서 5명 사망…독일, 자국 대사관 피해에 러 대사 초치
 
-> 김정은 북한 국무위원장의 이번 방중이 북한 최고지도자의 역대 두번째 ‘국빈 방문’이었다는 점에서 주목된 가운데 이에 대한 중국의 응대가 44년 전과는 사뭇 달라졌다는 전문가 분석이 제기됐다.
+> 러시아가 사흘 연속 대낮에 우크라이나 주요 도시를 공격하면서 민간인 피해가 잇따르고 있습니다.
 
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/03/kim-north-korea-apec-g20/>) · 2026-12-03 17:38 KST · 작성·제공: 서울-목용재 moky@rfa.org
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8230889.html>) · 2026-12-04 05:44 KST
 
-## 미 특사, 푸틴에 휴전 요청…루비오 "확전 땐 상상 못할 결과"
+## 유엔, 아프리카 뿔 지역 기근 경고…28억 달러 긴급 지원 호소
 
-> 재러드 쿠슈너 미국 특사는 1일 비공개로 상원의원들에게 브리핑을 마친 뒤 미국이 블라디미르 푸틴 러시아 대통령에게 휴전을 요청했다고 밝혔습니다.
+> 유엔은 아프리카 수단과 소말리아의 식량난이 심각하다며 28억 달러의 긴급 지원을 호소했습니다.
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-russia-ukraine-120226/8230415.html>) · 2026-12-03 02:28 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8230885.html>) · 2026-12-04 05:30 KST
 
-## 네팔 대홍수 실종 한국인 9명 끝내 못찾아…3915명 사망 인정
+## 북 삼지연 관광지구 건설 속도... 성패는 중국인 관광객 유치
 
-> 네팔 정부가 8월 발생한 대홍수로 실종된 3915명을 사망자로 공식 분류했다.
+> 김정은 북한 국무위원장이 추진 중인 북한 양강도 삼지연 관광지구가 항공과 철도, 숙박과 스키장 등을 연결하며 탈바꿈하는 가운데 성패는 결국, 중국인 관광객 유치에 달렸다고 전문가는 지적했다.
 
-출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261203/135139768/1>) · 2026-12-03 17:56 KST
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/03/north-korea-samjiyon-tourism-district-chinese-tourist/>) · 2026-12-04 05:49 KST · 작성·제공: 워싱턴-노정민 nohj@rfa.org
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
