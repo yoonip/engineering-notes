@@ -60,8 +60,10 @@
     "models:google-announcement:introducing-gemini-4-hydrogen": "models:google-announcement:introducing-gemini-4-hydrogen",
     "models:google-announcement:introducing-gemini-4-live-and-gemini-4-live-translate": "models:google-announcement:gemini-4-live-gemini-4-live-translate",
     "models:google-announcement:introducing-gemini-4-neon": "models:google-announcement:introducing-gemini-4-neon",
+    "models:google-announcement:medgemma-2": "models:google-announcement:medgemma-2",
     "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update": "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update",
     "models:https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis": "models:https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis",
+    "models:https://huggingface.co/Qwen/Qwen4-35B-A3B": "models:https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "models:https://openai.com/index/gpt-6-for-everyone": "models:https://openai.com/index/gpt-6-for-everyone",
     "models:https://openai.com/index/introducing-gpt-6-1-sol": "models:https://openai.com/index/introducing-gpt-6-1-sol",
     "models:https://openai.com/index/introducing-gpt-6-1-terra": "models:https://openai.com/index/introducing-gpt-6-1-terra",
@@ -604,9 +606,34 @@
     "papers:https://arxiv.org/abs/2612.03696": "papers:https://arxiv.org/abs/2612.03696",
     "papers:https://arxiv.org/abs/2612.04019": "papers:https://arxiv.org/abs/2612.04019",
     "papers:https://arxiv.org/abs/2612.04038": "papers:https://arxiv.org/abs/2612.04038",
+    "papers:https://arxiv.org/abs/2612.04375": "papers:https://arxiv.org/abs/2612.04375",
+    "papers:https://arxiv.org/abs/2612.04376": "papers:https://arxiv.org/abs/2612.04376",
+    "papers:https://arxiv.org/abs/2612.04377": "papers:https://arxiv.org/abs/2612.04377",
+    "papers:https://arxiv.org/abs/2612.04381": "papers:https://arxiv.org/abs/2612.04381",
+    "papers:https://arxiv.org/abs/2612.04382": "papers:https://arxiv.org/abs/2612.04382",
+    "papers:https://arxiv.org/abs/2612.04387": "papers:https://arxiv.org/abs/2612.04387",
+    "papers:https://arxiv.org/abs/2612.04389": "papers:https://arxiv.org/abs/2612.04389",
+    "papers:https://arxiv.org/abs/2612.04439": "papers:https://arxiv.org/abs/2612.04439",
+    "papers:https://arxiv.org/abs/2612.04538": "papers:https://arxiv.org/abs/2612.04538",
+    "papers:https://arxiv.org/abs/2612.04560": "papers:https://arxiv.org/abs/2612.04560",
+    "papers:https://arxiv.org/abs/2612.04729": "papers:https://arxiv.org/abs/2612.04729",
+    "papers:https://arxiv.org/abs/2612.04901": "papers:https://arxiv.org/abs/2612.04901",
+    "papers:https://arxiv.org/abs/2612.05021": "papers:https://arxiv.org/abs/2612.05021",
+    "papers:https://arxiv.org/abs/2612.05074": "papers:https://arxiv.org/abs/2612.05074",
+    "papers:https://arxiv.org/abs/2612.05110": "papers:https://arxiv.org/abs/2612.05110",
+    "papers:https://arxiv.org/abs/2612.05127": "papers:https://arxiv.org/abs/2612.05127",
+    "papers:https://arxiv.org/abs/2612.05135": "papers:https://arxiv.org/abs/2612.05135",
+    "papers:https://arxiv.org/abs/2612.05308": "papers:https://arxiv.org/abs/2612.05308",
+    "papers:https://arxiv.org/abs/2612.05554": "papers:https://arxiv.org/abs/2612.05554",
+    "papers:https://arxiv.org/abs/2612.05633": "papers:https://arxiv.org/abs/2612.05633",
+    "papers:https://arxiv.org/abs/2612.05702": "papers:https://arxiv.org/abs/2612.05702",
+    "papers:https://arxiv.org/abs/2612.05769": "papers:https://arxiv.org/abs/2612.05769",
+    "papers:https://arxiv.org/abs/2612.05786": "papers:https://arxiv.org/abs/2612.05786",
+    "papers:https://arxiv.org/abs/2612.06126": "papers:https://arxiv.org/abs/2612.06126",
     "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119": "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
     "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103": "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103",
     "papers:https://news.mit.edu/2026/children-ai-and-chatbots-1201": "papers:https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+    "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
     "papers:https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018": "papers:https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018",
     "papers:https://news.mit.edu/2026/many-languages-one-common-neural-code-1123": "papers:https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
     "papers:https://news.mit.edu/2026/mit-affiliates-named-schmidt-sciences-ai2050-fellows-1030": "papers:https://news.mit.edu/2026/mit-affiliates-named-schmidt-sciences-ai2050-fellows-1030",
@@ -617,6 +644,7 @@
     "papers:https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102": "papers:https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
     "papers:https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120": "papers:https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
     "papers:https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014": "papers:https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014",
+    "papers:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": "papers:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
     "papers:https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119": "papers:https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
     "papers:https://news.mit.edu/2026/teaching-ai-about-symmetry-could-make-prenatal-diagnosis-more-reliable-1019": "papers:https://news.mit.edu/2026/teaching-ai-about-symmetry-could-make-prenatal-diagnosis-more-reliable-1019",
     "products:https://blog.st.com/ai-data-centers": "products:https://blog.st.com/ai-data-centers",
@@ -649,6 +677,7 @@
     "products:https://blogs.nvidia.co.kr/blog/cities-physical-agentic-ai-applications": "products:https://blogs.nvidia.co.kr/blog/cities-physical-agentic-ai-applications",
     "products:https://blogs.nvidia.co.kr/blog/cuda-x-libraries-agents-accelerate-scientific-discovery": "products:https://blogs.nvidia.co.kr/blog/cuda-x-libraries-agents-accelerate-scientific-discovery",
     "products:https://blogs.nvidia.co.kr/blog/dgx-spark-hpc-developer-kit-sc26": "products:https://blogs.nvidia.co.kr/blog/dgx-spark-hpc-developer-kit-sc26",
+    "products:https://blogs.nvidia.co.kr/blog/doe-genesis-mission-gtc-dc-26": "products:https://blogs.nvidia.co.kr/blog/doe-genesis-mission-gtc-dc-26",
     "products:https://blogs.nvidia.co.kr/blog/eclypsium-trusted-safe-secure-ai-infrastructure": "products:https://blogs.nvidia.co.kr/blog/eclypsium-trusted-safe-secure-ai-infrastructure",
     "products:https://blogs.nvidia.co.kr/blog/europe-earth-2-open-models-weather-climate-prediction": "products:https://blogs.nvidia.co.kr/blog/europe-earth-2-open-models-weather-climate-prediction",
     "products:https://blogs.nvidia.co.kr/blog/firebird-ai-factory-armenia-blackwell-rubin-dsx": "products:https://blogs.nvidia.co.kr/blog/firebird-ai-factory-armenia-blackwell-rubin-dsx",
@@ -657,10 +686,12 @@
     "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-2026-news": "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-2026-news",
     "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-justin-boitano-agents-security": "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-justin-boitano-agents-security",
     "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-kari-briski-open-models": "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-kari-briski-open-models",
+    "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-rev-lebaredian": "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-rev-lebaredian",
     "products:https://blogs.nvidia.co.kr/blog/healthcare-leaders-patients-better-treatments-speed-research": "products:https://blogs.nvidia.co.kr/blog/healthcare-leaders-patients-better-treatments-speed-research",
     "products:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams": "products:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams",
     "products:https://blogs.nvidia.co.kr/blog/ian-buck-gtc-dc-26": "products:https://blogs.nvidia.co.kr/blog/ian-buck-gtc-dc-26",
     "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26": "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26",
+    "products:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc": "products:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc",
     "products:https://blogs.nvidia.co.kr/blog/korea-physical-ai-ecosystem": "products:https://blogs.nvidia.co.kr/blog/korea-physical-ai-ecosystem",
     "products:https://blogs.nvidia.co.kr/blog/korea-secure-agentic-ai": "products:https://blogs.nvidia.co.kr/blog/korea-secure-agentic-ai",
     "products:https://blogs.nvidia.co.kr/blog/korea-sovereign-ai-collaboration": "products:https://blogs.nvidia.co.kr/blog/korea-sovereign-ai-collaboration",
@@ -701,9 +732,11 @@
     "products:https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos": "products:https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos",
     "products:https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos": "products:https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos",
     "products:https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference": "products:https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference",
+    "products:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile": "products:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
     "products:https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os": "products:https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os",
     "products:https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule": "products:https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule",
     "products:https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution": "products:https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution",
+    "products:https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": "products:https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
     "products:https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition": "products:https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition",
     "products:https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas": "products:https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas",
     "products:https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages": "products:https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages",
@@ -713,6 +746,7 @@
     "products:https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform": "products:https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform",
     "products:https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling": "products:https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling",
     "products:https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers": "products:https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers",
+    "products:https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery": "products:https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
     "products:https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins": "products:https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins",
     "products:https://developer.nvidia.com/blog/keep-distributed-training-running-with-automated-workload-recovery": "products:https://developer.nvidia.com/blog/keep-distributed-training-running-with-automated-workload-recovery",
     "products:https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5": "products:https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5",
@@ -752,6 +786,7 @@
     "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=132": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=132",
     "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=133": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=133",
     "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=137": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=137",
+    "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139",
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1552": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1552",
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1553": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1553",
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1554": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1554",
@@ -891,7 +926,12 @@
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72338": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72338",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72339": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72339",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72340": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72340",
-    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72341": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72341"
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72341": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72341",
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73298": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73298",
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299",
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300",
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301",
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302"
   },
   "days": {
     "industry": {
@@ -1771,6 +1811,46 @@
           "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
           "update": false,
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ],
+      "2026-12-04": [
+        {
+          "acquired_at": "2026-12-04T08:40:33.218871+00:00",
+          "acquisition_method": "공식 RSS·Atom의 제목·소개문",
+          "author": "Daniel GoldenEngineering ManagerGoogle Research",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-03T17:00:00+00:00",
+          "date_label": "",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "models",
+          "homepage": "https://blog.google/",
+          "key": "models:google-announcement:medgemma-2",
+          "source_name": "Google 한국어",
+          "source_url": "https://blog.google/intl/ko-kr/rss/",
+          "summary_ko": "이제 개발자들은 메드젬마 2를 활용해, 의료진이 환자 병력을 조회하고 병원 가이드라인을 인용할 수 있는 유연한…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "헬스케어 분야의 가장 진보된 오픈 모델, ‘메드젬마 2(MedGemma 2)’를 소개합니다",
+          "update": false,
+          "url": "https://blog.google/intl/ko-kr/company-news/technology/medgemma-2-kr/"
+        },
+        {
+          "acquired_at": "2026-12-04T08:40:34.234251+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-12-03",
+          "date_label": "",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "models",
+          "homepage": "https://huggingface.co/",
+          "key": "models:https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "kind": "weights",
+          "published_kind": "repository_created",
+          "source_name": "Qwen 공식 배포",
+          "source_url": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&full=true",
+          "summary_ko": "Qwen 공식 배포의 공식 모델 배포물 등록 소식입니다. 공개 제목·소개에서 이미지·영상 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+          "update": false,
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
         }
       ]
     },
@@ -14440,6 +14520,600 @@
           "url": "https://arxiv.org/abs/2612.04038",
           "version": "1"
         }
+      ],
+      "2026-12-04": [
+        {
+          "acquired_at": "2026-12-04T08:42:08.174880+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Qingyao Yang, Tianrun Gou, Wendong Xu, Chenchen Ding, Liang Chen, Kuan Li, Ngai Wong",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04375",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04375",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·평가·비용·실행 효율·에너지·전력·반도체 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "IC-Atlas: Benchmarking AI Agents for Chip Design from Specifications to Physical Layout",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04375",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:08.174880+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Tianxiang Lu",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04376",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04376",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Verifier-Guided Repair of LLM-Generated TLA+ Specifications: A Skill-Mediated Agentic Loop for NASA DDMR-26",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04376",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:08.174880+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Chengxi Liao, Yilin Liu, Ruijia Yang, Zeyi Wen",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04377",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04377",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 비용·실행 효율·메모리·캐시 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Dovetail: Enabling FP4 KV Cache for Efficient LLM Serving on FP8-Capable GPUs",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04377",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:08.174880+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Suwesh Prasad Sah",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04381",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04381",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 코딩·프로세서·컴퓨터구조·개발 도구·시스템 소프트웨어 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "GFortran and ifx SIMD Performance on Intel Tiger Lake",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04381",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:08.174880+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Jiasheng Li, Xue-Jian Gao, Deng Pan, Junyi Fan, Xinxian Chen, Yueming Su, Dongxu Wang, Yiming Jiao, Zhi Yan, Jiawei Liu, Zhenyu Chen, Lingchao Zheng, Jun…",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04382",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04382",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "CANN Bench 2: Evolving a Hardware-Anchored Kernel Benchmark to the Frontier",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04382",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:08.174880+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Haoyue Zhang",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04387",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04387",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 이미지·영상 처리·메모리·캐시 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Deploying and Optimizing SmolVLA Base on AMD XDNA 2",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04387",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:08.174880+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Schiavone Pasquale Davide, Francesco Conti, Davide Rossi, Luca Benini",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04389",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04389",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 프로세서·컴퓨터구조 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "MonteBianco: an LLM pipeline to translate the Xiangshan CPU from Chisel to readable SystemVerilog",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04389",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:08.174880+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Inho Nam, Jaeseok Lee, Hyunseok Kwak, Woojoo Lee",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04439",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04439",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 비용·실행 효율·GPU·가속기 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "EMLUT: A Programmable Nonlinear Function Accelerator for Edge AI",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04439",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:05.178943+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Abdalla Mohamed, Ahmed Abdelmoneim, Shahir Daya, Alexandre Boulenger",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04538",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04538",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04538",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:05.178943+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Yongsheng Lian",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04560",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04560",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "What Standard Evaluation Misses in Small-Model RLVR: Evidence from 30 Countdown Training Runs",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04560",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:05.178943+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Valentine G. Anantharaj, Isabella Maria Dul\\'a Razzolini",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04729",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04729",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·에너지·전력 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04729",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.174490+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Xuanyu Liu, Xiang Cheng",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.04901",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.04901",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 세계 모형·시뮬레이션·이미지·영상 처리·통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.04901",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.174490+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Mohammad Ezaz, Azadeh Vosoughi",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05021",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05021",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 비용·실행 효율·에너지·전력·통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Energy-Efficient RIS-Assisted User-Centric Cell-Free Massive MIMO: A Game-Theoretic Framework",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05021",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:05.178943+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Qi Wang, Han Zheng, Chengcheng Wan, YuYang Zhao",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05074",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05074",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·에이전트·도구 사용·평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05074",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.174490+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Chen Chen, Yungui Nie, Tiantian Chu, Zuzheng Wang, Zhihong Zeng, Dengke Wang, Fengli Yang, Jia Ye, Harald Haas",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05110",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05110",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "A Survey on Optical Wireless Integrated Sensing and Communication",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05110",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:05.178943+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Josip Vrdoljak, Manuj Garg, Akash Singh, Jalaj Garg, Alex Yarotsky, Sam Pigott, Bas Steunebrink",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05127",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05127",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·에이전트·도구 사용·보안·평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05127",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.174490+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Matin Motavali-Bashi, Omid Rezaei, Mohammad Mahdi Naghsh, Seyed Mohammad Karbasi",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05135",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05135",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05135",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.174490+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Ruifeng Zheng, Lie-Liang Yang, Frank H. P. Fitzek, Pit Hofmann",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05308",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05308",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에너지·전력·통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Modal and Spectral Characterization of Temporal Memory in Microfluidic Molecular Communication Channels",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05308",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:05.178943+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Camille Lavigne (LIUM), Youness Dkhissi (LIUM), Valentin Vielzeuf, Antoine Caubri{\\`e}re, Olivier Zhang, Jean-Emile Dartois",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05554",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05554",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 음성 처리·평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "TurnMaster: A Synthetic Spoken Dialogue Benchmark for Voicebot End-Of-Turn detection",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05554",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:05.178943+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Anastasios Koukas, Shaina Raza, Laura Maruster, Christos Emmanouilidis",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05633",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05633",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "An Evaluation Framework for Agentic AI in Manufacturing Standard Operation and Maintenance Procedures",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05633",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:05.178943+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Junjie Wang, Yawen Wang, Mengzhuo Chen, Xiaofei Xie, Chunyang Chen, Fangwen Mu, Zhe Liu, Qing Wang",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05702",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05702",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·코딩·에이전트·도구 사용 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05702",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.174490+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Xinbo Yu, Shuhang Zhang, Hongliang Zhang, Lingyang Song",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05769",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05769",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·에이전트·도구 사용·비용·실행 효율·통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration under Communication Constraints",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05769",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.174490+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Riajul Karim Chowdhury, Ahnaf Rashid Olee, Md. Asiful Islam",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.05786",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.05786",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Detection-Aware Beam Scheduling for Multi-Target Tracking in Phased-Array Radar Using Whittle-Index-Initialized Reinforcement Learning",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.05786",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.174490+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Berkan Kilic, Kenan Turbic, Slawomir Stanczak",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.06126",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.06126",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Constant-Modulus Phased-Array Transmit Beamformer Design for Beampattern Matching",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.06126",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.260583+00:00",
+          "acquisition_method": "MIT News 공식 연구 소개 RSS",
+          "author": "Lucie McCormick | Abdul Latif Jameel Clinic for Machine Learning in Health",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-03T22:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+          "key": "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+          "kind": "대학 연구 소개",
+          "source_name": "MIT News AI 연구 소개",
+          "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+          "summary_ko": "MIT News AI 연구 소개에서 공개한 논문·연구 소개입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Could AI be used to predict pregnancy complications?",
+          "update": false,
+          "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:11.260583+00:00",
+          "acquisition_method": "MIT News 공식 연구 소개 RSS",
+          "author": "Cara Giaimo | MIT Laboratory for Information and Decision Systems",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-03T21:35:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "papers",
+          "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+          "key": "papers:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+          "kind": "대학 연구 소개",
+          "source_name": "MIT News AI 연구 소개",
+          "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+          "summary_ko": "MIT News AI 연구 소개에서 공개한 논문·연구 소개입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Seeing the future with enterprise AI",
+          "update": false,
+          "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
+        }
       ]
     },
     "products": {
@@ -17008,6 +17682,122 @@
           "update": false,
           "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
         }
+      ],
+      "2026-12-04": [
+        {
+          "acquired_at": "2026-12-04T08:42:01.634560+00:00",
+          "acquisition_method": "공식 한국어 블로그 RSS의 제목·소개",
+          "author": "NVIDIA Korea",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T04:54:23+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "products",
+          "homepage": "https://blogs.nvidia.co.kr/",
+          "key": "products:https://blogs.nvidia.co.kr/blog/doe-genesis-mission-gtc-dc-26",
+          "source_name": "NVIDIA 한국어 블로그",
+          "source_url": "https://blogs.nvidia.co.kr/feed/",
+          "summary_ko": "미국 에너지부 Darío Gil 차관과 NVIDIA…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "‘중요한 것은 실제로 실행하는 것’: 제네시스 미션 첫해 성과 조명한 NVIDIA Ian Buck 부사장과 미 에너지부 Darío Gil 차관",
+          "update": false,
+          "url": "https://blogs.nvidia.co.kr/blog/doe-genesis-mission-gtc-dc-26/"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:01.634560+00:00",
+          "acquisition_method": "공식 한국어 블로그 RSS의 제목·소개",
+          "author": "NVIDIA Korea",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T04:53:25+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "products",
+          "homepage": "https://blogs.nvidia.co.kr/",
+          "key": "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-rev-lebaredian",
+          "source_name": "NVIDIA 한국어 블로그",
+          "source_url": "https://blogs.nvidia.co.kr/feed/",
+          "summary_ko": "NVIDIA 피지컬 AI 시뮬레이션 부문 Rev Lebaredian 부사장이 GTC 워싱턴 D.C.에서 휴머노이드·자율 이동용 오픈 모델과…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "NVIDIA Rev Lebaredian 부사장 “인간과 기계의 협업으로 미국 제조업 부흥”",
+          "update": false,
+          "url": "https://blogs.nvidia.co.kr/blog/gtc-washington-dc-rev-lebaredian/"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:01.634560+00:00",
+          "acquisition_method": "공식 한국어 블로그 RSS의 제목·소개",
+          "author": "NVIDIA Korea",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04T04:52:42+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "products",
+          "homepage": "https://blogs.nvidia.co.kr/",
+          "key": "products:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc",
+          "source_name": "NVIDIA 한국어 블로그",
+          "source_url": "https://blogs.nvidia.co.kr/feed/",
+          "summary_ko": "NVIDIA 젠슨 황 CEO는 GTC 워싱턴 D.C. 패널 토론에서 AI 에이전트의 안전성과…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "NVIDIA CEO 젠슨 황, GTC 워싱턴 D.C. 패널 참석해 AI 에이전트 안전성·보안 논의",
+          "update": false,
+          "url": "https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc/"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:00.767859+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Dheemanth Manur",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-03T18:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 GPU·가속기 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:00.767859+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Thomas Tian",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-03T15:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 추론·로봇·모빌리티 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
+        },
+        {
+          "acquired_at": "2026-12-04T08:42:00.767859+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Usha Kodali",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-03T17:56:44+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 GPU·가속기 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
+        }
       ]
     },
     "reports": {
@@ -17161,6 +17951,25 @@
           "title": "AI 글래스 확산에 따른 사회적 이슈 및 대응 동향 분석",
           "update": false,
           "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574"
+        }
+      ],
+      "2026-12-04": [
+        {
+          "acquired_at": "2026-12-04T08:41:34.522725+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-12-02",
+          "date_label": "",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "reports",
+          "homepage": "https://ifs.snu.ac.kr/",
+          "key": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139",
+          "source_name": "서울대 국가미래전략원 이슈브리프",
+          "source_url": "https://ifs.snu.ac.kr/publication/issue-brief",
+          "summary_ko": "서울대 국가미래전략원 이슈브리프에서 발행한 보고서입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "수도권과 비수도권의 주택수요 분화: 거주환경에 기반한 주택정책으로",
+          "update": false,
+          "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139"
         }
       ]
     },
@@ -19120,6 +19929,103 @@
           "update": false,
           "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72341"
         }
+      ],
+      "2026-12-04": [
+        {
+          "acquired_at": "2026-12-04T08:41:59.287502+00:00",
+          "acquisition_method": "공식 RSS와 보안공지의 개요 및 원문의 공개 메타데이터",
+          "author": "",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-03",
+          "date_label": "공식 RSS 게시일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "tools",
+          "homepage": "https://www.boho.or.kr/",
+          "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73298",
+          "source_name": "KISA 보호나라 보안공지",
+          "source_url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "summary_ko": "보안공지 > 알림마당 : KISA 보호나라&KrCERT/CC",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "Spring 제품 보안 업데이트 권고",
+          "update": false,
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298"
+        },
+        {
+          "acquired_at": "2026-12-04T08:41:57.205551+00:00",
+          "acquisition_method": "공식 RSS와 보안공지의 개요 및 원문의 공개 메타데이터",
+          "author": "",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04",
+          "date_label": "공식 RSS 게시일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "tools",
+          "homepage": "https://www.boho.or.kr/",
+          "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299",
+          "source_name": "KISA 보호나라 보안공지",
+          "source_url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "summary_ko": "Django 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1][2] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "Django 제품 보안 업데이트 권고",
+          "update": false,
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299"
+        },
+        {
+          "acquired_at": "2026-12-04T08:41:56.040411+00:00",
+          "acquisition_method": "공식 RSS와 보안공지의 개요 및 원문의 공개 메타데이터",
+          "author": "",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04",
+          "date_label": "공식 RSS 게시일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "tools",
+          "homepage": "https://www.boho.or.kr/",
+          "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300",
+          "source_name": "KISA 보호나라 보안공지",
+          "source_url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "summary_ko": "IBM社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "IBM 제품 보안 업데이트 권고",
+          "update": false,
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300"
+        },
+        {
+          "acquired_at": "2026-12-04T08:41:54.876821+00:00",
+          "acquisition_method": "공식 RSS와 보안공지의 개요 및 원문의 공개 메타데이터",
+          "author": "",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04",
+          "date_label": "공식 RSS 게시일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "tools",
+          "homepage": "https://www.boho.or.kr/",
+          "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301",
+          "source_name": "KISA 보호나라 보안공지",
+          "source_url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "summary_ko": "Veeam社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1][2] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "Veeam 제품 보안 업데이트 권고",
+          "update": false,
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301"
+        },
+        {
+          "acquired_at": "2026-12-04T08:41:53.800152+00:00",
+          "acquisition_method": "공식 RSS와 보안공지의 개요 및 원문의 공개 메타데이터",
+          "author": "",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-04",
+          "date_label": "공식 RSS 게시일",
+          "first_seen": "2026-12-04T08:40:31.565640+00:00",
+          "group": "tools",
+          "homepage": "https://www.boho.or.kr/",
+          "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302",
+          "source_name": "KISA 보호나라 보안공지",
+          "source_url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "summary_ko": "TeamViewer社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "TeamViewer 제품 보안 업데이트 권고",
+          "update": false,
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302"
+        }
       ]
     }
   },
@@ -19221,6 +20127,11 @@
       "description": "Today, we’re introducing Gemini 4 Neon",
       "title": "Introducing Gemini 4 Neon"
     },
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+      "canonical_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.",
+      "title": "Qwen/Qwen4-35B-A3B · Hugging Face"
+    },
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129": {
       "canonical_url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129",
       "date": "2026-09-15",
@@ -19252,6 +20163,14 @@
       "pdf_url": "https://ifs.snu.ac.kr/clusterfile/558/65_국가미래전략원_특허 기반 전략기술 평가-기회-위험 프레임워크.pdf",
       "title": "특허 기반 전략기술 평가: 기회-위험 프레임워크",
       "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=137"
+    },
+    "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139": {
+      "canonical_url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139",
+      "date": "2026-12-02",
+      "description": "",
+      "pdf_url": "https://ifs.snu.ac.kr/clusterfile/581/66_국가미래전략원_이슈브리프_수도권과 비수도권의 주택수요 분화.pdf",
+      "title": "수도권과 비수도권의 주택수요 분화: 거주환경에 기반한 주택정책으로",
+      "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139"
     },
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1552": {
       "canonical_url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1552",
@@ -19932,6 +20851,36 @@
       "date": "2026-12-03",
       "description": "VMware社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1][2][3] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
       "title": "Spring 제품 보안 업데이트 권고"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73298": {
+      "canonical_url": "http://www.boho.or.kr:80",
+      "date": "2026-12-03",
+      "description": "보안공지 > 알림마당 : KISA 보호나라&KrCERT/CC",
+      "title": "Spring 제품 보안 업데이트 권고"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299": {
+      "canonical_url": "http://www.boho.or.kr:80",
+      "date": "2026-12-04",
+      "description": "Django 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1][2] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+      "title": "Django 제품 보안 업데이트 권고"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300": {
+      "canonical_url": "http://www.boho.or.kr:80",
+      "date": "2026-12-04",
+      "description": "IBM社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+      "title": "IBM 제품 보안 업데이트 권고"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301": {
+      "canonical_url": "http://www.boho.or.kr:80",
+      "date": "2026-12-04",
+      "description": "Veeam社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1][2] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+      "title": "Veeam 제품 보안 업데이트 권고"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302": {
+      "canonical_url": "http://www.boho.or.kr:80",
+      "date": "2026-12-04",
+      "description": "TeamViewer社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+      "title": "TeamViewer 제품 보안 업데이트 권고"
     },
     "https://www.kdi.re.kr/research/economy?pub_no=18120": {
       "date": "",
@@ -22448,6 +23397,102 @@
       "group": "papers",
       "key": "papers:https://arxiv.org/abs/2612.04038"
     },
+    "arxiv:2612.04375": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04375"
+    },
+    "arxiv:2612.04376": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04376"
+    },
+    "arxiv:2612.04377": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04377"
+    },
+    "arxiv:2612.04381": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04381"
+    },
+    "arxiv:2612.04382": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04382"
+    },
+    "arxiv:2612.04387": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04387"
+    },
+    "arxiv:2612.04389": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04389"
+    },
+    "arxiv:2612.04439": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04439"
+    },
+    "arxiv:2612.04538": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04538"
+    },
+    "arxiv:2612.04560": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04560"
+    },
+    "arxiv:2612.04729": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04729"
+    },
+    "arxiv:2612.04901": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.04901"
+    },
+    "arxiv:2612.05021": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05021"
+    },
+    "arxiv:2612.05074": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05074"
+    },
+    "arxiv:2612.05110": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05110"
+    },
+    "arxiv:2612.05127": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05127"
+    },
+    "arxiv:2612.05135": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05135"
+    },
+    "arxiv:2612.05308": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05308"
+    },
+    "arxiv:2612.05554": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05554"
+    },
+    "arxiv:2612.05633": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05633"
+    },
+    "arxiv:2612.05702": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05702"
+    },
+    "arxiv:2612.05769": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05769"
+    },
+    "arxiv:2612.05786": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.05786"
+    },
+    "arxiv:2612.06126": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.06126"
+    },
     "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update": {
       "group": "models",
       "key": "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update"
@@ -22487,6 +23532,10 @@
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {
       "group": "models",
       "key": "models:google-announcement:genie-4-a-new-generation-of-world-simulation"
+    },
+    "https://blog.google/intl/ko-kr/company-news/technology/medgemma-2-kr": {
+      "group": "models",
+      "key": "models:google-announcement:medgemma-2"
     },
     "https://blog.python.org/2026/10/python-3150-final-is-here": {
       "group": "tools",
@@ -22620,6 +23669,10 @@
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/dgx-spark-hpc-developer-kit-sc26"
     },
+    "https://blogs.nvidia.co.kr/blog/doe-genesis-mission-gtc-dc-26": {
+      "group": "products",
+      "key": "products:https://blogs.nvidia.co.kr/blog/doe-genesis-mission-gtc-dc-26"
+    },
     "https://blogs.nvidia.co.kr/blog/eclypsium-trusted-safe-secure-ai-infrastructure": {
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/eclypsium-trusted-safe-secure-ai-infrastructure"
@@ -22652,6 +23705,10 @@
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-kari-briski-open-models"
     },
+    "https://blogs.nvidia.co.kr/blog/gtc-washington-dc-rev-lebaredian": {
+      "group": "products",
+      "key": "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-rev-lebaredian"
+    },
     "https://blogs.nvidia.co.kr/blog/healthcare-leaders-patients-better-treatments-speed-research": {
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/healthcare-leaders-patients-better-treatments-speed-research"
@@ -22667,6 +23724,10 @@
     "https://blogs.nvidia.co.kr/blog/ian-buck-sc26": {
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26"
+    },
+    "https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc": {
+      "group": "products",
+      "key": "products:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc"
     },
     "https://blogs.nvidia.co.kr/blog/korea-physical-ai-ecosystem": {
       "group": "products",
@@ -22828,6 +23889,10 @@
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference"
     },
+    "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile"
+    },
     "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os"
@@ -22839,6 +23904,10 @@
     "https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution"
+    },
+    "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo"
     },
     "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition": {
       "group": "products",
@@ -22875,6 +23944,10 @@
     "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers"
+    },
+    "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery"
     },
     "https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins": {
       "group": "products",
@@ -23052,6 +24125,10 @@
       "group": "tools",
       "key": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0"
     },
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+      "group": "models",
+      "key": "models:https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129": {
       "group": "reports",
       "key": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129"
@@ -23067,6 +24144,10 @@
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=137": {
       "group": "reports",
       "key": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=137"
+    },
+    "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139": {
+      "group": "reports",
+      "key": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139"
     },
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1572": {
       "group": "reports",
@@ -23087,6 +24168,10 @@
     "https://news.mit.edu/2026/children-ai-and-chatbots-1201": {
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/children-ai-and-chatbots-1201"
+    },
+    "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": {
+      "group": "papers",
+      "key": "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
     },
     "https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018": {
       "group": "papers",
@@ -23131,6 +24216,10 @@
     "https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014": {
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014"
+    },
+    "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": {
+      "group": "papers",
+      "key": "papers:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
     },
     "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119": {
       "group": "papers",
@@ -23508,6 +24597,26 @@
       "group": "tools",
       "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72341"
     },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73298": {
+      "group": "tools",
+      "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73298"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299": {
+      "group": "tools",
+      "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300": {
+      "group": "tools",
+      "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301": {
+      "group": "tools",
+      "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302": {
+      "group": "tools",
+      "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302"
+    },
     "https://www.kari.re.kr/attach/3181da6980fb4c8de5e62b07facc651a/9a9db098b587ee18b321c826f3707a49": {
       "group": "industry",
       "key": "industry:https://www.kari.re.kr/attach/3181da6980fb4c8de5e62b07facc651a/9a9db098b587ee18b321c826f3707a49"
@@ -23642,6 +24751,12 @@
       "ETag": "\"c58990963b46c7eae2d9d2c4a047178a\"",
       "Last-Modified": "Fri, 27 Nov 2026 07:29:07 GMT"
     },
+    "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
+      "ETag": "W/\"d805326bef05434f6aa416439bf71f9413482759986e8dd22ca3856308dd0356\""
+    },
+    "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
+      "ETag": "W/\"ce134a22fc77ea0a3ab0c832c3ce82b5d3c49fe096892aef84fe64e9347aaf1b\""
+    },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
     "https://blog.google/robots.txt": {},
@@ -23666,8 +24781,8 @@
     "https://blogs.nvidia.co.kr/blog/rubin-hpc": {},
     "https://blogs.nvidia.co.kr/blog/slurm-quantum-computing-supercomputing": {},
     "https://blogs.nvidia.co.kr/feed": {
-      "ETag": "\"2b50995efa9c6d7917ab8aa7e62ab538-gzip\"",
-      "Last-Modified": "Thu, 03 Dec 2026 08:13:13 GMT"
+      "ETag": "\"56d84fdeb4dfd1d39951cb9e4b12006e-gzip\"",
+      "Last-Modified": "Fri, 04 Dec 2026 04:54:45 GMT"
     },
     "https://blogs.nvidia.co.kr/robots.txt": {
       "ETag": "\"168f-65ed3880e5f63-gzip\"",
@@ -23682,26 +24797,26 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
-    "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"VwjLLQ\""
-    },
     "https://deepmind.google/robots.txt": {
-      "ETag": "\"VwjLLQ\""
+      "ETag": "\"BgWiDQ\""
     },
     "https://developer.nvidia.com/blog/feed": {
-      "ETag": "\"162c7fef16d644d8c0f74673cea33e34\"",
-      "Last-Modified": "Wed, 02 Dec 2026 23:13:20 GMT"
+      "ETag": "\"73d29f8682be9e12bfc3c5807f3846c8\"",
+      "Last-Modified": "Thu, 03 Dec 2026 22:22:58 GMT"
     },
     "https://developer.nvidia.com/robots.txt": {
       "ETag": "W/\"a221012ed37e844af211105107cd5154\""
     },
     "https://futures.kaist.ac.kr/ko?c=203": {},
     "https://futures.kaist.ac.kr/robots.txt": {},
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+      "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
+    },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"33bb7-1am1hPsre6zzepEWn8xPwKSbd4A\""
+      "ETag": "W/\"34599-7MmCkeCfQAG90KWE8g/kilVQBFU\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40188-coRZCIeFZd+0upy0uYBDpJTVVIY\""
+      "ETag": "W/\"40188-yFsPg2PZjKS5MVkc8AzOxRcSLBA\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -23712,6 +24827,7 @@
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=132": {},
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=133": {},
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=137": {},
+    "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139": {},
     "https://ifs.snu.ac.kr/publication/report": {},
     "https://ifs.snu.ac.kr/robots.txt": {
       "ETag": "\"2a-63f74ed09bdba\"",
@@ -23738,22 +24854,21 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1571": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1572": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {},
-    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
     },
     "https://news.mit.edu/robots.txt": {
-      "ETag": "W/\"1796304354\"",
-      "Last-Modified": "Thu, 03 Dec 2026 13:25:54 GMT"
+      "ETag": "W/\"1796373447\"",
+      "Last-Modified": "Fri, 04 Dec 2026 08:37:27 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1796304154\"",
-      "Last-Modified": "Thu, 03 Dec 2026 13:22:34 GMT"
+      "ETag": "\"1796373551\"",
+      "Last-Modified": "Fri, 04 Dec 2026 08:39:11 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1796304512\"",
-      "Last-Modified": "Thu, 03 Dec 2026 13:28:32 GMT"
+      "ETag": "\"1796373377\"",
+      "Last-Modified": "Fri, 04 Dec 2026 08:36:17 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -23761,13 +24876,13 @@
       "Last-Modified": "Wed, 28 Oct 2026 20:20:49 GMT"
     },
     "https://rss.arxiv.org/rss/cs.AI": {
-      "ETag": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+      "ETag": "c41c186349ef4afa640fa9c3b21d59263e36a83bce9ac03786374a6da51f4c91"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "1b34da4e9c26e0d0d95a9c432dd3cb1cc5fb5def927f79167360cb6df0127c62"
+      "ETag": "694c6b556f970ba88819b8f8a01f7fffcd4910b5af0d7981515b0bb884979617"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
-      "ETag": "884f760a9d6f8ad1dace0c278642515fc9a977f0cc329e453e5be7aeb5f4302f"
+      "ETag": "66b0d1073353c19de689182175b4bfadc289b92e1e16137bbfad33a39ab16821"
     },
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": {},
     "https://www.anthropic.com/claude-haiku-5-5": {},
@@ -23856,6 +24971,11 @@
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72339": {},
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72340": {},
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72341": {},
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73298": {},
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299": {},
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300": {},
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301": {},
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302": {},
     "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133": {},
     "https://www.boho.or.kr/robots.txt": {
       "ETag": "W/\"243-1794382637620\"",
@@ -23890,8 +25010,8 @@
     },
     "https://www.kimi.com/en/blog": {},
     "https://www.kimi.com/robots.txt": {
-      "ETag": "W/\"18f-1a23bf3c5fb\"",
-      "Last-Modified": "Thu, 03 Dec 2026 12:49:21 GMT"
+      "ETag": "W/\"18f-1a2401aa693\"",
+      "Last-Modified": "Fri, 04 Dec 2026 08:10:18 GMT"
     },
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000": {},
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94918&mid=a10306040000": {},
@@ -23901,7 +25021,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0d27a9e7df2ceb006be661ceda1dde2df\""
+      "ETag": "\"007899e8f53156949a017489a7d4229b8\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -24016,8 +25136,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"22ddbef9f1a748b5a8262b3321e14b25\"",
-      "Last-Modified": "Thu, 03 Dec 2026 13:08:45 GMT"
+      "ETag": "\"db8eb3902947f89e7675dbb1495967a7\"",
+      "Last-Modified": "Fri, 04 Dec 2026 07:42:18 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -24043,47 +25163,47 @@
   },
   "robots": {
     "https://api-docs.deepseek.com/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\nAllow: /\n\nSitemap: https://api-docs.deepseek.com/sitemap.xml\nSitemap: https://api-docs.deepseek.com/zh-cn/sitemap.xml\n"
     },
     "https://api.github.com/robots.txt": {
-      "day": "2026-12-02",
+      "day": "2026-12-04",
       "rules": ""
     },
     "https://blog.google/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "\n\n\n\nUser-agent: *\nDisallow: /search/?\nDisallow: /intl/*/search/?\nDisallow: /search?\nDisallow: /intl/*/search?\n\nSitemap: https://blog.google/sitemap.xml\n\n"
     },
     "https://blog.python.org/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": ""
     },
     "https://blog.st.com/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://blog.st.com/sitemap_index.xml\n"
     },
     "https://blogs.nvidia.co.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "#\n# Welcome to the NVIDIA Blog\n#\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@%#@#////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@//////////@@@@@@@@@@@@///////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@//////@@@@@@@@/////////@@@@@@@///////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@//////@@@@@@//////@@@@@@@//////@@@@@@////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@//////@@@@@//////@@@@///@@@@@@@/////&@@@@@//////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@//////@@@@////@@@@@@@/////@@@@/////@@@@@@///////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@/////@@@@/////@@@@@////////////@@@@@///////@//////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@//////@@@@/////@@@/////////@@@@@///////@@@@@@@@//////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@//////@@@@@/////@@@@@@@@@@////////@@@@@@@@@@@//////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@//////@@@@@@@/////////////@@@@@@@@@@@///////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@/////////%/////@@@@@@@@@@@@@/////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@&///@@@@@@@@///////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#\n# We dig it when people read our code! Check out the jobs while you're here.\n# https://www.nvidia.com/en-us/about-nvidia/careers/\n#\n# Or check out our YouTube channel for our latest\n# https://www.youtube.com/user/nvidia\n#\n# Last updated 20 October 2026 by MK\n\n# AI / LLM crawlers & fetchers\n\nUser-Agent: *\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\n\n# Global RSS Feeds \nSitemap: https://blogs.nvidia.com/feed/\nSitemap: https://developer.nvidia.com/blog/feed/\nSitemap: https://nvidianews.nvidia.com/releases.xml\nSitemap: https://blogs.nvidia.de/feed/\nSitemap: https://blogs.nvidia.fr/feed/\nSitemap: https://blogs.nvidia.cn/feed/\nSitemap: https://developer.nvidia.com/zh-cn/blog/feed/\nSitemap: https://blogs.nvidia.co.jp/feed/\nSitemap: https://developer.nvidia.com/ja-jp/blog/feed/\nSitemap: https://blogs.nvidia.co.kr/feed/\nSitemap: https://blogs.nvidia.com.tw/feed/\nSitemap: https://blog.nvidia.com.br/feed/\nSitemap: https://la.blogs.nvidia.com/feed/\nSitemap: https://nvidianews.nvidia.com/rss\nSitemap: https://blogs.nvidia.cn/blog/category/news/feed/\nSitemap: https://developer.nvidia.cn/zh-cn/blog/feed\n\n# Global Blog Sitemaps\nSitemap: https://blogs.nvidia.com/sitemap_index.xml\nSitemap: https://blogs.nvidia.co.jp/sitemap_index.xml\nSitemap: https://blog.nvidia.com.br/sitemap_index.xml\nSitemap: https://blogs.nvidia.co.kr/sitemap_index.xml\nSitemap: https://blogs.nvidia.com.tw/sitemap_index.xml\nSitemap: https://blogs.nvidia.cn/sitemap_index.xml\nSitemap: https://blogs.nvidia.fr/sitemap_index.xml\nSitemap: https://la.blogs.nvidia.com/sitemap_index.xml\nSitemap: https://blogs.nvidia.de/sitemap_index.xml\nLLMs.txt: https://blogs.nvidia.com/llms.txt\n\nUser-agent: Googlebot\nUser-agent: Googlebot Smartphone\nUser-agent: Google AdsBot\nUser-agent: Bingbot\nDisallow: /*.md$\nDisallow: /*.llms.txt\n\nUser-agent: *\nDisallow: /email-verify/*\nDisallow: /forms/*\nDisallow: /*.swf$\n\n# Parameters\nDisallow: /*[?&]AccessToken=*\nDisallow: /*[?&]_bhlid=*\nDisallow: /*[?&]campaign_id=*\nDisallow: /*[?&]cid=*\nDisallow: /*[?&]dysig_tid=*\nDisallow: /*[?&]eid=*\nDisallow: /*[?&]emc=*\nDisallow: /*[?&]es_id=*\nDisallow: /*[?&]excludes=*\nDisallow: /*[?&]gad_source=*\nDisallow: /*[?&]gl=*\nDisallow: /*[?&]hstc=*\nDisallow: /*[?&]instance_id=*\nDisallow: /*[?&]jso=*\nDisallow: /*[?&]lang=*\nDisallow: /*[?&]link=*\nDisallow: /*[?&]linkId=*\nDisallow: /*[?&]lx=*\nDisallow: /*[?&]mod=*\nDisallow: /*[?&]ncid=*\nDisallow: /*[?&]nl=*\nDisallow: /*[?&]nvid=*\nDisallow: /*[?&]nv_excludes=*\nDisallow: /*[?&]nv_next_ids=*\nDisallow: /*[?&]page=*\nDisallow: /*[?&]preview_id=*\nDisallow: /*[?&]q=*\nDisallow: /*[?&]reader=*\nDisallow: /*[?&]ref=*\nDisallow: /*[?&]regcode=*\nDisallow: /*[?&]regi_id=*\nDisallow: /*[?&]section=*\nDisallow: /*[?&]segment_id=*\nDisallow: /*[?&]srsltid=*\nDisallow: /*[?&]target=*\nDisallow: /*[?&]topicpage=*\nDisallow: /*[?&]user_id=*\nDisallow: /*[?&]utm*\n\n# AI / LLM crawlers & fetchers\n\nUser-Agent: *\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\n\nUser-agent: ai2bot\nUser-agent: anthropic-ai\nUser-agent: Amazonbot\nUser-agent: Amazon-kendra\nUser-agent: Applebot-extended\nUser-agent: AutoGPT\nUser-agent: BedrockBot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: Chatglm-spider\nUser-agent: ChatGPT\nUser-agent: ChatGPT-User\nUser-agent: Claudebot\nUser-agent: Claude-user\nUser-agent: Claude-search\nUser-agent: Claude-web\nUser-agent: Cohere-ai\nUser-agent: Cotoyogi\nUser-agent: Deepseek\nUser-agent: Deepseek Chat\nUser-agent: Deepseekbot\nUser-agent: DuckAssistBot\nUser-agent: DuckDuckBot\nUser-agent: FacebookBot\nUser-agent: Geminiios\nUser-agent: Google-Extended\nUser-agent: Googleagent-manier\nUser-agent: GPTBot\nUser-agent: Grok\nUser-agent: ia-archiver\nUser-agent: iaskbot\nUser-agent: iaskspider\nUser-agent: ICC-crawler\nUser-agent: Linerbot\nUser-agent: Metaaib\nUser-agent: Meta-externalagent\nUser-agent: Meta-externalfetcher\nUser-agent: Meta-llama\nUser-agent: Mistralai-user\nUser-agent: NovaAct\nUser-agent: OAI-Searchbot\nUser-agent: Pangubot\nUser-agent: Perplexity\nUser-agent: PerplexityBot\nUser-agent: Perplexity-user\nUser-agent: Phindbot\nUser-agent: PoeBot\nUser-agent: Qwen\nUser-agent: Sogou\nUser-agent: Timpibot\nUser-agent: Tongyi\nUser-agent: Wenxiaobai\nUser-agent: Xinghuo\nUser-agent: Youbot\nUser-agent: Yuanbaobot\nAllow: /*.md$\nAllow: /*.llms.txt\n"
     },
     "https://deepmind.google/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\nAllow: /\n\nSitemap: https://deepmind.google/sitemap.xml\n"
     },
     "https://developer.nvidia.com/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "#\n# Welcome to NVIDIA Developer Zone\n#\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@%#@#////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@//////////@@@@@@@@@@@@///////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@//////@@@@@@@@/////////@@@@@@@///////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@//////@@@@@@//////@@@@@@@//////@@@@@@////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@//////@@@@@//////@@@@///@@@@@@@/////&@@@@@//////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@//////@@@@////@@@@@@@/////@@@@/////@@@@@@///////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@/////@@@@/////@@@@@////////////@@@@@///////@//////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@//////@@@@/////@@@/////////@@@@@///////@@@@@@@@//////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@//////@@@@@/////@@@@@@@@@@////////@@@@@@@@@@@//////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@//////@@@@@@@/////////////@@@@@@@@@@@///////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@/////////%/////@@@@@@@@@@@@@/////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@&///@@@@@@@@///////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#\n# We dig it when people read our code! Check out the jobs while you're here.\n# https://www.nvidia.com/en-us/about-nvidia/careers/\n#\n# Check out our YouTube channel for our latest\n# https://www.youtube.com/user/nvidia\n#\n# Last updated 4 Jun 2026 by AW\n\nUser-agent: *\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\nAllow: /llms.txt$\nAllow: /*/llms.txt$\nAllow: /*.md$\nSitemap: https://developer.nvidia.com/sitemap_index.xml\nSitemap: https://www.nvidia.com/sitemap_index.xml\nSitemap: https://build.nvidia.com/sitemap.xml\nSitemap: https://docs.nvidia.com/bsp-sitemap.xml\nSitemap: https://docs.nvidia.com/nvidia_sitemap_index.xml\nSitemap: https://docs.nvidia.com/s3-sitemap-index.xml\n\nUser-agent: Googlebot\nUser-agent: Googlebot Smartphone\nUser-agent: Google AdsBot\nUser-agent: Bingbot\nDisallow: /*.md$\nDisallow: /*.llms.txt$\n\n# GSC Parameters\nUser-agent: *\nDisallow: /*[?&]AMJnQtSpH=*\nDisallow: /*[?&]__prclt=*\nDisallow: /*[?&]_bg=*\nDisallow: /*[?&]_bt=*\nDisallow: /*[?&]_hsenc=*\nDisallow: /*[?&]_hsmi=*\nDisallow: /*[?&]_lrsc=*\nDisallow: /*[?&]adbid=*\nDisallow: /*[?&]adbpl=*\nDisallow: /*[?&]adbpr=*\nDisallow: /*[?&]adbsc=*\nDisallow: /*[?&]amp;utm_medium=*\nDisallow: /*[?&]amp;utm_source=*\nDisallow: /*[?&]by8Vk=*\nDisallow: /*[?&]cat=*\nDisallow: /*[?&]cm_cat=*\nDisallow: /*[?&]cm_ite=*\nDisallow: /*[?&]cm_pla=*\nDisallow: /*[?&]cm_ven=*\nDisallow: /*[?&]dysig_tid=*\nDisallow: /*[?&]es_id=*\nDisallow: /*[?&]fbclid=*\nDisallow: /*[?&]filter_by=*\nDisallow: /*[?&]gad_source=*\nDisallow: /*[?&]gclid=*\nDisallow: /*[?&]gh_src=*\nDisallow: /*[?&]hsCtaTracking=*\nDisallow: /*[?&]infl_anl=*\nDisallow: /*[?&]linkId=*\nDisallow: /*[?&]mkt_tok=*\nDisallow: /*[?&]ncid=*\nDisallow: /*[?&]network=*\nDisallow: /*[?&]nvid=*\nDisallow: /*[?&]org=*\nDisallow: /*[?&]p=*\nDisallow: /*[?&]reader=*\nDisallow: /*[?&]ref=*\nDisallow: /*[?&]rel=*\nDisallow: /*[?&]sfdcid=*\nDisallow: /*[?&]source=*\nDisallow: /*[?&]spm=*\nDisallow: /*[?&]szn-session=*\nDisallow: /*[?&]trk=*\nDisallow: /*[?&]userID=*\nDisallow: /*[?&]utm*\n\n# CSS, JS, Images\nAllow: /misc/*.css$\nAllow: /misc/*.css?\nAllow: /misc/*.js$\nAllow: /misc/*.js?\nAllow: /misc/*.gif\nAllow: /misc/*.jpg\nAllow: /misc/*.jpeg\nAllow: /misc/*.png\nAllow: /modules/*.css$\nAllow: /modules/*.css?\nAllow: /modules/*.js$\nAllow: /modules/*.js?\nAllow: /modules/*.gif\nAllow: /modules/*.jpg\nAllow: /modules/*.jpeg\nAllow: /modules/*.png\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /themes/*.css$\nAllow: /themes/*.css?\nAllow: /themes/*.js$\nAllow: /themes/*.js?\nAllow: /themes/*.gif\nAllow: /themes/*.jpg\nAllow: /themes/*.jpeg\nAllow: /themes/*.png\n\n# Directories\nDisallow: /includes/\nDisallow: /profiles/\nDisallow: /scripts/\n\n# Files\nDisallow: /CHANGELOG.txt\nDisallow: /cron.php\nDisallow: /INSTALL.mysql.txt\nDisallow: /INSTALL.pgsql.txt\nDisallow: /INSTALL.sqlite.txt\nDisallow: /install.php\nDisallow: /INSTALL.txt\nDisallow: /LICENSE.txt\nDisallow: /MAINTAINERS.txt\nDisallow: /update.php\nDisallow: /UPGRADE.txt\nDisallow: /xmlrpc.php\n\n# Paths (clean URLs)\nDisallow: /pt-br/\nDisallow: /es-la/\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips/\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/\n\n# Paths (no clean URLs)\nDisallow: /?q=admin/\nDisallow: /?q=comment/reply/\nDisallow: /?q=filter/tips/\nDisallow: /?q=node/add/\nDisallow: /?q=search/\nDisallow: /?q=user/*\n\n# DevZone\nDisallow: /buy-jetson?*\nDisallow: /taxonomy/term/\nDisallow: /*.woff$\nDisallow: /*.woff2$\n\n"
     },
     "https://futures.kaist.ac.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\nUser-agent: *\r\nAllow:/\r\nSitemap: https://futures.kaist.ac.kr/sitemap.php"
     },
     "https://huggingface.co/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\nAllow: /\n\nSitemap: https://huggingface.co/sitemap.xml\n"
     },
     "https://ifs.snu.ac.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\r\nAllow: /\r\nDisallow:/webdata"
     },
     "https://ksp.etri.re.kr/robots.txt": {
@@ -24091,63 +25211,63 @@
       "rules": "Sitemap: https://ksp.etri.re.kr/ksp/sitemap.xml\n\nUser-agent: *\nDisallow: /ksp/funding/\nDisallow: /ksp/edr/\nDisallow: /ksp/rcp/\nDisallow: /ksp/git/\n\nUser-agent: Mediapartners-Google*\nDisallow: /\n\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: fast\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\n\n"
     },
     "https://news.mit.edu/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "#\r\n# robots.txt\r\n#\r\n# This file is to prevent the crawling and indexing of certain parts\r\n# of your site by web crawlers and spiders run by sites like Yahoo!\r\n# and Google. By telling these \"robots\" where not to go on your site,\r\n# you save bandwidth and server resources.\r\n#\r\n# This file will be ignored unless it is at the root of your host:\r\n# Used:    http://example.com/robots.txt\r\n# Ignored: http://example.com/site/robots.txt\r\n#\r\n# For more information about the robots.txt standard, see:\r\n# http://www.robotstxt.org/robotstxt.html\r\n\r\nUser-agent: *\r\n# CSS, JS, Images\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n# Directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\n# Files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n# Paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: /search/\r\nDisallow: /user/register/\r\nDisallow: /user/password/\r\nDisallow: /user/login/\r\nDisallow: /user/logout/\r\n# Paths (no clean URLs)\r\nDisallow: /index.php/admin/\r\nDisallow: /index.php/comment/reply/\r\nDisallow: /index.php/filter/tips\r\nDisallow: /index.php/node/add/\r\nDisallow: /index.php/search/\r\nDisallow: /index.php/user/password/\r\nDisallow: /index.php/user/register/\r\nDisallow: /index.php/user/login/\r\nDisallow: /index.php/user/logout/\r\n\r\nDisallow: /source/\r\nDisallow: /article-type/\r\nDisallow: /author/\r\nDisallow: /keyword/\r\nDisallow: /nav-browse/\r\nDisallow: /press-contact/\r\nDisallow: /user/"
     },
     "https://openai.com/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\nAllow: /\nDisallow: /microsoft-for-startups/\n\nSitemap: https://openai.com/sitemap.xml"
     },
     "https://rss.arxiv.org/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": ""
     },
     "https://www.anthropic.com/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-Agent: *\nAllow: /\n\nSitemap: https://www.anthropic.com/sitemap.xml\n"
     },
     "https://www.boho.or.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: googlebot\nAllow: /*/subPage.do\nAllow: /*/bbs/list.do\nAllow: /*/report/list.do\nAllow: /*/consult/consultForm.do\n\n\nUser-agent: Yeti\nAllow: /*/subPage.do\nAllow: /*/bbs/list.do\nAllow: /*/report/list.do\nAllow: /*/consult/consultForm.do\n"
     },
     "https://www.kari.re.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\nAllow: /\nSitemap: https://www.kari.re.kr/sitemap.xml\n"
     },
     "https://www.kdi.re.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\nAllow:/\n"
     },
     "https://www.kimi.com/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "Sitemap: https://www.kimi.com/sitemap.xml\nSitemap: https://www.kimi.com/sitemap/sitemap-ug.xml\n\nUser-agent: *\nAllow: /\nDisallow: /_prefill_chat\nDisallow: /api\nDisallow: /apiv2-files\nDisallow: /apiv2\nDisallow: /chat/\nAllow: /apiv2/kimi.gateway.slides.v1.SlidesService/ListStyles\nClean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&utm_id&gclid&fbclid&yclid&msclkid&dclid&_ga&_isid /\n"
     },
     "https://www.kistep.re.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: Googlebot\r\nDisallow: /\r\n\r\nUser-agent: Yeti\r\nDisallow: /aivorySearch.es\r\n\r\nUser-agent: Daum\r\nDisallow: /aivorySearch.es\r\n\r\nUser-agent: Bingbot\r\nDisallow: /aivorySearch.es\r\n\r\nUser-agent: *\r\nAllow: /\r\n"
     },
     "https://www.kmooc.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\nAllow: /"
     },
     "https://www.lgbr.co.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": ""
     },
     "https://www.mcee.go.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: GoogleOther \r\nDisallow:/\r\n\r\nUser-agent: AionBot \r\nDisallow:/\r\n\r\nUser-agent: * \r\nDisallow:/sodamphew/\r\nDisallow:/sodamphew2/\r\nDisallow:/upload_private/\r\nDisallow:/upload/\r\nDisallow:/search/\r\nDisallow:/kor/webzine/\r\nDisallow:/daegu/wangpicheon/\r\nDisallow:/WEB-INF/jsp/mob/webzine/\r\nDisallow:/api/\r\nDisallow:/file/readDownloadFile.do\r\nDisallow:/file/readDownloadFile4.do\r\nDisallow:/*/readDownloadFile.do\r\nDisallow:/*/readDownloadFile1.do\r\nDisallow:/*/readDownloadFile2.do\r\nDisallow:/*/readDownloadFile3.do\r\nDisallow:/*/readDownloadFile4.do\r\nDisallow:/*/readDownloadFile5.do\r\nDisallow:/home/file/readDownloadFile\r\nDisallow:/m/file/readDownloadFile\r\nDisallow:/*newsRead.do\r\nDisallow:/*newsList.do\r\nDisallow:/*policy_data/\r\n#DaumWebMasterTool:d7c01b148661a8d96e8a6006131c5056bf9a23686f8968242790f354f0dfcfbf:SgQVtKE0+akmA+AR7suRxg=="
     },
     "https://www.nasa.gov/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: usasearch\nCrawl-delay: 1\nAllow: /\n\nUser-agent: *\nAllow: /"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "user-agent: * \ndisallow: \ncrawl-delay: 60\n"
     },
     "https://www.spri.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "rules": "User-agent: *\nDisallow:\nAllow: /\n"
     }
   },
@@ -24179,6 +25299,10 @@
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2406.04428": {
       "list_fingerprint": "dd5d1ad3937a428cdc2bef8792949543094dbe5b354377648b1f23661d67427e",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2406.05375": {
+      "list_fingerprint": "bca317a9589481fdc66f9da52ad5b4345e8775ead55a25a96dd7262d78ef6ef8",
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2408.01319": {
@@ -24273,6 +25397,10 @@
       "list_fingerprint": "c97baa1f120b2ad3996bda215c2d05d6ef3db45cb7e26af71b0ac8dc4c6da0aa",
       "status": "selection_limit"
     },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2508.16135": {
+      "list_fingerprint": "324a4bec237932b68b74a53b292c0aa1233bcf95988b7c41fdf61f4f2599d665",
+      "status": "selection_limit"
+    },
     "arxiv-ai-surveys:https://arxiv.org/abs/2508.18694": {
       "list_fingerprint": "1cbc72166cc86d2513f4faf76dbfb0d41f61627636bb924b06ff06679acce011",
       "status": "selection_limit"
@@ -24310,7 +25438,7 @@
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2509.23111": {
-      "list_fingerprint": "cf5194ab8c42170842b2b6688b6c38602da3242a7de0a8dcadd635289e3a4260",
+      "list_fingerprint": "f25b28cb28742059f059fbd5a9db92fb51f43682a12fdc597936a2903926b9e6",
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2510.02906": {
@@ -24775,6 +25903,10 @@
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2606.07379": {
       "list_fingerprint": "ec55fc113bb68f2154f94fa361a26e4c376c9e835b8a0aacb7c256a73b06c793",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2606.08976": {
+      "list_fingerprint": "ddd5b77a410a540d6241944eb802ff79cbed4b9f787c816d531a480d0f25c130",
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2606.09323": {
@@ -27377,6 +28509,62 @@
       "list_fingerprint": "4fbb2e963ea7178bc94641f8b912a9e46241f70633c569c86316848399334d2c",
       "status": "selection_limit"
     },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.04538": {
+      "list_fingerprint": "f6608a442c8fedf9d74b6d242339e1e59dfc450c60a70ca47bb16b9e374f816d",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.04560": {
+      "list_fingerprint": "39b301a4c65a9df92f1b52cf8dd0b6516c61b368bd4331ffcba22958551328f6",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.04729": {
+      "list_fingerprint": "baefea4786214ae15b231645baf8b2126d7773ed871120d95f485d38bebe2c3b",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.04743": {
+      "list_fingerprint": "5d64f2ad249c6b0bd1bfc6971d0c26f1ec404e4998e2ca6fffe579b39e1adb60",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.04803": {
+      "list_fingerprint": "d84dbbbb70188d8d3611c955bce0086eb9803c49409b64945572937db74a9ef3",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.04885": {
+      "list_fingerprint": "6c3a4645334b5d473bda3899f12a140f6ea2aa056a0ca6551df615cb84fc93dc",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.05074": {
+      "list_fingerprint": "8c4d33d03e1a6c2927598bf8a849924ebdb105c9003af7343b224f500ee404be",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.05127": {
+      "list_fingerprint": "adf051d490a076ad651f6ec4ae221cb96322c178b6446fea54cdaf1ad7c14113",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.05271": {
+      "list_fingerprint": "f8fd12466919bca57ea1c3937694bedca4269200bc1d98aeffaee31bad932f52",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.05554": {
+      "list_fingerprint": "9b14c3af8ff97f2d4449d4a20b259f7384fc913d447bad74836e593f92e380d6",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.05633": {
+      "list_fingerprint": "a9f2364ab020f9f2d78675a79fb66a524421af1ff8137dc4515f15bb2ac20ec7",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.05702": {
+      "list_fingerprint": "e14a13b6a18b5710103000dfe78bfe7c274258a544eb2278e04670d32ab1d6a6",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.05832": {
+      "list_fingerprint": "06fa42efcaaace1484b9286970506c18ad6e9be8a1adb7fc21587edfddf40d96",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.06170": {
+      "list_fingerprint": "4a73b6e861746f62c5c0bcac5a93754a08f7a64c49f3dc2e9b3fd2df6b69749a",
+      "status": "selection_limit"
+    },
     "arxiv-architecture:https://arxiv.org/abs/1507.04300": {
       "list_fingerprint": "410075000a83fc5f27f9197635a13e69bb2035a9068fdac1926b41594a4381e3",
       "status": "posted"
@@ -27523,6 +28711,10 @@
     },
     "arxiv-architecture:https://arxiv.org/abs/2606.03014": {
       "list_fingerprint": "c1b808223a882396503beb1522b96588752146b57e42c0d0e9720e5fe39b6699",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2606.04850": {
+      "list_fingerprint": "a4fa6267ddb4a133c60b9ed0bff1371c24e854e1c56e0c5baa1caac67f0324de",
       "status": "selection_limit"
     },
     "arxiv-architecture:https://arxiv.org/abs/2606.13659": {
@@ -29469,6 +30661,90 @@
       "list_fingerprint": "32dd8e749cc483e13acd4e77e2eb05d8d931778625d0df51e5e3e2a040eaad41",
       "status": "selection_limit"
     },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04375": {
+      "list_fingerprint": "78b280f1d573465221a970d9c903db33322b2b5195e96d31013e5707b6741f7a",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04376": {
+      "list_fingerprint": "9765c21914dc741feec16c5036dc582bc52451579118644a4cec78e5ccbdd097",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04377": {
+      "list_fingerprint": "a0ba8c316fac21109f219127841fd65aa018df280b22639620bad05af04dc604",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04381": {
+      "list_fingerprint": "ca098ef2bda0636e8f25e36609d10989950ca82486bc0c67f1417ed6ebeceb04",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04382": {
+      "list_fingerprint": "feb4d5930f0bb8d91b9e276f43e89dafbe1f1d2d3d2eab33ba1b436467a71878",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04387": {
+      "list_fingerprint": "dbf3c5256d76ab89e1698321fbe43ade89ffe8b4b48140ba1b82d6a9e78496f9",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04389": {
+      "list_fingerprint": "93e6af9068cd56bd243e48485935fb85f19e898270fc38dbfcdb40e71ae952cb",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04439": {
+      "list_fingerprint": "a4a04b065dc9bad2255eabb68e49671281fcbbae12224e2b6ef143a9d28b4abd",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04797": {
+      "list_fingerprint": "e6aed844e290dbd2abcf28e73800e149878978c8f840fdd64e526744496876c1",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.04877": {
+      "list_fingerprint": "140d8592528ebe7872ddce10bdc2b24c88e8a11bf27c3d5ae71f13a143452d16",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05126": {
+      "list_fingerprint": "80b738fb27f7b215c2dfb720a81fc77177166a36a762d572e670a71df56f54cf",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05161": {
+      "list_fingerprint": "67fca29e3e7b5724e9c906eeaea364b90e519d355c303b8a7e50686ced2d7827",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05220": {
+      "list_fingerprint": "b94ed416cd1267c7b5bfdc5f6c4cc3fc9c15cd3525eb552bf47067f9cbae66b6",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05355": {
+      "list_fingerprint": "7b51f762066895fef904167b2fb565282deff89893304c89550f56f74a2fd7c1",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05572": {
+      "list_fingerprint": "c2fe10d33ce281f2c40adcc1d0c1e8879acf68cbcd35908e12c3dd8595131f2c",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05664": {
+      "list_fingerprint": "9460f3a8079f659657fce2d083cd3613432ddee0373c751ad38a16961c160ffc",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05714": {
+      "list_fingerprint": "79b79acbc3216f09707f8ef1a4c56267fe91aace1420043696a5723686fa3982",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05716": {
+      "list_fingerprint": "15d5081648a1f9845cb50de3a1d35ca507ad9814117e0170f0782e875e6271c6",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05746": {
+      "list_fingerprint": "fd0875519906582e76868e88c61982693258facc1ef39aebc8eb3e8c1187d9f2",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.05937": {
+      "list_fingerprint": "49f82cce9b74abb54c7f20963d9fd288d38b55603550a70c82b939ca18ef64af",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.06132": {
+      "list_fingerprint": "6096745ca3f1800690d02598acb7a62e1ee5411e54667864ad51f294c11c86f0",
+      "status": "selection_limit"
+    },
     "arxiv-signal-systems:https://arxiv.org/abs/2308.07266": {
       "list_fingerprint": "09bfcfcd256e27cba6b34c60818885ed3ed08346386b1446cec98b2f64e036da",
       "status": "posted"
@@ -29731,6 +31007,10 @@
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2610.22064": {
       "list_fingerprint": "6c7940abb1d53072c3271e5ac8180ad5efdaadc5ca51407a24b02e36580b03c6",
+      "status": "selection_limit"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2610.26842": {
+      "list_fingerprint": "5ea7ba50bc8b7a294ccfd8459d49690107d1c7facab72a5534be0eb0756d562d",
       "status": "selection_limit"
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2610.27695": {
@@ -30422,8 +31702,8 @@
       "status": "posted"
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2611.39604": {
-      "list_fingerprint": "1f4c444a2a86286125c3c0e2ee1a94ca78b7c4df49ad5fb383281a59602d470a",
-      "status": "posted"
+      "list_fingerprint": "85c17077a9941adff1793aedaa6dd11960b7b06a555e2aed65b6c169ab367aa2",
+      "status": "selection_limit"
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2611.40561": {
       "list_fingerprint": "608136582ca25e2f376a6774faf799e19b69cd47ea4da028f1183629d14c6f5b",
@@ -30495,6 +31775,42 @@
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2612.04038": {
       "list_fingerprint": "5e0304857f6eb3d8c972eef8dacd1a75f03ebe0b90bf07a8d4ff9e503c78ea2d",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.04901": {
+      "list_fingerprint": "c0fd77c7d9868955713f924e42547608c536b6a7adbde577348e16c445760ca7",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.05021": {
+      "list_fingerprint": "8873f54c06102db31a7918260f5d1b44d6435381ffe85740e6a287abe18956f3",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.05110": {
+      "list_fingerprint": "5ab23f55d85c5b209fe877bea3c95acdc9bb32d2545b422d68c586439e0fa7b0",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.05135": {
+      "list_fingerprint": "4a17f1d9d2edc6a29485a5ebb3ca70d8f354ebdd995ad4ec2e0823b3c18d0c52",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.05308": {
+      "list_fingerprint": "d0c9777a4e4e50786925736328f00e9071b62c24cdb83fe10e8fc9045f50e8a5",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.05769": {
+      "list_fingerprint": "cd67c251e09b7c4f7fcbde025886bb9389f0e7b3f69123e77ec573c18e7ddf17",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.05786": {
+      "list_fingerprint": "9cba8dd7a4e5586efae34eb492483ceecbe137452fb766a831d6d22d80452a79",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.05952": {
+      "list_fingerprint": "7c30df3f9220c5d35b898acc09c44692ad41dd170a9ae28fbc6d50f03b6ab860",
+      "status": "selection_limit"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.06126": {
+      "list_fingerprint": "16f066dd8281dd29369b54c52c6695c60bdfa496c79b8e04d2c71988a1243b9c",
       "status": "posted"
     },
     "deepseek:https://api-docs.deepseek.com/updates#deepseek-v4-flash-update": {
@@ -30727,6 +32043,10 @@
     },
     "google-ko:https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {
       "list_fingerprint": "4c41995c121c3a9ed5d52753459a16ebe06b9d59921472fa891ed1ba89d3befa",
+      "status": "posted"
+    },
+    "google-ko:https://blog.google/intl/ko-kr/company-news/technology/medgemma-2-kr": {
+      "list_fingerprint": "056fefc5451556412072a893346b219c5f2374fdf4e45d3f2fa9215367497b7b",
       "status": "posted"
     },
     "industry:https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest": {
@@ -31419,6 +32739,26 @@
       "list_fingerprint": "e2cf60e1eae06d106406550d47f4cbb78d4d9853a1878a40e2c2a3047ec2b7f6",
       "status": "posted"
     },
+    "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73298": {
+      "list_fingerprint": "e2cf60e1eae06d106406550d47f4cbb78d4d9853a1878a40e2c2a3047ec2b7f6",
+      "status": "posted"
+    },
+    "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299": {
+      "list_fingerprint": "6ea0fdc446136ca1791d1133220ca4866678227c063b4b7cc0e50a017451d879",
+      "status": "posted"
+    },
+    "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300": {
+      "list_fingerprint": "8e5356551923dbd9a6852d865fe937a1d9ac9165e1b75e3334ce1e5021a01b7e",
+      "status": "posted"
+    },
+    "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301": {
+      "list_fingerprint": "ad8b75c635643d276fa4fc2ad07fbb4220a0f09db052e61546485aca9e8f7b9b",
+      "status": "posted"
+    },
+    "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302": {
+      "list_fingerprint": "8e5cacda8585b4d92c15c6d084348a01f9220e25d9ac427fb5dd7f2587b75b5b",
+      "status": "posted"
+    },
     "kistep-technology-brief:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=93860&mid=a10306040000": {
       "list_fingerprint": "d8d15543a49c2c241f17085238c50bbbc61e603451d3734f26ff9c1f1821d2ae",
       "status": "older_material"
@@ -31937,6 +33277,10 @@
       "list_fingerprint": "aa0a5200639d55a033521f38b631ca7de63030cd1107f12fc12e4c187df7c49e",
       "status": "bootstrap_skipped"
     },
+    "mit-ai-research:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": {
+      "list_fingerprint": "ccb75a7541dee1fc3a0bbdb7439079d6446d58f6b883dbf2a2b51038375e7d80",
+      "status": "posted"
+    },
     "mit-ai-research:https://news.mit.edu/2026/documenting-tech-worker-movement-1002": {
       "list_fingerprint": "8cc9029cf600d99f7289fe080bc99e7e85d83b9256f18d7ec1067160eb466adc",
       "status": "bootstrap_skipped"
@@ -31995,6 +33339,10 @@
     },
     "mit-ai-research:https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014": {
       "list_fingerprint": "d5e7a8628a836559d6af65563f30f246ef13e3b1b7a8ce83011a14e618415099",
+      "status": "posted"
+    },
+    "mit-ai-research:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": {
+      "list_fingerprint": "65b814a927fd3ed84f61a44d73bd45b0829ab92d60bafd5f1705b663802ae0f0",
       "status": "posted"
     },
     "mit-ai-research:https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119": {
@@ -32077,6 +33425,12 @@
       "language": "en",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
     },
+    "models:google-announcement:medgemma-2": {
+      "fingerprint": "056fefc5451556412072a893346b219c5f2374fdf4e45d3f2fa9215367497b7b",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://blog.google/intl/ko-kr/company-news/technology/medgemma-2-kr/"
+    },
     "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update": {
       "fingerprint": "6b05cff13c1aa332f4f23b1580ae0dd8c913b8b62894f5fbe6be5764cc9e6442",
       "first_seen": "2026-10-29T03:34:54.131044+00:00",
@@ -32094,6 +33448,12 @@
       "first_seen": "2026-10-29T03:34:54.131044+00:00",
       "language": "en",
       "url": "https://developers.googleblog.com/gemini-4-argon-for-robotics/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+    },
+    "models:https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+      "fingerprint": "c3dbb5a640f4c4be3d91834680e51aa07012bc0d03f2fed6ccb800b3a1b83dbc",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     "models:https://openai.com/index/gpt-6-for-everyone": {
       "fingerprint": "bb32bf3e50334ba2479b91316c7bfef4029d08bc850a53c062eff976e9c4e698",
@@ -32211,6 +33571,10 @@
       "list_fingerprint": "4e36d7a04eac1b34b7bd929828d8c4318e655bb0271424a9b59142ef2e2aa06b",
       "status": "posted"
     },
+    "nvidia-korea:https://blogs.nvidia.co.kr/blog/doe-genesis-mission-gtc-dc-26": {
+      "list_fingerprint": "04a98320bb29a52bf81e278360058d75531218f9ccfc293833a8c9b2d04600ca",
+      "status": "posted"
+    },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/dsx-power": {
       "list_fingerprint": "bc6bcc48db9e2306b018cf1007368b92fe05210c204a0f19f31557f022a4e191",
       "status": "bootstrap_skipped"
@@ -32263,6 +33627,10 @@
       "list_fingerprint": "81a3f56f22fcd78908a8f7b80070bfe3ba62613bf2effcc4e5539cba0d04904a",
       "status": "posted"
     },
+    "nvidia-korea:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-rev-lebaredian": {
+      "list_fingerprint": "415af56c16b3ca6f4545043024d93dd90f0cb86d71eed64f25c799d8c917957d",
+      "status": "posted"
+    },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/healthcare-leaders-patients-better-treatments-speed-research": {
       "list_fingerprint": "6c4dc24f6a960b166db5be67e2c22a9600efc895633320d2fa0e643729a51507",
       "status": "posted"
@@ -32277,6 +33645,10 @@
     },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/ian-buck-sc26": {
       "list_fingerprint": "835493e8cd5720e59c3b49b5dd4cef7974361ad58ba0a5f764618ab0ef0e58e0",
+      "status": "posted"
+    },
+    "nvidia-korea:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc": {
+      "list_fingerprint": "ec46a06706b6d9fcdf4347a6201bf86519cd7bea6c3677b07441ae99afdb7688",
       "status": "posted"
     },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/korea-physical-ai-ecosystem": {
@@ -32511,6 +33883,10 @@
       "list_fingerprint": "c9aeb5e6ee393898d2be1ad0c4f88c8f1fb2ea1d1cffba1f272b81e328f2092b",
       "status": "bootstrap_skipped"
     },
+    "nvidia-technical:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile": {
+      "list_fingerprint": "155b11e179bf58fc673c56aad233040b4e6073bd270411d74a1b3059f3311934",
+      "status": "posted"
+    },
     "nvidia-technical:https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os": {
       "list_fingerprint": "693e65cea52f49ffab414c7581abf9b0f19fd9c7d005f880ad83a1d1da20a6d1",
       "status": "posted"
@@ -32566,6 +33942,10 @@
     "nvidia-technical:https://developer.nvidia.com/blog/efficient-moe-training-for-biological-foundation-models": {
       "list_fingerprint": "63503b3c2165dcda25acd4b789c722ea2da50f038c35f4edbe9b025a3201bd50",
       "status": "bootstrap_skipped"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": {
+      "list_fingerprint": "880cac5d4bc41575594e2b32402edd615866f0e3dd5343447ebc113b2116c37d",
+      "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/enabling-private-high-performance-production-ai-inference-with-nvidia-confidential-computing": {
       "list_fingerprint": "4aa02ef7e9542e56570feb7f86aeca1e6ab004459e2f7c0792aa8b4473f03135",
@@ -32710,6 +34090,10 @@
     "nvidia-technical:https://developer.nvidia.com/blog/how-to-use-ai-agents-to-prepare-3d-scenes-for-simulation": {
       "list_fingerprint": "84c1dc05fdd73a6612218b69f1cd142de69e78497a676e5c9ca978afad026eaa",
       "status": "bootstrap_skipped"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery": {
+      "list_fingerprint": "f087cf376e3439c83406b4902bdc72c992622c614a49261c52442b53a90db86f",
+      "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime": {
       "list_fingerprint": "da0ea13fe3f861ac9bbb93ae7147f7457c902a4ea5a38faa0b82a6ed4ad0e015",
@@ -36499,6 +37883,150 @@
       "language": "en",
       "url": "https://arxiv.org/abs/2612.04038"
     },
+    "papers:https://arxiv.org/abs/2612.04375": {
+      "fingerprint": "78b280f1d573465221a970d9c903db33322b2b5195e96d31013e5707b6741f7a",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04375"
+    },
+    "papers:https://arxiv.org/abs/2612.04376": {
+      "fingerprint": "9765c21914dc741feec16c5036dc582bc52451579118644a4cec78e5ccbdd097",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04376"
+    },
+    "papers:https://arxiv.org/abs/2612.04377": {
+      "fingerprint": "a0ba8c316fac21109f219127841fd65aa018df280b22639620bad05af04dc604",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04377"
+    },
+    "papers:https://arxiv.org/abs/2612.04381": {
+      "fingerprint": "ca098ef2bda0636e8f25e36609d10989950ca82486bc0c67f1417ed6ebeceb04",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04381"
+    },
+    "papers:https://arxiv.org/abs/2612.04382": {
+      "fingerprint": "feb4d5930f0bb8d91b9e276f43e89dafbe1f1d2d3d2eab33ba1b436467a71878",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04382"
+    },
+    "papers:https://arxiv.org/abs/2612.04387": {
+      "fingerprint": "dbf3c5256d76ab89e1698321fbe43ade89ffe8b4b48140ba1b82d6a9e78496f9",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04387"
+    },
+    "papers:https://arxiv.org/abs/2612.04389": {
+      "fingerprint": "93e6af9068cd56bd243e48485935fb85f19e898270fc38dbfcdb40e71ae952cb",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04389"
+    },
+    "papers:https://arxiv.org/abs/2612.04439": {
+      "fingerprint": "a4a04b065dc9bad2255eabb68e49671281fcbbae12224e2b6ef143a9d28b4abd",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04439"
+    },
+    "papers:https://arxiv.org/abs/2612.04538": {
+      "fingerprint": "f6608a442c8fedf9d74b6d242339e1e59dfc450c60a70ca47bb16b9e374f816d",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04538"
+    },
+    "papers:https://arxiv.org/abs/2612.04560": {
+      "fingerprint": "39b301a4c65a9df92f1b52cf8dd0b6516c61b368bd4331ffcba22958551328f6",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04560"
+    },
+    "papers:https://arxiv.org/abs/2612.04729": {
+      "fingerprint": "baefea4786214ae15b231645baf8b2126d7773ed871120d95f485d38bebe2c3b",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04729"
+    },
+    "papers:https://arxiv.org/abs/2612.04901": {
+      "fingerprint": "c0fd77c7d9868955713f924e42547608c536b6a7adbde577348e16c445760ca7",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.04901"
+    },
+    "papers:https://arxiv.org/abs/2612.05021": {
+      "fingerprint": "8873f54c06102db31a7918260f5d1b44d6435381ffe85740e6a287abe18956f3",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05021"
+    },
+    "papers:https://arxiv.org/abs/2612.05074": {
+      "fingerprint": "8c4d33d03e1a6c2927598bf8a849924ebdb105c9003af7343b224f500ee404be",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05074"
+    },
+    "papers:https://arxiv.org/abs/2612.05110": {
+      "fingerprint": "5ab23f55d85c5b209fe877bea3c95acdc9bb32d2545b422d68c586439e0fa7b0",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05110"
+    },
+    "papers:https://arxiv.org/abs/2612.05127": {
+      "fingerprint": "adf051d490a076ad651f6ec4ae221cb96322c178b6446fea54cdaf1ad7c14113",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05127"
+    },
+    "papers:https://arxiv.org/abs/2612.05135": {
+      "fingerprint": "4a17f1d9d2edc6a29485a5ebb3ca70d8f354ebdd995ad4ec2e0823b3c18d0c52",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05135"
+    },
+    "papers:https://arxiv.org/abs/2612.05308": {
+      "fingerprint": "d0c9777a4e4e50786925736328f00e9071b62c24cdb83fe10e8fc9045f50e8a5",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05308"
+    },
+    "papers:https://arxiv.org/abs/2612.05554": {
+      "fingerprint": "9b14c3af8ff97f2d4449d4a20b259f7384fc913d447bad74836e593f92e380d6",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05554"
+    },
+    "papers:https://arxiv.org/abs/2612.05633": {
+      "fingerprint": "a9f2364ab020f9f2d78675a79fb66a524421af1ff8137dc4515f15bb2ac20ec7",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05633"
+    },
+    "papers:https://arxiv.org/abs/2612.05702": {
+      "fingerprint": "e14a13b6a18b5710103000dfe78bfe7c274258a544eb2278e04670d32ab1d6a6",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05702"
+    },
+    "papers:https://arxiv.org/abs/2612.05769": {
+      "fingerprint": "cd67c251e09b7c4f7fcbde025886bb9389f0e7b3f69123e77ec573c18e7ddf17",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05769"
+    },
+    "papers:https://arxiv.org/abs/2612.05786": {
+      "fingerprint": "9cba8dd7a4e5586efae34eb492483ceecbe137452fb766a831d6d22d80452a79",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.05786"
+    },
+    "papers:https://arxiv.org/abs/2612.06126": {
+      "fingerprint": "16f066dd8281dd29369b54c52c6695c60bdfa496c79b8e04d2c71988a1243b9c",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.06126"
+    },
     "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119": {
       "fingerprint": "553e2e56a332dee3b1852bc7f06e3da24fddc11f760e1488924633a4218d1440",
       "first_seen": "2026-11-19T22:23:24.342361+00:00",
@@ -36516,6 +38044,12 @@
       "first_seen": "2026-12-02T11:10:17.903227+00:00",
       "language": "en",
       "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
+    },
+    "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": {
+      "fingerprint": "ccb75a7541dee1fc3a0bbdb7439079d6446d58f6b883dbf2a2b51038375e7d80",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
     },
     "papers:https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018": {
       "fingerprint": "59645777377c4f76c9c0b82549e453f4c8162304ae24cb869044064ac7a5a8cf",
@@ -36576,6 +38110,12 @@
       "first_seen": "2026-10-29T04:12:29.166428+00:00",
       "language": "en",
       "url": "https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014"
+    },
+    "papers:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": {
+      "fingerprint": "65b814a927fd3ed84f61a44d73bd45b0829ab92d60bafd5f1705b663802ae0f0",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
     },
     "papers:https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119": {
       "fingerprint": "35c43fcb238e1cd4caec7ab8aa3fbaa5384dfda3fe961770d479f3fcca3b7d15",
@@ -36769,6 +38309,12 @@
       "language": "ko",
       "url": "https://blogs.nvidia.co.kr/blog/dgx-spark-hpc-developer-kit-sc26/"
     },
+    "products:https://blogs.nvidia.co.kr/blog/doe-genesis-mission-gtc-dc-26": {
+      "fingerprint": "04a98320bb29a52bf81e278360058d75531218f9ccfc293833a8c9b2d04600ca",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://blogs.nvidia.co.kr/blog/doe-genesis-mission-gtc-dc-26/"
+    },
     "products:https://blogs.nvidia.co.kr/blog/eclypsium-trusted-safe-secure-ai-infrastructure": {
       "fingerprint": "6ea10ead17793cbe54df28827962a5178c827ecbd34be0564f9d7eaaf8d489ae",
       "first_seen": "2026-11-01T16:17:38.516550+00:00",
@@ -36817,6 +38363,12 @@
       "language": "ko",
       "url": "https://blogs.nvidia.co.kr/blog/gtc-washington-dc-kari-briski-open-models/"
     },
+    "products:https://blogs.nvidia.co.kr/blog/gtc-washington-dc-rev-lebaredian": {
+      "fingerprint": "415af56c16b3ca6f4545043024d93dd90f0cb86d71eed64f25c799d8c917957d",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://blogs.nvidia.co.kr/blog/gtc-washington-dc-rev-lebaredian/"
+    },
     "products:https://blogs.nvidia.co.kr/blog/healthcare-leaders-patients-better-treatments-speed-research": {
       "fingerprint": "6c4dc24f6a960b166db5be67e2c22a9600efc895633320d2fa0e643729a51507",
       "first_seen": "2026-12-03T13:44:33.429070+00:00",
@@ -36840,6 +38392,12 @@
       "first_seen": "2026-11-23T11:06:27.876053+00:00",
       "language": "ko",
       "url": "https://blogs.nvidia.co.kr/blog/ian-buck-sc26/"
+    },
+    "products:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc": {
+      "fingerprint": "ec46a06706b6d9fcdf4347a6201bf86519cd7bea6c3677b07441ae99afdb7688",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc/"
     },
     "products:https://blogs.nvidia.co.kr/blog/korea-physical-ai-ecosystem": {
       "fingerprint": "a1f549fea44ce321c9b85324c195202560f3db22a6c42750a00a7fb4cea5d6b3",
@@ -37081,6 +38639,12 @@
       "language": "en",
       "url": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/"
     },
+    "products:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile": {
+      "fingerprint": "155b11e179bf58fc673c56aad233040b4e6073bd270411d74a1b3059f3311934",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
+    },
     "products:https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os": {
       "fingerprint": "693e65cea52f49ffab414c7581abf9b0f19fd9c7d005f880ad83a1d1da20a6d1",
       "first_seen": "2026-11-05T22:12:21.673795+00:00",
@@ -37098,6 +38662,12 @@
       "first_seen": "2026-11-03T01:44:27.211737+00:00",
       "language": "en",
       "url": "https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution/"
+    },
+    "products:https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": {
+      "fingerprint": "880cac5d4bc41575594e2b32402edd615866f0e3dd5343447ebc113b2116c37d",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
     },
     "products:https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition": {
       "fingerprint": "4e9b13355e07c72c12353deaedd4d6ca1ea82f17ba5590043c8ea99580c30740",
@@ -37152,6 +38722,12 @@
       "first_seen": "2026-11-24T19:01:34.344149+00:00",
       "language": "en",
       "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/"
+    },
+    "products:https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery": {
+      "fingerprint": "f087cf376e3439c83406b4902bdc72c992622c614a49261c52442b53a90db86f",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
     },
     "products:https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins": {
       "fingerprint": "e417145053fa9bf92a5f48f031c4aa843f2b53e34af263a41b0616c81ca6472c",
@@ -37479,6 +39055,10 @@
       "list_fingerprint": "e18f19ae05af3ca3776caae9385930d8748c97f2776ff8aedf0fa7f96ddf27dd",
       "status": "older_material"
     },
+    "qwen:https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+      "list_fingerprint": "a8110540827d55b0c3e10edce90ea9f5ca6968a4bbc981ebd9d0e207bbe8d535",
+      "status": "posted"
+    },
     "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129": {
       "fingerprint": "affef06712dfa177c93eb5b647229ab97aa02e63fef507f20a871e9fccedaefc",
       "first_seen": "2026-10-29T03:34:54.131044+00:00",
@@ -37502,6 +39082,12 @@
       "first_seen": "2026-11-11T08:12:56.001651+00:00",
       "language": "ko",
       "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=137"
+    },
+    "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139": {
+      "fingerprint": "2bf5e612cdb15246c40b06d7d1b526b417c04299f6ff4dfdc6ca0e5a3158ffe7",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139"
     },
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1572": {
       "fingerprint": "a8fee17e32f339d660d90d4bc5ed92a7cb07fd7a0950bcebd2b0e35d02c79b1e",
@@ -37577,6 +39163,10 @@
     },
     "snu-briefs:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=137": {
       "list_fingerprint": "93cb4e8f4c83082bec80c936a40c64263d10ec46bfa42b8a9282fc5745daebad",
+      "status": "posted"
+    },
+    "snu-briefs:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139": {
+      "list_fingerprint": "2bf5e612cdb15246c40b06d7d1b526b417c04299f6ff4dfdc6ca0e5a3158ffe7",
       "status": "posted"
     },
     "snu-reports:https://ifs.snu.ac.kr/publication/report?mode=view&pubidx=130": {
@@ -38432,6 +40022,36 @@
       "first_seen": "2026-12-03T13:44:33.429070+00:00",
       "language": "ko",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72341"
+    },
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73298": {
+      "fingerprint": "e78f3d7754a9295285860a24792a6f4718450801361336b72ff2bf12aebcb79d",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298"
+    },
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299": {
+      "fingerprint": "729091adc239931a721f6e8346482e66bbedb1fb55a59d40976ad0c5c701dee3",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299"
+    },
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300": {
+      "fingerprint": "92c9ce3520d761bcdfb15ffa41c75a12950534cf057f28c6622dd54d4ada0b25",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300"
+    },
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301": {
+      "fingerprint": "eb692edc2a8f50bd783bd7ad384172e5eb897f959f35f37b40221af61b4db118",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301"
+    },
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302": {
+      "fingerprint": "41a805ef3bf4fcc9d37f25aca9a605961ce73483be2927a79a03eb572bbfcb80",
+      "first_seen": "2026-12-04T08:40:31.565640+00:00",
+      "language": "ko",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302"
     },
     "zai:https://huggingface.co/zai-org/GLM-4-32B-0414": {
       "list_fingerprint": "668099737dbb9d78c04a151552a14b44e342232eb86aaf585c3669bf90b8b004",
