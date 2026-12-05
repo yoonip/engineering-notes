@@ -811,6 +811,7 @@
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1571": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1571",
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1572": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1572",
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1574",
+    "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1577",
     "reports:https://www.kdi.re.kr/research/economy?pub_no=18120": "reports:https://www.kdi.re.kr/research/economy?pub_no=18120",
     "reports:https://www.kdi.re.kr/research/economy?pub_no=18331": "reports:https://www.kdi.re.kr/research/economy?pub_no=18331",
     "reports:https://www.kdi.re.kr/research/economy?pub_no=18476": "reports:https://www.kdi.re.kr/research/economy?pub_no=18476",
@@ -18054,6 +18055,26 @@
           "update": false,
           "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139"
         }
+      ],
+      "2026-12-05": [
+        {
+          "acquired_at": "2026-12-05T09:41:08.424198+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-11",
+          "date_label": "",
+          "first_seen": "2026-12-05T09:40:52.632757+00:00",
+          "group": "reports",
+          "homepage": "https://ksp.etri.re.kr/",
+          "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1577",
+          "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1577.pdf",
+          "source_name": "ETRI 보고서",
+          "source_url": "https://ksp.etri.re.kr/ksp/plan-report/search",
+          "summary_ko": "ETRI 보고서에서 발행한 보고서입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "ETRI TechBiz Insight Vol.9",
+          "update": false,
+          "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577"
+        }
       ]
     },
     "technology": {
@@ -20422,6 +20443,14 @@
       "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1574.pdf",
       "title": "AI 글래스 확산에 따른 사회적 이슈 및 대응 동향 분석",
       "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574"
+    },
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {
+      "canonical_url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577",
+      "date": "2026-11",
+      "description": "",
+      "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1577.pdf",
+      "title": "ETRI TechBiz Insight Vol.9",
+      "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577"
     },
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
       "canonical": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -24248,6 +24277,10 @@
       "group": "reports",
       "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1574"
     },
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {
+      "group": "reports",
+      "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1577"
+    },
     "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119": {
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119"
@@ -24847,10 +24880,10 @@
       "Last-Modified": "Fri, 27 Nov 2026 07:29:07 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"6e741bdb88d76f7f416ded5f78424455079d4948ddaa1dd7cca479165879d638\""
+      "ETag": "W/\"814cdfdf0c376396b3a4bfc91d2514e71fe449970cbe06b492fac14b334fcea0\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"b0817aefa0c7bb642748562f62756e14402c586a46c84afe949940fdcea53050\""
+      "ETag": "W/\"b07689f5315eb668850dbbcd28685e723574e67245ec2fb760d932fd49ab7113\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -24864,8 +24897,8 @@
       "Last-Modified": "Mon, 26 Oct 2026 04:31:30 GMT"
     },
     "https://blog.python.org/feeds/posts/default?alt=rss": {
-      "ETag": "\"6b0eda24-607c\"",
-      "Last-Modified": "Tue, 01 Dec 2026 14:31:00 GMT"
+      "ETag": "\"6b0eda27-607c\"",
+      "Last-Modified": "Tue, 01 Dec 2026 14:31:03 GMT"
     },
     "https://blog.st.com/feed": {
       "Last-Modified": "Wed, 02 Dec 2026 14:16:50 GMT"
@@ -24893,7 +24926,7 @@
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
     "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"q_TJkA\""
+      "ETag": "\"ZRdFNg\""
     },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"q_TJkA\""
@@ -24911,10 +24944,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345af-l4PaodREdhaYvQ3XA9uAxz6JriQ\""
+      "ETag": "W/\"345b0-fpxKr1YjTA7wi+kNGQrq/mwrxKo\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40189-16KmXIAVnni4hCkeyYKpuKZqBXE\""
+      "ETag": "W/\"40188-IazQhS7W7MMNrzgWp4aac/TdYho\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -24952,6 +24985,8 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1571": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1572": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -24961,12 +24996,12 @@
       "Last-Modified": "Sat, 05 Dec 2026 00:55:22 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1796432006\"",
-      "Last-Modified": "Sat, 05 Dec 2026 00:53:26 GMT"
+      "ETag": "\"1796462659\"",
+      "Last-Modified": "Sat, 05 Dec 2026 09:24:19 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1796431937\"",
-      "Last-Modified": "Sat, 05 Dec 2026 00:52:17 GMT"
+      "ETag": "\"1796462810\"",
+      "Last-Modified": "Sat, 05 Dec 2026 09:26:50 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -24974,13 +25009,13 @@
       "Last-Modified": "Wed, 28 Oct 2026 20:20:49 GMT"
     },
     "https://rss.arxiv.org/rss/cs.AI": {
-      "ETag": "c41c186349ef4afa640fa9c3b21d59263e36a83bce9ac03786374a6da51f4c91"
+      "ETag": "900701c5282003eaf456684ab3ad2b3198ce8725e21d58ac03f6604e39c70097"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "694c6b556f970ba88819b8f8a01f7fffcd4910b5af0d7981515b0bb884979617"
+      "ETag": "969765a1b69c9cbaf74535cbc43e0b3d84276b82832c1f424a58d8dd0030d510"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
-      "ETag": "66b0d1073353c19de689182175b4bfadc289b92e1e16137bbfad33a39ab16821"
+      "ETag": "2a4584e9fd4b789e4debb647de3ea5b224d88a5c6e1109aafecc85734bf739a2"
     },
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": {},
     "https://www.anthropic.com/claude-haiku-5-5": {},
@@ -25119,7 +25154,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0ed62f1a033b392045f9616e3ead9dded\""
+      "ETag": "\"0b9608bba29ef41cf4279ae6f478b7890\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -25234,8 +25269,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"1521fb5d00cecb6939b62aa83c1b2454\"",
-      "Last-Modified": "Sat, 05 Dec 2026 01:04:47 GMT"
+      "ETag": "\"adb2cf034169c3ae5738cf4b36c83b05\"",
+      "Last-Modified": "Sat, 05 Dec 2026 05:40:07 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -25305,7 +25340,7 @@
       "rules": "User-agent: *\r\nAllow: /\r\nDisallow:/webdata"
     },
     "https://ksp.etri.re.kr/robots.txt": {
-      "day": "2026-12-03",
+      "day": "2026-12-05",
       "rules": "Sitemap: https://ksp.etri.re.kr/ksp/sitemap.xml\n\nUser-agent: *\nDisallow: /ksp/funding/\nDisallow: /ksp/edr/\nDisallow: /ksp/rcp/\nDisallow: /ksp/git/\n\nUser-agent: Mediapartners-Google*\nDisallow: /\n\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: fast\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\n\n"
     },
     "https://news.mit.edu/robots.txt": {
@@ -32017,6 +32052,10 @@
     },
     "etri-reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {
       "list_fingerprint": "7f5b0d46e811b141f445aed2f0c698578c0e9574d528f2db56a41e4b869c145f",
+      "status": "posted"
+    },
+    "etri-reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {
+      "list_fingerprint": "113cdaa26512ce2fdf2aee8e52d78cb42a828554f1589b8b162f1230c4f0f44e",
       "status": "posted"
     },
     "google-deepmind:https://deepmind.google/blog/ai-co-clinician": {
@@ -39228,6 +39267,12 @@
       "first_seen": "2026-11-16T11:57:05.457729+00:00",
       "language": "ko",
       "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574"
+    },
+    "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {
+      "fingerprint": "88ff96bd434f59fd2c8f225336b607795239a11746005a42b0f53278dd455a4b",
+      "first_seen": "2026-12-05T09:40:52.632757+00:00",
+      "language": "ko",
+      "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577"
     },
     "reports:https://www.kdi.re.kr/research/economy?pub_no=19321": {
       "fingerprint": "cf84fa7c34f5a088f2339bcfd731f180d6c5c8354eecedf7e0a25cff362c0208",
