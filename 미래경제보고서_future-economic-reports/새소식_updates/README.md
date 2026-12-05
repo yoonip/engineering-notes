@@ -1,18 +1,20 @@
 # 보고서 소식
 
-반영: 2026-12-04 17:42 KST
+반영: 2026-12-05 18:42 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
-## 수도권과 비수도권의 주택수요 분화: 거주환경에 기반한 주택정책으로
+## ETRI TechBiz Insight Vol.9
 
-서울대 국가미래전략원 이슈브리프에서 발행한 보고서입니다.
+ETRI 보고서에서 발행한 보고서입니다.
 
-출처: [서울대 국가미래전략원 이슈브리프](<https://ifs.snu.ac.kr/>) · [원문](<https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139>) · 공식 페이지 표기일: 2026-12-02
+출처: [ETRI 보고서](<https://ksp.etri.re.kr/>) · [원문](<https://ksp.etri.re.kr/ksp/plan-report/read?id=1577>) · 공식 페이지 표기일: 2026-11
 
-가져온 시각: 2026-12-04 17:41:34 KST
+[발행 기관의 PDF](<https://ksp.etri.re.kr/ksp/plan-report/file/1577.pdf>)
 
-수집 경로: [공식 목록·피드](<https://ifs.snu.ac.kr/publication/issue-brief>) · 방법: 공식 목록·공개 소개문
+가져온 시각: 2026-12-05 18:41:08 KST
+
+수집 경로: [공식 목록·피드](<https://ksp.etri.re.kr/ksp/plan-report/search>) · 방법: 공식 목록·공개 소개문
 
 개요: 제목·공개 정보에 따른 한국어 안내
 
