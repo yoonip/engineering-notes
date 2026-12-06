@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-06 09:05 KST
+갱신: 2026-12-06 16:34 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -10,11 +10,29 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8231562.html>) · 2026-12-06 06:24 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 호주서 또 상어 공격에 20대 서퍼 숨져…올해 6명째 사망
+
+> 상어의 공격이 잦은 호주에서 6일\(현지시간\) 또다시 상어에 물려 20대 남성이 숨졌다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261206037400084>) · 2026-12-06 16:07 KST · 작성·제공: 박진형
+
 ## 베네수 마차도 차량 행렬에 돌·병 투척…귀국 후 첫 신변 위협
 
 > 조기 대선 실시를 압박하며 지지 세력 결집에 나선 베네수엘라 야권 지도자 마리아 코리나 마차도가 친여 ...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261206001500087>) · 2026-12-06 02:33 KST · 작성·제공: 송광호
+
+## \[쇼츠\] 중국 고속도로 터널서 트럭 화재로 26명 사망
+
+> \(서울=연합뉴스\) 중국의 한 고속도로 터널에서 발생한 트럭 화재로 26명이 사망했습니다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261206036600704>) · 2026-12-06 15:48 KST · 작성·제공: 진혜숙
+
+## \[영상\] 불붙은 트럭 두고 혼자 떠난 운전자…中 터널 화재로 26명 사망
+
+> \(서울=연합뉴스\) 중국의 한 고속도로 터널에서 대형 화재가 발생해 20명 넘게 숨졌습니다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261206034500704>) · 2026-12-06 15:31 KST · 작성·제공: 진혜숙
 
 ## 엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대
 
@@ -54,9 +72,22 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008879162&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-05 22:06 KST · 작성·제공: youngah@sbs.co.kr\(김영아\)
 
+## 유튜브, ‘100% AI로 만든 음악’에 구독 수익 안준다
+
+> 유튜브가 인공지능\(AI\)으로 처음부터 끝까지 제작한 음악을 유료 구독 서비스 수익 배분 대상에서 제외하고, 실제 가수의 노래 목소리를 모방한 AI 콘텐츠를 찾아내 삭제를 요청할 수 있는…
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261206/135149938/1>) · 2026-12-06 14:25 KST
+
+## 퇴근길 10대들에 맞아 숨진 중국계 요리사…뉴욕시민 추모 행진
+
+> 미국 뉴욕 지하철에서 퇴근하던 40대 중국계 요리사가 10대들에게 집단 폭행을 당해 숨지면서, 진상 규명과 가해자 엄벌을 촉구하는 대규모 추모 행진이 열렸다.AP통신과 CBS 등에 따르면 5일\(현지…
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261206/135149115/1>) · 2026-12-06 11:31 KST
+
 ## 다른 매체의 원문
 
 - [Nepal flood survivors seethe as aid lags 100 days after thousands killed](<https://abcnews.com/International/wireStory/nepal-flood-survivors-seethe-aid-lags-100-days-138687093>) · ABC News 미국
+- [2 die after a market building collapses in Indonesia’s East Java](<https://abcnews.com/International/wireStory/market-building-collapses-indonesias-east-java-leaving-3-138699061>) · ABC News 미국
 - [Young Nigerians going off campus and getting online as social media industry booms](<https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms>) · NPR
 - [Copenhagen opens Water Culture House with 10 pools after public demand](<https://abcnews.com/International/wireStory/copenhagen-opens-water-culture-house-10-pools-after-138687362>) · ABC News 미국
 - [British spy chief warns of AI peril and cyber disruption ahead](<https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880>) · ABC News 미국
@@ -65,6 +96,7 @@
 - [Nigeria: NDI Pre-Election Mission to Nigeria Calls for Urgent Action to Enhance Public Confidence and Electoral Integrity](<https://allafrica.com/stories/202612050083.html>) · AllAfrica · allAfrica.com
 - [Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says](<https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127>) · ABC News 미국
 - [A Zimbabwean writer won a prestigious literary award, then came the AI allegations](<https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic>) · NPR
+- [Cote d'Ivoire: Hawa Aw Appointed Chief Executive Officer of AVENI-RE](<https://allafrica.com/stories/202612060002.html>) · AllAfrica · allAfrica.com
 - [Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage](<https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage>) · NPR
 - [Has Dutch blackface character Zwarte Piet worn out his seasonal welcome?](<https://www.csmonitor.com/World/Europe/2026/1205/netherlands-zwarte-piet-black-pete-sinterklaas-racism-blackface?icid=rss>) · The Christian Science Monitor
 
