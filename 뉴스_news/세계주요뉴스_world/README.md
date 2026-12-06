@@ -1,8 +1,14 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-06 02:59 KST
+갱신: 2026-12-06 09:05 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 영국 정보기관 수장 “우크라이나 전쟁서 러시아군 60만 명 이상 사망”
+
+> 영국 해외 담당 정보기관인 비밀정보국\(MI6\) 국장이 러시아가 우크라이나를 전면 침공한 이후 지금까지 러시아군 60만 명 이상이 사망했다고 밝혔습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8231562.html>) · 2026-12-06 06:24 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
 ## 베네수 마차도 차량 행렬에 돌·병 투척…귀국 후 첫 신변 위협
 
@@ -16,11 +22,31 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261206000400071>) · 2026-12-06 00:27 KST · 작성·제공: 이유미
 
+## 세계의 날씨\(12월6일\)
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261206014000009>) · 2026-12-06 09:01 KST · 작성·제공: 국제뉴스공용1
+
 ## 트럼프 연계 기업들, 美의회 조사에 '행정특권' 방패막이 검토
 
 > 도널드 트럼프 미국 대통령과 밀접한 관계를 맺어온 기업들이 내년 민주당 주도의 연방의회 조사에 대비해 '행...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261206001700071>) · 2026-12-06 02:54 KST · 작성·제공: 이유미
+
+## "젠슨 황 청문회는 노다지"…美 주주 집단소송 변호인단 '쾌재'
+
+> 젠슨 황 엔비디아 최고경영자\(CEO\)가 미 연방 상하원 청문회에서 한 증언과 진술이 투자자들의 집단 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261206013100091>) · 2026-12-06 09:00 KST · 작성·제공: 권영전
+
+## 관측 이래 '최악' 엘니뇨…홍수·가뭄에 돈다발 푸는 남미 정부
+
+> 기상 관측 이래 사상 최악의 '슈퍼 엘니뇨'가 중남미를 강타하면서 역내 국가들이 홍수와 가뭄 피해에 맞...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261206003200087>) · 2026-12-06 06:47 KST · 작성·제공: 송광호
+
+## 2차 세계대전 이후 처음…두건 씌워 14명이 총 쐈다
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008879490&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-06 08:46 KST · 작성·제공: jwlee@sbs.co.kr\(이재원\)
 
 ## 모르쇠 260번에 "기억장애 있나"…젠슨 황 시인한 질문
 
@@ -31,8 +57,13 @@
 ## 다른 매체의 원문
 
 - [Nepal flood survivors seethe as aid lags 100 days after thousands killed](<https://abcnews.com/International/wireStory/nepal-flood-survivors-seethe-aid-lags-100-days-138687093>) · ABC News 미국
+- [Young Nigerians going off campus and getting online as social media industry booms](<https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms>) · NPR
 - [Copenhagen opens Water Culture House with 10 pools after public demand](<https://abcnews.com/International/wireStory/copenhagen-opens-water-culture-house-10-pools-after-138687362>) · ABC News 미국
 - [British spy chief warns of AI peril and cyber disruption ahead](<https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880>) · ABC News 미국
+- [US Embassy warns that violent gang planning attacks in Guatemala City](<https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108>) · ABC News 미국
+- [Mass for Venezuela’s patron saint interrupted by political chants as bishop calls for elections](<https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422>) · ABC News 미국
+- [Nigeria: NDI Pre-Election Mission to Nigeria Calls for Urgent Action to Enhance Public Confidence and Electoral Integrity](<https://allafrica.com/stories/202612050083.html>) · AllAfrica · allAfrica.com
+- [Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says](<https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127>) · ABC News 미국
 - [A Zimbabwean writer won a prestigious literary award, then came the AI allegations](<https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic>) · NPR
 - [Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage](<https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage>) · NPR
 - [Has Dutch blackface character Zwarte Piet worn out his seasonal welcome?](<https://www.csmonitor.com/World/Europe/2026/1205/netherlands-zwarte-piet-black-pete-sinterklaas-racism-blackface?icid=rss>) · The Christian Science Monitor
