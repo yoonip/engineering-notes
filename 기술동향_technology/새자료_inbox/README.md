@@ -1,22 +1,22 @@
 # 기술 동향 새 자료
 
-반영: 2026-11-24 16:04 KST
+반영: 2026-12-07 17:51 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## SW중심사회 · 2026년 11월호
+## 석유화학산업 저탄소 전환 R&amp;D 추진 현황 및 시사점
 
-> 목차: 데이터 기반 가상융합\(XR\) 기술 콘텐츠 글로벌 동향 분석 중간-이호준 신뢰성 있는 사회 인프라의 AX를 위한 뉴로심볼릭 에이전틱 AI 컴퓨팅 산업…
+> 석유화학산업은 집적화된 생산 기반을 갖춘 제조업의 기반 산업입니다. 제조업 전반의 경쟁력을 지키려면 저탄소 전환과 고부가가치화가 필요합니다. 그런데…
 
-출처: [SPRi SW중심사회](<https://www.spri.kr/>) · [원문](<https://www.spri.kr/posts/view/24042?code=magazine>) · 공식 페이지 표기일: 2026-11-24
+출처: [KISTEP 기술동향브리프](<https://www.kistep.re.kr/>) · [원문](<https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&list_no=94944&act=view>) · 공식 페이지 표기일: 2026-12-07
 
-[발행 기관의 PDF](<https://www.spri.kr/download/23922>)
+[발행 기관의 PDF](<https://www.kistep.re.kr/boardDownload.es?bid=0031&list_no=94944&seq=1>)
 
-가져온 시각: 2026-11-24 16:04:21 KST
+가져온 시각: 2026-12-07 17:51:08 KST
 
-수집 경로: [공식 목록·피드](<https://www.spri.kr/posts?code=magazine>) · 방법: 공식 간행물 목록·상세 목차
+수집 경로: [공식 목록·피드](<https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&cg_code=C03>) · 방법: 공식 기술동향브리프 목록·소개문
 
 개요: 공식 한국어 소개 발췌
 
