@@ -659,6 +659,7 @@
     "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103": "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103",
     "papers:https://news.mit.edu/2026/children-ai-and-chatbots-1201": "papers:https://news.mit.edu/2026/children-ai-and-chatbots-1201",
     "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+    "papers:https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": "papers:https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
     "papers:https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018": "papers:https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018",
     "papers:https://news.mit.edu/2026/many-languages-one-common-neural-code-1123": "papers:https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
     "papers:https://news.mit.edu/2026/mit-affiliates-named-schmidt-sciences-ai2050-fellows-1030": "papers:https://news.mit.edu/2026/mit-affiliates-named-schmidt-sciences-ai2050-fellows-1030",
@@ -962,7 +963,8 @@
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73299",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301",
-    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302"
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302",
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73303": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73303"
   },
   "days": {
     "industry": {
@@ -15720,6 +15722,28 @@
           "url": "https://arxiv.org/abs/2612.07912",
           "version": "1"
         }
+      ],
+      "2026-12-08": [
+        {
+          "acquired_at": "2026-12-07T23:12:58.080198+00:00",
+          "acquisition_method": "MIT News 공식 연구 소개 RSS",
+          "author": "Adam Zewe | MIT News",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-07T14:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-07T23:11:34.007336+00:00",
+          "group": "papers",
+          "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+          "key": "papers:https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+          "kind": "대학 연구 소개",
+          "source_name": "MIT News AI 연구 소개",
+          "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+          "summary_ko": "MIT News AI 연구 소개에서 공개한 논문·연구 소개입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "What does it mean to be a scientist in a world with AI?",
+          "update": false,
+          "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+        }
       ]
     },
     "products": {
@@ -20771,6 +20795,27 @@
           "update": false,
           "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302"
         }
+      ],
+      "2026-12-08": [
+        {
+          "acquired_at": "2026-12-07T23:12:48.027247+00:00",
+          "acquisition_method": "공식 RSS와 보안공지의 개요 및 원문의 공개 메타데이터",
+          "author": "",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-07",
+          "date_label": "공식 RSS 게시일",
+          "first_seen": "2026-12-07T23:11:34.007336+00:00",
+          "group": "tools",
+          "homepage": "https://www.boho.or.kr/",
+          "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73303",
+          "source_name": "KISA 보호나라 보안공지",
+          "source_url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "summary_ko": "NVIDIA社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "NVIDIA 제품 보안 업데이트 권고",
+          "update": false,
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73303"
+        }
       ]
     }
   },
@@ -21634,6 +21679,12 @@
       "date": "2026-12-04",
       "description": "TeamViewer社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
       "title": "TeamViewer 제품 보안 업데이트 권고"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73303": {
+      "canonical_url": "http://www.boho.or.kr:80",
+      "date": "2026-12-07",
+      "description": "NVIDIA社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+      "title": "NVIDIA 제품 보안 업데이트 권고"
     },
     "https://www.kdi.re.kr/research/economy?pub_no=18120": {
       "date": "",
@@ -25048,6 +25099,10 @@
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
     },
+    "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": {
+      "group": "papers",
+      "key": "papers:https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+    },
     "https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018": {
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018"
@@ -25492,6 +25547,10 @@
       "group": "tools",
       "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302"
     },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73303": {
+      "group": "tools",
+      "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73303"
+    },
     "https://www.kari.re.kr/attach/3181da6980fb4c8de5e62b07facc651a/9a9db098b587ee18b321c826f3707a49": {
       "group": "industry",
       "key": "industry:https://www.kari.re.kr/attach/3181da6980fb4c8de5e62b07facc651a/9a9db098b587ee18b321c826f3707a49"
@@ -25634,6 +25693,12 @@
       "ETag": "\"c58990963b46c7eae2d9d2c4a047178a\"",
       "Last-Modified": "Fri, 27 Nov 2026 07:29:07 GMT"
     },
+    "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
+      "ETag": "W/\"e4d0c295ca3ea1dec11d9892f316a03643c33f64034c6007a3f87f12fffd3af6\""
+    },
+    "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
+      "ETag": "W/\"798e7e905c749c0ce4f0f208b30c0b1ad56b2396364030c1ce719d96df4d1d69\""
+    },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
     "https://blog.google/robots.txt": {},
@@ -25675,14 +25740,14 @@
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
     "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"gJuOgQ\""
+      "ETag": "\"FwNtoQ\""
     },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"UJ39pQ\""
     },
     "https://developer.nvidia.com/blog/feed": {
-      "ETag": "\"10edb8a7347778b5d2db169d9b7e9d33\"",
-      "Last-Modified": "Fri, 04 Dec 2026 21:18:39 GMT"
+      "ETag": "\"101d3a74d99ee980d27dd7606b6a9cc9\"",
+      "Last-Modified": "Mon, 07 Dec 2026 22:00:28 GMT"
     },
     "https://developer.nvidia.com/robots.txt": {
       "ETag": "W/\"a221012ed37e844af211105107cd5154\""
@@ -25693,10 +25758,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345b2-5KazciJ5ejH+tfaH2S4fJ2g2p7k\""
+      "ETag": "W/\"345b2-xh394w+K5oA3k9FCb0c8Q4QWrKQ\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40187-UoRxFG1F91BnfqCbcS4zCna49Bk\""
+      "ETag": "W/\"40188-3/LAl1zGn+wDgHqZHSL4x6ZN5JU\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -25744,12 +25809,12 @@
       "Last-Modified": "Mon, 07 Dec 2026 00:22:45 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1796632732\"",
-      "Last-Modified": "Mon, 07 Dec 2026 08:38:52 GMT"
+      "ETag": "\"1796684116\"",
+      "Last-Modified": "Mon, 07 Dec 2026 22:55:16 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1796633486\"",
-      "Last-Modified": "Mon, 07 Dec 2026 08:51:26 GMT"
+      "ETag": "\"1796683952\"",
+      "Last-Modified": "Mon, 07 Dec 2026 22:52:32 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -25857,6 +25922,7 @@
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73300": {},
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73301": {},
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73302": {},
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73303": {},
     "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133": {},
     "https://www.boho.or.kr/robots.txt": {
       "ETag": "W/\"243-1794382637620\"",
@@ -25903,7 +25969,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"003f58033efa8db8184f12dc5d3efb7a8\""
+      "ETag": "\"0f8b69b34e13cb5715f9a3082f0d9457e\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -26018,8 +26084,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"52ddf21e6945935ae8f637b7bb49fb11\"",
-      "Last-Modified": "Mon, 07 Dec 2026 07:40:00 GMT"
+      "ETag": "\"3702e50194861db4e6cbc2ec510923c6\"",
+      "Last-Modified": "Mon, 07 Dec 2026 22:40:08 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -26046,7 +26112,7 @@
       "rules": "User-agent: *\nAllow: /\n\nSitemap: https://api-docs.deepseek.com/sitemap.xml\nSitemap: https://api-docs.deepseek.com/zh-cn/sitemap.xml\n"
     },
     "https://api.github.com/robots.txt": {
-      "day": "2026-12-06",
+      "day": "2026-12-07",
       "rules": ""
     },
     "https://blog.google/robots.txt": {
@@ -33784,6 +33850,10 @@
       "list_fingerprint": "8e5cacda8585b4d92c15c6d084348a01f9220e25d9ac427fb5dd7f2587b75b5b",
       "status": "posted"
     },
+    "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73303": {
+      "list_fingerprint": "ce46a2a930739eaa5fbd6fafdf2e2b7abec16aaa975fe4b96e3be0eeb60fff39",
+      "status": "posted"
+    },
     "kistep-technology-brief:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=93860&mid=a10306040000": {
       "list_fingerprint": "d8d15543a49c2c241f17085238c50bbbc61e603451d3734f26ff9c1f1821d2ae",
       "status": "older_material"
@@ -34308,6 +34378,10 @@
     },
     "mit-ai-research:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": {
       "list_fingerprint": "ccb75a7541dee1fc3a0bbdb7439079d6446d58f6b883dbf2a2b51038375e7d80",
+      "status": "posted"
+    },
+    "mit-ai-research:https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": {
+      "list_fingerprint": "842d06af6e566135b6de2192eac5c56966abadc586b9ccfad38f7d118a7d9d0d",
       "status": "posted"
     },
     "mit-ai-research:https://news.mit.edu/2026/documenting-tech-worker-movement-1002": {
@@ -39244,6 +39318,12 @@
       "language": "en",
       "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
     },
+    "papers:https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": {
+      "fingerprint": "842d06af6e566135b6de2192eac5c56966abadc586b9ccfad38f7d118a7d9d0d",
+      "first_seen": "2026-12-07T23:11:34.007336+00:00",
+      "language": "en",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+    },
     "papers:https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018": {
       "fingerprint": "59645777377c4f76c9c0b82549e453f4c8162304ae24cb869044064ac7a5a8cf",
       "first_seen": "2026-10-29T04:12:29.166428+00:00",
@@ -41281,6 +41361,12 @@
       "first_seen": "2026-12-04T08:40:31.565640+00:00",
       "language": "ko",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302"
+    },
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73303": {
+      "fingerprint": "6e10f7d676a11cebcac19c1b4ed8b03298ac2455cfae6081013bfd5639c1e2fe",
+      "first_seen": "2026-12-07T23:11:34.007336+00:00",
+      "language": "ko",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73303"
     },
     "zai:https://huggingface.co/zai-org/GLM-4-32B-0414": {
       "list_fingerprint": "668099737dbb9d78c04a151552a14b44e342232eb86aaf585c3669bf90b8b004",
