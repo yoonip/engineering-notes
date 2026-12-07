@@ -618,5 +618,220 @@
     "source": "It learns about you only from your own messages, never from the pages or emails it reads.",
     "text": "그것은 당신의 자신의 메시지 만에 대해 배울, 페이지 또는 이메일에서 절대 읽습니다.",
     "method": "Argos Translate en→ko 1.1"
+  },
+  "1b5e8a8f56a244af1c9279ab3ba923f76a2e64154614a2410ee70cddc59b62d7": {
+    "source": "lattices/ is not submitted to Palomar for now. It has no formalization.yaml, and CI verifies it only in a manual run (workflow_dispatch, projects = lattices), at tool pins of its own (.github/pins/lattices.env).",
+    "text": "lattices/는 지금 Palomar에 제출되지 않습니다. 그것은 공식화가 없습니다. yaml 및 CI는 수동 실행 (workflow dispatch, 프로젝트 = lattices)에서만 자체 (.github/pins/lattices.env)의 도구 핀으로 만듭니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "2ffa43fb16d297ab376a847b8d82359905fc0b7c61f0533f077a7d446ab038c4": {
+    "source": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "text": "DESIGN.md 파일 분석의 컬렉션은 인기 브랜드 디자인 시스템입니다. 프로젝트로 한 번 드롭하고 코딩 에이전트가 일치하는 UI를 생성합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "247d24ceabbc105d6dc5fa92ddfd3bc0648fe0fa6f6b04f0262b8228447e7f00": {
+    "source": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language.",
+    "text": "프로젝트에 DESIGN.md를 복사하면 AI 에이전트에게 \"이처럼 보이는 페이지를 구축\"하고 디자인 언어로 시각적으로 일관성있는 고품질의 UI를 생성합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "6de63b79d4c4f499e917c1d918acf37f3f86e4cbd1adbcc4c354d65021a7203b": {
+    "source": "Copy a site's DESIGN.md into your project root 2. Tell your AI agent to use it.",
+    "text": "사이트의 DESIGN.md를 프로젝트 루트에 복사 2. AI 에이전트를 사용하여 그것을 사용합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "d1926a3706c5f5b1d6b3f851b43b801fe1d68092a68de23d5468fdca5fb2bea0": {
+    "source": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "text": "교육없는 언어 모델 수정 : 검열을 제거하고, 사면을 억제하고, sycophancy를 줄이고, 더 많은",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "f12a0ed3f57db70761ca9099eb9220df72f1107911eeb1c1ddfe3425b0b902ef": {
+    "source": "Heretic steers model behavior by optimizing one or multiple scores. Scores are computed by scorer plugins. You can easily write your own scorers to get full control over what Heretic does to models.",
+    "text": "1개 또는 여러개의 점수를 최적화함으로써 Heretic steers 모델 행동. Scorer 플러그인에 의해 계산됩니다. 당신은 쉽게 자신의 scorers를 작성할 수 있습니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "f9d1ae76c935cef7bd3cb5b94fd2b0998f282efe893c28e927c49eedec3870fb": {
+    "source": "Prepare a Python 3.10+ environment with PyTorch 2.6+ installed as appropriate for your hardware. Then run:",
+    "text": "PyTorch 2.6+를 가진 Python 3.10+ 환경을 하드웨어에 적합하게 설치하십시오. 다음 실행:",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "2bc8c4b134da27f480405940752e28011f67794f658084a4259977d6e1ab0780": {
+    "source": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "text": "#1 에이전트 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15 + 소스의 모든 주제를 연구하는 AI 에이전트 기술.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "29c6a10c6d9a0cfd47d87a300352c6806069be7e3fd3dff5a255ab10842e0339": {
+    "source": "Claude Code (recommended — auto-updates via marketplace):",
+    "text": "Claude Code (추천 — 마켓 플레이스를 통해 자동 업데이트):",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "03985b76d35465a8c690a23555f0c722e7a0fbdf086ab0a4457ef97ee16ed78c": {
+    "source": "Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.",
+    "text": "링크, 로컬 비디오, 또는 라이브 스트림 재생에 드롭 - AutoClip은 최고의 순간을 찾아, 스피커를 추적, 캡션에서 화상, 커버를 생성, TikTok, 반바지, 릴, YouTube, Douyin, Xiaohongshu 및 Bilibili에 대한 준비 포스트 클립.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "490e9579b83cf196d5f49cacad38f935dcc342f6f77c0a32cd9065493519eb27": {
+    "source": "New to AutoClip? Follow the 2-Minute Desktop Quickstart (with UI GIFs) → — step-by-step setup with zero paid configuration needed.",
+    "text": "AutoClip에 새로운? 2-Minute Desktop Quickstart (UI GIF 포함) → - Zero 유료 구성으로 단계별 설정이 필요합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "6763276057adc4f7ee0153dd9745ce2756a86beeeeb1ec37d2949fd88445a5f7": {
+    "source": "Click any thumbnail or ▶ Play to watch full clips rendered by AutoClip. Language labels indicate burned-in subtitle language.",
+    "text": "엄지나일을 클릭하거나 ▶ AutoClip에 의해 렌더링 전체 클립을 볼 수 있습니다. Language labels는 불타는 자막 언어를 나타냅니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ba955c3818c436345751c037698749b25a565686766e2725c27960f8cea0d4d4": {
+    "source": "AutoClip itself is 100% free. You only need an LLM to find highlights and write titles/captions — either a low-cost cloud API (~$0.02–$0.05 per 1-hour video) or free local Ollama.",
+    "text": "AutoClip 자체는 100 % 무료입니다. 하이라이트 및 쓰기 제목 / 캡션을 찾을 수있는 LLM 만 필요합니다. - 낮은 비용 클라우드 API (~$0.02–$0.05 / 1 시간 비디오) 또는 무료 로컬 Ollama.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ca5eb694eb560afb1322a11d0bf42727a62d0a426bde84d3fd01b575d3bea1e5": {
+    "source": "Check the actual assets and requirements on the release page. Source code archives are not application installers. Desktop installers include Python and FFmpeg; local language models, speech recognition components, and model files need separate setup.",
+    "text": "릴리스 페이지에서 실제 자산 및 요구 사항을 확인하십시오. 소스 코드 아카이브는 application installers가 아닙니다. 데스크톱 설치에는 Python 및 FFmpeg가 포함됩니다. 로컬 언어 모델, 음성 인식 구성 요소 및 모델 파일에는 별도 설정이 필요합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ccd9622403c8c2c731a672f44954bede991f6846ba5487c978ce82fed749482a": {
+    "source": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "text": "Orca는 자신의 구독 (예 : Claude Code, Grok, Agy, Codex)과 봇의 함대를 실행합니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "24ad1af0da8c85190b9f8830cd523c19e4f0d9a3fbb16ddd3239a81bf03182f0": {
+    "source": "Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.",
+    "text": "Slack, 선형 또는 GitHub에서 봇을 요청하여 버그를 수정하고 테스트 된 풀 요청으로 돌아옵니다. 자체 Claude Code 또는 Codex에서 실행됩니다. Orca에서 작업을 열고 검토하거나 단계.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "0960d3a5819ce7845c4dbf85e8285e269cd634000eb7568ede6fdf1e3bd52259": {
+    "source": "Download from orca.dev - Or grab a build directly: macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds",
+    "text": "orca.dev - 또는 직접 빌드를 잡아 : macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · 모든 빌드",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "fad7369e959508f9671ec261cf960a772854b45898fb45f7fc2e7622781bbea5": {
+    "source": "The Open Standard for Generative UI",
+    "text": "Generative UI의 개방형 표준",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "f177da7d22c0ee8c1218fd770f2140a81350ce7e92c7cf04bace2ae1cb13c9c3": {
+    "source": "src=\"./assets/banner.png\" alt=\"OpenUI - The Open Standard for Generative UI\" width=\"100%\" style=\"cursor: pointer;\" >",
+    "text": "src=\"./assets/banner.png\" alt=\"OpenUI - 생성 UI를 위한 열린 기준\" width=\"100%\" style=\"cursor: pointer;\" >",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "75bb013cbc0174c084232a7a920ba2da3dadd13bcb582e7db5763b67b1456687": {
+    "source": "Docs · Playground · Discord · Contributing",
+    "text": "Docs · 놀이터 · Discord · 기여",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "bd7cdc99831a3e10019617f4731238c78e72bc5498a125c329c9561d6cb9c775": {
+    "source": "What this gives you:",
+    "text": "이것이 당신에게주는 것 :",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "5c179ae498503aedfb4d43d9d8066629e1ed1ff6c78f0d360588e48da6d8202c": {
+    "source": "The skill covers component library design, OpenUI Lang syntax, system prompt generation, the Renderer, SDK packages, and debugging malformed LLM output.",
+    "text": "기술에는 구성 요소 라이브러리 디자인, OpenUI Lang 구문, 시스템 프롬프트 생성, Renderer, SDK 패키지 및 디버깅 malformed LLM 출력을 포함합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "384e2bff022e2cf30f24d9bc087e3f534408e72302670b2f99dccd74c352f984": {
+    "source": "Enter the application directory you want to run, then use your preferred package manager:",
+    "text": "실행하려는 응용 디렉토리를 입력 한 다음 선호된 패키지 관리자를 사용하십시오.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "c26e876da22aab058a1f5db409b5e8343a038e3e07e7ebc6afdfae0e3a5724e0": {
+    "source": "Repository maintainers can install every application from the repository root with:",
+    "text": "저장소 유지자는 저장소 루트에서 모든 응용 프로그램을 설치할 수 있습니다:",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "cb88b1471f148e7f6af337efeacfb937ead542cb3a93bda0ef1daf69bcac1fe9": {
+    "source": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "text": "버그 사냥 및 외부 레드 팀 작업을위한 클로드 코드 기술 번 - 85 기술, 16 슬래시 명령, 681 24 코어 취약점 클래스를 통해 curated-report 패턴, 플러스 기업 정체 + 인프라 공격 매트릭스.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "16dca4dfd57aad750c62772db215b1eae49dedce2b31034d5b15d8c17ccd1f02": {
+    "source": "The stack maps to a 6-phase bug-bounty workflow. Each phase has its own skill set; skills compose left-to-right through the workflow.",
+    "text": "스택 맵은 6단계 버그 현상 워크플로우입니다. 각 단계는 자신의 기술 세트를 가지고 있습니다; 작업 흐름을 통해 왼쪽에 오른쪽을 구성.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "f6cc40b6896204e683d81976a2a1e77ca4ad40f470a6781cff3d57234914974a": {
+    "source": "See docs/architecture.md for a more detailed breakdown.",
+    "text": "자세한 내역은 docs/architecture.md를 참조하십시오.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "2d9a5ec98f4e6ec6750e5dcefa0f356d3b7fa6f9e0502fea4a107202f9576988": {
+    "source": "Option A — install as a Claude Code plugin (recommended). From inside Claude Code:",
+    "text": "Option A - Claude Code 플러그인 설치 (추천). 내부 Claude 코드에서:",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "8f1566cf4b8f8887068d1aa87a7d785ab39757fcfcd343927c2c99839c638beb": {
+    "source": "What each install path gives you:",
+    "text": "각 설치 경로는 다음과 같습니다:",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ac678bc2ce44a7b553804b4b05f6fec6915ad2f728f1e5051476fdd12460bf76": {
+    "source": "It's a collection of 85 markdown files (called skills) that turn Claude Code into a methodical bug-hunting assistant.",
+    "text": "Claude Code를 방법의 버그 헌팅 조수로 턴하는 85 Markdown 파일 (위탁 기술)의 모음입니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "0496875c6df9d83b8bfff733056f261635c3122b93a2379dbfe457d8479d4bea": {
+    "source": "The last line should print:",
+    "text": "마지막 선은 인쇄해야 합니다:",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "8dcb18e20892d3f31238786fa3b850e4bd84f06d54a713b18ef6450e87ebc525": {
+    "source": "Slash commands, the plugin marketplace, and the /hunt engine are Claude-Code-only; other harnesses get the skill knowledge + Burp MCP. Full details and per-harness MCP snippets: docs/multi-harness.md.",
+    "text": "Slash 명령, 플러그인 마켓 플레이스 및 /hunt 엔진은 Claude-Code-only입니다. 다른 하네스는 기술 지식 + Burp MCP를 얻습니다. 전체 세부사항과 per-harness MCP 스니펫: docs/multi-harness.md.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "9e3f72c96f68299e582837dcb74e4e88a461ae9226f714726809d23a59a12002": {
+    "source": "Skip this step if you don't have Burp Suite Pro. The bundle works fine in curl-only mode (cbh recon target.com etc.). Set this up later when/if you adopt Burp.",
+    "text": "Burp Suite Pro를 사용하지 않으면이 단계를 건너 뛸 수 있습니다. 뭉치는 컬 전용 형태 (cbh recon target.com 등)에서 정밀한 작동합니다. Burp를 채택하면 나중에 설정하십시오.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "7f293151d70d8dd3f3187e51b554fd1b5a38d9dd68a5a2d5599b22812a95a464": {
+    "source": "CrossDesk connects your computers from desktop, browser, mobile, and terminal clients, with a desktop wall for viewing and controlling multiple devices together. It is built on MiniRTC and supports self-hosting.",
+    "text": "CrossDesk는 데스크톱, 브라우저, 모바일 및 터미널 클라이언트에서 컴퓨터를 연결하여 여러 기기를 시청하고 제어할 수 있는 데스크톱 벽과 함께 연결합니다. MiniRTC에 내장되어 자체 호스팅을 지원합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "269667fa9f32c44c8407f000ed086263d75d6314e8adfd17ac7fcfdc6bd2bc70": {
+    "source": "You can also use npx without a global installation. The first run downloads the matching platform package:",
+    "text": "글로벌 설치 없이 npx도 사용할 수 있습니다. 첫 번째 실행은 일치하는 플랫폼 패키지를 다운로드 :",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "d37725d786d8dd0c3d8355cadb2d15349c9874433aeb0d7d1b0adc5539ce36f7": {
+    "source": "Install Node.js 22 or later and npm, then get @chunkdash/crossdesk-cli. npm selects the native executable for your OS and CPU architecture; Xmake and a C++ toolchain are not required.",
+    "text": "Node.js 22 이상 및 npm을 설치하면 @chunkdash/crossdesk-cli를 얻습니다. npm는 OS 및 CPU 아키텍처에 대한 기본 실행을 선택합니다. Xmake 및 C++ 도구 체인은 필요하지 않습니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "7c4f5bb4f48e996f57c263e85e87dc23b55c0ad3eba0e2541b303cfd8a112b58": {
+    "source": "Before reinstalling, clearing application data, or moving to another computer, see identity backup and migration (Chinese). An ID and password alone cannot restore a bound desktop identity; a changed identity must be paired again.",
+    "text": "다시 설치하기 전에 응용 프로그램 데이터를 삭제하거나 다른 컴퓨터로 이동하여 ID 백업 및 마이그레이션 (중국)을 참조하십시오. ID와 비밀번호는 단독으로 경계 데스크탑 정체성을 복원할 수 없습니다. 변경된 정체성은 다시 페어링되어야 합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ddf0423ec3808f0ad4e927c7cbc1c89bed9b5bb4cc8f84e0b3e738e810dc6334": {
+    "source": "Replace 123456789 with the host's 9-digit device ID and enter its password at the hidden prompt. Connections start in read-only, silent mode; doctor checks the local environment without connecting. To update, run npm install -g @chunkdash/crossdesk-cli@latest again.",
+    "text": "호스트의 9자리 장치 ID로 123456789을 교체하고 숨겨진 프롬프트에서 암호를 입력하십시오. 연결은 읽기 전용, 조용한 모드에서 시작; 의사는 연결없이 로컬 환경을 확인합니다. 업데이트하려면 npm install -g @chunkdash/crossdesk-cli@latest를 다시 실행하십시오.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "b4f7fd21b437599856f38d444ceca5eaabf78e09388c57ef5f1d9b6454ee2d36": {
+    "source": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "text": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder 및 Pi용 편집 다이어그램 디자인. 54 다이어그램 유형. 자체 유지 HTML + SVG. 그림자 없음. 메마이드 사면 없음.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "9ae62402a2227511f1e7db12720ecc6408e92175bd967f86e4e5b030d92c1464": {
+    "source": "Before drawing, ask: *would a reader learn more from this than from a well-written paragraph?* If no, don't draw.",
+    "text": "그리기 전에, 요청 : * 독자가 잘 쓰기 단락에서이보다 더 많은 것을 배울 수 있습니까? * 그렇지 않다면",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "79d8eb8736e8a13b00ce09c0ce7c1671622db3b887d59cde7cbd28accb4d4019": {
+    "source": "Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:",
+    "text": "Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf 및 Amp를 포함한 에이전트 스킬을 읽는 호스트와 함께 작동합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "d0b0e26ed4be666322f489eebfaa43b940fc4aa042036e1eaf1b3de405c67a1f": {
+    "source": "Official builds come only from this repository. LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy. PRIVACY.md lists what the skill sends over the network.",
+    "text": "공식 빌드는 이 저장소에만 있습니다. LittleMight, Cathryn Lavery의 회사, 플러그인 디렉토리 목록을 게시; 다른 이름의 목록은 비공식 사본입니다. PRIVACY.md는 기술이 네트워크에 보내는 것을 나열합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "14ce6042f8e087c482ff3b58f438aa557f0f30f3e051d0d5bfe143c03c9a8ad3": {
+    "source": "Claude Desktop's skill upload rejects a ZIP with more than 200 files, so the full skills/diagram-design/ tree cannot be imported as-is. From a checkout, build a bounded ZIP:",
+    "text": "Claude Desktop의 기술 업로드는 200 개 이상의 파일이있는 ZIP을 거부하므로 전체 기술 / 다이어그램 디자인 / 트리는 수입 할 수 없습니다. 체크 아웃에서, 경계 ZIP을 구축:",
+    "method": "Argos Translate en→ko 1.1"
   }
 }

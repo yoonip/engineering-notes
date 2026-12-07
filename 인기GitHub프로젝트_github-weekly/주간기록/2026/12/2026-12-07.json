@@ -1,0 +1,2021 @@
+{
+  "schema_version": 1,
+  "label": "2026년 12월 1주차",
+  "week_start": "2026-12-07",
+  "collected_at": "2026-12-07T17:33:55+09:00",
+  "source_url": "https://github.com/trending?since=weekly",
+  "source_sha256": "68fa8061b8f1fcd3662280b70dbf6062ed8e2486d1ad0000e68c7aeb83a225fb",
+  "selection": "GitHub Trending, all languages, since=weekly, first 10 in displayed order",
+  "run_url": "https://github.com/yoonip/engineering-notes/actions/runs/47781403813",
+  "items": [
+    {
+      "rank": 1,
+      "requested_full_name": "anthropics/formal-math",
+      "weekly_stars": 949,
+      "repository": {
+        "id": 1326008263,
+        "full_name": "anthropics/formal-math",
+        "html_url": "https://github.com/anthropics/formal-math",
+        "description": null,
+        "language": "Lean",
+        "stargazers_count": 2170,
+        "forks_count": 279,
+        "topics": [],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/anthropics/formal-math"
+      },
+      "introduction": {
+        "text": "Lean 기반 프로젝트입니다. 사용 목적과 실행 방법은 공식 README에서 확인하실 수 있습니다.",
+        "detail": "",
+        "method": "GitHub 공개 메타데이터",
+        "source_url": "https://github.com/anthropics/formal-math#readme"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+        "commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+        "path": "README.md",
+        "source_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+        "fetched_at": "2026-12-07T08:33:58.101231+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+        "repository_id": 1326008263,
+        "features": [
+          {
+            "heading": "formal-math",
+            "original": "lattices/ is not submitted to Palomar for now. It has no formalization.yaml, and CI verifies it only in a manual run (workflow_dispatch, projects = lattices), at tool pins of its own (.github/pins/lattices.env).",
+            "source_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+            "text": "lattices/는 지금 Palomar에 제출되지 않습니다. 그것은 공식화가 없습니다. yaml 및 CI는 수동 실행 (workflow dispatch, 프로젝트 = lattices)에서만 자체 (.github/pins/lattices.env)의 도구 핀으로 만듭니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [],
+        "examples": [],
+        "install_code": null,
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (6bb031d7ecd6)",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+          "repository_id": 1326008263,
+          "readme_sha": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+          "advantages": [
+            {
+              "heading": "formal-math",
+              "original": "lattices/ is not submitted to Palomar for now. It has no formalization.yaml, and CI verifies it only in a manual run (workflow_dispatch, projects = lattices), at tool pins of its own (.github/pins/lattices.env).",
+              "source_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+              "text": "lattices/는 지금 Palomar에 제출되지 않습니다. 그것은 공식화가 없습니다. yaml 및 CI는 수동 실행 (workflow dispatch, 프로젝트 = lattices)에서만 자체 (.github/pins/lattices.env)의 도구 핀으로 만듭니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "formal-math"
+            }
+          ],
+          "limitations": [],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 0,
+          "sources": [
+            {
+              "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+              "sha": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+              "commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+              "bytes": 5335
+            }
+          ],
+          "command_checks": [],
+          "excerpts_checked": 2,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+              "section": "formal-math",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+              "section": "formal-math",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "requested_full_name": "VoltAgent/awesome-design-md",
+      "weekly_stars": 5939,
+      "repository": {
+        "id": 1197515131,
+        "full_name": "VoltAgent/awesome-design-md",
+        "html_url": "https://github.com/VoltAgent/awesome-design-md",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": null,
+        "stargazers_count": 136202,
+        "forks_count": 14940,
+        "topics": [
+          "awesome-list",
+          "design-md",
+          "design-system",
+          "design-tokens",
+          "figma",
+          "landing-page",
+          "vibe-coding",
+          "vibe-design",
+          "vibecoding"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/VoltAgent/awesome-design-md"
+      },
+      "introduction": {
+        "text": "DESIGN.md 파일 분석의 컬렉션은 인기 브랜드 디자인 시스템입니다. 프로젝트로 한 번 드롭하고 코딩 에이전트가 일치하는 UI를 생성합니다.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/VoltAgent/awesome-design-md"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "85fa9a0803c267e658660cf1c0ff2f326e0b177f",
+        "commit": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+        "path": "README.md",
+        "source_url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+        "fetched_at": "2026-12-07T08:34:04.060775+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "85fa9a0803c267e658660cf1c0ff2f326e0b177f",
+        "repository_id": 1197515131,
+        "features": [
+          {
+            "heading": "Awesome DESIGN.md",
+            "original": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language.",
+            "source_url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+            "text": "프로젝트에 DESIGN.md를 복사하면 AI 에이전트에게 \"이처럼 보이는 페이지를 구축\"하고 디자인 언어로 시각적으로 일관성있는 고품질의 UI를 생성합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [],
+        "examples": [
+          {
+            "heading": "How to Use",
+            "original": "Copy a site's DESIGN.md into your project root 2. Tell your AI agent to use it.",
+            "source_url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+            "text": "사이트의 DESIGN.md를 프로젝트 루트에 복사 2. AI 에이전트를 사용하여 그것을 사용합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "install_code": null,
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (7bbe41f49bf7)",
+            "url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+          "repository_id": 1197515131,
+          "readme_sha": "85fa9a0803c267e658660cf1c0ff2f326e0b177f",
+          "advantages": [
+            {
+              "heading": "Awesome DESIGN.md",
+              "original": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language.",
+              "source_url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+              "text": "프로젝트에 DESIGN.md를 복사하면 AI 에이전트에게 \"이처럼 보이는 페이지를 구축\"하고 디자인 언어로 시각적으로 일관성있는 고품질의 UI를 생성합니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Awesome DESIGN.md"
+            }
+          ],
+          "limitations": [],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 0,
+          "sources": [
+            {
+              "url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+              "sha": "85fa9a0803c267e658660cf1c0ff2f326e0b177f",
+              "commit": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+              "bytes": 24541
+            }
+          ],
+          "command_checks": [],
+          "excerpts_checked": 3,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+              "section": "Awesome DESIGN.md",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+              "section": "How to Use",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+              "section": "Awesome DESIGN.md",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "requested_full_name": "p-e-w/heretic",
+      "weekly_stars": 2057,
+      "repository": {
+        "id": 1061041576,
+        "full_name": "p-e-w/heretic",
+        "html_url": "https://github.com/p-e-w/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "language": "Python",
+        "stargazers_count": 46145,
+        "forks_count": 9030,
+        "topics": [
+          "abliteration",
+          "anti-censorship",
+          "anticensorship",
+          "censorship",
+          "censorship-resistance",
+          "llm",
+          "transformer"
+        ],
+        "archived": true,
+        "disabled": false,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "default_branch": "master",
+        "metadata_url": "https://api.github.com/repos/p-e-w/heretic"
+      },
+      "introduction": {
+        "text": "교육없는 언어 모델 수정 : 검열을 제거하고, 사면을 억제하고, sycophancy를 줄이고, 더 많은",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/p-e-w/heretic"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "8537a794c6adc532172e7b85b4c7103c33d2534b",
+        "commit": "cd315cbceb0232755a1e4402ac42a5ffb10398e1",
+        "path": "README.md",
+        "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+        "fetched_at": "2026-12-07T08:34:05.819764+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "8537a794c6adc532172e7b85b4c7103c33d2534b",
+        "repository_id": 1061041576,
+        "features": [
+          {
+            "heading": "Controlling what Heretic does using scorer plugins",
+            "original": "Heretic steers model behavior by optimizing one or multiple scores. Scores are computed by scorer plugins. You can easily write your own scorers to get full control over what Heretic does to models.",
+            "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+            "text": "1개 또는 여러개의 점수를 최적화함으로써 Heretic steers 모델 행동. Scorer 플러그인에 의해 계산됩니다. 당신은 쉽게 자신의 scorers를 작성할 수 있습니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [],
+        "examples": [
+          {
+            "heading": "Usage",
+            "original": "Prepare a Python 3.10+ environment with PyTorch 2.6+ installed as appropriate for your hardware. Then run:",
+            "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+            "text": "PyTorch 2.6+를 가진 Python 3.10+ 환경을 하드웨어에 적합하게 설치하십시오. 다음 실행:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "install_code": null,
+        "example_code": {
+          "language": "sh",
+          "code": "pip install -U heretic-llm\nheretic Qwen/Qwen3-4B-Instruct-2507",
+          "context": "Prepare a Python 3.10+ environment with PyTorch 2.6+ installed as appropriate for your hardware. Then run:",
+          "heading": "Usage",
+          "heading_path": [
+            "Heretic",
+            "Usage"
+          ],
+          "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+          "context_translation": {
+            "text": "PyTorch 2.6+를 가진 Python 3.10+ 환경을 하드웨어에 적합하게 설치하십시오. 다음 실행:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "sources": [
+          {
+            "title": "공식 README (cd315cbceb02)",
+            "url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+          "repository_id": 1061041576,
+          "readme_sha": "8537a794c6adc532172e7b85b4c7103c33d2534b",
+          "advantages": [
+            {
+              "heading": "Controlling what Heretic does using scorer plugins",
+              "original": "Heretic steers model behavior by optimizing one or multiple scores. Scores are computed by scorer plugins. You can easily write your own scorers to get full control over what Heretic does to models.",
+              "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+              "text": "1개 또는 여러개의 점수를 최적화함으로써 Heretic steers 모델 행동. Scorer 플러그인에 의해 계산됩니다. 당신은 쉽게 자신의 scorers를 작성할 수 있습니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Controlling what Heretic does using scorer plugins"
+            }
+          ],
+          "limitations": [],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+              "sha": "8537a794c6adc532172e7b85b4c7103c33d2534b",
+              "commit": "cd315cbceb0232755a1e4402ac42a5ffb10398e1",
+              "bytes": 15430
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "example_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+              "nonempty_lines": 2
+            }
+          ],
+          "excerpts_checked": 3,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+              "section": "Controlling what Heretic does using scorer plugins",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+              "section": "Usage",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+              "section": "Controlling what Heretic does using scorer plugins",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "requested_full_name": "mvanhorn/last30days-skill",
+      "weekly_stars": 4233,
+      "repository": {
+        "id": 1140843380,
+        "full_name": "mvanhorn/last30days-skill",
+        "html_url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "stargazers_count": 81617,
+        "forks_count": 7571,
+        "topics": [
+          "agent-skills",
+          "artificial-intelligence",
+          "automation",
+          "bot",
+          "command-line",
+          "data-science",
+          "dsh",
+          "dsh-plugin",
+          "golang",
+          "instagram",
+          "llms",
+          "nlp",
+          "osint",
+          "polymarket",
+          "python3",
+          "reddit",
+          "terminal",
+          "tiktok",
+          "twitter",
+          "youtube"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/mvanhorn/last30days-skill"
+      },
+      "introduction": {
+        "text": "#1 에이전트 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15 + 소스의 모든 주제를 연구하는 AI 에이전트 기술.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
+        "commit": "7b4eb89f74979945734c6c8601ef25f78e5ce476",
+        "path": "README.md",
+        "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+        "fetched_at": "2026-12-07T08:34:07.842014+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
+        "repository_id": 1140843380,
+        "features": [
+          {
+            "heading": "/last30days",
+            "original": "English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська",
+            "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+            "text": "",
+            "method": "원문 병기"
+          },
+          {
+            "heading": "/last30days",
+            "original": "Claude Code (recommended — auto-updates via marketplace):",
+            "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+            "text": "Claude Code (추천 — 마켓 플레이스를 통해 자동 업데이트):",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Claude Code (recommended)",
+            "original": "If you'd rather use the agent-skills install path on Claude Code, that's also supported:",
+            "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+            "text": "에이전트-skills를 사용하면 Claude Code의 경로를 설치하면 지원됩니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Quick Try-Link",
+            "original": "Try Last30Days Research Skill in Telegram or WhatsApp",
+            "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+            "text": "Telegram 또는 WhatsApp에 Last30Days 연구 기술 사용",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [],
+        "install_code": {
+          "language": "",
+          "code": "/plugin marketplace add mvanhorn/last30days-skill",
+          "context": "",
+          "heading": "Claude Code (recommended)",
+          "heading_path": [
+            "/last30days",
+            "Install",
+            "Claude Code (recommended)"
+          ],
+          "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md"
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (7b4eb89f7497)",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+          "repository_id": 1140843380,
+          "readme_sha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
+          "advantages": [
+            {
+              "heading": "/last30days",
+              "original": "English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська",
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "text": "",
+              "method": "원문 병기",
+              "section": "/last30days"
+            },
+            {
+              "heading": "/last30days",
+              "original": "Claude Code (recommended — auto-updates via marketplace):",
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "text": "Claude Code (추천 — 마켓 플레이스를 통해 자동 업데이트):",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "/last30days"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "기본 플러그인과 npx 기술 설치는 coexist 할 수 있습니다. Claude Code가 설치 방법에 따라 dedupe가되지 않습니다. 마켓 플레이스 플러그인과 npx 기술 복사 활성이 있다면 /last30days는 두 항목이 표시됩니다. 기계 당 1개의 설치 방법을 사용하십시오.",
+              "original": "The native plugin and the npx skills install can coexist. Note that Claude Code does not dedupe across install methods: if you have both the marketplace plugin and the npx skills copy active, /last30days will show two entries. Use one install method per machine.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Quick Try-Link",
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "sha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
+              "commit": "7b4eb89f74979945734c6c8601ef25f78e5ce476",
+              "bytes": 36604
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "nonempty_lines": 1
+            }
+          ],
+          "excerpts_checked": 7,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "section": "/last30days",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "section": "/last30days",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "section": "Claude Code (recommended)",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "section": "Quick Try-Link",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "section": "/last30days",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "section": "/last30days",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+              "section": "Quick Try-Link",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "requested_full_name": "zhouxiaoka/autoclip",
+      "weekly_stars": 4162,
+      "repository": {
+        "id": 1015815983,
+        "full_name": "zhouxiaoka/autoclip",
+        "html_url": "https://github.com/zhouxiaoka/autoclip",
+        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "language": "Python",
+        "stargazers_count": 22829,
+        "forks_count": 3113,
+        "topics": [
+          "ai-agent",
+          "ai-video-editor",
+          "claude-code",
+          "content-repurposing",
+          "desktop-app",
+          "douyin",
+          "instagram-reels",
+          "local-first",
+          "mcp",
+          "mcp-server",
+          "open-source",
+          "opusclip-alternative",
+          "podcast",
+          "subtitles",
+          "tiktok",
+          "video-clipping",
+          "video-editing-software",
+          "whisper",
+          "xiaohongshu",
+          "youtube-shorts"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/zhouxiaoka/autoclip"
+      },
+      "introduction": {
+        "text": "Python 기반 프로젝트이며, 공식 소개와 사용 예시는 아래 원문에서 읽으실 수 있습니다.",
+        "detail": "",
+        "method": "GitHub 공개 메타데이터·원문 병기",
+        "source_url": "https://github.com/zhouxiaoka/autoclip"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "b1820807993bd01496943ddd9a29083cd5b0742c",
+        "commit": "2006b0ef80e0d3704c4c5734b2c78bf3f003311a",
+        "path": "README.md",
+        "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+        "fetched_at": "2026-12-07T08:34:09.363669+00:00",
+        "documents": [
+          {
+            "sha": "6dd00173cc55f011cda27ee69613c8bc33134763",
+            "path": "docs/QUICKSTART.en.md",
+            "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/QUICKSTART.en.md"
+          },
+          {
+            "sha": "14ea50589d7a1aed4ca99d8e428736004e59bb06",
+            "path": "docs/USER_INSTALLATION_GUIDE.en.md",
+            "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/USER_INSTALLATION_GUIDE.en.md"
+          }
+        ]
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "b1820807993bd01496943ddd9a29083cd5b0742c",
+        "repository_id": 1015815983,
+        "features": [
+          {
+            "heading": "Overview",
+            "original": "Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.",
+            "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+            "text": "링크, 로컬 비디오, 또는 라이브 스트림 재생에 드롭 - AutoClip은 최고의 순간을 찾아, 스피커를 추적, 캡션에서 화상, 커버를 생성, TikTok, 반바지, 릴, YouTube, Douyin, Xiaohongshu 및 Bilibili에 대한 준비 포스트 클립.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "1. Desktop App",
+            "original": "New to AutoClip? Follow the 2-Minute Desktop Quickstart (with UI GIFs) → — step-by-step setup with zero paid configuration needed.",
+            "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+            "text": "AutoClip에 새로운? 2-Minute Desktop Quickstart (UI GIF 포함) → - Zero 유료 구성으로 단계별 설정이 필요합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Installation and your first clips",
+            "original": "简体中文 · README · Troubleshooting",
+            "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/USER_INSTALLATION_GUIDE.en.md",
+            "text": "",
+            "method": "원문 병기"
+          }
+        ],
+        "examples": [
+          {
+            "heading": "Examples",
+            "original": "Click any thumbnail or ▶ Play to watch full clips rendered by AutoClip. Language labels indicate burned-in subtitle language.",
+            "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+            "text": "엄지나일을 클릭하거나 ▶ AutoClip에 의해 렌더링 전체 클립을 볼 수 있습니다. Language labels는 불타는 자막 언어를 나타냅니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "install_code": {
+          "language": "bash",
+          "code": "uvx autoclip-mcp\npip install autoclip-mcp\nnpx skills add zhouxiaoka/autoclip\n\nautoclip --version\nautoclip produce talk.mp4 --srt talk.srt --platform tiktok --portrait-style podcast --json\nautoclip outputs PROJECT_ID --export-kits",
+          "context": "Let AI coding agents clip videos directly from your terminal (claude mcp add autoclip -- uvx autoclip-mcp). Full MCP setup guides: English · 简体中文 · 日本語 · 한국어 · Español · Deutsch.",
+          "heading": "2. CLI &amp; MCP (Claude Code, Cursor, Codex, OpenCode &amp; scripts)",
+          "heading_path": [
+            "AutoClip",
+            "Quick Start",
+            "2. CLI &amp; MCP (Claude Code, Cursor, Codex, OpenCode &amp; scripts)"
+          ],
+          "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+          "context_translation": {
+            "text": "Let AI coding agents clip videos directly from your terminal (claude mcp add autoclip -- uvx autoclip-mcp). Full MCP setup guides: English · 简体中文 · 日本語 · 한국어 · Español · Deutsch.",
+            "method": "공식 한국어 원문"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (2006b0ef80e0)",
+            "url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md"
+          },
+          {
+            "title": "docs/QUICKSTART.en.md",
+            "url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/QUICKSTART.en.md"
+          },
+          {
+            "title": "docs/USER_INSTALLATION_GUIDE.en.md",
+            "url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/USER_INSTALLATION_GUIDE.en.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+          "repository_id": 1015815983,
+          "readme_sha": "b1820807993bd01496943ddd9a29083cd5b0742c",
+          "advantages": [
+            {
+              "heading": "Overview",
+              "original": "Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.",
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+              "text": "링크, 로컬 비디오, 또는 라이브 스트림 재생에 드롭 - AutoClip은 최고의 순간을 찾아, 스피커를 추적, 캡션에서 화상, 커버를 생성, TikTok, 반바지, 릴, YouTube, Douyin, Xiaohongshu 및 Bilibili에 대한 준비 포스트 클립.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Overview"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "AutoClip 자체는 100 % 무료입니다. 하이라이트 및 쓰기 제목 / 캡션을 찾을 수있는 LLM 만 필요합니다. - 낮은 비용 클라우드 API (~$0.02–$0.05 / 1 시간 비디오) 또는 무료 로컬 Ollama.",
+              "original": "AutoClip itself is 100% free. You only need an LLM to find highlights and write titles/captions — either a low-cost cloud API (~$0.02–$0.05 per 1-hour video) or free local Ollama.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Step 2: Connect an AI Model in 30 Seconds",
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/QUICKSTART.en.md"
+            },
+            {
+              "text": "릴리스 페이지에서 실제 자산 및 요구 사항을 확인하십시오. 소스 코드 아카이브는 application installers가 아닙니다. 데스크톱 설치에는 Python 및 FFmpeg가 포함됩니다. 로컬 언어 모델, 음성 인식 구성 요소 및 모델 파일에는 별도 설정이 필요합니다.",
+              "original": "Check the actual assets and requirements on the release page. Source code archives are not application installers. Desktop installers include Python and FFmpeg; local language models, speech recognition components, and model files need separate setup.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Choose how to run AutoClip",
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/USER_INSTALLATION_GUIDE.en.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 3,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+              "sha": "b1820807993bd01496943ddd9a29083cd5b0742c",
+              "commit": "2006b0ef80e0d3704c4c5734b2c78bf3f003311a",
+              "bytes": 29594
+            },
+            {
+              "url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/QUICKSTART.en.md",
+              "sha": "6dd00173cc55f011cda27ee69613c8bc33134763",
+              "commit": "2006b0ef80e0d3704c4c5734b2c78bf3f003311a",
+              "bytes": 4263
+            },
+            {
+              "url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/USER_INSTALLATION_GUIDE.en.md",
+              "sha": "14ea50589d7a1aed4ca99d8e428736004e59bb06",
+              "commit": "2006b0ef80e0d3704c4c5734b2c78bf3f003311a",
+              "bytes": 9300
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+              "nonempty_lines": 6
+            }
+          ],
+          "excerpts_checked": 7,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+              "section": "Overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+              "section": "1. Desktop App",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/USER_INSTALLATION_GUIDE.en.md",
+              "section": "Installation and your first clips",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+              "section": "Examples",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/README.md",
+              "section": "Overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/QUICKSTART.en.md",
+              "section": "Step 2: Connect an AI Model in 30 Seconds",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/zhouxiaoka/autoclip/blob/2006b0ef80e0d3704c4c5734b2c78bf3f003311a/docs/USER_INSTALLATION_GUIDE.en.md",
+              "section": "Choose how to run AutoClip",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "requested_full_name": "stablyai/orca",
+      "weekly_stars": 15240,
+      "repository": {
+        "id": 1183888342,
+        "full_name": "stablyai/orca",
+        "html_url": "https://github.com/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "stargazers_count": 161577,
+        "forks_count": 10391,
+        "topics": [
+          "agent-ide",
+          "ai-agents",
+          "automation",
+          "bot",
+          "claude-code",
+          "codex",
+          "ghostty",
+          "grok-bot",
+          "hermes-agent",
+          "mobile-app",
+          "muse",
+          "openclaw",
+          "opencode",
+          "orchestration",
+          "pi",
+          "runtime",
+          "swarm",
+          "terminal",
+          "worktrees",
+          "yc-backed"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/stablyai/orca"
+      },
+      "introduction": {
+        "text": "Orca는 자신의 구독 (예 : Claude Code, Grok, Agy, Codex)과 봇의 함대를 실행합니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/stablyai/orca"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "5cf54f1f85065ef1d58074211977e75cf77fa987",
+        "commit": "ff0c8bfdbc20e55d84f9767fb41a34d159a52f08",
+        "path": "README.md",
+        "source_url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+        "fetched_at": "2026-12-07T08:34:13.196058+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "5cf54f1f85065ef1d58074211977e75cf77fa987",
+        "repository_id": 1183888342,
+        "features": [
+          {
+            "heading": "Orca Bots",
+            "original": "Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.",
+            "source_url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+            "text": "Slack, 선형 또는 GitHub에서 봇을 요청하여 버그를 수정하고 테스트 된 풀 요청으로 돌아옵니다. 자체 Claude Code 또는 Codex에서 실행됩니다. Orca에서 작업을 열고 검토하거나 단계.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Desktop — macOS, Windows, Linux",
+            "original": "Download from orca.dev - Or grab a build directly: macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds",
+            "source_url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+            "text": "orca.dev - 또는 직접 빌드를 잡아 : macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · 모든 빌드",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [],
+        "install_code": null,
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (ff0c8bfdbc20)",
+            "url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+          "repository_id": 1183888342,
+          "readme_sha": "5cf54f1f85065ef1d58074211977e75cf77fa987",
+          "advantages": [
+            {
+              "heading": "Orca Bots",
+              "original": "Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.",
+              "source_url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+              "text": "Slack, 선형 또는 GitHub에서 봇을 요청하여 버그를 수정하고 테스트 된 풀 요청으로 돌아옵니다. 자체 Claude Code 또는 Codex에서 실행됩니다. Orca에서 작업을 열고 검토하거나 단계.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Orca Bots"
+            }
+          ],
+          "limitations": [],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 0,
+          "sources": [
+            {
+              "url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+              "sha": "5cf54f1f85065ef1d58074211977e75cf77fa987",
+              "commit": "ff0c8bfdbc20e55d84f9767fb41a34d159a52f08",
+              "bytes": 21971
+            }
+          ],
+          "command_checks": [],
+          "excerpts_checked": 3,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+              "section": "Orca Bots",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+              "section": "Desktop — macOS, Windows, Linux",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/stablyai/orca/blob/ff0c8bfdbc20e55d84f9767fb41a34d159a52f08/README.md",
+              "section": "Orca Bots",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "requested_full_name": "thesysdev/openui",
+      "weekly_stars": 3232,
+      "repository": {
+        "id": 897268988,
+        "full_name": "thesysdev/openui",
+        "html_url": "https://github.com/thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "stargazers_count": 19782,
+        "forks_count": 1495,
+        "topics": [
+          "ag-ui",
+          "agent",
+          "agents",
+          "ai",
+          "generative-ui",
+          "javascript",
+          "langchain",
+          "llm",
+          "mastra",
+          "react"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/thesysdev/openui"
+      },
+      "introduction": {
+        "text": "Generative UI의 개방형 표준",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/thesysdev/openui"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "b609e3c75939ae9308206a6b7eff59c573165cf7",
+        "commit": "026b3d6e57e47c9cdc6fcfc1905210c863f10296",
+        "path": "README.md",
+        "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+        "fetched_at": "2026-12-07T08:34:15.423250+00:00",
+        "documents": [
+          {
+            "sha": "59f32e535e4c3a3f2380f47f1bd4b8132c6590f8",
+            "path": "examples/README.md",
+            "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/examples/README.md"
+          }
+        ]
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "b609e3c75939ae9308206a6b7eff59c573165cf7",
+        "repository_id": 897268988,
+        "features": [
+          {
+            "heading": "Introduction",
+            "original": "src=\"./assets/banner.png\" alt=\"OpenUI - The Open Standard for Generative UI\" width=\"100%\" style=\"cursor: pointer;\" >",
+            "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+            "text": "src=\"./assets/banner.png\" alt=\"OpenUI - 생성 UI를 위한 열린 기준\" width=\"100%\" style=\"cursor: pointer;\" >",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "OpenUI - The Open Standard for Generative UI",
+            "original": "Docs · Playground · Discord · Contributing",
+            "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+            "text": "Docs · 놀이터 · Discord · 기여",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Quick Start",
+            "original": "What this gives you:",
+            "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+            "text": "이것이 당신에게주는 것 :",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Install",
+            "original": "The skill covers component library design, OpenUI Lang syntax, system prompt generation, the Renderer, SDK packages, and debugging malformed LLM output.",
+            "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+            "text": "기술에는 구성 요소 라이브러리 디자인, OpenUI Lang 구문, 시스템 프롬프트 생성, Renderer, SDK 패키지 및 디버깅 malformed LLM 출력을 포함합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [
+          {
+            "heading": "Run and verify",
+            "original": "Enter the application directory you want to run, then use your preferred package manager:",
+            "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/examples/README.md",
+            "text": "실행하려는 응용 디렉토리를 입력 한 다음 선호된 패키지 관리자를 사용하십시오.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Run and verify",
+            "original": "Repository maintainers can install every application from the repository root with:",
+            "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/examples/README.md",
+            "text": "저장소 유지자는 저장소 루트에서 모든 응용 프로그램을 설치할 수 있습니다:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "install_code": {
+          "language": "bash",
+          "code": "npx @openuidev/cli@latest create --name genui-chat-app",
+          "context": "",
+          "heading": "Quick Start",
+          "heading_path": [
+            "OpenUI - The Open Standard for Generative UI",
+            "Quick Start"
+          ],
+          "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md"
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (026b3d6e57e4)",
+            "url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md"
+          },
+          {
+            "title": "examples/README.md",
+            "url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/examples/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+          "repository_id": 897268988,
+          "readme_sha": "b609e3c75939ae9308206a6b7eff59c573165cf7",
+          "advantages": [
+            {
+              "heading": "Introduction",
+              "original": "src=\"./assets/banner.png\" alt=\"OpenUI - The Open Standard for Generative UI\" width=\"100%\" style=\"cursor: pointer;\" >",
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "text": "src=\"./assets/banner.png\" alt=\"OpenUI - 생성 UI를 위한 열린 기준\" width=\"100%\" style=\"cursor: pointer;\" >",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Introduction"
+            },
+            {
+              "heading": "OpenUI - The Open Standard for Generative UI",
+              "original": "Docs · Playground · Discord · Contributing",
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "text": "Docs · 놀이터 · Discord · 기여",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "OpenUI - The Open Standard for Generative UI"
+            }
+          ],
+          "limitations": [],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 2,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "sha": "b609e3c75939ae9308206a6b7eff59c573165cf7",
+              "commit": "026b3d6e57e47c9cdc6fcfc1905210c863f10296",
+              "bytes": 16842
+            },
+            {
+              "url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/examples/README.md",
+              "sha": "59f32e535e4c3a3f2380f47f1bd4b8132c6590f8",
+              "commit": "026b3d6e57e47c9cdc6fcfc1905210c863f10296",
+              "bytes": 11847
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "nonempty_lines": 1
+            }
+          ],
+          "excerpts_checked": 8,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "section": "Introduction",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "section": "OpenUI - The Open Standard for Generative UI",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "section": "Quick Start",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "section": "Install",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/examples/README.md",
+              "section": "Run and verify",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/examples/README.md",
+              "section": "Run and verify",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "section": "Introduction",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/thesysdev/openui/blob/026b3d6e57e47c9cdc6fcfc1905210c863f10296/README.md",
+              "section": "OpenUI - The Open Standard for Generative UI",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "requested_full_name": "elementalsouls/Claude-BugHunter",
+      "weekly_stars": 7983,
+      "repository": {
+        "id": 1229774092,
+        "full_name": "elementalsouls/Claude-BugHunter",
+        "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "stargazers_count": 36060,
+        "forks_count": 3542,
+        "topics": [
+          "ai-security",
+          "anthropic",
+          "application-security",
+          "bug-bounty",
+          "bugbounty",
+          "bugcrowd",
+          "claude",
+          "claude-code",
+          "claude-skills",
+          "ethical-hacking",
+          "hackerone",
+          "offensive-security",
+          "pentesting",
+          "red-team",
+          "security-tools",
+          "web-security"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/elementalsouls/Claude-BugHunter"
+      },
+      "introduction": {
+        "text": "버그 사냥 및 외부 레드 팀 작업을위한 클로드 코드 기술 번 - 85 기술, 16 슬래시 명령, 681 24 코어 취약점 클래스를 통해 curated-report 패턴, 플러스 기업 정체 + 인프라 공격 매트릭스.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "7efb78c6e0b6aa5154e44d9713a13cf355fd5898",
+        "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+        "path": "README.md",
+        "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+        "fetched_at": "2026-12-07T08:34:18.274713+00:00",
+        "documents": [
+          {
+            "sha": "82c93c5e5c02cf052f6a993f16c0b5ce3b70c846",
+            "path": "INSTALL.md",
+            "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/INSTALL.md"
+          },
+          {
+            "sha": "63b6642ad1581c035c10ec5ef16198ce5a5b9c6f",
+            "path": "USAGE.md",
+            "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md"
+          }
+        ]
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "7efb78c6e0b6aa5154e44d9713a13cf355fd5898",
+        "repository_id": 1229774092,
+        "features": [
+          {
+            "heading": "1. Architecture overview",
+            "original": "The stack maps to a 6-phase bug-bounty workflow. Each phase has its own skill set; skills compose left-to-right through the workflow.",
+            "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+            "text": "스택 맵은 6단계 버그 현상 워크플로우입니다. 각 단계는 자신의 기술 세트를 가지고 있습니다; 작업 흐름을 통해 왼쪽에 오른쪽을 구성.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "1. Architecture overview",
+            "original": "See docs/architecture.md for a more detailed breakdown.",
+            "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+            "text": "자세한 내역은 docs/architecture.md를 참조하십시오.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Quickstart",
+            "original": "Option A — install as a Claude Code plugin (recommended). From inside Claude Code:",
+            "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+            "text": "Option A - Claude Code 플러그인 설치 (추천). 내부 Claude 코드에서:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Quickstart",
+            "original": "What each install path gives you:",
+            "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+            "text": "각 설치 경로는 다음과 같습니다:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [
+          {
+            "heading": "What is this bundle, in plain English?",
+            "original": "It's a collection of 85 markdown files (called skills) that turn Claude Code into a methodical bug-hunting assistant.",
+            "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+            "text": "Claude Code를 방법의 버그 헌팅 조수로 턴하는 85 Markdown 파일 (위탁 기술)의 모음입니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "Your first 30 minutes",
+            "original": "The last line should print:",
+            "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+            "text": "마지막 선은 인쇄해야 합니다:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "install_code": {
+          "language": "text",
+          "code": "/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
+          "context": "Option A — install as a Claude Code plugin (recommended). From inside Claude Code:",
+          "heading": "Quickstart",
+          "heading_path": [
+            "claude-bughunter",
+            "Quickstart"
+          ],
+          "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+          "context_translation": {
+            "text": "Option A - Claude Code 플러그인 설치 (추천). 내부 Claude 코드에서:",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (82f130667e74)",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md"
+          },
+          {
+            "title": "INSTALL.md",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/INSTALL.md"
+          },
+          {
+            "title": "USAGE.md",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+          "repository_id": 1229774092,
+          "readme_sha": "7efb78c6e0b6aa5154e44d9713a13cf355fd5898",
+          "advantages": [
+            {
+              "heading": "1. Architecture overview",
+              "original": "The stack maps to a 6-phase bug-bounty workflow. Each phase has its own skill set; skills compose left-to-right through the workflow.",
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+              "text": "스택 맵은 6단계 버그 현상 워크플로우입니다. 각 단계는 자신의 기술 세트를 가지고 있습니다; 작업 흐름을 통해 왼쪽에 오른쪽을 구성.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "1. Architecture overview"
+            },
+            {
+              "heading": "1. Architecture overview",
+              "original": "See docs/architecture.md for a more detailed breakdown.",
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+              "text": "자세한 내역은 docs/architecture.md를 참조하십시오.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "1. Architecture overview"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "Slash 명령, 플러그인 마켓 플레이스 및 /hunt 엔진은 Claude-Code-only입니다. 다른 하네스는 기술 지식 + Burp MCP를 얻습니다. 전체 세부사항과 per-harness MCP 스니펫: docs/multi-harness.md.",
+              "original": "Slash commands, the plugin marketplace, and the /hunt engine are Claude-Code-only; other harnesses get the skill knowledge + Burp MCP. Full details and per-harness MCP snippets: docs/multi-harness.md.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Run on other harnesses (OpenCode · Codex · Hermes · Google AntiGravity)",
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/INSTALL.md"
+            },
+            {
+              "text": "Burp Suite Pro를 사용하지 않으면이 단계를 건너 뛸 수 있습니다. 뭉치는 컬 전용 형태 (cbh recon target.com 등)에서 정밀한 작동합니다. Burp를 채택하면 나중에 설정하십시오.",
+              "original": "Skip this step if you don't have Burp Suite Pro. The bundle works fine in curl-only mode (cbh recon target.com etc.). Set this up later when/if you adopt Burp.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Step 3 — (Optional) Set up Burp MCP",
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/INSTALL.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 3,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/INSTALL.md",
+              "sha": "82c93c5e5c02cf052f6a993f16c0b5ce3b70c846",
+              "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+              "bytes": 11177
+            },
+            {
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+              "sha": "7efb78c6e0b6aa5154e44d9713a13cf355fd5898",
+              "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+              "bytes": 23723
+            },
+            {
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+              "sha": "63b6642ad1581c035c10ec5ef16198ce5a5b9c6f",
+              "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+              "bytes": 26467
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+              "nonempty_lines": 2
+            }
+          ],
+          "excerpts_checked": 10,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+              "section": "1. Architecture overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+              "section": "1. Architecture overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+              "section": "Quickstart",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/README.md",
+              "section": "Quickstart",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+              "section": "What is this bundle, in plain English?",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+              "section": "Your first 30 minutes",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+              "section": "1. Architecture overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/USAGE.md",
+              "section": "1. Architecture overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/INSTALL.md",
+              "section": "Run on other harnesses (OpenCode · Codex · Hermes · Google AntiGravity)",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/82f130667e74cbe6cb41430df3c3e3f5fbc75628/INSTALL.md",
+              "section": "Step 3 — (Optional) Set up Burp MCP",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "requested_full_name": "kunkundi/crossdesk",
+      "weekly_stars": 2822,
+      "repository": {
+        "id": 720999514,
+        "full_name": "kunkundi/crossdesk",
+        "html_url": "https://github.com/kunkundi/crossdesk",
+        "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+        "language": "C++",
+        "stargazers_count": 12205,
+        "forks_count": 1353,
+        "topics": [
+          "cli",
+          "cplusplus",
+          "dsh-plugin",
+          "libdatachannel",
+          "mcp",
+          "remote-control",
+          "remote-desktop",
+          "rtc",
+          "rtp",
+          "slint",
+          "video-streaming",
+          "web-client",
+          "webrtc",
+          "xmake"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "default_branch": "dev",
+        "metadata_url": "https://api.github.com/repos/kunkundi/crossdesk"
+      },
+      "introduction": {
+        "text": "C++ 기반 프로젝트이며, 공식 소개와 사용 예시는 아래 원문에서 읽으실 수 있습니다.",
+        "detail": "",
+        "method": "GitHub 공개 메타데이터·원문 병기",
+        "source_url": "https://github.com/kunkundi/crossdesk"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "f71ebdba115336a6a646ba60c4a55ffedc002d73",
+        "commit": "024b87d3decd72512bee46dec402dda8b10cbbce",
+        "path": "README.md",
+        "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+        "fetched_at": "2026-12-07T08:34:22.874431+00:00",
+        "documents": [
+          {
+            "sha": "772f07b94485cdad5f0c486c22effd2d6d859a7f",
+            "path": "apps/mcp/README.md",
+            "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/apps/mcp/README.md"
+          },
+          {
+            "sha": "2cfb5bb71ad5684500703a615c488279ea5413cf",
+            "path": "docs/USER_GUIDE_EN.md",
+            "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/docs/USER_GUIDE_EN.md"
+          }
+        ]
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "f71ebdba115336a6a646ba60c4a55ffedc002d73",
+        "repository_id": 720999514,
+        "features": [
+          {
+            "heading": "Overview",
+            "original": "CrossDesk connects your computers from desktop, browser, mobile, and terminal clients, with a desktop wall for viewing and controlling multiple devices together. It is built on MiniRTC and supports self-hosting.",
+            "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+            "text": "CrossDesk는 데스크톱, 브라우저, 모바일 및 터미널 클라이언트에서 컴퓨터를 연결하여 여러 기기를 시청하고 제어할 수 있는 데스크톱 벽과 함께 연결합니다. MiniRTC에 내장되어 자체 호스팅을 지원합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "audience": [],
+        "installation": [
+          {
+            "heading": "Install from npm and connect",
+            "original": "You can also use npx without a global installation. The first run downloads the matching platform package:",
+            "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+            "text": "글로벌 설치 없이 npx도 사용할 수 있습니다. 첫 번째 실행은 일치하는 플랫폼 패키지를 다운로드 :",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          },
+          {
+            "heading": "下载安装包",
+            "original": "DSH 和 Codex 都使用下表中的平台安装包，其中已包含所需的原生程序。",
+            "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/apps/mcp/README.md",
+            "text": "",
+            "method": "원문 병기"
+          }
+        ],
+        "examples": [
+          {
+            "heading": "使用示例",
+            "original": "连接后直接向 Agent 描述要做的事情：",
+            "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/apps/mcp/README.md",
+            "text": "",
+            "method": "원문 병기"
+          }
+        ],
+        "install_code": {
+          "language": "sh",
+          "code": "npm install -g @chunkdash/crossdesk-cli@latest\ncrossdesk-cli doctor --json\ncrossdesk-cli 123456789",
+          "context": "Install Node.js 22 or later and npm, then get @chunkdash/crossdesk-cli. npm selects the native executable for your OS and CPU architecture; Xmake and a C++ toolchain are not required.",
+          "heading": "Install from npm and connect",
+          "heading_path": [
+            "Terminal client CLI",
+            "Install from npm and connect"
+          ],
+          "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+          "context_translation": {
+            "text": "Node.js 22 이상 및 npm을 설치하면 @chunkdash/crossdesk-cli를 얻습니다. npm는 OS 및 CPU 아키텍처에 대한 기본 실행을 선택합니다. Xmake 및 C++ 도구 체인은 필요하지 않습니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (024b87d3decd)",
+            "url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md"
+          },
+          {
+            "title": "apps/mcp/README.md",
+            "url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/apps/mcp/README.md"
+          },
+          {
+            "title": "docs/USER_GUIDE_EN.md",
+            "url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/docs/USER_GUIDE_EN.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+          "repository_id": 720999514,
+          "readme_sha": "f71ebdba115336a6a646ba60c4a55ffedc002d73",
+          "advantages": [
+            {
+              "heading": "Overview",
+              "original": "CrossDesk connects your computers from desktop, browser, mobile, and terminal clients, with a desktop wall for viewing and controlling multiple devices together. It is built on MiniRTC and supports self-hosting.",
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+              "text": "CrossDesk는 데스크톱, 브라우저, 모바일 및 터미널 클라이언트에서 컴퓨터를 연결하여 여러 기기를 시청하고 제어할 수 있는 데스크톱 벽과 함께 연결합니다. MiniRTC에 내장되어 자체 호스팅을 지원합니다.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Overview"
+            }
+          ],
+          "limitations": [
+            {
+              "text": "다시 설치하기 전에 응용 프로그램 데이터를 삭제하거나 다른 컴퓨터로 이동하여 ID 백업 및 마이그레이션 (중국)을 참조하십시오. ID와 비밀번호는 단독으로 경계 데스크탑 정체성을 복원할 수 없습니다. 변경된 정체성은 다시 페어링되어야 합니다.",
+              "original": "Before reinstalling, clearing application data, or moving to another computer, see identity backup and migration (Chinese). An ID and password alone cannot restore a bound desktop identity; a changed identity must be paired again.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Allow only trusted devices (optional)",
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md"
+            },
+            {
+              "text": "호스트의 9자리 장치 ID로 123456789을 교체하고 숨겨진 프롬프트에서 암호를 입력하십시오. 연결은 읽기 전용, 조용한 모드에서 시작; 의사는 연결없이 로컬 환경을 확인합니다. 업데이트하려면 npm install -g @chunkdash/crossdesk-cli@latest를 다시 실행하십시오.",
+              "original": "Replace 123456789 with the host's 9-digit device ID and enter its password at the hidden prompt. Connections start in read-only, silent mode; doctor checks the local environment without connecting. To update, run npm install -g @chunkdash/crossdesk-cli@latest again.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Install from npm and connect",
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 3,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+              "sha": "f71ebdba115336a6a646ba60c4a55ffedc002d73",
+              "commit": "024b87d3decd72512bee46dec402dda8b10cbbce",
+              "bytes": 34586
+            },
+            {
+              "url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/apps/mcp/README.md",
+              "sha": "772f07b94485cdad5f0c486c22effd2d6d859a7f",
+              "commit": "024b87d3decd72512bee46dec402dda8b10cbbce",
+              "bytes": 13937
+            },
+            {
+              "url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/docs/USER_GUIDE_EN.md",
+              "sha": "2cfb5bb71ad5684500703a615c488279ea5413cf",
+              "commit": "024b87d3decd72512bee46dec402dda8b10cbbce",
+              "bytes": 61643
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+              "nonempty_lines": 3
+            }
+          ],
+          "excerpts_checked": 7,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+              "section": "Overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+              "section": "Install from npm and connect",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/apps/mcp/README.md",
+              "section": "下载安装包",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/apps/mcp/README.md",
+              "section": "使用示例",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+              "section": "Overview",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+              "section": "Allow only trusted devices (optional)",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/kunkundi/crossdesk/blob/024b87d3decd72512bee46dec402dda8b10cbbce/README.md",
+              "section": "Install from npm and connect",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    },
+    {
+      "rank": 10,
+      "requested_full_name": "cathrynlavery/diagram-design",
+      "weekly_stars": 4658,
+      "repository": {
+        "id": 1212769188,
+        "full_name": "cathrynlavery/diagram-design",
+        "html_url": "https://github.com/cathrynlavery/diagram-design",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "language": "HTML",
+        "stargazers_count": 80081,
+        "forks_count": 5599,
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "codex",
+          "data-visualization",
+          "diagrams",
+          "drawio",
+          "mermaid",
+          "svg"
+        ],
+        "archived": false,
+        "disabled": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "default_branch": "main",
+        "metadata_url": "https://api.github.com/repos/cathrynlavery/diagram-design"
+      },
+      "introduction": {
+        "text": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder 및 Pi용 편집 다이어그램 디자인. 54 다이어그램 유형. 자체 유지 HTML + SVG. 그림자 없음. 메마이드 사면 없음.",
+        "detail": "",
+        "method": "Argos Translate en→ko 1.1 기계번역",
+        "source_url": "https://github.com/cathrynlavery/diagram-design"
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "1516918d8e5040d73135ee9f1efcc0942a0f66ab",
+        "commit": "bba73a8115d619bf7b48256b1bf81d5351f26463",
+        "path": "README.md",
+        "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+        "fetched_at": "2026-12-07T08:34:26.982947+00:00",
+        "documents": []
+      },
+      "guide": {
+        "method": "공식 README 구간 추출·한국어 번역",
+        "readme_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+        "checked_at": "2026-12-07",
+        "readme_sha": "1516918d8e5040d73135ee9f1efcc0942a0f66ab",
+        "repository_id": 1212769188,
+        "features": [],
+        "audience": [
+          {
+            "heading": "When *not* to use this skill",
+            "original": "Before drawing, ask: *would a reader learn more from this than from a well-written paragraph?* If no, don't draw.",
+            "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+            "text": "그리기 전에, 요청 : * 독자가 잘 쓰기 단락에서이보다 더 많은 것을 배울 수 있습니까? * 그렇지 않다면",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "installation": [
+          {
+            "heading": "Install",
+            "original": "Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:",
+            "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+            "text": "Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf 및 Amp를 포함한 에이전트 스킬을 읽는 호스트와 함께 작동합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        ],
+        "examples": [],
+        "install_code": {
+          "language": "bash",
+          "code": "npx skills add cathrynlavery/diagram-design",
+          "context": "Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:",
+          "heading": "Install",
+          "heading_path": [
+            "Install"
+          ],
+          "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+          "context_translation": {
+            "text": "Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf 및 Amp를 포함한 에이전트 스킬을 읽는 호스트와 함께 작동합니다.",
+            "method": "Argos Translate en→ko 1.1 기계번역"
+          }
+        },
+        "example_code": null,
+        "sources": [
+          {
+            "title": "공식 README (bba73a8115d6)",
+            "url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md"
+          }
+        ],
+        "assessment": {
+          "method": "제작자 문서의 해당 구간 발췌·CPU 번역",
+          "origin": "extracted",
+          "checked_at": "2026-12-07",
+          "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+          "repository_id": 1212769188,
+          "readme_sha": "1516918d8e5040d73135ee9f1efcc0942a0f66ab",
+          "advantages": [],
+          "limitations": [
+            {
+              "text": "공식 빌드는 이 저장소에만 있습니다. LittleMight, Cathryn Lavery의 회사, 플러그인 디렉토리 목록을 게시; 다른 이름의 목록은 비공식 사본입니다. PRIVACY.md는 기술이 네트워크에 보내는 것을 나열합니다.",
+              "original": "Official builds come only from this repository. LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy. PRIVACY.md lists what the skill sends over the network.",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Install",
+              "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md"
+            },
+            {
+              "text": "Claude Desktop의 기술 업로드는 200 개 이상의 파일이있는 ZIP을 거부하므로 전체 기술 / 다이어그램 디자인 / 트리는 수입 할 수 없습니다. 체크 아웃에서, 경계 ZIP을 구축:",
+              "original": "Claude Desktop's skill upload rejects a ZIP with more than 200 files, so the full skills/diagram-design/ tree cannot be imported as-is. From a checkout, build a bounded ZIP:",
+              "method": "Argos Translate en→ko 1.1 기계번역",
+              "section": "Install",
+              "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md"
+            }
+          ],
+          "comparison": [],
+          "selection": [],
+          "table": null,
+          "official_competitors": [],
+          "advantages_basis": "공식 문서에 명시된 지원 기능입니다."
+        },
+        "source_checks": {
+          "documents_checked": 1,
+          "commands_checked": 1,
+          "sources": [
+            {
+              "url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+              "sha": "1516918d8e5040d73135ee9f1efcc0942a0f66ab",
+              "commit": "bba73a8115d619bf7b48256b1bf81d5351f26463",
+              "bytes": 63793
+            }
+          ],
+          "command_checks": [
+            {
+              "field": "install_code",
+              "mode": "contiguous_fenced_excerpt",
+              "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+              "nonempty_lines": 1
+            }
+          ],
+          "excerpts_checked": 4,
+          "excerpt_checks": [
+            {
+              "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+              "section": "When *not* to use this skill",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+              "section": "Install",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+              "section": "Install",
+              "mode": "parsed_paragraph_presence"
+            },
+            {
+              "source_url": "https://github.com/cathrynlavery/diagram-design/blob/bba73a8115d619bf7b48256b1bf81d5351f26463/README.md",
+              "section": "Install",
+              "mode": "parsed_paragraph_presence"
+            }
+          ],
+          "unchecked_urls": [],
+          "scope": "고정판 문서·앵커·명령·발췌 문장의 원문 존재만 확인합니다. 외부 링크 도달 여부, 번역·해석의 정확성, 명령 실행 결과는 검증하지 않습니다."
+        }
+      }
+    }
+  ]
+}
