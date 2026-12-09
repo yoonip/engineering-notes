@@ -1,20 +1,20 @@
 # 기술 동향 새 자료
 
-반영: 2026-12-08 17:31 KST
+반영: 2026-12-10 06:35 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## SW중심사회 · 2026년 11월호
+## SW중심사회 · 2026년 12월호
 
-> 목차: 데이터 기반 가상융합\(XR\) 기술 콘텐츠 글로벌 동향 분석 중간-이호준 신뢰성 있는 사회 인프라의 AX를 위한 뉴로심볼릭 에이전틱 AI 컴퓨팅 산업…
+> 목차: 중규모 기업의 DX,어떤 SW 인력이 필요한가? : DX 단계와 성숙도 영역에 따른 인력 구성과 지원 방안 중간-이호준 지역 주력 산업과…
 
-출처: [SPRi SW중심사회](<https://www.spri.kr/>) · [원문](<https://www.spri.kr/posts/view/24044?code=magazine>) · 공식 페이지 표기일: 2026-11-24
+출처: [SPRi SW중심사회](<https://www.spri.kr/>) · [원문](<https://www.spri.kr/posts/view/24049?code=magazine>) · 공식 페이지 표기일: 2026-12-09
 
-[발행 기관의 PDF](<https://www.spri.kr/download/23922>)
+[발행 기관의 PDF](<https://www.spri.kr/download/23929>)
 
-가져온 시각: 2026-12-08 17:31:03 KST
+가져온 시각: 2026-12-10 06:35:00 KST
 
 수집 경로: [공식 목록·피드](<https://www.spri.kr/posts?code=magazine>) · 방법: 공식 간행물 목록·상세 목차
 
