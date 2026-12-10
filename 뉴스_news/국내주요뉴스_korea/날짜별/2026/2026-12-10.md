@@ -1,8 +1,24 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-10 05:59 KST
+갱신: 2026-12-10 18:38 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
+
+## \[속보\] 조희대 탄핵안 국회 통과…사상 초유 대법원장 탄핵심판 절차 개시
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008887526&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-10 18:17 KST · 작성·제공: young12\(이기영 에디터\)
+
+## 曺대법원장 파면될만큼 '중대 위법'있었나…헌법학자들 견해는
+
+> 조희대 대법원장에 대한 탄핵소추안이 10일 국회를 통과하면서 조 대법원장의 파면 여부는 헌법재판소 판단...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261210125800004>) · 2026-12-10 18:10 KST · 작성·제공: 김빛나
+
+## 초유의 대법원장 탄핵심판 맡은 헌재…의결서 받는 순간 개시
+
+> 10일 조희대 대법원장의 탄핵 소추로 헌법재판소가 헌정사상 초유의 대법원장 탄핵 심판을 맡게 됐다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261210074600004>) · 2026-12-10 18:10 KST · 작성·제공: 이영섭
 
 ## \[한국은 지금\] 범여권 5개 정당, 대법원장 탄핵소추안 국회 제출, 10일 표결 예정
 
@@ -10,11 +26,35 @@
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/korean-peninsula-12-09-26/8232963.html>) · 2026-12-10 03:07 KST · 작성·제공: voadigital@voanews.com \(윤국한\)
 
+## \[속보\] 탄핵소추안, 與주도로 처리…조희대 대법원장 직무정지
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261210135700001>) · 2026-12-10 18:02 KST · 작성·제공: 김남권
+
+## \[속보\] '曺탄핵안' 국회 통과…사상 초유 대법원장 탄핵심판 절차 개시
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261210135300001>) · 2026-12-10 18:02 KST · 작성·제공: 김남권
+
+## \[속보\]조희대 탄핵안 가결…헌정사 초유의 대법원장 직무정지
+
+> 조희대 대법원장에 대한 탄핵소추안이 10일 더불어민주당 등 범여권 주도로 국회 본회의를 통과했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261210/135178142/2>) · 2026-12-10 18:02 KST
+
 ## 탄핵 → 국조 → 탄핵…갈팡질팡하다 '속도전' 나선 배경
 
 > 조희대 대법원장 탄핵은 이미 작년부터 언급돼 왔습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008885575&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-09 22:20 KST · 작성·제공: spirit@sbs.co.kr\(김관진 기자\)
+
+## \[속보\]조희대 “탄핵소추안 의결 유감…법원 흔들림 없이 직무 수행하라”
+
+> \[속보\]조희대 “탄핵소추안 의결 유감…법원 흔들림 없이 직무 수행하라”
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261210/135179811/1>) · 2026-12-10 18:36 KST
+
+## \[속보\] 조희대 "비상계엄 때 간부회의서 일체 응하지 말 것 지시"
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261210187400004>) · 2026-12-10 18:31 KST · 작성·제공: 이영섭
 
 ## 與 “李 파기환송, 한덕수 대선출마 명분 활용… 曺 선거 개입” 주장
 
@@ -22,11 +62,19 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261210/135173298/2>) · 2026-12-10 04:30 KST
 
+## \[속보\] 조희대 대법원장 "저로 인해 심려 끼쳐드린 점 송구"
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261210187300004>) · 2026-12-10 18:30 KST · 작성·제공: 이영섭
+
 ## 헌법재판관 9명중 6명 찬성땐 曺 탄핵
 
 > 조희대 대법원장에 대한 탄핵소추안이 국회를 통과한다면 헌법재판소는 탄핵 심판 변론을 거쳐 인용 또는 기각 여부를 결정한다.
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261210/135173296/2>) · 2026-12-10 04:30 KST
+
+## '의장실 앞 저지 농성' 국힘 의원 9명 부상…구급차 이송
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008887504&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-10 17:53 KST · 작성·제공: young12\(이기영 에디터\)
 
 ## 與, 오늘 曺탄핵안 표결 추진…헌정사 첫 탄핵안 가결 초읽기
 
