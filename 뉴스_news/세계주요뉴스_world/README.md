@@ -1,114 +1,68 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-10 18:38 KST
+갱신: 2026-12-11 12:28 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
-## \[속보\] 워시 "인플레 여전히 높아…금리인상, 물가 2% 제때 복귀 도움"
+## 中-프랑스 외교장관 회담…中-유럽 무역갈등·우크라전 논의
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261210009200072>) · 2026-12-10 04:39 KST · 작성·제공: 김연숙
+> 중국과 프랑스의 외교장관이 베이징에서 만나 중국-유럽연합\(EU\)의 무역 갈등과 우크라이나 전쟁 등 이슈에 ...
 
-## 트럼프가 조롱한 노벨평화상 필라이 "ICC, 존속할 것으로 확신"
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261211086200083>) · 2026-12-11 12:14 KST · 작성·제공: 정성조
 
-> 국제법 수호에 기여한 공로로 올해 노벨평화상 수상자로 선정된 나비 필라이\(85\) 전 국제형사재판소\(ICC\)...
+## 中, 美국방수권법 추진·EU 무역방어 조치에 반발…맞대응 예고
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261210013200098>) · 2026-12-10 05:33 KST · 작성·제공: 현윤경
+> 중국이 미국의 대\(對\)중국 첨단 반도체 수출통제 강화 입법 추진과 유럽연합\(EU\)의 새로운 무역 방어 조치...
 
-## TSMC창업자, 해외이전 언급하다 "대만 전력 부족"…당국 반박\(종합\)
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261211052500083>) · 2026-12-11 10:01 KST · 작성·제공: 김현정
 
-> 세계 최대 파운드리\(반도체 위탁생산\) 업체 대만 TSMC의 모리스 창\(장중머우\) 창업자가 최근 인터뷰에서 ...
+## 정치권과 갈등설 우크라 중앙은행 총재 사임…"독립성 지켜야"
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261210151451089>) · 2026-12-10 17:55 KST · 작성·제공: 차병섭
+> 러시아와의 전쟁 기간 우크라이나 중앙은행을 이끌어온 안드리 피시니 총재가 정치권과 갈등설 속에 사임을 발표했다...
 
-## 美국무 "반도체 유출·수출통제 위반, 완전하고 철저히 조사"
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261211074200009>) · 2026-12-11 11:14 KST · 작성·제공: 고현실
 
-> 마코 루비오 미국 국무부 장관은 9일\(현지시간\) 엔비디아의 첨단 인공지능\(AI\) 반도체가 중국으로 밀반출된...
+## \[단독\]美헌법학 권위자 “판결 이유로 대법원장 탄핵…민주주의 후퇴 국가서 나타나는 일”
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261210004800071>) · 2026-12-10 03:22 KST · 작성·제공: 홍정규
+> “설령 인기가 없는 판결이라 하더라도 사법적 판단을 이유로 대법원장을 탄핵하는 것은 위험한 선례를 남기고 법치주의를 위협하는 행위다.”
 
-## 인니 역대급 산불 피해 규모 350만㏊로 늘어…서울 면적 58배
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261211/135183311/1>) · 2026-12-11 12:16 KST
 
-> 올해 인도네시아에서 발생한 대규모 산불로 서울 면적의 58배에 달하는 350㏊\(헥타르·1㏊는 1만㎡\)가 ...
+## 이스라엘 의회, 아이젠코트의 중도좌파 정부 승인…네타냐후 축출
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261210148900104>) · 2026-12-10 15:38 KST · 작성·제공: 손현규
+> 이스라엘 의회가 가디 아이젠코트 야샤르당 대표가 이끄는 중도 성향의 연립정부를 승인했습니다.
 
-## ASML, 美매치법안 진전에 '자해·무역전쟁 촉발' 경고
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/israel-new-government/8233803.html>) · 2026-12-11 11:17 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
-> 네덜란드의 세계적 반도체 장비업체 ASML이 중국에 대한 미국의 수출통제가 중국만 이롭게 할 것이며 통상분쟁을...
+## 유엔 "전 세계 인권 위협 커지고 있다" 경고
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261210073800009>) · 2026-12-10 11:01 KST · 작성·제공: 설원태
+> 유엔이 세계 인권의 날을 맞아 전 세계에서 인권이 위협받고 있다고 경고했습니다.
 
-## 이란, 압박 속 에너지 절약 위해 관공서 하루 폐쇄
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/human-rights-day-/8233548.html>) · 2026-12-11 06:01 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
-> 미 재무부가 가혹한 경제 제재와 압박으로 이란이 경기 침체에 빠져들고 있다고 밝힌 가운데, 이란 당국이 9일 하루 동안 관공서를 폐쇄하도록 명령했습니다.
+## 미국, 콜롬비아 대통령 겨냥한 테러 의심 공격 규탄
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-iran-120926/8232993.html>) · 2026-12-10 03:54 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+> 미국 고위 당국자들이 콜롬비아 대통령을 겨냥한 것으로 추정되는 폭발물 드론 공격을 강력히 규탄했습니다.
 
-## 러시아, 우크라이나 자포리자·도네츠크 지역 진격 주장…미사일·드론 공격
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/colombia-president-attack-us-response-/8233543.html>) · 2026-12-11 05:49 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
-> 러시아가 우크라이나 동부와 남부 전선에서 영토 장악을 확대하고 있다고 주장했습니다.
+## 美타임 ‘올해의 인물’ 앤트로픽 CEO 다리오 아모데이
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-russia-ukraine-1209/8233021.html>) · 2026-12-10 04:48 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+> “새로운 시대의 가능성과 위험성에 목소리를 내고 시대를 규정할 경쟁을 이끌었다.”
 
-## ‘세계인권선언…78 년의 발자취와 오늘의 의미
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261211/135183346/1>) · 2026-12-11 12:24 KST
 
-> 매년 12월 10일은 유엔이 지정한 ‘세계인권의 날’입니다.
+## “참 잘했어요, 나의 동생”...자유 메달에 새긴 ‘북한 자유’
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/the-history-of-the-universal-declaration-of-human-rights/8233009.html>) · 2026-12-10 04:33 KST · 작성·제공: voadigital@voanews.com \(김정우\)
+> 북한을 향해 라디오 방송을 해온 고 김성민 전 자유북한방송 대표와 수잔 숄티 대표가 트루먼-레이건 자유 메달을 받았다.
 
-## 중국인 10명 중 7명 “북한 원산에 가보고 싶다”
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/10/scholte-kim-seong-min-freedom-medal/>) · 2026-12-11 05:07 KST · 작성·제공: 워싱턴-자민 앤더슨 andersonj@rfa.org
 
-> 중국 응답자 68.5%, 폴란드인 44.8%이 북한 관광에 관심을 가지는 것으로 나타났다.
+## \[세계 인권의 날\] 미 정부 “북한 인권 상황 참담…강제노동에 신앙·정보까지 통제”
 
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/10/chinese-people-are-willing-to-visit-north-korea/>) · 2026-12-10 16:11 KST · 작성·제공: 서울-김지수 kimjis@rfa.org
+> 세계 인권의 날을 맞아 미국 정부가 올해 공개한 공식 보고서와 조치들을 통해 북한 인권 실태를 짚어봅니다.
 
-## “북 주민들, ‘인권침해’ 용어 사용하며 권리보장 요구 시작”
-
-> 전문가들은 북한 주민들의 인권 상황이 열악하지만 여기에 관여할 공간도 마련할 여지도 있다고 입을 모았다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/10/pscore-unification-defector-human-rights/>) · 2026-12-10 15:52 KST · 작성·제공: 서울-목용재 moky@rfa.org
-
-## 선을 건너는 자, 영화 ‘경계선’
-
-> 서울한강국제영화제 본선에 오른 단편영화 ‘경계선’.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/09/moive-on-the-line/>) · 2026-12-09 23:51 KST · 작성·제공: 서울-이애리 nk@rfa.org
-
-## AI가 시나리오 써줬다…"신고 안 할게요" 8명 결국 참변
-
-> 지난 2월 캐나다의 학교에서 8명을 숨지게 한 10대 총격범이 범행 전 챗GPT와 나눈 대화가 공개됐습니다.
-
-출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008885585&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-09 20:58 KST · 작성·제공: leekang@sbs.co.kr\(이강 기자\)
-
-## 신압록강대교 북측 면세점이 사라졌다
-
-> 지난 10월 15일 신압록강대교 개통식 다음날 주북 중국대사가 자신의 소셜미디어에 소개했던 북한 측 세관의 면세점이 사라진 것으로 확인됐다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/10/north-korea-new-yalu-river-bridge-duty-free-shop-disappears/>) · 2026-12-10 11:30 KST · 작성·제공: 서울-김지은 nk@rfa.org , 서울-김지수 kimjis@rfa.org
-
-## AI가 찾아낸 암호의 허점…美 정부·빅테크 비밀 회동의 전말
-
-> 앤스로픽과 오픈AI가 기존 암호 기술의 취약점을 발견하면서 미국 정부와 빅테크가 비공개 회의를 열고 양자내성암호 전환에 나섰다.
-
-출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261210/135178893/2>) · 2026-12-10 17:41 KST
-
-## 북, 39일 만에 동해상으로 단거리 탄도미사일 발사
-
-> 북한이 지난 10월31일 원산 일대에서 동해상으로 탄도미사일을 발사한지 39일 만에 또다시 평양 일대에서 동해상으로 탄도미사일을 발사했다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/09/north-korea-fires-ballistic-missiles-after-39-days/>) · 2026-12-09 19:06 KST · 작성·제공: 서울-이용인 yiy@rfa.org
-
-## 고궁 속 시간을 걷다
-
-> 서울 고궁은 수문장 교대의식과 한복 나들이, 덕수궁 석조전의 밤 공연으로 옛 시간을 만나는 공간이 됐습니다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/09/seoul-palaces-guard-ceremony-hanbok/>) · 2026-12-09 19:04 KST · 작성·제공: 서울-이예진 nk@rfa.org
-
-## 다른 매체의 원문
-
-- [North Korea performs ballistic missile tests for 2nd consecutive day](<https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505>) · ABC News 미국
-- [Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches](<https://abcnews.com/International/wireStory/brazils-soccer-loving-girls-watch-closely-dream-big-138807979>) · ABC News 미국
-- [South Sudan: South Sudan Presidential Hopeful Asks to Pay Election Fee in Cattle](<https://allafrica.com/stories/202612100161.html>) · AllAfrica · allAfrica.com
+출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-north-korea-human-rights-day/8233329.html>) · 2026-12-11 00:07 KST · 작성·제공: voadigital@voanews.com \(조상진\)
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
