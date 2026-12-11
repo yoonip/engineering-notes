@@ -1,64 +1,68 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-11 12:28 KST
+갱신: 2026-12-12 05:53 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
 
-## 조희대 대법원장 탄핵심판 본궤도…헌재, 재판관 회의 소집
+## \[한국은 지금\] 대법원장 탄핵 비판 대학가 시국성명 잇따라...올 겨울 독감 급속 확산
 
-출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008888350&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-11 11:41 KST · 작성·제공: wisdomwish@sbs.co.kr\(차지환 에디터\)
+> 한국 내 주요 뉴스를 전해 드리는 \`한국은 지금’ 시간입니다.
 
-## 曺탄핵 공 넘긴 與, '신속결론' 여론전…일각선 기각시 역풍 우려도
+출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/campus-wall-posters/8233989.html>) · 2026-12-12 02:54 KST · 작성·제공: voadigital@voanews.com \(윤국한\)
 
-> 조희대 대법원장 탄핵소추안을 국회에서 통과시킨 더불어민주당이 11일 헌법재판소에 신속한 판단을 ...
+## 조희대 탄핵 주심재판관 지정…"임기 전 선고되나" 묻자
 
-출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261211078200001>) · 2026-12-11 11:44 KST · 작성·제공: 이보배
+> 헌정사상 첫 대법원장 탄핵심판 절차가 본격적으로 시작됐습니다.
 
-## 대법원장 탄핵소추 파문 대학가 번져…학생들 대자보 잇따라
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008889375&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-11 22:31 KST · 작성·제공: mykite@sbs.co.kr\(박재연 기자\)
 
-> 헌정사상 초유의 대법원장 탄핵 심판 파문이 대학가로 번지고 있다.
+## 학생 개개인도 대자보 붙였다…대학가 시국선언 잇따라
 
-출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261211055000004>) · 2026-12-11 12:00 KST · 작성·제공: 이의진
+> 대법원장 탄핵안이 국회를 통과하자, 전국의 대학가에선 어젯밤부터 시국선언이 잇따랐습니다.
 
-## "상습 무법 운전자" 지적에…강유정 "이유 막론하고 국민께 송구"
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008889380&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-11 22:47 KST · 작성·제공: stopkite@sbs.co.kr\(정지연 기자\)
 
-> 강유정 문화체육관광부 장관 후보자에 대한 국회 인사청문회가 오늘 열렸습니다.
+## 독감 입원 환자 7년 만에 최다…고령층은 사망자 늘었다
 
-출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008888373&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-11 11:41 KST · 작성·제공: dan@sbs.co.kr\(정다은\)
+> 이런 날씨 때문일까요?
 
-## 가발 쓰고, 교복 바꿔 입고 여고 침입…5시간 머물다 발각
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008889390&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-11 23:16 KST · 작성·제공: burnett@sbs.co.kr\(남주현 보건·의료전문기자\)
 
-출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008888275&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-11 11:41 KST · 작성·제공: wisdomwish@sbs.co.kr\(차지환 에디터\)
+## '가짜 채용'으로 악성코드 심던 북한 해커, 내부 서버 노출
 
-## 與, 국힘 '의장실 앞 농성'에 "중대한 법 위반…엄중 처벌해야"
+> 가짜 채용 면접과 코딩 과제로 구직자 컴퓨터에 악성 프로그램을 심어온 북한 연계 해킹 조직이 자신들의 내부 통제 시스템과 데이터베이스를 로그인 장치 없이 외부에 노출한 것으로…
 
-> 더불어민주당은 11일 조희대 대법원장에 대한 탄핵소추안의 본회의 표결을 저지하기 위해 국회의장실 앞을 점거했던...
+출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/north-korea-waterplum-fake-interview/8233979.html>) · 2026-12-12 02:41 KST · 작성·제공: voadigital@voanews.com \(조상진\)
 
-출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261211081900001>) · 2026-12-11 11:56 KST · 작성·제공: 박재하
+## 캐나다, 북한 단거리 미사일 발사 강력 규탄
 
-## “삼권분립 무너져”…‘曺탄핵’에 대학가 시국선언 잇따라
+> 캐나다가 최근 북한의 탄도미사일 발사를 규탄하며 북한에 국제 의무를 준수할 것을 촉구했습니다.
 
-> 조희대 대법원장에 대한 탄핵소추안이 국회에서 가결된 가운데 고려대와 한양대 학생회가 잇달아 시국선언문을 냈다.
+출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/canada-reaction/8233965.html>) · 2026-12-12 02:27 KST · 작성·제공: voadigital@voanews.com \(안소영\)
 
-출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261211/135183226/2>) · 2026-12-11 11:44 KST
+## 다시 찾아온 아침 추위…중부·남부내륙 전날보다 5∼8도 '뚝'
 
-## 대법원장 탄핵심판에 '판심' 뒤숭숭…"대형재난 터지고 말았다"
+> 토요일인 12일은 아침 기온이 전날보다 크게 떨어져 춥겠다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261212007000034>) · 2026-12-12 05:39 KST · 작성·제공: 전국부
+
+## 충남대·충북대 총학 "보복탄핵 중단해야 " 공동 시국선언
+
+> 충청권 거점국립대학교인 충남대와 충북대의 총학생회가 조희대 대법원장 탄핵소추안이 국회에서 가결된 이튿날인...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261211176000063>) · 2026-12-11 21:02 KST · 작성·제공: 이주형
+
+## 근조 리본에 "대형재난" 탄식…대법원장 탄핵심판에 법원 술렁\(종합2보\)
 
 > "너무 무력감을 느끼고 참담한 심정입니다."
 
-출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261211078900004>) · 2026-12-11 11:37 KST · 작성·제공: 오보람
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261211078952004>) · 2026-12-11 20:37 KST · 작성·제공: 김빛나
 
-## 인도서 니파바이러스 감염 6명 중 5명 사망…질병청 "야자수액 주의"
+## 與, '탄핵 신속 결론' 여론전…曺입장문에 조목조목 반박도\(종합\)
 
-> 인도에서 니파바이러스 감염증 환자 6명이 발생해 이 중 5명이 사망하자 방역당국이 현지 방문객들에게 야자수액 ...
+> 조희대 대법원장 탄핵소추안을 국회에서 통과시킨 더불어민주당이 11일 헌법재판소에 신속한 판단을 ...
 
-출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261211064600530>) · 2026-12-11 10:43 KST · 작성·제공: 김잔디
-
-## 대법원장 첫 탄핵심판에 헌재 홈페이지 시민글 10배 폭증
-
-> 초유의 대법원장 탄핵 심판이 개시되자 시민들이 헌법재판소 홈페이지에 몰려 적극적으로 의견을 개진하고 나섰다.
-
-출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261211050900004>) · 2026-12-11 09:53 KST · 작성·제공: 이영섭
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261211078251001>) · 2026-12-11 17:19 KST · 작성·제공: 박경준
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
