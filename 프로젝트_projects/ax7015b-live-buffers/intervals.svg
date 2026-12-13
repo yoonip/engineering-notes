@@ -1,0 +1,431 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 716" role="img" aria-labelledby="a b">
+<title id="a">128개 프레임의 첫 응답 간격과 뱅크 반납 요청</title>
+<desc id="b">첫 응답 간격은 약 16.67밀리초입니다. 첫 응답을 받은 뒤 반납 요청을 보내기까지 1.15~2.05밀리초가 걸렸습니다.</desc>
+<rect width="1040" height="716" fill="#f6f8fc"/>
+<g font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans KR,sans-serif">
+<text x="38" y="44" font-size="26" fill="#13263b" text-anchor="start" font-weight="700">같은 프레임 주기 안에서 나뉘는 두 구간</text>
+<text x="38" y="74" font-size="16" fill="#435c73" text-anchor="start" font-weight="400">호스트의 단조 시계로 잰 구간 길이  ·  단위 ms  ·  가로축은 앞 프레임의 순번</text>
+<text x="38" y="113" font-size="18" fill="#13263b" text-anchor="start" font-weight="700">① 첫 행 응답 → 다음 프레임 첫 행 응답</text>
+<text x="990" y="113" font-size="15" fill="#435c73" text-anchor="end" font-weight="400">127개 간격   ·   세로축 확대</text>
+<text x="66" y="320.0" font-size="13" fill="#435c73" text-anchor="end" font-weight="400">16.60</text>
+<line x1="80" x2="990" y1="315.0" y2="315.0" stroke="#d2dce7" stroke-width="1"/>
+<text x="66" y="272.0" font-size="13" fill="#435c73" text-anchor="end" font-weight="400">16.64</text>
+<line x1="80" x2="990" y1="267.0" y2="267.0" stroke="#d2dce7" stroke-width="1"/>
+<text x="66" y="224.0" font-size="13" fill="#435c73" text-anchor="end" font-weight="400">16.68</text>
+<line x1="80" x2="990" y1="219.0" y2="219.0" stroke="#d2dce7" stroke-width="1"/>
+<text x="66" y="176.0" font-size="13" fill="#435c73" text-anchor="end" font-weight="400">16.72</text>
+<line x1="80" x2="990" y1="171.0" y2="171.0" stroke="#d2dce7" stroke-width="1"/>
+<line x1="80" x2="990" y1="235.0" y2="235.0" stroke="#758b9d" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="80.0,291.57 87.22,263.62 94.44,231.0 101.67,237.14 108.89,234.75 116.11,236.98 123.33,230.25 130.56,240.48 137.78,233.51 145.0,236.13 152.22,235.95 159.44,234.69 166.67,232.79 173.89,238.46 181.11,223.89 188.33,223.41 195.56,253.01 202.78,238.91 210.0,233.43 217.22,231.64 224.44,240.03 231.67,236.18 238.89,235.73 246.11,234.15 253.33,233.13 260.56,238.17 267.78,234.18 275.0,231.83 282.22,236.64 289.44,237.69 296.67,234.39 303.89,227.14 311.11,244.43 318.33,235.74 325.56,234.48 332.78,235.84 340.0,235.15 347.22,225.34 354.44,239.92 361.67,233.3 368.89,179.14 376.11,241.81 383.33,267.75 390.56,250.86 397.78,233.99 405.0,238.56 412.22,234.76 419.44,237.29 426.67,234.51 433.89,234.68 441.11,232.7 448.33,238.17 455.56,236.63 462.78,168.13 470.0,278.79 477.22,254.91 484.44,235.34 491.67,239.06 498.89,233.75 506.11,237.16 513.33,233.57 520.56,237.24 527.78,233.16 535.0,235.6 542.22,235.92 549.44,235.26 556.67,218.22 563.89,251.36 571.11,232.42 578.33,236.81 585.56,233.52 592.78,234.96 600.0,236.88 607.22,236.85 614.44,234.0 621.67,235.97 628.89,226.76 636.11,187.42 643.33,289.33 650.56,226.12 657.78,180.04 665.0,299.18 672.22,186.7 679.44,274.22 686.67,192.52 693.89,284.45 701.11,232.61 708.33,236.72 715.56,234.6 722.78,223.12 730.0,231.39 737.22,249.1 744.44,238.32 751.67,236.96 758.89,232.9 766.11,235.01 773.33,235.88 780.56,234.24 787.78,234.53 795.0,236.02 802.22,234.98 809.44,235.7 816.67,200.92 823.89,254.53 831.11,218.28 838.33,264.39 845.56,230.51 852.78,240.96 860.0,238.35 867.22,230.07 874.44,235.47 881.67,238.13 888.89,235.76 896.11,235.51 903.33,235.41 910.56,234.18 917.78,233.97 925.0,237.42 932.22,234.7 939.44,235.88 946.67,211.63 953.89,239.58 961.11,249.6 968.33,237.16 975.56,237.96 982.78,231.19 990.0,186.77" stroke="#14567a" stroke-width="2" fill="none"/>
+<circle cx="80.0" cy="291.57" r="3.4" fill="#14567a"><title>순번 0부터 다음 응답까지 16.619521 ms</title></circle>
+<circle cx="87.22" cy="263.62" r="3.4" fill="#14567a"><title>순번 1부터 다음 응답까지 16.642819 ms</title></circle>
+<circle cx="94.44" cy="231.0" r="3.4" fill="#14567a"><title>순번 2부터 다음 응답까지 16.670000 ms</title></circle>
+<circle cx="101.67" cy="237.14" r="3.4" fill="#14567a"><title>순번 3부터 다음 응답까지 16.664886 ms</title></circle>
+<circle cx="108.89" cy="234.75" r="3.4" fill="#14567a"><title>순번 4부터 다음 응답까지 16.666878 ms</title></circle>
+<circle cx="116.11" cy="236.98" r="3.4" fill="#14567a"><title>순번 5부터 다음 응답까지 16.665017 ms</title></circle>
+<circle cx="123.33" cy="230.25" r="3.4" fill="#14567a"><title>순번 6부터 다음 응답까지 16.670622 ms</title></circle>
+<circle cx="130.56" cy="240.48" r="3.4" fill="#14567a"><title>순번 7부터 다음 응답까지 16.662096 ms</title></circle>
+<circle cx="137.78" cy="233.51" r="3.4" fill="#14567a"><title>순번 8부터 다음 응답까지 16.667908 ms</title></circle>
+<circle cx="145.0" cy="236.13" r="3.4" fill="#14567a"><title>순번 9부터 다음 응답까지 16.665725 ms</title></circle>
+<circle cx="152.22" cy="235.95" r="3.4" fill="#14567a"><title>순번 10부터 다음 응답까지 16.665879 ms</title></circle>
+<circle cx="159.44" cy="234.69" r="3.4" fill="#14567a"><title>순번 11부터 다음 응답까지 16.666922 ms</title></circle>
+<circle cx="166.67" cy="232.79" r="3.4" fill="#14567a"><title>순번 12부터 다음 응답까지 16.668508 ms</title></circle>
+<circle cx="173.89" cy="238.46" r="3.4" fill="#14567a"><title>순번 13부터 다음 응답까지 16.663784 ms</title></circle>
+<circle cx="181.11" cy="223.89" r="3.4" fill="#14567a"><title>순번 14부터 다음 응답까지 16.675928 ms</title></circle>
+<circle cx="188.33" cy="223.41" r="3.4" fill="#14567a"><title>순번 15부터 다음 응답까지 16.676326 ms</title></circle>
+<circle cx="195.56" cy="253.01" r="3.4" fill="#14567a"><title>순번 16부터 다음 응답까지 16.651658 ms</title></circle>
+<circle cx="202.78" cy="238.91" r="3.4" fill="#14567a"><title>순번 17부터 다음 응답까지 16.663411 ms</title></circle>
+<circle cx="210.0" cy="233.43" r="3.4" fill="#14567a"><title>순번 18부터 다음 응답까지 16.667975 ms</title></circle>
+<circle cx="217.22" cy="231.64" r="3.4" fill="#14567a"><title>순번 19부터 다음 응답까지 16.669470 ms</title></circle>
+<circle cx="224.44" cy="240.03" r="3.4" fill="#14567a"><title>순번 20부터 다음 응답까지 16.662473 ms</title></circle>
+<circle cx="231.67" cy="236.18" r="3.4" fill="#14567a"><title>순번 21부터 다음 응답까지 16.665686 ms</title></circle>
+<circle cx="238.89" cy="235.73" r="3.4" fill="#14567a"><title>순번 22부터 다음 응답까지 16.666058 ms</title></circle>
+<circle cx="246.11" cy="234.15" r="3.4" fill="#14567a"><title>순번 23부터 다음 응답까지 16.667376 ms</title></circle>
+<circle cx="253.33" cy="233.13" r="3.4" fill="#14567a"><title>순번 24부터 다음 응답까지 16.668224 ms</title></circle>
+<circle cx="260.56" cy="238.17" r="3.4" fill="#14567a"><title>순번 25부터 다음 응답까지 16.664025 ms</title></circle>
+<circle cx="267.78" cy="234.18" r="3.4" fill="#14567a"><title>순번 26부터 다음 응답까지 16.667350 ms</title></circle>
+<circle cx="275.0" cy="231.83" r="3.4" fill="#14567a"><title>순번 27부터 다음 응답까지 16.669310 ms</title></circle>
+<circle cx="282.22" cy="236.64" r="3.4" fill="#14567a"><title>순번 28부터 다음 응답까지 16.665303 ms</title></circle>
+<circle cx="289.44" cy="237.69" r="3.4" fill="#14567a"><title>순번 29부터 다음 응답까지 16.664423 ms</title></circle>
+<circle cx="296.67" cy="234.39" r="3.4" fill="#14567a"><title>순번 30부터 다음 응답까지 16.667174 ms</title></circle>
+<circle cx="303.89" cy="227.14" r="3.4" fill="#14567a"><title>순번 31부터 다음 응답까지 16.673215 ms</title></circle>
+<circle cx="311.11" cy="244.43" r="3.4" fill="#14567a"><title>순번 32부터 다음 응답까지 16.658807 ms</title></circle>
+<circle cx="318.33" cy="235.74" r="3.4" fill="#14567a"><title>순번 33부터 다음 응답까지 16.666050 ms</title></circle>
+<circle cx="325.56" cy="234.48" r="3.4" fill="#14567a"><title>순번 34부터 다음 응답까지 16.667101 ms</title></circle>
+<circle cx="332.78" cy="235.84" r="3.4" fill="#14567a"><title>순번 35부터 다음 응답까지 16.665965 ms</title></circle>
+<circle cx="340.0" cy="235.15" r="3.4" fill="#14567a"><title>순번 36부터 다음 응답까지 16.666539 ms</title></circle>
+<circle cx="347.22" cy="225.34" r="3.4" fill="#14567a"><title>순번 37부터 다음 응답까지 16.674719 ms</title></circle>
+<circle cx="354.44" cy="239.92" r="3.4" fill="#14567a"><title>순번 38부터 다음 응답까지 16.662568 ms</title></circle>
+<circle cx="361.67" cy="233.3" r="3.4" fill="#14567a"><title>순번 39부터 다음 응답까지 16.668086 ms</title></circle>
+<circle cx="368.89" cy="179.14" r="3.4" fill="#14567a"><title>순번 40부터 다음 응답까지 16.713214 ms</title></circle>
+<circle cx="376.11" cy="241.81" r="3.4" fill="#14567a"><title>순번 41부터 다음 응답까지 16.660991 ms</title></circle>
+<circle cx="383.33" cy="267.75" r="3.4" fill="#14567a"><title>순번 42부터 다음 응답까지 16.639378 ms</title></circle>
+<circle cx="390.56" cy="250.86" r="3.4" fill="#14567a"><title>순번 43부터 다음 응답까지 16.653450 ms</title></circle>
+<circle cx="397.78" cy="233.99" r="3.4" fill="#14567a"><title>순번 44부터 다음 응답까지 16.667508 ms</title></circle>
+<circle cx="405.0" cy="238.56" r="3.4" fill="#14567a"><title>순번 45부터 다음 응답까지 16.663702 ms</title></circle>
+<circle cx="412.22" cy="234.76" r="3.4" fill="#14567a"><title>순번 46부터 다음 응답까지 16.666865 ms</title></circle>
+<circle cx="419.44" cy="237.29" r="3.4" fill="#14567a"><title>순번 47부터 다음 응답까지 16.664760 ms</title></circle>
+<circle cx="426.67" cy="234.51" r="3.4" fill="#14567a"><title>순번 48부터 다음 응답까지 16.667077 ms</title></circle>
+<circle cx="433.89" cy="234.68" r="3.4" fill="#14567a"><title>순번 49부터 다음 응답까지 16.666932 ms</title></circle>
+<circle cx="441.11" cy="232.7" r="3.4" fill="#14567a"><title>순번 50부터 다음 응답까지 16.668583 ms</title></circle>
+<circle cx="448.33" cy="238.17" r="3.4" fill="#14567a"><title>순번 51부터 다음 응답까지 16.664026 ms</title></circle>
+<circle cx="455.56" cy="236.63" r="3.4" fill="#14567a"><title>순번 52부터 다음 응답까지 16.665308 ms</title></circle>
+<circle cx="462.78" cy="168.13" r="3.4" fill="#14567a"><title>순번 53부터 다음 응답까지 16.722395 ms</title></circle>
+<circle cx="470.0" cy="278.79" r="3.4" fill="#14567a"><title>순번 54부터 다음 응답까지 16.630174 ms</title></circle>
+<circle cx="477.22" cy="254.91" r="3.4" fill="#14567a"><title>순번 55부터 다음 응답까지 16.650077 ms</title></circle>
+<circle cx="484.44" cy="235.34" r="3.4" fill="#14567a"><title>순번 56부터 다음 응답까지 16.666381 ms</title></circle>
+<circle cx="491.67" cy="239.06" r="3.4" fill="#14567a"><title>순번 57부터 다음 응답까지 16.663283 ms</title></circle>
+<circle cx="498.89" cy="233.75" r="3.4" fill="#14567a"><title>순번 58부터 다음 응답까지 16.667711 ms</title></circle>
+<circle cx="506.11" cy="237.16" r="3.4" fill="#14567a"><title>순번 59부터 다음 응답까지 16.664869 ms</title></circle>
+<circle cx="513.33" cy="233.57" r="3.4" fill="#14567a"><title>순번 60부터 다음 응답까지 16.667859 ms</title></circle>
+<circle cx="520.56" cy="237.24" r="3.4" fill="#14567a"><title>순번 61부터 다음 응답까지 16.664797 ms</title></circle>
+<circle cx="527.78" cy="233.16" r="3.4" fill="#14567a"><title>순번 62부터 다음 응답까지 16.668196 ms</title></circle>
+<circle cx="535.0" cy="235.6" r="3.4" fill="#14567a"><title>순번 63부터 다음 응답까지 16.666167 ms</title></circle>
+<circle cx="542.22" cy="235.92" r="3.4" fill="#14567a"><title>순번 64부터 다음 응답까지 16.665904 ms</title></circle>
+<circle cx="549.44" cy="235.26" r="3.4" fill="#14567a"><title>순번 65부터 다음 응답까지 16.666452 ms</title></circle>
+<circle cx="556.67" cy="218.22" r="3.4" fill="#14567a"><title>순번 66부터 다음 응답까지 16.680650 ms</title></circle>
+<circle cx="563.89" cy="251.36" r="3.4" fill="#14567a"><title>순번 67부터 다음 응답까지 16.653037 ms</title></circle>
+<circle cx="571.11" cy="232.42" r="3.4" fill="#14567a"><title>순번 68부터 다음 응답까지 16.668819 ms</title></circle>
+<circle cx="578.33" cy="236.81" r="3.4" fill="#14567a"><title>순번 69부터 다음 응답까지 16.665156 ms</title></circle>
+<circle cx="585.56" cy="233.52" r="3.4" fill="#14567a"><title>순번 70부터 다음 응답까지 16.667904 ms</title></circle>
+<circle cx="592.78" cy="234.96" r="3.4" fill="#14567a"><title>순번 71부터 다음 응답까지 16.666703 ms</title></circle>
+<circle cx="600.0" cy="236.88" r="3.4" fill="#14567a"><title>순번 72부터 다음 응답까지 16.665099 ms</title></circle>
+<circle cx="607.22" cy="236.85" r="3.4" fill="#14567a"><title>순번 73부터 다음 응답까지 16.665122 ms</title></circle>
+<circle cx="614.44" cy="234.0" r="3.4" fill="#14567a"><title>순번 74부터 다음 응답까지 16.667501 ms</title></circle>
+<circle cx="621.67" cy="235.97" r="3.4" fill="#14567a"><title>순번 75부터 다음 응답까지 16.665860 ms</title></circle>
+<circle cx="628.89" cy="226.76" r="3.4" fill="#14567a"><title>순번 76부터 다음 응답까지 16.673532 ms</title></circle>
+<circle cx="636.11" cy="187.42" r="3.4" fill="#14567a"><title>순번 77부터 다음 응답까지 16.706317 ms</title></circle>
+<circle cx="643.33" cy="289.33" r="3.4" fill="#14567a"><title>순번 78부터 다음 응답까지 16.621395 ms</title></circle>
+<circle cx="650.56" cy="226.12" r="3.4" fill="#14567a"><title>순번 79부터 다음 응답까지 16.674069 ms</title></circle>
+<circle cx="657.78" cy="180.04" r="3.4" fill="#14567a"><title>순번 80부터 다음 응답까지 16.712465 ms</title></circle>
+<circle cx="665.0" cy="299.18" r="3.4" fill="#14567a"><title>순번 81부터 다음 응답까지 16.613184 ms</title></circle>
+<circle cx="672.22" cy="186.7" r="3.4" fill="#14567a"><title>순번 82부터 다음 응답까지 16.706916 ms</title></circle>
+<circle cx="679.44" cy="274.22" r="3.4" fill="#14567a"><title>순번 83부터 다음 응답까지 16.633983 ms</title></circle>
+<circle cx="686.67" cy="192.52" r="3.4" fill="#14567a"><title>순번 84부터 다음 응답까지 16.702067 ms</title></circle>
+<circle cx="693.89" cy="284.45" r="3.4" fill="#14567a"><title>순번 85부터 다음 응답까지 16.625460 ms</title></circle>
+<circle cx="701.11" cy="232.61" r="3.4" fill="#14567a"><title>순번 86부터 다음 응답까지 16.668658 ms</title></circle>
+<circle cx="708.33" cy="236.72" r="3.4" fill="#14567a"><title>순번 87부터 다음 응답까지 16.665230 ms</title></circle>
+<circle cx="715.56" cy="234.6" r="3.4" fill="#14567a"><title>순번 88부터 다음 응답까지 16.666998 ms</title></circle>
+<circle cx="722.78" cy="223.12" r="3.4" fill="#14567a"><title>순번 89부터 다음 응답까지 16.676563 ms</title></circle>
+<circle cx="730.0" cy="231.39" r="3.4" fill="#14567a"><title>순번 90부터 다음 응답까지 16.669671 ms</title></circle>
+<circle cx="737.22" cy="249.1" r="3.4" fill="#14567a"><title>순번 91부터 다음 응답까지 16.654917 ms</title></circle>
+<circle cx="744.44" cy="238.32" r="3.4" fill="#14567a"><title>순번 92부터 다음 응답까지 16.663899 ms</title></circle>
+<circle cx="751.67" cy="236.96" r="3.4" fill="#14567a"><title>순번 93부터 다음 응답까지 16.665034 ms</title></circle>
+<circle cx="758.89" cy="232.9" r="3.4" fill="#14567a"><title>순번 94부터 다음 응답까지 16.668418 ms</title></circle>
+<circle cx="766.11" cy="235.01" r="3.4" fill="#14567a"><title>순번 95부터 다음 응답까지 16.666661 ms</title></circle>
+<circle cx="773.33" cy="235.88" r="3.4" fill="#14567a"><title>순번 96부터 다음 응답까지 16.665931 ms</title></circle>
+<circle cx="780.56" cy="234.24" r="3.4" fill="#14567a"><title>순번 97부터 다음 응답까지 16.667296 ms</title></circle>
+<circle cx="787.78" cy="234.53" r="3.4" fill="#14567a"><title>순번 98부터 다음 응답까지 16.667060 ms</title></circle>
+<circle cx="795.0" cy="236.02" r="3.4" fill="#14567a"><title>순번 99부터 다음 응답까지 16.665819 ms</title></circle>
+<circle cx="802.22" cy="234.98" r="3.4" fill="#14567a"><title>순번 100부터 다음 응답까지 16.666681 ms</title></circle>
+<circle cx="809.44" cy="235.7" r="3.4" fill="#14567a"><title>순번 101부터 다음 응답까지 16.666086 ms</title></circle>
+<circle cx="816.67" cy="200.92" r="3.4" fill="#14567a"><title>순번 102부터 다음 응답까지 16.695064 ms</title></circle>
+<circle cx="823.89" cy="254.53" r="3.4" fill="#14567a"><title>순번 103부터 다음 응답까지 16.650393 ms</title></circle>
+<circle cx="831.11" cy="218.28" r="3.4" fill="#14567a"><title>순번 104부터 다음 응답까지 16.680600 ms</title></circle>
+<circle cx="838.33" cy="264.39" r="3.4" fill="#14567a"><title>순번 105부터 다음 응답까지 16.642177 ms</title></circle>
+<circle cx="845.56" cy="230.51" r="3.4" fill="#14567a"><title>순번 106부터 다음 응답까지 16.670407 ms</title></circle>
+<circle cx="852.78" cy="240.96" r="3.4" fill="#14567a"><title>순번 107부터 다음 응답까지 16.661704 ms</title></circle>
+<circle cx="860.0" cy="238.35" r="3.4" fill="#14567a"><title>순번 108부터 다음 응답까지 16.663879 ms</title></circle>
+<circle cx="867.22" cy="230.07" r="3.4" fill="#14567a"><title>순번 109부터 다음 응답까지 16.670771 ms</title></circle>
+<circle cx="874.44" cy="235.47" r="3.4" fill="#14567a"><title>순번 110부터 다음 응답까지 16.666273 ms</title></circle>
+<circle cx="881.67" cy="238.13" r="3.4" fill="#14567a"><title>순번 111부터 다음 응답까지 16.664055 ms</title></circle>
+<circle cx="888.89" cy="235.76" r="3.4" fill="#14567a"><title>순번 112부터 다음 응답까지 16.666031 ms</title></circle>
+<circle cx="896.11" cy="235.51" r="3.4" fill="#14567a"><title>순번 113부터 다음 응답까지 16.666238 ms</title></circle>
+<circle cx="903.33" cy="235.41" r="3.4" fill="#14567a"><title>순번 114부터 다음 응답까지 16.666326 ms</title></circle>
+<circle cx="910.56" cy="234.18" r="3.4" fill="#14567a"><title>순번 115부터 다음 응답까지 16.667354 ms</title></circle>
+<circle cx="917.78" cy="233.97" r="3.4" fill="#14567a"><title>순번 116부터 다음 응답까지 16.667521 ms</title></circle>
+<circle cx="925.0" cy="237.42" r="3.4" fill="#14567a"><title>순번 117부터 다음 응답까지 16.664648 ms</title></circle>
+<circle cx="932.22" cy="234.7" r="3.4" fill="#14567a"><title>순번 118부터 다음 응답까지 16.666920 ms</title></circle>
+<circle cx="939.44" cy="235.88" r="3.4" fill="#14567a"><title>순번 119부터 다음 응답까지 16.665931 ms</title></circle>
+<circle cx="946.67" cy="211.63" r="3.4" fill="#14567a"><title>순번 120부터 다음 응답까지 16.686139 ms</title></circle>
+<circle cx="953.89" cy="239.58" r="3.4" fill="#14567a"><title>순번 121부터 다음 응답까지 16.662850 ms</title></circle>
+<circle cx="961.11" cy="249.6" r="3.4" fill="#14567a"><title>순번 122부터 다음 응답까지 16.654499 ms</title></circle>
+<circle cx="968.33" cy="237.16" r="3.4" fill="#14567a"><title>순번 123부터 다음 응답까지 16.664864 ms</title></circle>
+<circle cx="975.56" cy="237.96" r="3.4" fill="#14567a"><title>순번 124부터 다음 응답까지 16.664197 ms</title></circle>
+<circle cx="982.78" cy="231.19" r="3.4" fill="#14567a"><title>순번 125부터 다음 응답까지 16.669839 ms</title></circle>
+<circle cx="990.0" cy="186.77" r="3.4" fill="#14567a"><title>순번 126부터 다음 응답까지 16.706859 ms</title></circle>
+<text x="80.0" y="338" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">0</text>
+<text x="224.44" y="338" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">20</text>
+<text x="368.89" y="338" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">40</text>
+<text x="513.33" y="338" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">60</text>
+<text x="657.78" y="338" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">80</text>
+<text x="802.22" y="338" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">100</text>
+<text x="990.0" y="338" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">126</text>
+<text x="83" y="366" font-size="15" fill="#435c73" text-anchor="start" font-weight="400">점선은 초당 60프레임의 기준 간격인 16.667 ms입니다.</text>
+<line x1="38" x2="1002" y1="383" y2="383" stroke="#d2dce7" stroke-width="1"/>
+<text x="38" y="416" font-size="18" fill="#13263b" text-anchor="start" font-weight="700">② 같은 간격을 두 구간으로 분해</text>
+<text x="38" y="448" font-size="15" fill="#ad4c20" text-anchor="start" font-weight="700">●  첫 행 수신 후 반납 요청까지</text>
+<text x="320" y="448" font-size="15" fill="#08655e" text-anchor="start" font-weight="700">●  이 요청부터 다음 첫 행 수신까지</text>
+<text x="66" y="628" font-size="13" fill="#435c73" text-anchor="end" font-weight="400">0</text>
+<line x1="76" x2="994" y1="623" y2="623" stroke="#d2dce7" stroke-width="1"/>
+<text x="66" y="592" font-size="13" fill="#435c73" text-anchor="end" font-weight="400">4</text>
+<line x1="76" x2="994" y1="587" y2="587" stroke="#d2dce7" stroke-width="1"/>
+<text x="66" y="556" font-size="13" fill="#435c73" text-anchor="end" font-weight="400">8</text>
+<line x1="76" x2="994" y1="551" y2="551" stroke="#d2dce7" stroke-width="1"/>
+<text x="66" y="520" font-size="13" fill="#435c73" text-anchor="end" font-weight="400">12</text>
+<line x1="76" x2="994" y1="515" y2="515" stroke="#d2dce7" stroke-width="1"/>
+<text x="66" y="484" font-size="13" fill="#435c73" text-anchor="end" font-weight="400">16</text>
+<line x1="76" x2="994" y1="479" y2="479" stroke="#d2dce7" stroke-width="1"/>
+<rect x="77.00" y="610.02" width="6" height="12.98" fill="#c15628"><title>0 반납 요청까지 1.442656 ms</title></rect>
+<rect x="77.00" y="473.42" width="6" height="136.59" fill="#087a71"><title>1 첫 응답 대기 15.176865 ms</title></rect>
+<rect x="84.22" y="610.61" width="6" height="12.39" fill="#c15628"><title>1 반납 요청까지 1.376931 ms</title></rect>
+<rect x="84.22" y="473.21" width="6" height="137.39" fill="#087a71"><title>2 첫 응답 대기 15.265888 ms</title></rect>
+<rect x="91.44" y="612.37" width="6" height="10.63" fill="#c15628"><title>2 반납 요청까지 1.181341 ms</title></rect>
+<rect x="91.44" y="472.97" width="6" height="139.40" fill="#087a71"><title>3 첫 응답 대기 15.488659 ms</title></rect>
+<rect x="98.67" y="612.17" width="6" height="10.83" fill="#c15628"><title>3 반납 요청까지 1.203083 ms</title></rect>
+<rect x="98.67" y="473.02" width="6" height="139.16" fill="#087a71"><title>4 첫 응답 대기 15.461803 ms</title></rect>
+<rect x="105.89" y="612.38" width="6" height="10.62" fill="#c15628"><title>4 반납 요청까지 1.180108 ms</title></rect>
+<rect x="105.89" y="473.00" width="6" height="139.38" fill="#087a71"><title>5 첫 응답 대기 15.486770 ms</title></rect>
+<rect x="113.11" y="612.40" width="6" height="10.60" fill="#c15628"><title>5 반납 요청까지 1.177405 ms</title></rect>
+<rect x="113.11" y="473.01" width="6" height="139.39" fill="#087a71"><title>6 첫 응답 대기 15.487612 ms</title></rect>
+<rect x="120.33" y="612.38" width="6" height="10.62" fill="#c15628"><title>6 반납 요청까지 1.180266 ms</title></rect>
+<rect x="120.33" y="472.96" width="6" height="139.41" fill="#087a71"><title>7 첫 응답 대기 15.490356 ms</title></rect>
+<rect x="127.56" y="612.45" width="6" height="10.55" fill="#c15628"><title>7 반납 요청까지 1.171939 ms</title></rect>
+<rect x="127.56" y="473.04" width="6" height="139.41" fill="#087a71"><title>8 첫 응답 대기 15.490157 ms</title></rect>
+<rect x="134.78" y="612.57" width="6" height="10.43" fill="#c15628"><title>8 반납 요청까지 1.159309 ms</title></rect>
+<rect x="134.78" y="472.99" width="6" height="139.58" fill="#087a71"><title>9 첫 응답 대기 15.508599 ms</title></rect>
+<rect x="142.00" y="612.48" width="6" height="10.52" fill="#c15628"><title>9 반납 요청까지 1.168868 ms</title></rect>
+<rect x="142.00" y="473.01" width="6" height="139.47" fill="#087a71"><title>10 첫 응답 대기 15.496857 ms</title></rect>
+<rect x="149.22" y="612.51" width="6" height="10.49" fill="#c15628"><title>10 반납 요청까지 1.165339 ms</title></rect>
+<rect x="149.22" y="473.01" width="6" height="139.50" fill="#087a71"><title>11 첫 응답 대기 15.500540 ms</title></rect>
+<rect x="156.44" y="612.41" width="6" height="10.59" fill="#c15628"><title>11 반납 요청까지 1.176643 ms</title></rect>
+<rect x="156.44" y="473.00" width="6" height="139.41" fill="#087a71"><title>12 첫 응답 대기 15.490279 ms</title></rect>
+<rect x="163.67" y="612.47" width="6" height="10.53" fill="#c15628"><title>12 반납 요청까지 1.169759 ms</title></rect>
+<rect x="163.67" y="472.98" width="6" height="139.49" fill="#087a71"><title>13 첫 응답 대기 15.498749 ms</title></rect>
+<rect x="170.89" y="612.50" width="6" height="10.50" fill="#c15628"><title>13 반납 요청까지 1.166536 ms</title></rect>
+<rect x="170.89" y="473.03" width="6" height="139.48" fill="#087a71"><title>14 첫 응답 대기 15.497248 ms</title></rect>
+<rect x="178.11" y="612.43" width="6" height="10.57" fill="#c15628"><title>14 반납 요청까지 1.174492 ms</title></rect>
+<rect x="178.11" y="472.92" width="6" height="139.51" fill="#087a71"><title>15 첫 응답 대기 15.501436 ms</title></rect>
+<rect x="185.33" y="612.36" width="6" height="10.64" fill="#c15628"><title>15 반납 요청까지 1.182322 ms</title></rect>
+<rect x="185.33" y="472.91" width="6" height="139.45" fill="#087a71"><title>16 첫 응답 대기 15.494004 ms</title></rect>
+<rect x="192.56" y="612.47" width="6" height="10.53" fill="#c15628"><title>16 반납 요청까지 1.169902 ms</title></rect>
+<rect x="192.56" y="473.14" width="6" height="139.34" fill="#087a71"><title>17 첫 응답 대기 15.481756 ms</title></rect>
+<rect x="199.78" y="612.47" width="6" height="10.53" fill="#c15628"><title>17 반납 요청까지 1.170206 ms</title></rect>
+<rect x="199.78" y="473.03" width="6" height="139.44" fill="#087a71"><title>18 첫 응답 대기 15.493205 ms</title></rect>
+<rect x="207.00" y="612.39" width="6" height="10.61" fill="#c15628"><title>18 반납 요청까지 1.179212 ms</title></rect>
+<rect x="207.00" y="472.99" width="6" height="139.40" fill="#087a71"><title>19 첫 응답 대기 15.488763 ms</title></rect>
+<rect x="214.22" y="612.43" width="6" height="10.57" fill="#c15628"><title>19 반납 요청까지 1.174403 ms</title></rect>
+<rect x="214.22" y="472.97" width="6" height="139.46" fill="#087a71"><title>20 첫 응답 대기 15.495067 ms</title></rect>
+<rect x="221.44" y="607.98" width="6" height="15.02" fill="#c15628"><title>20 반납 요청까지 1.668675 ms</title></rect>
+<rect x="221.44" y="473.04" width="6" height="134.94" fill="#087a71"><title>21 첫 응답 대기 14.993798 ms</title></rect>
+<rect x="228.67" y="609.73" width="6" height="13.27" fill="#c15628"><title>21 반납 요청까지 1.474312 ms</title></rect>
+<rect x="228.67" y="473.01" width="6" height="136.72" fill="#087a71"><title>22 첫 응답 대기 15.191374 ms</title></rect>
+<rect x="235.89" y="610.69" width="6" height="12.31" fill="#c15628"><title>22 반납 요청까지 1.368308 ms</title></rect>
+<rect x="235.89" y="473.01" width="6" height="137.68" fill="#087a71"><title>23 첫 응답 대기 15.297750 ms</title></rect>
+<rect x="243.11" y="610.37" width="6" height="12.63" fill="#c15628"><title>23 반납 요청까지 1.403107 ms</title></rect>
+<rect x="243.11" y="472.99" width="6" height="137.38" fill="#087a71"><title>24 첫 응답 대기 15.264269 ms</title></rect>
+<rect x="250.33" y="610.13" width="6" height="12.87" fill="#c15628"><title>24 반납 요청까지 1.429520 ms</title></rect>
+<rect x="250.33" y="472.99" width="6" height="137.15" fill="#087a71"><title>25 첫 응답 대기 15.238704 ms</title></rect>
+<rect x="257.56" y="610.63" width="6" height="12.37" fill="#c15628"><title>25 반납 요청까지 1.374328 ms</title></rect>
+<rect x="257.56" y="473.02" width="6" height="137.61" fill="#087a71"><title>26 첫 응답 대기 15.289697 ms</title></rect>
+<rect x="264.78" y="610.11" width="6" height="12.89" fill="#c15628"><title>26 반납 요청까지 1.432066 ms</title></rect>
+<rect x="264.78" y="472.99" width="6" height="137.12" fill="#087a71"><title>27 첫 응답 대기 15.235284 ms</title></rect>
+<rect x="272.00" y="610.13" width="6" height="12.87" fill="#c15628"><title>27 반납 요청까지 1.430260 ms</title></rect>
+<rect x="272.00" y="472.98" width="6" height="137.15" fill="#087a71"><title>28 첫 응답 대기 15.239050 ms</title></rect>
+<rect x="279.22" y="610.59" width="6" height="12.41" fill="#c15628"><title>28 반납 요청까지 1.378355 ms</title></rect>
+<rect x="279.22" y="473.01" width="6" height="137.58" fill="#087a71"><title>29 첫 응답 대기 15.286948 ms</title></rect>
+<rect x="286.44" y="610.18" width="6" height="12.82" fill="#c15628"><title>29 반납 요청까지 1.424981 ms</title></rect>
+<rect x="286.44" y="473.02" width="6" height="137.15" fill="#087a71"><title>30 첫 응답 대기 15.239442 ms</title></rect>
+<rect x="293.67" y="610.74" width="6" height="12.26" fill="#c15628"><title>30 반납 요청까지 1.361850 ms</title></rect>
+<rect x="293.67" y="473.00" width="6" height="137.75" fill="#087a71"><title>31 첫 응답 대기 15.305324 ms</title></rect>
+<rect x="300.89" y="610.87" width="6" height="12.13" fill="#c15628"><title>31 반납 요청까지 1.348202 ms</title></rect>
+<rect x="300.89" y="472.94" width="6" height="137.93" fill="#087a71"><title>32 첫 응답 대기 15.325013 ms</title></rect>
+<rect x="308.11" y="609.65" width="6" height="13.35" fill="#c15628"><title>32 반납 요청까지 1.482910 ms</title></rect>
+<rect x="308.11" y="473.07" width="6" height="136.58" fill="#087a71"><title>33 첫 응답 대기 15.175897 ms</title></rect>
+<rect x="315.33" y="609.62" width="6" height="13.38" fill="#c15628"><title>33 반납 요청까지 1.486569 ms</title></rect>
+<rect x="315.33" y="473.01" width="6" height="136.62" fill="#087a71"><title>34 첫 응답 대기 15.179481 ms</title></rect>
+<rect x="322.56" y="610.99" width="6" height="12.01" fill="#c15628"><title>34 반납 요청까지 1.334995 ms</title></rect>
+<rect x="322.56" y="473.00" width="6" height="137.99" fill="#087a71"><title>35 첫 응답 대기 15.332106 ms</title></rect>
+<rect x="329.78" y="610.39" width="6" height="12.61" fill="#c15628"><title>35 반납 요청까지 1.400972 ms</title></rect>
+<rect x="329.78" y="473.01" width="6" height="137.38" fill="#087a71"><title>36 첫 응답 대기 15.264993 ms</title></rect>
+<rect x="337.00" y="610.18" width="6" height="12.82" fill="#c15628"><title>36 반납 요청까지 1.424212 ms</title></rect>
+<rect x="337.00" y="473.00" width="6" height="137.18" fill="#087a71"><title>37 첫 응답 대기 15.242327 ms</title></rect>
+<rect x="344.22" y="610.94" width="6" height="12.06" fill="#c15628"><title>37 반납 요청까지 1.340006 ms</title></rect>
+<rect x="344.22" y="472.93" width="6" height="138.01" fill="#087a71"><title>38 첫 응답 대기 15.334713 ms</title></rect>
+<rect x="351.44" y="609.99" width="6" height="13.01" fill="#c15628"><title>38 반납 요청까지 1.445413 ms</title></rect>
+<rect x="351.44" y="473.04" width="6" height="136.95" fill="#087a71"><title>39 첫 응답 대기 15.217155 ms</title></rect>
+<rect x="358.67" y="610.62" width="6" height="12.38" fill="#c15628"><title>39 반납 요청까지 1.375002 ms</title></rect>
+<rect x="358.67" y="472.99" width="6" height="137.64" fill="#087a71"><title>40 첫 응답 대기 15.293084 ms</title></rect>
+<rect x="365.89" y="609.55" width="6" height="13.45" fill="#c15628"><title>40 반납 요청까지 1.494870 ms</title></rect>
+<rect x="365.89" y="472.58" width="6" height="136.97" fill="#087a71"><title>41 첫 응답 대기 15.218344 ms</title></rect>
+<rect x="373.11" y="610.44" width="6" height="12.56" fill="#c15628"><title>41 반납 요청까지 1.395654 ms</title></rect>
+<rect x="373.11" y="473.05" width="6" height="137.39" fill="#087a71"><title>42 첫 응답 대기 15.265337 ms</title></rect>
+<rect x="380.33" y="610.33" width="6" height="12.67" fill="#c15628"><title>42 반납 요청까지 1.407971 ms</title></rect>
+<rect x="380.33" y="473.25" width="6" height="137.08" fill="#087a71"><title>43 첫 응답 대기 15.231407 ms</title></rect>
+<rect x="387.56" y="608.22" width="6" height="14.78" fill="#c15628"><title>43 반납 요청까지 1.642730 ms</title></rect>
+<rect x="387.56" y="473.12" width="6" height="135.10" fill="#087a71"><title>44 첫 응답 대기 15.010720 ms</title></rect>
+<rect x="394.78" y="609.30" width="6" height="13.70" fill="#c15628"><title>44 반납 요청까지 1.522518 ms</title></rect>
+<rect x="394.78" y="472.99" width="6" height="136.30" fill="#087a71"><title>45 첫 응답 대기 15.144990 ms</title></rect>
+<rect x="402.00" y="609.02" width="6" height="13.98" fill="#c15628"><title>45 반납 요청까지 1.552959 ms</title></rect>
+<rect x="402.00" y="473.03" width="6" height="136.00" fill="#087a71"><title>46 첫 응답 대기 15.110743 ms</title></rect>
+<rect x="409.22" y="609.26" width="6" height="13.74" fill="#c15628"><title>46 반납 요청까지 1.527090 ms</title></rect>
+<rect x="409.22" y="473.00" width="6" height="136.26" fill="#087a71"><title>47 첫 응답 대기 15.139775 ms</title></rect>
+<rect x="416.44" y="609.25" width="6" height="13.75" fill="#c15628"><title>47 반납 요청까지 1.527679 ms</title></rect>
+<rect x="416.44" y="473.02" width="6" height="136.23" fill="#087a71"><title>48 첫 응답 대기 15.137081 ms</title></rect>
+<rect x="423.67" y="605.64" width="6" height="17.36" fill="#c15628"><title>48 반납 요청까지 1.929286 ms</title></rect>
+<rect x="423.67" y="473.00" width="6" height="132.64" fill="#087a71"><title>49 첫 응답 대기 14.737791 ms</title></rect>
+<rect x="430.89" y="610.07" width="6" height="12.93" fill="#c15628"><title>49 반납 요청까지 1.436693 ms</title></rect>
+<rect x="430.89" y="473.00" width="6" height="137.07" fill="#087a71"><title>50 첫 응답 대기 15.230239 ms</title></rect>
+<rect x="438.11" y="612.46" width="6" height="10.54" fill="#c15628"><title>50 반납 요청까지 1.170852 ms</title></rect>
+<rect x="438.11" y="472.98" width="6" height="139.48" fill="#087a71"><title>51 첫 응답 대기 15.497731 ms</title></rect>
+<rect x="445.33" y="612.54" width="6" height="10.46" fill="#c15628"><title>51 반납 요청까지 1.162762 ms</title></rect>
+<rect x="445.33" y="473.02" width="6" height="139.51" fill="#087a71"><title>52 첫 응답 대기 15.501264 ms</title></rect>
+<rect x="452.56" y="612.56" width="6" height="10.44" fill="#c15628"><title>52 반납 요청까지 1.159585 ms</title></rect>
+<rect x="452.56" y="473.01" width="6" height="139.55" fill="#087a71"><title>53 첫 응답 대기 15.505723 ms</title></rect>
+<rect x="459.78" y="612.59" width="6" height="10.41" fill="#c15628"><title>53 반납 요청까지 1.157040 ms</title></rect>
+<rect x="459.78" y="472.50" width="6" height="140.09" fill="#087a71"><title>54 첫 응답 대기 15.565355 ms</title></rect>
+<rect x="467.00" y="610.83" width="6" height="12.17" fill="#c15628"><title>54 반납 요청까지 1.352212 ms</title></rect>
+<rect x="467.00" y="473.33" width="6" height="137.50" fill="#087a71"><title>55 첫 응답 대기 15.277962 ms</title></rect>
+<rect x="474.22" y="611.82" width="6" height="11.18" fill="#c15628"><title>55 반납 요청까지 1.242480 ms</title></rect>
+<rect x="474.22" y="473.15" width="6" height="138.67" fill="#087a71"><title>56 첫 응답 대기 15.407597 ms</title></rect>
+<rect x="481.44" y="609.66" width="6" height="13.34" fill="#c15628"><title>56 반납 요청까지 1.481922 ms</title></rect>
+<rect x="481.44" y="473.00" width="6" height="136.66" fill="#087a71"><title>57 첫 응답 대기 15.184459 ms</title></rect>
+<rect x="488.67" y="610.40" width="6" height="12.60" fill="#c15628"><title>57 반납 요청까지 1.400517 ms</title></rect>
+<rect x="488.67" y="473.03" width="6" height="137.36" fill="#087a71"><title>58 첫 응답 대기 15.262766 ms</title></rect>
+<rect x="495.89" y="611.60" width="6" height="11.40" fill="#c15628"><title>58 반납 요청까지 1.266398 ms</title></rect>
+<rect x="495.89" y="472.99" width="6" height="138.61" fill="#087a71"><title>59 첫 응답 대기 15.401313 ms</title></rect>
+<rect x="503.11" y="606.69" width="6" height="16.31" fill="#c15628"><title>59 반납 요청까지 1.812086 ms</title></rect>
+<rect x="503.11" y="473.02" width="6" height="133.68" fill="#087a71"><title>60 첫 응답 대기 14.852783 ms</title></rect>
+<rect x="510.33" y="609.80" width="6" height="13.20" fill="#c15628"><title>60 반납 요청까지 1.466290 ms</title></rect>
+<rect x="510.33" y="472.99" width="6" height="136.81" fill="#087a71"><title>61 첫 응답 대기 15.201569 ms</title></rect>
+<rect x="517.56" y="610.89" width="6" height="12.11" fill="#c15628"><title>61 반납 요청까지 1.345060 ms</title></rect>
+<rect x="517.56" y="473.02" width="6" height="137.88" fill="#087a71"><title>62 첫 응답 대기 15.319737 ms</title></rect>
+<rect x="524.78" y="606.23" width="6" height="16.77" fill="#c15628"><title>62 반납 요청까지 1.863415 ms</title></rect>
+<rect x="524.78" y="472.99" width="6" height="133.24" fill="#087a71"><title>63 첫 응답 대기 14.804781 ms</title></rect>
+<rect x="532.00" y="609.90" width="6" height="13.10" fill="#c15628"><title>63 반납 요청까지 1.456066 ms</title></rect>
+<rect x="532.00" y="473.00" width="6" height="136.89" fill="#087a71"><title>64 첫 응답 대기 15.210101 ms</title></rect>
+<rect x="539.22" y="611.94" width="6" height="11.06" fill="#c15628"><title>64 반납 요청까지 1.228779 ms</title></rect>
+<rect x="539.22" y="473.01" width="6" height="138.93" fill="#087a71"><title>65 첫 응답 대기 15.437125 ms</title></rect>
+<rect x="546.44" y="610.16" width="6" height="12.84" fill="#c15628"><title>65 반납 요청까지 1.426803 ms</title></rect>
+<rect x="546.44" y="473.00" width="6" height="137.16" fill="#087a71"><title>66 첫 응답 대기 15.239649 ms</title></rect>
+<rect x="553.67" y="604.69" width="6" height="18.31" fill="#c15628"><title>66 반납 요청까지 2.034723 ms</title></rect>
+<rect x="553.67" y="472.87" width="6" height="131.81" fill="#087a71"><title>67 첫 응답 대기 14.645927 ms</title></rect>
+<rect x="560.89" y="609.03" width="6" height="13.97" fill="#c15628"><title>67 반납 요청까지 1.551956 ms</title></rect>
+<rect x="560.89" y="473.12" width="6" height="135.91" fill="#087a71"><title>68 첫 응답 대기 15.101081 ms</title></rect>
+<rect x="568.11" y="612.46" width="6" height="10.54" fill="#c15628"><title>68 반납 요청까지 1.170778 ms</title></rect>
+<rect x="568.11" y="472.98" width="6" height="139.48" fill="#087a71"><title>69 첫 응답 대기 15.498041 ms</title></rect>
+<rect x="575.33" y="612.59" width="6" height="10.41" fill="#c15628"><title>69 반납 요청까지 1.156734 ms</title></rect>
+<rect x="575.33" y="473.01" width="6" height="139.58" fill="#087a71"><title>70 첫 응답 대기 15.508422 ms</title></rect>
+<rect x="582.56" y="610.60" width="6" height="12.40" fill="#c15628"><title>70 반납 요청까지 1.378187 ms</title></rect>
+<rect x="582.56" y="472.99" width="6" height="137.61" fill="#087a71"><title>71 첫 응답 대기 15.289717 ms</title></rect>
+<rect x="589.78" y="612.57" width="6" height="10.43" fill="#c15628"><title>71 반납 요청까지 1.159091 ms</title></rect>
+<rect x="589.78" y="473.00" width="6" height="139.57" fill="#087a71"><title>72 첫 응답 대기 15.507612 ms</title></rect>
+<rect x="597.00" y="609.00" width="6" height="14.00" fill="#c15628"><title>72 반납 요청까지 1.555738 ms</title></rect>
+<rect x="597.00" y="473.01" width="6" height="135.98" fill="#087a71"><title>73 첫 응답 대기 15.109361 ms</title></rect>
+<rect x="604.22" y="611.46" width="6" height="11.54" fill="#c15628"><title>73 반납 요청까지 1.281690 ms</title></rect>
+<rect x="604.22" y="473.01" width="6" height="138.45" fill="#087a71"><title>74 첫 응답 대기 15.383432 ms</title></rect>
+<rect x="611.44" y="610.56" width="6" height="12.44" fill="#c15628"><title>74 반납 요청까지 1.382169 ms</title></rect>
+<rect x="611.44" y="472.99" width="6" height="137.57" fill="#087a71"><title>75 첫 응답 대기 15.285332 ms</title></rect>
+<rect x="618.67" y="604.83" width="6" height="18.17" fill="#c15628"><title>75 반납 요청까지 2.019423 ms</title></rect>
+<rect x="618.67" y="473.01" width="6" height="131.82" fill="#087a71"><title>76 첫 응답 대기 14.646437 ms</title></rect>
+<rect x="625.89" y="610.72" width="6" height="12.28" fill="#c15628"><title>76 반납 요청까지 1.364972 ms</title></rect>
+<rect x="625.89" y="472.94" width="6" height="137.78" fill="#087a71"><title>77 첫 응답 대기 15.308560 ms</title></rect>
+<rect x="633.11" y="611.18" width="6" height="11.82" fill="#c15628"><title>77 반납 요청까지 1.313171 ms</title></rect>
+<rect x="633.11" y="472.64" width="6" height="138.54" fill="#087a71"><title>78 첫 응답 대기 15.393146 ms</title></rect>
+<rect x="640.33" y="608.69" width="6" height="14.31" fill="#c15628"><title>78 반납 요청까지 1.589913 ms</title></rect>
+<rect x="640.33" y="473.41" width="6" height="135.28" fill="#087a71"><title>79 첫 응답 대기 15.031482 ms</title></rect>
+<rect x="647.56" y="610.69" width="6" height="12.31" fill="#c15628"><title>79 반납 요청까지 1.367228 ms</title></rect>
+<rect x="647.56" y="472.93" width="6" height="137.76" fill="#087a71"><title>80 첫 응답 대기 15.306841 ms</title></rect>
+<rect x="654.78" y="609.45" width="6" height="13.55" fill="#c15628"><title>80 반납 요청까지 1.505386 ms</title></rect>
+<rect x="654.78" y="472.59" width="6" height="136.86" fill="#087a71"><title>81 첫 응답 대기 15.207079 ms</title></rect>
+<rect x="662.00" y="608.49" width="6" height="14.51" fill="#c15628"><title>81 반납 요청까지 1.612258 ms</title></rect>
+<rect x="662.00" y="473.48" width="6" height="135.01" fill="#087a71"><title>82 첫 응답 대기 15.000926 ms</title></rect>
+<rect x="669.22" y="611.36" width="6" height="11.64" fill="#c15628"><title>82 반납 요청까지 1.293464 ms</title></rect>
+<rect x="669.22" y="472.64" width="6" height="138.72" fill="#087a71"><title>83 첫 응답 대기 15.413452 ms</title></rect>
+<rect x="676.44" y="610.90" width="6" height="12.10" fill="#c15628"><title>83 반납 요청까지 1.344529 ms</title></rect>
+<rect x="676.44" y="473.29" width="6" height="137.61" fill="#087a71"><title>84 첫 응답 대기 15.289454 ms</title></rect>
+<rect x="683.67" y="611.29" width="6" height="11.71" fill="#c15628"><title>84 반납 요청까지 1.301278 ms</title></rect>
+<rect x="683.67" y="472.68" width="6" height="138.61" fill="#087a71"><title>85 첫 응답 대기 15.400789 ms</title></rect>
+<rect x="690.89" y="607.87" width="6" height="15.13" fill="#c15628"><title>85 반납 요청까지 1.681515 ms</title></rect>
+<rect x="690.89" y="473.37" width="6" height="134.50" fill="#087a71"><title>86 첫 응답 대기 14.943945 ms</title></rect>
+<rect x="698.11" y="609.46" width="6" height="13.54" fill="#c15628"><title>86 반납 요청까지 1.504923 ms</title></rect>
+<rect x="698.11" y="472.98" width="6" height="136.47" fill="#087a71"><title>87 첫 응답 대기 15.163735 ms</title></rect>
+<rect x="705.33" y="608.86" width="6" height="14.14" fill="#c15628"><title>87 반납 요청까지 1.571050 ms</title></rect>
+<rect x="705.33" y="473.01" width="6" height="135.85" fill="#087a71"><title>88 첫 응답 대기 15.094180 ms</title></rect>
+<rect x="712.56" y="610.54" width="6" height="12.46" fill="#c15628"><title>88 반납 요청까지 1.384353 ms</title></rect>
+<rect x="712.56" y="473.00" width="6" height="137.54" fill="#087a71"><title>89 첫 응답 대기 15.282645 ms</title></rect>
+<rect x="719.78" y="612.68" width="6" height="10.32" fill="#c15628"><title>89 반납 요청까지 1.146694 ms</title></rect>
+<rect x="719.78" y="472.91" width="6" height="139.77" fill="#087a71"><title>90 첫 응답 대기 15.529869 ms</title></rect>
+<rect x="727.00" y="611.46" width="6" height="11.54" fill="#c15628"><title>90 반납 요청까지 1.282205 ms</title></rect>
+<rect x="727.00" y="472.97" width="6" height="138.49" fill="#087a71"><title>91 첫 응답 대기 15.387466 ms</title></rect>
+<rect x="734.22" y="608.59" width="6" height="14.41" fill="#c15628"><title>91 반납 요청까지 1.601628 ms</title></rect>
+<rect x="734.22" y="473.11" width="6" height="135.48" fill="#087a71"><title>92 첫 응답 대기 15.053289 ms</title></rect>
+<rect x="741.44" y="609.23" width="6" height="13.77" fill="#c15628"><title>92 반납 요청까지 1.530065 ms</title></rect>
+<rect x="741.44" y="473.02" width="6" height="136.20" fill="#087a71"><title>93 첫 응답 대기 15.133834 ms</title></rect>
+<rect x="748.67" y="609.73" width="6" height="13.27" fill="#c15628"><title>93 반납 요청까지 1.474183 ms</title></rect>
+<rect x="748.67" y="473.01" width="6" height="136.72" fill="#087a71"><title>94 첫 응답 대기 15.190851 ms</title></rect>
+<rect x="755.89" y="608.70" width="6" height="14.30" fill="#c15628"><title>94 반납 요청까지 1.589168 ms</title></rect>
+<rect x="755.89" y="472.98" width="6" height="135.71" fill="#087a71"><title>95 첫 응답 대기 15.079250 ms</title></rect>
+<rect x="763.11" y="609.56" width="6" height="13.44" fill="#c15628"><title>95 반납 요청까지 1.492839 ms</title></rect>
+<rect x="763.11" y="473.00" width="6" height="136.56" fill="#087a71"><title>96 첫 응답 대기 15.173822 ms</title></rect>
+<rect x="770.33" y="609.53" width="6" height="13.47" fill="#c15628"><title>96 반납 요청까지 1.497149 ms</title></rect>
+<rect x="770.33" y="473.01" width="6" height="136.52" fill="#087a71"><title>97 첫 응답 대기 15.168782 ms</title></rect>
+<rect x="777.56" y="609.04" width="6" height="13.96" fill="#c15628"><title>97 반납 요청까지 1.551471 ms</title></rect>
+<rect x="777.56" y="472.99" width="6" height="136.04" fill="#087a71"><title>98 첫 응답 대기 15.115825 ms</title></rect>
+<rect x="784.78" y="608.97" width="6" height="14.03" fill="#c15628"><title>98 반납 요청까지 1.559269 ms</title></rect>
+<rect x="784.78" y="473.00" width="6" height="135.97" fill="#087a71"><title>99 첫 응답 대기 15.107791 ms</title></rect>
+<rect x="792.00" y="609.08" width="6" height="13.92" fill="#c15628"><title>99 반납 요청까지 1.547080 ms</title></rect>
+<rect x="792.00" y="473.01" width="6" height="136.07" fill="#087a71"><title>100 첫 응답 대기 15.118739 ms</title></rect>
+<rect x="799.22" y="609.00" width="6" height="14.00" fill="#c15628"><title>100 반납 요청까지 1.555610 ms</title></rect>
+<rect x="799.22" y="473.00" width="6" height="136.00" fill="#087a71"><title>101 첫 응답 대기 15.111071 ms</title></rect>
+<rect x="806.44" y="609.15" width="6" height="13.85" fill="#c15628"><title>101 반납 요청까지 1.538876 ms</title></rect>
+<rect x="806.44" y="473.01" width="6" height="136.14" fill="#087a71"><title>102 첫 응답 대기 15.127210 ms</title></rect>
+<rect x="813.67" y="609.21" width="6" height="13.79" fill="#c15628"><title>102 반납 요청까지 1.532507 ms</title></rect>
+<rect x="813.67" y="472.74" width="6" height="136.46" fill="#087a71"><title>103 첫 응답 대기 15.162557 ms</title></rect>
+<rect x="820.89" y="608.72" width="6" height="14.28" fill="#c15628"><title>103 반납 요청까지 1.586487 ms</title></rect>
+<rect x="820.89" y="473.15" width="6" height="135.58" fill="#087a71"><title>104 첫 응답 대기 15.063906 ms</title></rect>
+<rect x="828.11" y="606.06" width="6" height="16.94" fill="#c15628"><title>104 반납 요청까지 1.882555 ms</title></rect>
+<rect x="828.11" y="472.87" width="6" height="133.18" fill="#087a71"><title>105 첫 응답 대기 14.798045 ms</title></rect>
+<rect x="835.33" y="609.50" width="6" height="13.50" fill="#c15628"><title>105 반납 요청까지 1.499793 ms</title></rect>
+<rect x="835.33" y="473.22" width="6" height="136.28" fill="#087a71"><title>106 첫 응답 대기 15.142384 ms</title></rect>
+<rect x="842.56" y="609.72" width="6" height="13.28" fill="#c15628"><title>106 반납 요청까지 1.476002 ms</title></rect>
+<rect x="842.56" y="472.97" width="6" height="136.75" fill="#087a71"><title>107 첫 응답 대기 15.194405 ms</title></rect>
+<rect x="849.78" y="610.08" width="6" height="12.92" fill="#c15628"><title>107 반납 요청까지 1.435432 ms</title></rect>
+<rect x="849.78" y="473.04" width="6" height="137.04" fill="#087a71"><title>108 첫 응답 대기 15.226272 ms</title></rect>
+<rect x="857.00" y="604.58" width="6" height="18.42" fill="#c15628"><title>108 반납 요청까지 2.046863 ms</title></rect>
+<rect x="857.00" y="473.03" width="6" height="131.55" fill="#087a71"><title>109 첫 응답 대기 14.617016 ms</title></rect>
+<rect x="864.22" y="612.21" width="6" height="10.79" fill="#c15628"><title>109 반납 요청까지 1.198570 ms</title></rect>
+<rect x="864.22" y="472.96" width="6" height="139.25" fill="#087a71"><title>110 첫 응답 대기 15.472201 ms</title></rect>
+<rect x="871.44" y="612.28" width="6" height="10.72" fill="#c15628"><title>110 반납 요청까지 1.191046 ms</title></rect>
+<rect x="871.44" y="473.00" width="6" height="139.28" fill="#087a71"><title>111 첫 응답 대기 15.475227 ms</title></rect>
+<rect x="878.67" y="612.45" width="6" height="10.55" fill="#c15628"><title>111 반납 요청까지 1.171942 ms</title></rect>
+<rect x="878.67" y="473.02" width="6" height="139.43" fill="#087a71"><title>112 첫 응답 대기 15.492113 ms</title></rect>
+<rect x="885.89" y="612.47" width="6" height="10.53" fill="#c15628"><title>112 반납 요청까지 1.169628 ms</title></rect>
+<rect x="885.89" y="473.01" width="6" height="139.47" fill="#087a71"><title>113 첫 응답 대기 15.496403 ms</title></rect>
+<rect x="893.11" y="612.54" width="6" height="10.46" fill="#c15628"><title>113 반납 요청까지 1.162617 ms</title></rect>
+<rect x="893.11" y="473.00" width="6" height="139.53" fill="#087a71"><title>114 첫 응답 대기 15.503621 ms</title></rect>
+<rect x="900.33" y="612.47" width="6" height="10.53" fill="#c15628"><title>114 반납 요청까지 1.170294 ms</title></rect>
+<rect x="900.33" y="473.00" width="6" height="139.46" fill="#087a71"><title>115 첫 응답 대기 15.496032 ms</title></rect>
+<rect x="907.56" y="612.44" width="6" height="10.56" fill="#c15628"><title>115 반납 요청까지 1.173158 ms</title></rect>
+<rect x="907.56" y="472.99" width="6" height="139.45" fill="#087a71"><title>116 첫 응답 대기 15.494196 ms</title></rect>
+<rect x="914.78" y="612.53" width="6" height="10.47" fill="#c15628"><title>116 반납 요청까지 1.163731 ms</title></rect>
+<rect x="914.78" y="472.99" width="6" height="139.53" fill="#087a71"><title>117 첫 응답 대기 15.503790 ms</title></rect>
+<rect x="922.00" y="612.56" width="6" height="10.44" fill="#c15628"><title>117 반납 요청까지 1.159907 ms</title></rect>
+<rect x="922.00" y="473.02" width="6" height="139.54" fill="#087a71"><title>118 첫 응답 대기 15.504741 ms</title></rect>
+<rect x="929.22" y="612.57" width="6" height="10.43" fill="#c15628"><title>118 반납 요청까지 1.159441 ms</title></rect>
+<rect x="929.22" y="473.00" width="6" height="139.57" fill="#087a71"><title>119 첫 응답 대기 15.507479 ms</title></rect>
+<rect x="936.44" y="612.52" width="6" height="10.48" fill="#c15628"><title>119 반납 요청까지 1.164878 ms</title></rect>
+<rect x="936.44" y="473.01" width="6" height="139.51" fill="#087a71"><title>120 첫 응답 대기 15.501053 ms</title></rect>
+<rect x="943.67" y="612.51" width="6" height="10.49" fill="#c15628"><title>120 반납 요청까지 1.165160 ms</title></rect>
+<rect x="943.67" y="472.82" width="6" height="139.69" fill="#087a71"><title>121 첫 응답 대기 15.520979 ms</title></rect>
+<rect x="950.89" y="612.45" width="6" height="10.55" fill="#c15628"><title>121 반납 요청까지 1.172277 ms</title></rect>
+<rect x="950.89" y="473.03" width="6" height="139.42" fill="#087a71"><title>122 첫 응답 대기 15.490573 ms</title></rect>
+<rect x="958.11" y="612.39" width="6" height="10.61" fill="#c15628"><title>122 반납 요청까지 1.178838 ms</title></rect>
+<rect x="958.11" y="473.11" width="6" height="139.28" fill="#087a71"><title>123 첫 응답 대기 15.475661 ms</title></rect>
+<rect x="965.33" y="612.37" width="6" height="10.63" fill="#c15628"><title>123 반납 요청까지 1.180928 ms</title></rect>
+<rect x="965.33" y="473.02" width="6" height="139.36" fill="#087a71"><title>124 첫 응답 대기 15.483936 ms</title></rect>
+<rect x="972.56" y="612.49" width="6" height="10.51" fill="#c15628"><title>124 반납 요청까지 1.167279 ms</title></rect>
+<rect x="972.56" y="473.02" width="6" height="139.47" fill="#087a71"><title>125 첫 응답 대기 15.496918 ms</title></rect>
+<rect x="979.78" y="612.44" width="6" height="10.56" fill="#c15628"><title>125 반납 요청까지 1.173028 ms</title></rect>
+<rect x="979.78" y="472.97" width="6" height="139.47" fill="#087a71"><title>126 첫 응답 대기 15.496811 ms</title></rect>
+<rect x="987.00" y="608.12" width="6" height="14.88" fill="#c15628"><title>126 반납 요청까지 1.652891 ms</title></rect>
+<rect x="987.00" y="472.64" width="6" height="135.49" fill="#087a71"><title>127 첫 응답 대기 15.053968 ms</title></rect>
+<text x="80.0" y="646" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">0</text>
+<text x="224.44" y="646" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">20</text>
+<text x="368.89" y="646" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">40</text>
+<text x="513.33" y="646" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">60</text>
+<text x="657.78" y="646" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">80</text>
+<text x="802.22" y="646" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">100</text>
+<text x="990.0" y="646" font-size="13" fill="#435c73" text-anchor="middle" font-weight="400">126</text>
+<text x="38" y="688" font-size="15" fill="#435c73" text-anchor="start" font-weight="400">가장 처음의 수집 시작 요청과 마지막 통계 응답은 두 프레임 사이의 간격에서 제외했습니다.</text>
+</g></svg>
