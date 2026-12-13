@@ -29551,10 +29551,10 @@
       "Last-Modified": "Fri, 27 Nov 2026 07:29:07 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"39d7135974626f64feacbaf2694dd8c867685b2f88dda51b0427062ff332b738\""
+      "ETag": "W/\"17a1d4b234ca5a78bcf592c81878b63289a89a04fc62faa5d021219c5cf00349\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"273c41bb502a2af22c5cacda1e7d518702843bd799339302b5045e6de61a96b1\""
+      "ETag": "W/\"b0633c2a63190802876e0052fffa95565e655a890f1d7cf690acedf090f0500e\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -29600,9 +29600,6 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
-    "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"zxdBiA\""
-    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"zxdBiA\""
     },
@@ -29619,10 +29616,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345b6-EMiJhh9uAvMMrsObTSWh97TFyR8\""
+      "ETag": "W/\"345c8-s0dynHvm/eGzMErgynQGznjeXXc\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40186-HjYC+U1P3cnTgQXa4lcjHQTVx7E\""
+      "ETag": "W/\"40186-3veD1iGjrmLLbaFNLdgTkqftmCw\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -29662,6 +29659,7 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1578": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -29671,12 +29669,12 @@
       "Last-Modified": "Sun, 13 Dec 2026 02:55:42 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797131272\"",
-      "Last-Modified": "Sun, 13 Dec 2026 03:07:52 GMT"
+      "ETag": "\"1797185387\"",
+      "Last-Modified": "Sun, 13 Dec 2026 18:09:47 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797131610\"",
-      "Last-Modified": "Sun, 13 Dec 2026 03:13:30 GMT"
+      "ETag": "\"1797185948\"",
+      "Last-Modified": "Sun, 13 Dec 2026 18:19:08 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -29684,13 +29682,13 @@
       "Last-Modified": "Wed, 28 Oct 2026 20:20:49 GMT"
     },
     "https://rss.arxiv.org/rss/cs.AI": {
-      "ETag": "ef3d4e400944ad216fee70519bfbbfdf8caf9300f6b3eb00474b0ee01e7ac004"
+      "ETag": "142d66a659f6d21054ec11597ed09df7b751620467f7a5073a63d3a6f2b83226"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "744f39e552c17c2e138c5de18e246d1e28b02de6e19370d42b49ed2ce9f9e164"
+      "ETag": "960bf11bef61bed5ee5439c7585956c2c54b63d5c93ea1161ce6bb9d836770dc"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
-      "ETag": "916240b76c5f6264ef1b8f675493f692b0a24e7cec5ae51836abfcacdaf8861d"
+      "ETag": "b8452b028b8a7ae9eca190a62703e0229577df87f9ee216e2f532829f4120607"
     },
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": {},
     "https://www.anthropic.com/claude-haiku-5-5": {},
@@ -29808,6 +29806,7 @@
       "Last-Modified": "Wed, 11 Nov 2026 07:37:17 GMT"
     },
     "https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH": {},
+    "https://www.kari.re.kr/kor/89/pblc/RSCHRPTP": {},
     "https://www.kari.re.kr/robots.txt": {
       "Last-Modified": "Wed, 16 Sep 2026 04:30:16 GMT"
     },
@@ -29848,7 +29847,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"09045a28f77d123c3eadbb939e96ea272\""
+      "ETag": "\"054f43cdc4b208bcf925900ca71500663\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -29962,10 +29961,6 @@
       "Last-Modified": "Fri, 27 Nov 2026 00:21:43 GMT"
     },
     "https://www.nasa.gov/robots.txt": {},
-    "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"4cfe691726b53e53cfb42509eaab0a1d\"",
-      "Last-Modified": "Sat, 12 Dec 2026 18:46:16 GMT"
-    },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
       "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
@@ -30036,7 +30031,7 @@
       "rules": "User-agent: *\r\nAllow: /\r\nDisallow:/webdata"
     },
     "https://ksp.etri.re.kr/robots.txt": {
-      "day": "2026-12-12",
+      "day": "2026-12-13",
       "rules": "Sitemap: https://ksp.etri.re.kr/ksp/sitemap.xml\n\nUser-agent: *\nDisallow: /ksp/funding/\nDisallow: /ksp/edr/\nDisallow: /ksp/rcp/\nDisallow: /ksp/git/\n\nUser-agent: Mediapartners-Google*\nDisallow: /\n\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: fast\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\n\n"
     },
     "https://news.mit.edu/robots.txt": {
