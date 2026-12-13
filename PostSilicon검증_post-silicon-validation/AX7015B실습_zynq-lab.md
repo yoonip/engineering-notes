@@ -6,6 +6,8 @@
 
 [AX7015B의 첫 DMA 왕복](../프로젝트_projects/ax7015b-post-silicon-validation/README.md)에서는 실제로 전달된 256바이트를 비교합니다. [AXI 쓰기 대기 시간](../프로젝트_projects/ax7015b-fpga-soc-lab/README.md)에서는 주소를 기다리는 동안에도 데이터가 전진한 경우를 회로와 실행 기록으로 확인합니다.
 
+[부분 재구성](../프로젝트_projects/ax7015b-dfx-frame-accounting/README.md)에서는 연산 회로를 교체할 때 처리한 프레임과 버린 프레임을 대조합니다. [HDMI 루프백](../프로젝트_projects/ax7015b-hdmi-loopback/README.md)에서는 수신 화소가 정확해도 화면이 멈출 수 있는 이유를 살펴봅니다. [영상과 이더넷의 통합 시험](../프로젝트_projects/ax7015b-hdmi-udp-frame/README.md)에서는 한 프레임의 색상 표본을 보드가 돌려준 응답에서 복원합니다.
+
 ## 보드와 호스트에서 보는 것
 
 ```mermaid

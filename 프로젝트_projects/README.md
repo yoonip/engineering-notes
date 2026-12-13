@@ -14,6 +14,9 @@
 | [FPGA validation harness](fpga-validation-harness/README.md) | FPGA 입력·출력 프레임, ADC 오류 시나리오, 검증 자동화 | RTL 64샘플, Python 오류·프레임 검사 |
 | [AX7015B DMA 검증](ax7015b-post-silicon-validation/README.md) | 실제 ILA 데이터, RAM 제어, Linux 스택 경고 | 첫 왕복 256바이트 비교, 변조 검출과 빌드 기록 대조 |
 | [AXI 쓰기 대기 시간 검산](ax7015b-fpga-soc-lab/README.md) | 주소 대기와 데이터 수락이 겹치는 경우 | 수정판 정상 2,016조건과 실물 필터 16개 배치 |
+| [AX7015B 부분 재구성](ax7015b-dfx-frame-accounting/README.md) | 연산 회로 교체 중 처리·폐기한 내부 프레임 | 실물 교체 4회와 오류 주입 5건, 저장 자료 반례 |
+| [HDMI 화소 오류와 화면 정지](ax7015b-hdmi-loopback/README.md) | 외부 케이블로 되받은 영상의 진행과 무결성 | 720p 영상 4개 구간, 화소 반전과 태그 고정 검출 |
+| [HDMI 영상 표본을 이더넷으로 읽기](ax7015b-hdmi-udp-frame/README.md) | 영상 수신과 패킷 응답을 한 회로에 통합 | 실물 응답 387건에서 표본 2,304개와 프레임 검사값 복원 |
 | [Practical Silicon Lab](practical-silicon-lab/README.md) | Arm64 시작 코드, JTAG TAP, Linux driver, 가상 bench | 오프라인·mock 검사 19개 |
 | [신경망 에너지 모델](neural-network-energy-models/README.md) | 연산 정밀도·메모리 이동·에너지 수식의 수치 모델 | 단위 검사 8개와 수치 비교 108조건 |
 | [Tiny Transformer RTL](tiny-transformer-rtl/README.md) | NumPy 학습과 Q8.8 가중치 export, SystemVerilog token 생성 | 네 입력 조건의 token·causal mask·EOS, RTL·JSON 가중치 일치 |
@@ -60,6 +63,9 @@ These projects connect circuits, firmware, integer reference models and machine-
 | [FPGA validation harness](fpga-validation-harness/README.md) | Input/output frames, ADC fault scenarios and automated validation | Sixty-four RTL samples and Python fault/frame checks |
 | [AX7015B DMA validation](ax7015b-post-silicon-validation/README.md) | Captured ILA transfers, RAM and kernel stack diagnostics | 256-byte round trip and a one-bit negative control |
 | [AXI write progress](ax7015b-fpga-soc-lab/README.md) | Concurrent address stalls and data acceptance | 2,016 valid simulation schedules and 16 hardware filter batches |
+| [AX7015B partial reconfiguration](ax7015b-dfx-frame-accounting/README.md) | Frame accounting during module swaps | Four hardware swaps, five injected errors and offline counterexamples |
+| [HDMI errors and frozen frames](ax7015b-hdmi-loopback/README.md) | Pixel integrity and frame progression over a physical loop | Four 720p windows with bit inversion and a frozen tag |
+| [HDMI samples over Ethernet](ax7015b-hdmi-udp-frame/README.md) | Video capture and packet replies in one design | 2,304 pixels and frame checks from 387 hardware responses |
 | [Practical Silicon Lab](practical-silicon-lab/README.md) | Arm64 startup, JTAG TAP, Linux driver and virtual bench | Nineteen offline/mock checks |
 | [Neural-network energy models](neural-network-energy-models/README.md) | Precision, data movement and analytical energy models | Eight unit tests and 108 numerical conditions |
 | [Tiny Transformer RTL](tiny-transformer-rtl/README.md) | NumPy training, Q8.8 weight export and SystemVerilog token generation | Four input cases, causal masking, EOS and matching RTL/JSON weights |
