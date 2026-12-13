@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 458" role="img" aria-labelledby="title desc">
+<title id="title">65번째 항을 더하기 전후의 첫 행 계산</title>
+<desc id="desc">첫 열은 합이 525에서 340으로 바뀌며 출력도 16에서 11로 바뀝니다. 다음 열은 합이 음수 4411에서 음수 4855로 바뀌지만 두 값 모두 음수 128에서 포화합니다.</desc>
+<rect width="960" height="458" fill="#f4f7fa" rx="14"/>
+<g font-family="sans-serif" fill="#102d44">
+<text x="30" y="40" font-weight="bold" font-size="23">첫 행의 마지막 입력은 −37입니다</text>
+<g fill="#d4e6ef" stroke="#54859f" stroke-width="1.2">
+<rect x="30" y="65" width="87" height="43" rx="6"/><rect x="124" y="65" width="87" height="43" rx="6"/>
+<rect x="218" y="65" width="87" height="43" rx="6"/><rect x="312" y="65" width="87" height="43" rx="6"/>
+<rect x="406" y="65" width="87" height="43" rx="6"/><rect x="500" y="65" width="87" height="43" rx="6"/>
+<rect x="594" y="65" width="87" height="43" rx="6"/><rect x="688" y="65" width="87" height="43" rx="6"/>
+</g>
+<rect x="788" y="65" width="142" height="43" rx="6" fill="#fde1b9" stroke="#ae5c12"/>
+<g text-anchor="middle" font-size="17">
+<text y="92" x="74">1~8</text><text y="92" x="168">9~16</text><text y="92" x="262">17~24</text>
+<text y="92" x="356">25~32</text><text y="92" x="450">33~40</text><text y="92" x="544">41~48</text>
+<text y="92" x="638">49~56</text><text y="92" x="732">57~64</text><text y="92" x="859" fill="#84430a">65 + 빈칸 7개</text>
+<text x="400" y="140">8항씩 여덟 번 누적</text><text x="859" y="140">한 항만 추가</text>
+</g>
+<rect x="30" y="163" width="900" height="154" rx="6" fill="#ffffff"/>
+<g text-anchor="middle" font-size="17">
+<text y="194" x="99">출력 열</text><text y="194" x="255">64항 합</text><text y="194" x="424">마지막 곱</text><text y="194" x="591">65항 합</text><text y="194" x="792">누락 가정 → 실측</text>
+<path d="M45 209H915 M45 261H915" fill="none" stroke="#d9e4ea"/>
+<g font-size="21" font-weight="bold">
+<text y="242" x="99">0</text><text y="242" x="255">525</text><text y="242" x="424">−37 × 5</text><text y="242" x="591">340</text><text y="242" x="792" fill="#086a58">16 → 11</text>
+<text y="295" x="99">1</text><text y="295" x="255">−4411</text><text y="295" x="424">−37 × 12</text><text y="295" x="591">−4855</text><text y="295" x="792" fill="#954b05">−128 → −128</text>
+</g></g>
+<text x="30" y="355" font-size="19" font-weight="bold">마지막 항을 누락하면 합 512개가 모두 바뀝니다</text>
+<rect x="30" y="375" width="900" height="53" rx="6" fill="#974700"/>
+<rect x="30" y="375" width="597.65625" height="53" rx="6" fill="#126767"/>
+<g font-size="18" font-weight="bold" fill="white" text-anchor="middle">
+<text x="329" y="408">출력이 바뀌는 경우 340개</text><text x="779" y="408">출력이 같은 경우 172개</text>
+</g></g>
+</svg>

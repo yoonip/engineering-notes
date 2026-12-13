@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+<title id="title">화면의 어느 행에 차이가 있었는지 보여 주는 실측 요약</title>
+<desc id="desc">영상 4는 720행 전체, 영상 6은 356행부터 8행, 영상 11은 348행부터 24행, 영상 13은 360행, 영상 14는 123행에서 차이가 있습니다.</desc>
+<rect width="960" height="320" fill="#f4f7fa" rx="14"/>
+<g font-family="sans-serif" fill="#102d44">
+<text x="30" y="40" font-size="22" font-weight="bold">시험 영상마다 수신부가 차이를 확인한 행</text>
+<text x="30" y="72" font-size="16">가로축은 위에서 아래로 센 영상의 행 번호입니다. 1칸이 1행입니다.</text>
+<g font-size="15">
+<text x="30" y="112">번호</text><text x="100" y="112">0</text><text x="460" y="112" text-anchor="middle">360</text><text x="820" y="112" text-anchor="end">719</text><text x="930" y="112" text-anchor="end">해당 행 수</text>
+<g fill="#d6e4ec"><rect x="100" y="126" width="720" height="17"/><rect x="100" y="162" width="720" height="17"/><rect x="100" y="198" width="720" height="17"/><rect x="100" y="234" width="720" height="17"/><rect x="100" y="270" width="720" height="17"/></g>
+<g fill="#a14203"><rect x="100" y="126" width="720" height="17"/><rect x="456" y="162" width="8" height="17"/><rect x="448" y="198" width="24" height="17"/><rect x="460" y="234" width="1" height="17"/><rect x="223" y="270" width="1" height="17"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="46" y="141">4</text><text x="46" y="177">6</text><text x="46" y="213">11</text><text x="46" y="249">13</text><text x="46" y="285">14</text></g>
+<g text-anchor="end"><text x="930" y="141">720</text><text x="930" y="177">8</text><text x="930" y="213">24</text><text x="930" y="249">1</text><text x="930" y="285">1</text></g>
+</g></g></svg>
