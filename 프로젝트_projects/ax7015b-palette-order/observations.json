@@ -1,0 +1,52 @@
+[
+  {
+    "origin": "earlier hardware",
+    "order": "AA",
+    "tag": 86,
+    "checks": {
+      "sum32": "db725716",
+      "rotate": "a711b95f",
+      "roi_sha256": "c11c608027f8d44d4faaf1c8c78bf7bed6229f9915e898eb5dfcf643cf3e19fa"
+    }
+  },
+  {
+    "origin": "simulation",
+    "order": "AB",
+    "tag": 86,
+    "checks": {
+      "sum32": "ccfb8a77",
+      "rotate": "2c85723f",
+      "roi_sha256": "361259f13a18dbf691001dd7a1b6053343fb7d81268763601e92ce09da9f52c6"
+    }
+  },
+  {
+    "origin": "simulation",
+    "order": "BA",
+    "tag": 86,
+    "checks": {
+      "sum32": "db725716",
+      "rotate": "6cf59e19",
+      "roi_sha256": "35d9557a5aa88f2d060c68c1508716beab40e9f4eee506f672198120dcd0073f"
+    }
+  },
+  {
+    "origin": "ordered hardware",
+    "order": "AB",
+    "tag": 85,
+    "checks": {
+      "sum32": "9e1fa3ab",
+      "rotate": "ffe4e0ec",
+      "roi_sha256": "b69c1e0b1c95ca07f991b2b2732b71b2d14834494c370b741da9d8a11408d731"
+    }
+  },
+  {
+    "origin": "RAM handshake hardware",
+    "order": "AB",
+    "tag": 84,
+    "checks": {
+      "sum32": "a480f86b",
+      "rotate": "010f0842",
+      "roi_sha256": "a2f0e16e0dfb23af74da4b68065e49bdf89727b24c238050f7000a89df8f6dc7"
+    }
+  }
+]
