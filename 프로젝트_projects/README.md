@@ -17,6 +17,13 @@
 | [AX7015B 부분 재구성](ax7015b-dfx-frame-accounting/README.md) | 연산 회로 교체 중 처리·폐기한 내부 프레임 | 실물 교체 4회와 오류 주입 5건, 저장 자료 반례 |
 | [HDMI 화소 오류와 화면 정지](ax7015b-hdmi-loopback/README.md) | 외부 케이블로 되받은 영상의 진행과 무결성 | 720p 영상 4개 구간, 화소 반전과 태그 고정 검출 |
 | [HDMI 영상 표본을 이더넷으로 읽기](ax7015b-hdmi-udp-frame/README.md) | 영상 수신과 패킷 응답을 한 회로에 통합 | 실물 응답 387건에서 표본 2,304개와 프레임 검사값 복원 |
+| [HDMI 128장과 응답의 순서](ax7015b-hdmi-sequence/README.md) | 저장한 표본의 순번과 응답을 대조 | 4,481건에서 지연·반복과 미도착을 구별 |
+| [영상 이중 버퍼와 전송 주기](ax7015b-live-buffers/README.md) | 수집과 전송이 겹치는 구간 측정 | 128장, 응답 3,457건과 반납 시점 127곳 |
+| [영상 행렬곱의 마지막 항](ax7015b-image-matmul/README.md) | 입력 화소와 누적합, 양자화 결과 대조 | 내적 512개 중 마지막 항 누락을 8비트 출력이 가린 경우 172개 |
+| [인과 디코더와 키·값 캐시](ax7015b-cached-decoder/README.md) | 일괄 처리와 순차 생성, 미래 기호 교체 | 합성 기호열 16개, 출력 점수 3,072개 대조 |
+| [AXI 응답과 식별자](ax7015b-axi-interleave/README.md) | 여러 요청의 완료 순서를 ID별로 추적 | 실측 1,024행과 재독 96행 |
+| [RISC-V 인터럽트와 복귀 주소](ax7015b-rv-interrupt/README.md) | 명령 완료, 예외 진입과 복귀 추적 | 실측 사건 206건 중 44건을 발췌해 복귀 4건 재검산 |
+| [ML-KEM 키 생성의 계산 범위](ax7015b-polynomial-keygen/README.md) | 다항식 연산과 해시, 바이트 조립을 구분 | 공개 예제 25건의 실측 집계와 산술 예제 |
 | [Practical Silicon Lab](practical-silicon-lab/README.md) | Arm64 시작 코드, JTAG TAP, Linux driver, 가상 bench | 오프라인·mock 검사 19개 |
 | [신경망 에너지 모델](neural-network-energy-models/README.md) | 연산 정밀도·메모리 이동·에너지 수식의 수치 모델 | 단위 검사 8개와 수치 비교 108조건 |
 | [Tiny Transformer RTL](tiny-transformer-rtl/README.md) | NumPy 학습과 Q8.8 가중치 export, SystemVerilog token 생성 | 네 입력 조건의 token·causal mask·EOS, RTL·JSON 가중치 일치 |
@@ -66,6 +73,13 @@ These projects connect circuits, firmware, integer reference models and machine-
 | [AX7015B partial reconfiguration](ax7015b-dfx-frame-accounting/README.md) | Frame accounting during module swaps | Four hardware swaps, five injected errors and offline counterexamples |
 | [HDMI errors and frozen frames](ax7015b-hdmi-loopback/README.md) | Pixel integrity and frame progression over a physical loop | Four 720p windows with bit inversion and a frozen tag |
 | [HDMI samples over Ethernet](ax7015b-hdmi-udp-frame/README.md) | Video capture and packet replies in one design | 2,304 pixels and frame checks from 387 hardware responses |
+| [Frame order and response order](ax7015b-hdmi-sequence/README.md) | Reconstruct stored samples and distinguish gaps from late arrivals | 4,481 responses, including a repeated row |
+| [Live double buffering](ax7015b-live-buffers/README.md) | Measure frame intervals and buffer release | 3,457 responses over 128 frames, 127 releases during capture |
+| [The last term in an image dot product](ax7015b-image-matmul/README.md) | Compare captured inputs, full sums and quantized outputs | Quantization hid 172 of 512 simulated term omissions |
+| [A cached causal decoder](ax7015b-cached-decoder/README.md) | Compare batch and incremental scores after changing future symbols | 16 synthetic sequences and 3,072 logits |
+| [Interleaved AXI responses](ax7015b-axi-interleave/README.md) | Match transactions by ID across multiple outstanding requests | 1,024 trace rows and 96 repeated reads |
+| [RISC-V interrupt returns](ax7015b-rv-interrupt/README.md) | Track instruction retirement and trap recovery | 44 selected events out of 206, four returns replayed |
+| [ML-KEM key generation](ax7015b-polynomial-keygen/README.md) | Separate polynomial arithmetic, hashing and byte packing | Aggregates from 25 public cases and an arithmetic example |
 | [Practical Silicon Lab](practical-silicon-lab/README.md) | Arm64 startup, JTAG TAP, Linux driver and virtual bench | Nineteen offline/mock checks |
 | [Neural-network energy models](neural-network-energy-models/README.md) | Precision, data movement and analytical energy models | Eight unit tests and 108 numerical conditions |
 | [Tiny Transformer RTL](tiny-transformer-rtl/README.md) | NumPy training, Q8.8 weight export and SystemVerilog token generation | Four input cases, causal masking, EOS and matching RTL/JSON weights |
