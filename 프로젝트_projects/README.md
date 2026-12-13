@@ -12,6 +12,8 @@
 | [MNIST 회로 추론](mnist-circuit-inference/README.md) | 학습 가중치의 저항 행렬 매핑, 2-layer 아날로그 추론 netlist | ngspice 두 표본 재실행, Python 기준 출력과 수치 비교 |
 | [Embedded validation lab](embedded-validation-lab/README.md) | RV32I CPU, Arm·STM32·ESP32 펌웨어, UART 자동화 | RTL 14회, QEMU 실행, STM32 빌드, UART 검사 10개 |
 | [FPGA validation harness](fpga-validation-harness/README.md) | FPGA 입력·출력 프레임, ADC 오류 시나리오, 검증 자동화 | RTL 64샘플, Python 오류·프레임 검사 |
+| [AX7015B DMA 검증](ax7015b-post-silicon-validation/README.md) | 실제 ILA 데이터, RAM 제어, Linux 스택 경고 | 첫 왕복 256바이트 비교, 변조 검출과 빌드 기록 대조 |
+| [AXI 쓰기 대기 시간 검산](ax7015b-fpga-soc-lab/README.md) | 주소 대기와 데이터 수락이 겹치는 경우 | 수정판 정상 2,016조건과 실물 필터 16개 배치 |
 | [Practical Silicon Lab](practical-silicon-lab/README.md) | Arm64 시작 코드, JTAG TAP, Linux driver, 가상 bench | 오프라인·mock 검사 19개 |
 | [신경망 에너지 모델](neural-network-energy-models/README.md) | 연산 정밀도·메모리 이동·에너지 수식의 수치 모델 | 단위 검사 8개와 수치 비교 108조건 |
 | [Tiny Transformer RTL](tiny-transformer-rtl/README.md) | NumPy 학습과 Q8.8 가중치 export, SystemVerilog token 생성 | 네 입력 조건의 token·causal mask·EOS, RTL·JSON 가중치 일치 |
@@ -56,6 +58,8 @@ These projects connect circuits, firmware, integer reference models and machine-
 | [MNIST circuit inference](mnist-circuit-inference/README.md) | Trained-weight resistor mapping and two-layer analog inference netlists | Two ngspice samples replayed against a Python reference |
 | [Embedded validation lab](embedded-validation-lab/README.md) | RV32I CPU, Arm/STM32/ESP32 firmware and UART automation | Fourteen RTL runs, QEMU execution, STM32 build and ten UART tests |
 | [FPGA validation harness](fpga-validation-harness/README.md) | Input/output frames, ADC fault scenarios and automated validation | Sixty-four RTL samples and Python fault/frame checks |
+| [AX7015B DMA validation](ax7015b-post-silicon-validation/README.md) | Captured ILA transfers, RAM and kernel stack diagnostics | 256-byte round trip and a one-bit negative control |
+| [AXI write progress](ax7015b-fpga-soc-lab/README.md) | Concurrent address stalls and data acceptance | 2,016 valid simulation schedules and 16 hardware filter batches |
 | [Practical Silicon Lab](practical-silicon-lab/README.md) | Arm64 startup, JTAG TAP, Linux driver and virtual bench | Nineteen offline/mock checks |
 | [Neural-network energy models](neural-network-energy-models/README.md) | Precision, data movement and analytical energy models | Eight unit tests and 108 numerical conditions |
 | [Tiny Transformer RTL](tiny-transformer-rtl/README.md) | NumPy training, Q8.8 weight export and SystemVerilog token generation | Four input cases, causal masking, EOS and matching RTL/JSON weights |

@@ -4,6 +4,8 @@
 
 제작된 칩이나 보드에서 요구사항이 실제로 지켜지는지 확인하는 방법을 공부합니다. x86-64 Ubuntu 호스트와 Cortex-A9 기반 Zynq-7000 보드를 예로 들어 부팅, 장치 인식, 데이터 이동, 응용 결과 확인을 차례로 따라갑니다. AX7015B는 PS(Processing System)와 PL(Programmable Logic)을 함께 관찰할 수 있는 학습 장비입니다. 양산 칩에서 다루는 전압·온도별 특성 평가, 생산 검사, 출시 판정은 [검증 계획](06-검증계획과실패분석_validation-methodology.md)에서 별도로 소개합니다.
 
+[AX7015B의 첫 DMA 왕복](../프로젝트_projects/ax7015b-post-silicon-validation/README.md)에서는 실제로 전달된 256바이트를 비교합니다. [AXI 쓰기 대기 시간](../프로젝트_projects/ax7015b-fpga-soc-lab/README.md)에서는 주소를 기다리는 동안에도 데이터가 전진한 경우를 회로와 실행 기록으로 확인합니다.
+
 ## 보드와 호스트에서 보는 것
 
 ```mermaid
