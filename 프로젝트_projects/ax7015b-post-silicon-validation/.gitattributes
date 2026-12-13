@@ -1,0 +1,7 @@
+*.csv -text
+*.v -text
+*.sv -text
+*.h -text
+*.json -text
+*.py text eol=lf
+*.md text eol=lf

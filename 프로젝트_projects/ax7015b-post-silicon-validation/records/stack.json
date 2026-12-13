@@ -1,0 +1,55 @@
+[
+  {
+    "hardware_actions": 0,
+    "plan_valid": 814,
+    "plan_rejected": 49,
+    "step": 38,
+    "build_start_kst": "2026-12-08T13:58:23+09:00",
+    "frame_warnings": 4,
+    "warning_sizes_bytes": [
+      1216,
+      1176,
+      1056,
+      1096
+    ],
+    "n3_plan_sha256": "c2a389f51488f71ddcce63f051ee8c13d7b082222346cbf4c9e1f059d6592a6c",
+    "driver_sha256": "d6c709232ecf8e809d74ca47e150a015a9142ad4c42abcb4591d47070e60279b"
+  },
+  {
+    "hardware_actions": 0,
+    "plan_valid": 814,
+    "plan_rejected": 49,
+    "stack_max_bytes": 728,
+    "step": 39,
+    "build_start_kst": "2026-12-08T14:34:04+09:00",
+    "frame_warnings": 0,
+    "warning_sizes_bytes": [],
+    "n3_plan_sha256": "0a6892488ef1e457de85e117b18e359ed3295208c4b47daca27b823a18977423",
+    "driver_sha256": "cd4fe5c00ab0dfdc7c8f04f701593442aca75cdbdf43aa654672ae22b67e62dc"
+  },
+  {
+    "hardware_actions": 0,
+    "plan_valid": 814,
+    "plan_rejected": 49,
+    "stack_max_bytes": 712,
+    "step": 40,
+    "build_start_kst": "2026-12-08T14:52:53+09:00",
+    "frame_warnings": 0,
+    "warning_sizes_bytes": [],
+    "n3_plan_sha256": "0a6892488ef1e457de85e117b18e359ed3295208c4b47daca27b823a18977423",
+    "driver_sha256": "61348b111589891a7808e860c5847505e652e8d26af456bf878fb1c5ba835cc6"
+  },
+  {
+    "hardware_actions": 0,
+    "plan_valid": 814,
+    "plan_rejected": 49,
+    "stack_max_bytes": 712,
+    "repeat_rejected": 65853,
+    "step": 56,
+    "build_start_kst": "2026-12-09T11:38:41+09:00",
+    "frame_warnings": 0,
+    "warning_sizes_bytes": [],
+    "n3_plan_sha256": "0a6892488ef1e457de85e117b18e359ed3295208c4b47daca27b823a18977423",
+    "driver_sha256": "fac8e8c125409d38f13fc61286418f98ca0ba56d5e066ddbadaca43aea1ff670"
+  }
+]
