@@ -24,6 +24,11 @@
 | [AXI 응답과 식별자](ax7015b-axi-interleave/README.md) | 여러 요청의 완료 순서를 ID별로 추적 | 실측 1,024행과 재독 96행 |
 | [RISC-V 인터럽트와 복귀 주소](ax7015b-rv-interrupt/README.md) | 명령 완료, 예외 진입과 복귀 추적 | 실측 사건 206건 중 44건을 발췌해 복귀 4건 재검산 |
 | [ML-KEM 키 생성의 계산 범위](ax7015b-polynomial-keygen/README.md) | 다항식 연산과 해시, 바이트 조립을 구분 | 공개 예제 25건의 실측 집계와 산술 예제 |
+| [LiteX 부팅과 RAM 실행](ax7015b-litex-boot/README.md) | BIOS에서 복사한 프로그램으로 읽기 순서 확인 | 두 번의 부팅과 단어 1,024개씩 대조 |
+| [ML-KEM-768의 묵시적 거절](ax7015b-kem-roundtrip/README.md) | 키 생성부터 재암호화와 대체값 선택까지 추적 | 공개 예제 167건 중 잘못된 암호문 27건의 대체값 확인 |
+| [외부 메모리에서 읽은 언어 모델 가중치](ax7015b-ddr-inference/README.md) | Arm Linux와 8비트 병렬 내적 회로로 토큰 생성 | 토큰 64개와 행렬 2,752개의 입출력 지문 대조 |
+| [신호 재개 후 718행만 들어온 영상](ax7015b-video-recovery/README.md) | 처음 두 행이 없는 프레임 식별과 채택 보류 | 실물 기록 27개 중 21개 채택, 세 차례 처리 재개 |
+| [색상 표의 순서와 영상 검사합](ax7015b-palette-order/README.md) | 두 메모리 경로 구분과 클록 간 결과 전달 | 실물 720p 영상과 순서를 뒤집은 모의시험 대조 |
 | [Practical Silicon Lab](practical-silicon-lab/README.md) | Arm64 시작 코드, JTAG TAP, Linux driver, 가상 bench | 오프라인·mock 검사 19개 |
 | [신경망 에너지 모델](neural-network-energy-models/README.md) | 연산 정밀도·메모리 이동·에너지 수식의 수치 모델 | 단위 검사 8개와 수치 비교 108조건 |
 | [Tiny Transformer RTL](tiny-transformer-rtl/README.md) | NumPy 학습과 Q8.8 가중치 export, SystemVerilog token 생성 | 네 입력 조건의 token·causal mask·EOS, RTL·JSON 가중치 일치 |
@@ -80,6 +85,11 @@ These projects connect circuits, firmware, integer reference models and machine-
 | [Interleaved AXI responses](ax7015b-axi-interleave/README.md) | Match transactions by ID across multiple outstanding requests | 1,024 trace rows and 96 repeated reads |
 | [RISC-V interrupt returns](ax7015b-rv-interrupt/README.md) | Track instruction retirement and trap recovery | 44 selected events out of 206, four returns replayed |
 | [ML-KEM key generation](ax7015b-polynomial-keygen/README.md) | Separate polynomial arithmetic, hashing and byte packing | Aggregates from 25 public cases and an arithmetic example |
+| [LiteX boot and RAM execution](ax7015b-litex-boot/README.md) | Check access order after the BIOS copies an application | Two boots with 1,024 words each |
+| [ML-KEM-768 implicit rejection](ax7015b-kem-roundtrip/README.md) | Trace key generation, re-encryption and fallback selection | 167 public cases including 27 fallback results |
+| [Language model weights in external memory](ax7015b-ddr-inference/README.md) | Run Arm Linux with a parallel 8-bit dot product engine | 64 tokens and input and output fingerprints for 2,752 matrix calls |
+| [A 718-line frame after signal resumption](ax7015b-video-recovery/README.md) | Detect two missing lines and hold the last valid result | 21 of 27 records accepted and three resumptions |
+| [Palette order and frame checksums](ax7015b-palette-order/README.md) | Distinguish memory paths and transfer results across clock domains | 720p hardware observations and a simulated palette exchange |
 | [Practical Silicon Lab](practical-silicon-lab/README.md) | Arm64 startup, JTAG TAP, Linux driver and virtual bench | Nineteen offline/mock checks |
 | [Neural-network energy models](neural-network-energy-models/README.md) | Precision, data movement and analytical energy models | Eight unit tests and 108 numerical conditions |
 | [Tiny Transformer RTL](tiny-transformer-rtl/README.md) | NumPy training, Q8.8 weight export and SystemVerilog token generation | Four input cases, causal masking, EOS and matching RTL/JSON weights |
