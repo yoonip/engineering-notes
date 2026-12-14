@@ -833,5 +833,255 @@
     "source": "Claude Desktop's skill upload rejects a ZIP with more than 200 files, so the full skills/diagram-design/ tree cannot be imported as-is. From a checkout, build a bounded ZIP:",
     "text": "Claude Desktop의 기술 업로드는 200 개 이상의 파일이있는 ZIP을 거부하므로 전체 기술 / 다이어그램 디자인 / 트리는 수입 할 수 없습니다. 체크 아웃에서, 경계 ZIP을 구축:",
     "method": "Argos Translate en→ko 1.1"
+  },
+  "fc56e2a9e4a3afb82fd9d2008738b504308039964df20dbf7fb39e4f05dc8001": {
+    "source": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "text": "GPU, RAM 및 SSD를 통해 모델을 퍼뜨리는 소스 인시스트 엔진을 열고 일상 Mac 및 PC에서 실행합니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU에서 작동합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "6582d0b7418a21a2549f7b4ee97d8c714b20bdae81f0de8c3813a712cdbbbc1b": {
+    "source": "⭐ Help us reach more developers and grow the Magnitude community. Star this repo!",
+    "text": "⭐ 더 많은 개발자에 도달하고 Magnitude 커뮤니티를 성장합니다. 스타 이 repo!",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "b7135211b367f5cfa5b73fb97571143198b212b7bab0a72e0a8926aa0c2ecf5a": {
+    "source": "Download the installer:",
+    "text": "설치 프로그램을 다운로드:",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "751bffc9aa2bf467cd3e5ab708fbbf043fc0019f1ccbf0d6be81e18bcafd7daf": {
+    "source": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "text": "무료, 로컬 플러그인은 코딩 에이전트의 컨텍스트 창에서 출력을 유지. Sandbox 및 SQLite FTS5 검색, 99 %는 맥락에서 바이트. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4 더 많은 에이전트와 함께 작동합니다. 0개의 원격 측정.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "984b0cc036e5bd5e3992108f4a12035e8e90cbfbdec9d275448e497665c64c86": {
+    "source": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.",
+    "text": "무료, 11 코딩 에이전트에 대한 로컬 플러그인. 그것은 당신의 대리인의 문맥 창에서 산출을 지키고 당신의 기계에 모든 사용법 자료를 지킵니다. 플러그인은 영원히 무료입니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "e5512bd9b707025f201d0d7599f01f3da27275b534ba52fde27d135f57c6da9e": {
+    "source": "Real tool output from public projects, run through Context Mode. Bench of 2026-11-01 on 2.0.0-next.23 (commit 16a4bcc5), median of 5 runs.",
+    "text": "공공 프로젝트에서 실제 도구 출력, Context 모드를 통해 실행. 2.0.0-next.23 (commit 16a4bcc5)에서 2026-11-01의 벤치, 5 실행의 미디어.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ec5195aa3da5bd34a349dc39f534660a2825728a869a92b241c42cc096e45934": {
+    "source": "Hooks ✓ (package) · MCP ✓ · Skills ✓",
+    "text": "Hooks ✓ (패키지) · MCP ✓ · 기술 ✓",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "94bbe859b0eae8b1b97232baa40da96ad3773c4cfc9a03ee92fd752528d495bc": {
+    "source": "Hooks ✓ (hook file) · MCP ✓ · Skills ✓",
+    "text": "Hooks ✓ (훅 파일) · MCP ✓ · 기술 ✓",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "e5cae24abf6f60d3f2c540e713c45eabbaf3f81142db0c835562fac1e93f54a4": {
+    "source": "The plugin needs Node 24.15.0 or later, from the engines field in package.json. On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it. contextmode installs as the npm package and command context-mode. Claude Code, Codex, Gemini CLI and Qwen Code install from GitHub, and each of their commands names the release branch.",
+    "text": "플러그인은 Node 24.15.0 이상이 필요합니다. package.json의 엔진 필드에서. Windows에서 Windows 용 Git을 추가하십시오. 쉘 도구는 Git Bash에서 실행되며 의사는 확인합니다. contextmode npm 패키지와 명령 context-mode로 설치합니다. Claude Code, Codex, Gemini CLI 및 Qwen Code는 GitHub에서 설치되며, 각 명령은 릴리스 지점을 이름을 지정합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "52a58f79e4f53290bd06381d5edf4206632f2bf90c138bdb4613d2136549d408": {
+    "source": "Next, how the bench counts these bytes, in Benchmarks.",
+    "text": "Next, 벤치 마크에서 이러한 바이트를 계산하는 방법.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ee8200bd3ad0b1951d2aac29da50ed2336cab9aac80beb52c7f2a9e806b36563": {
+    "source": "npm is the only release channel. The git release branch goes away (owner ticket). So a native command that takes an npm package is best. A GitHub source is fine only when it needs no built-files branch.",
+    "text": "npm는 유일한 방출 수로입니다. git release 분기가 나옵니다. npm 패키지가 가장 좋습니다. GitHub 소스는 build-files 분기가 필요하면 괜찮습니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ebdfaff58ca0ac9c961eb159c33bdb9680d468749df17f5d66fc85e5a523ab3b": {
+    "source": "\"Ships\" is what the package or repo must hold for the native step. \"Gap\" is what the native step cannot do; context-mode setup covers it, and doctor checks it.",
+    "text": "\"Ships\"는 패키지 또는 재포가 네이티브 단계에 보관해야합니다. \"Gap\"은 네이티브 단계가 할 수 없다는 것입니다. 컨텍스트 모드 설정은 그것을 커버하고 의사는 확인합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "36d99e872927c7e69d6bd779c99993ffb4187a2b84401f862c511829a995c61b": {
+    "source": "Getting started takes three steps: pick a chat app, choose an AI, and send a test message.",
+    "text": "시작하기 전에 3 단계가 걸립니다 : 채팅 앱을 선택하고 AI를 선택하고 테스트 메시지를 보내주십시오.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "4a988d1d4d67a1ad964c11db73ae8c0eaf495e3bd782a0c5b36a1187238e3ed4": {
+    "source": "cloud.langbot.app",
+    "text": "클라우드.langbot.app",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "0ab0a5e72b70b6082bad016b2f3f1d0878e3c68cca3af8e40296d836a2634b51": {
+    "source": "Getting started takes three steps: pick a chat app, choose an AI, and send a test message. macOS / Linux:",
+    "text": "시작하기 전에 3 단계가 걸립니다 : 채팅 앱을 선택하고 AI를 선택하고 테스트 메시지를 보내주십시오. macOS / 리눅스:",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ec464359b3657ea35cf156418c7c98219c2c36691601568d7df79fe0cf18898b": {
+    "source": "No code to write and no server to rent. The free tier includes LangBot Models so you do not need your own API key, and platforms like QQ connect with a QR scan.",
+    "text": "작성할 코드가 없으며 서버가 임대되지 않습니다. 무료 계층에는 LangBot 모델이 포함되어 있으므로 자신의 API 키가 필요하지 않으며 QQ와 같은 플랫폼은 QR 스캔과 연결됩니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "95d5f4fbe04157c160d7a3f7c9e7a08232d967045c8a62cafcdc8d597c32866d": {
+    "source": "On macOS or Windows, we recommend the desktop app. Download the installer, open it, and LangBot is running. You do not need to install Python or Docker, and you start, stop and upgrade LangBot from the launcher. It is currently in beta.",
+    "text": "macOS 또는 Windows에서 데스크톱 앱을 추천합니다. 설치 프로그램을 다운로드하고, 그것을 열고, LangBot는 실행됩니다. Python 또는 Docker를 설치할 필요가 없으며 시작, 중지 및 실행기에서 LangBot을 업그레이드 할 필요가 없습니다. 현재 베타입니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "bfbde6918acf5b2581dc5026afb4a672012c509590f1f073ea6c10d16ca7c51d": {
+    "source": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "text": "에이전트 기술: 어떤 프로세스, 아이디어, 또는 ICM 작업 공간에 문제 디자인 ( 에이전트 아키텍처로 더 많은 구조), 또는 기존 폴더를 하나의 재구성",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "d1a129f9c4c97b04b4b555684784c9747f2d8317c9b96f492d060a72ebd5434c": {
+    "source": "Keep the folder named icm-architect: a skill's name must match its folder.",
+    "text": "icm-architect라는 폴더를 보관하십시오. 기술 이름은 폴더와 일치해야합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "42fa9e6b1b5aec4fe2befca8616cfc24499f4f1ae1cab94cfbbda7d83a8bb1fc": {
+    "source": "Autonomous Hacking Agent for Red Team",
+    "text": "Red Team의 자율 해킹 에이전트",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "aae177015ae5ccd732835b8ca4208e2a9cd6436b1d627266a313885f50b03294": {
+    "source": "Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS.",
+    "text": "프로젝트 상태: 우리는 Rust에 Decepticon의 모든 항구입니다. Windows, Linux 및 macOS용 데스크톱 앱도 구축하고 있습니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "23684e5c758894744301955fb5e38575ac5f3b98404714d9423ede39d7a49dbf": {
+    "source": "Try the interactive preview",
+    "text": "대화 형 미리보기",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ab0d0aca4806417c9f0a0513e813a8c0930768210e1474da6b018b781b75715b": {
+    "source": "These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI.",
+    "text": "이 명령은 현재 OSS 릴리스를 설치합니다. launcher는 Docker Compose와 함께 기계에 서비스를 시작하고 터미널 CLI를 엽니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "5a3b2db6c69c210af4fd8b701cd3a8b665359d9dfea704380b23902861572dab": {
+    "source": "The 16 agent factories ship preconfigured. Module-level graph constants are what LangGraph Platform picks up from langgraph.json.",
+    "text": "16개의 대리인 공장 배 preconfigured. Module-level graph 상수는 LangGraph Platform이 langgraph.json에서 픽업하는 것입니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "db3c002d9e715af7f0150bb41cb4999f205b55dfaa610ce2d080f238ca06bcab": {
+    "source": "Available kwargs on every factory:",
+    "text": "각 공장에 유효한 kwargs:",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ef1b623be8b8f2c04a6e6619150712f514b4c5f0961bdb6d2f8c55b9cb509b66": {
+    "source": "macOS / Linux / WSL2",
+    "text": "맥 OS / 리눅스 / WSL2",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "e2b977b8b5049df3b53ef719857ea813dc18e805b10c039922db9cb95f163afc": {
+    "source": "/new preserves saved conversations and terminal scrollback; it does not create another engagement or change target authorization. /plan and /new take no arguments.",
+    "text": "/new는 저장된 대화와 터미널 스크롤백을 보존합니다. 다른 참여를 만들지 않거나 대상 허가를 변경하지 않습니다. /plan 및 /new는 인수가 없습니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "fcbd3a1aeb248fd1834fcd34b4c8852d01a4ab6d28c273ad5ab800ba4894eef2": {
+    "source": "The new shortcuts and slash conveniences above describe current main, including unreleased changes. A source merge does not update installed images. See version history, the complete CLI reference and upgrade behavior.",
+    "text": "위의 새로운 단축키와 슬래시 편의는 해제 된 변경을 포함하여 현재 메인을 설명합니다. 소스 병합은 설치 이미지를 업데이트하지 않습니다. 버전 역사, 완전한 CLI 참조 및 업그레이드 행동을 참조하십시오.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "0be1c1f36e2db5d8b0624c0c8ba30d713ea56b306d800c47bcfba1650f085e5a": {
+    "source": "Local inference engine optimized for NVIDIA Blackwell",
+    "text": "NVIDIA Blackwell에 최적화된 로컬 인워싱 엔진",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "011d2ec8bad63bdc96c166a75b4a95e78d3dd8006d966721fb0f45cb75210471": {
+    "source": "Help wanted: spare Blackwell compute for testing? See Contributing.",
+    "text": "원한 도움: 시험을 위한 여분 Blackwell compute? 기여하기",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "92a51126193ee8a719ac4a6e0af16e3dff1e91ddc5740a408c1fedded4b955c0": {
+    "source": "Questions, help or just hanging out: join the Discord.",
+    "text": "질문, 도움 또는 거는: Discord에 가입하십시오.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "3d8a0cf430b9db59fc13ef069cc39dbffb5f7af17fe2af4f3edde3ad2096f790": {
+    "source": "Either unpack a prebuilt archive (Linux and Windows, x64 and Arm64) from a release and make the server's Python environment in its folder with uv:",
+    "text": "미리 내장 된 아카이브 (Linux 및 Windows, x64 및 Arm64)를 해제하고 uv로 폴더에 서버의 파이썬 환경을 만듭니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "49f1f933efae2fc435706d91c29fceee7b67dd7dda0a16eea0d0b5e4669d1b7c": {
+    "source": "Start with bin/basalt serve --config basalt_config.json. Model paths are relative to the file. Settings: configuration.",
+    "text": "bin/basalt로 시작 --config basalt config.json. 모델 경로는 파일과 관련이 있습니다. 설정: 구성.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "7beede81412f926543954d9fb51390dfb1cb5504a8a30574e505a19f71a3551c": {
+    "source": "Optional, to build only some models:",
+    "text": "몇몇 모형을 건설하기 위하여 선택:",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "aebdc7a8ef5469b02056563d695fb43f897f09f45723b066980b8360038d04b6": {
+    "source": "The preset builds with Ninja on Linux and with Visual Studio on Windows, so no Developer prompt is needed. A build of some models only, the tests, or a generator of your own: building.",
+    "text": "미리 설정은 Linux에서 Ninja와 Windows에서 Visual Studio와 함께 빌드하므로 개발자가 필요합니다. 몇몇 모형의 구조, 시험, 또는 당신의 자신의 발전기: 건물.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "614f36d47efa1e0a73ba1337ed7810930441bc02b1e4f99d7cc90fb561c0ae5c": {
+    "source": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "text": "오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API, MCP 서버 - 라이브 지오 정치, 분쟁, 배송 chokepoints, 시장 및 국가 위험.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "6673985c18710155f24d67b4af3e4e3694d3a1624b1b1197d281352c8fa67904": {
+    "source": "For the full feature list, architecture, data sources, and algorithms, see the documentation.",
+    "text": "전체 기능 목록, 아키텍처, 데이터 소스 및 알고리즘을 보려면 문서를 참조하십시오.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "e275345047303e638e20377cf2656f8daa7c2008dfb0a5ca9c5ccd3d9c956260": {
+    "source": "One-line install (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data):",
+    "text": "One-line install ( Docker - 대시보드, Redis, AIS Relay, Seeded public data와 함께 전체 스택을 호스팅합니다):",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "60e0f61282adfe2a46be97dd830c6a9bb88f5768cd3d0f0ccac91368b79cc244": {
+    "source": "Local development (hot-reload Vite server):",
+    "text": "로컬 개발 (hot-reload Vite 서버):",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "807f600776bb7cd5bb86c065bb394bce11486eee88b4779ffb4d97f17654f3a8": {
+    "source": "Feature-specific data sources may require credentials. See .env.example for the full list.",
+    "text": "특징 특정한 자료 근원은 credentials를 요구할지도 모릅니다. 전체 목록의 .env.example를 참조하십시오.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "2a4570fbcee7d1a72be566064d03a6c3a382be2f0f01e5dc9c55f5ed3d539faf": {
+    "source": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "text": "모든 소비자 하드웨어에서 큰 AI 모델 : Windows / Linux / Mac 용 One-click install. Strata inference Engine은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ef9dbbf339723a8eff4e2d717243c4ca68189f6c159b1b89e3dd32afa0493275": {
+    "source": "Free, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed.",
+    "text": "무료, 오픈 소스 및 실행하기 위해 당신의. 데스크탑에서 Strata를 사용하거나 좋아하는 코딩 도구. 계정이 없습니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "02b379ecd33d923113591ca1eed8aa023b116f14929eb4aa5adc8174f6fbb0aa": {
+    "source": "We recommend ISTA-DASLab first, then Unsloth and other providers, where a compatible model fits.",
+    "text": "ISTA-DASLab을 먼저 추천합니다. 호환 모델이 되는 Unsloth 및 기타 제공업체.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "20be3c7fa9ee3516f544689c608523befc8bd83a346fa9a0302b9275925335c4": {
+    "source": "Download Strata for Windows, Linux or Mac →",
+    "text": "다운로드 Strata Windows, Linux 또는 Mac 용 →",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "71ed9593b88742f3830903ceaa34975bc75c3048f4bdb5f3097299f7e0edf53f": {
+    "source": "Prefer the terminal? Install Strata, then run strata launch.",
+    "text": "맨끝을 미리? Strata 설치, 다음 strata 실행.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "16e8b53cfe261019deb1635fa7d461942921bcad62b23b95e8be39854271c64a": {
+    "source": "Linux / Mac",
+    "text": "리눅스 / 맥",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "5c972efed821754277a28aedc09a7c9300e427cb3ab13824ab3ccf85fc50ffb0": {
+    "source": "The strata-engine-… and strata-control-… archives on the release page are components, not installers. The installer is the same file for a first install and for an update. There is no Intel desktop installer yet; Intel Arc runs on Linux only, through the Terminal.",
+    "text": "strata-engine-... 및 strata-control-... 릴리스 페이지에 아카이브는 구성 요소, 설치하지 않습니다. installer는 첫번째 설치를 위한 동일한 파일이고 갱신을 위해. Intel 데스크톱 설치가 아직 없습니다. Intel Arc은 Linux에서만 실행되며 터미널을 통해 작동합니다.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "e4bf05abece58ca77ec92d4cadd103991e3e7c0d963977aa1692e0c66ae14e8a": {
+    "source": "Follow the screens to choose a model, context, storage folder and access settings. The monitor opens after startup. Use the address printed by Strata; the default local endpoint is http://127.0.0.1:8080. The Terminal opens a browser only when you add --open.",
+    "text": "모델을 선택, 컨텍스트, 저장 폴더 및 액세스 설정을 선택합니다. 모니터가 시작 후 열립니다. Strata에 의해 인쇄 된 주소를 사용하십시오. 기본 로컬 엔드 포인트는 http://127.0.0.1:8080입니다. 터미널은 추가할 때만 브라우저를 엽니다. --open.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "18f2113f00c10671c3328ef2b40aa6500e4943cecc7fb760b16e7ea815a80a72": {
+    "source": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "text": "바탕 화면을위한 올인원 로컬 AI 스튜디오 : 채팅, 이미지 및 비디오 생성 및 코딩 에이전트 1 무료, 오픈 소스 앱. Windows 및 Linux. 독수리 없음, 맨끝 없음, 요구되는 구름 없음.",
+    "method": "Argos Translate en→ko 1.1"
+  },
+  "ef58883842bb1638e2ffa9ff8dbb93182a20d0341cc74eba4143bcec829567c7": {
+    "source": "The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.",
+    "text": "데스크탑을 위한 올인원 로컬 AI 스튜디오. 한 앱에서 채팅, 이미지, 비디오 및 코딩 에이전트. 설치, 모델을 선택, 이동.",
+    "method": "Argos Translate en→ko 1.1"
   }
 }
