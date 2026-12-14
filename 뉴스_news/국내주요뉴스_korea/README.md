@@ -1,6 +1,6 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-14 02:44 KST
+갱신: 2026-12-14 16:55 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
 
@@ -10,17 +10,75 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008890739&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-13 22:34 KST · 작성·제공: ghp@sbs.co.kr\(편광현\)
 
+## "다리 통증" 호소했지만…허리 수술 후 5시간 만에 사망
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008891372&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-14 16:46 KST · 작성·제공: newsservice@sbs.co.kr\(김은진\)
+
+## 이 대통령, 한준호 행안부 장관 임명안 재가
+
+> 이재명 대통령이 조금 전 한준호 행정안전부 장관 임명안을 재가했다고 청와대가 오늘 밝혔습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008891948&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-14 16:43 KST · 작성·제공: ha@sbs.co.kr\(하정연 기자\)
+
 ## 홍대 앞 '핑크 전쟁'…올리브영-무신사 갈등 격화
 
 > 서울 홍대 거리에 비슷한 색깔의 매장 두 곳이 나란히 들어섰습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008890747&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-13 23:06 KST · 작성·제공: buhwal@sbs.co.kr\(김태원\)
 
+## '친딸 15년 성폭행' 반인륜 친부…대든다며 흉기까지 '경악'
+
+> 친딸의 초등학생 시절부터 성인이 될 때까지 15년가량 성폭력을 일삼은 아버지가 중형을 선고받았습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008892020&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-14 16:46 KST · 작성·제공: sha@sbs.co.kr\(손형안\)
+
+## 與, '曺탄핵' 시국선언 확산에 "소통 확대"…대대적 여론전 착수\(종합\)
+
+> 조희대 대법원장 탄핵에 반대하는 대학가 시국선언이 잇따르면서 더불어민주당이 14일 탄핵의 정당성을 알리...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261214081751001>) · 2026-12-14 16:33 KST · 작성·제공: 박재하
+
+## 헌재, '曺탄핵' 재판관회의 시작…심판일정·회피 여부 등 논의
+
+> 헌법재판소가 14일 조희대 대법원장의 탄핵심판 사건을 논의하기 위한 첫 재판관회의를 열었다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261214121600004>) · 2026-12-14 15:16 KST · 작성·제공: 이밝음
+
+## 변호사 895명 '曺탄핵' 규탄 시국선언…"권력남용 수단 돼"
+
+> 변호사 약 900명이 조희대 대법원장에 대한 국회의 탄핵소추를 규탄하고 헌법재판소에 신속한 결정을 촉구하는 시...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261214132700004>) · 2026-12-14 16:08 KST · 작성·제공: 오보람
+
+## 조희대 대리인에 이종석 前헌재소장…"신속·공정한 절차 기대"\(종합\)
+
+> 조희대\(69·사법연수원 13기\) 대법원장이 탄핵심판 사건 대리인단으로 대구 경북고 후배인 이종석 전 헌...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261214074351004>) · 2026-12-14 16:16 KST · 작성·제공: 이밝음
+
 ## '曺탄핵'에 갈라지는 대학가…고려대선 찬반 대자보 훼손되기도
 
 > 조희대 대법원장 탄핵 추진을 둘러싸고 대학가에서 찬반 목소리가 이어지는 가운데, 고려대에선 캠퍼스 내 대자보가...
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261213048100004>) · 2026-12-13 20:20 KST · 작성·제공: 김채린
+
+## \[경북소식］10월까지 경북 수출 368억달러…15.9% 늘어
+
+> 경북도는 올해 10월까지 지역의 수출액이 368억달러로 전년 같은 기...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261214144500053>) · 2026-12-14 16:43 KST · 작성·제공: 이승형
+
+## 석탄산업 전환지역 유소년 유도선수들, 국가대표선수촌 견학
+
+> 강원랜드는 14일 석탄산업 전환지역 유소년 유도선수들을 대상으로 충북 진천 국가대표선수촌 견학 행사를 했다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261214142200062>) · 2026-12-14 16:31 KST · 작성·제공: 박영서
+
+## 이상민 ‘내란’ 첫 유죄 확정됐지만…다른 피고인들 재판 갈 길 멀어
+
+> 대법원이 14일 이상민 전 행정안전부 장관에게 내란 혐의 피고인 중에서 처음으로 유죄 확정 판결을 내렸지만 다른 내란 관련 재판의 최종 결론이 나기까지는 시간이 더 걸릴…
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261214/135196869/1>) · 2026-12-14 16:47 KST
 
 ## 중국산車 ‘달리는 스파이’ 우려, 美-EU 잇달아 빗장
 
