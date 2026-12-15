@@ -1,111 +1,68 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-14 16:55 KST
+갱신: 2026-12-15 14:08 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
-## 후티 "사우디 공습에 어린이 6명 등 최소 9명 사망"
+## 필리핀서 총기 난사 잇따라…하루 새 경찰관 포함 6명 사망
 
-> 예멘의 친이란 반군 후티가 13일\(현지시간\) 사우디아라비아의 공습으로 어린이 6명 포함해 최소 9명이 숨...
+> 필리핀에서 총기 난사 사건이 잇따라 하루 사이에 경찰관을 포함해 6명이 숨지고 5명이 다쳤다.
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261214001700108>) · 2026-12-14 02:14 KST · 작성·제공: 류미나
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261215097200104>) · 2026-12-15 13:29 KST · 작성·제공: 손현규
 
-## 中, 정상회담 직후 'ASML 협력' 독일기업 수출통제 대상서 제외
+## JP모건, 유럽 에너지 의존에 "지정학적 최대 약점" 경고
 
-> 중국이 독일과의 정상회담 직후 반도체 장비업체 ASML의 협력사인 독일 중소기업 한 곳을 수출통제 대상에서...
+> 투자은행 JP모건이 유럽의 에너지 의존을 최대 지정학적 취약점으로 경고했다.
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261214086500089>) · 2026-12-14 12:22 KST · 작성·제공: 차병섭
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261215096600009>) · 2026-12-15 12:43 KST · 작성·제공: 설원태
 
-## 132조 투자·기술·혁신…대만 총통, AI섬 건설 '3대 기둥' 제시
+## 美대법원, 교실 십계명 게시 의무화 텍사스주법에 제동 안 걸어
 
-> 대만이 인공지능\(AI\) 붐에 따른 수출 호황을 누리는 가운데 라이칭더 대만 총통이 130조원대 투자 등을...
+> 미국 연방대법원이 공립학교 교실에 기독교 십계명 게시를 의무화한 텍사스주\(州\) 법률에 제동을 걸지 않...
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261214131500009>) · 2026-12-14 16:22 KST · 작성·제공: 김철문
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261215097300075>) · 2026-12-15 12:28 KST · 작성·제공: 김경윤
 
-## 美무역대표 "바이든 정부, 중국서 韓기업의 칩생산 확충 방치"
+## 트럼프는 종전 원하는데…이란 “군에 해상 봉쇄 돌파 명령”
 
-> 제이미슨 그리어 미국 무역대표부\(USTR\) 대표는 13일\(현지시간\) 조 바이든 전 행정부의 대중국 반도체 ...
+> 도널드 트럼프 미국 대통령은 주요 20개국\(G20\) 정상회의에서 이란과의 전쟁을 끝내고 싶다는 뜻을 밝혔지만, 이란은 “미국의 해상 봉쇄를 뚫겠다”며 강경 메시지를 내놨다.
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261214000700071>) · 2026-12-14 00:56 KST · 작성·제공: 이유미
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261215/135203456/1>) · 2026-12-15 13:56 KST
 
-## 美민주, 2028년 대선후보 선출 전대 필라델피아서 열기로
+## 북, 중국서 결핵약 원료 수입 2배 급증…국제 지원 공백 속 자체 조달 확대하나
 
-> 미국 민주당이 2028년 대통령선거에 나설 후보를 공식 지명할 전당대회의 개최지로 핵심 경합주로 꼽히는 펜실베...
+> 북한이 올해 1~10월 중국에서 수입한 결핵약 원료는 약 10.1톤으로 코로나19 이후 최대 규모를 기록했다.
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261214128100009>) · 2026-12-14 15:47 KST · 작성·제공: 임화섭
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/15/north-korea-tuberculosis-drug-imports-china/>) · 2026-12-15 10:51 KST · 작성·제공: 서울-김태이 kimt@rfa.org
 
-## 세르비아 폭발 사망자 13명으로 늘어…국가안보회의 소집
+## 북, 올해 중국에서 당구∙탁구용품 수입 늘려
 
-> 세르비아 수도 베오그라드 외곽의 폭발물 제조시설에서 발생한 연쇄 폭발로 인한 사망자가 13명으로 늘었습니다.
+> 중국 해관총서에 따르면 북한이 올해 1월부터 10월까지 중국에서 수입한 당구용품이 전년도 같은 기간보다 50% 증가했으며, 탁구용품에 대한 수입도 18% 이상 늘었다.
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8234508.html>) · 2026-12-14 02:34 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/14/north-korea-china-customs-billiard-table-tennins-sanction/>) · 2026-12-15 05:50 KST · 작성·제공: 워싱턴 - 노정민 nohj@rfa.org 서울 - 김지은, 김태이 nk@rfa.org
 
-## 콜롬비아, 다시 내전 수렁에 빠지나…정부·반군 대치 격화
+## 영국 “러시아 정보국, 6월 에너지 부문 사이버 공격 배후”
 
-> 강경 우파 성향의 아벨라르도 데 라 에스프리에야 대통령이 집권한 이후 콜롬비아가 내전 직전 수준의 위기...
+> 영국 정부가 자국 에너지 부문을 겨냥한 사이버 공격의 배후로 러시아의 정보기관인 연방보안국\(FSB\)을 지목했습니다.
 
-출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261214001900087>) · 2026-12-14 02:11 KST · 작성·제공: 송광호
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8234862.html>) · 2026-12-15 02:29 KST
 
-## 시리아 알레포서 IS 소탕 작전 중 보안군 1명 사망
+## 러시아 “성탄절 기간 우크라이나 공격 중단”
 
-> 시리아 북부 도시 알레포에서 극단주의 무장세력 이슬람국가\(IS\)의 은신처를 겨냥한 소탕 작전 도중 시리아 특수보안군 대원 1명이 숨졌습니다.
+> 러시아가 성탄절 기간 우크라이나에 대한 공격을 중단할 것이라고 밝혔습니다.
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8234493.html>) · 2026-12-14 01:40 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8234958.html>) · 2026-12-15 05:16 KST
 
-## 엑손모빌, 모잠비크 등 LNG 시설에 450억 달러 투자 추진
+## 북한 해커, 올해 암호화폐 약 10조 원 탈취…전 세계 피해의 83%
 
-> 미국 석유·가스 대기업 엑손모빌이 몇 주 안에 모잠비크와 파푸아뉴기니에서 대형 액화천연가스, LNG 시설 두 곳의 건설을 승인할 예정입니다.
+> 북한 해킹 조직이 올해 탈취한 암호화폐가 약 10조 원에 달하며 역대 최대치를 기록했다.
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8234507.html>) · 2026-12-14 02:31 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/14/north-korea-crypto-hacks-record-2026/>) · 2026-12-15 07:03 KST · 작성·제공: 워싱턴-자민 앤더슨 andersonj@rfa.org
 
-## 한 달 거리 열흘 만에…222개 도시 잇는 '철의 실크로드'
+## 미 당국자 VOA에 “쿠웨이트 상공의 이란 드론 모두 요격”
 
-> 미국과 이란 전쟁 여파로 바닷길을 통한 국제 무역이 불안해지자 내륙의 철도망이 대안으로 주목받고 있습니다.
+> 쿠웨이트를 겨냥한 이란의 드론 공격이 모두 요격됐다고 미 당국자가 VOA에 밝혔습니다.
 
-출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008890753&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-13 21:43 KST · 작성·제공: cacao@sbs.co.kr\(한상우\)
-
-## 북, 일본 미사일 배치에 ‘중요 표적’ 경고…러시아와 공동 보조
-
-> 북한이 일본의 최근 홋카이도 장사정미사일 배치에 반발하며 러시아와 보조를 맞추는 모양새다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/14/nk-japan-missile-deployment-russia/>) · 2026-12-14 14:28 KST · 작성·제공: 서울-이용인 yiy@rfa.org
-
-## “집 흔들리자 마자 뛰쳐나와”…中 간쑤성서 규모 5.8 지진에 최소 61명 숨져
-
-> 중국 서북부 간쑤성에서 14일 규모 5.8의 지진이 발생해 최소 61명이 숨지고, 121명\(현지 시간 오후 1시 기준\)이 다쳤다.
-
-출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261214/135196936/1>) · 2026-12-14 16:17 KST
-
-## 빅뱅 노래에 맞춰 로봇 군무…도쿄 달군 K팝 공연
-
-> 14일 일본 도쿄 고토구의 한 영화관.
-
-출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261214/135197115/1>) · 2026-12-14 16:32 KST
-
-## 트럼프 대통령, G20 앞두고 “이재명 대통령 만날 것…우리는 좋은 관계”
-
-> 도널드 트럼프 미국 대통령이 마이애미에서 열리는 주요 20개국, G20 정상회의를 앞두고 이재명 한국 대통령과 만날 것이라고 밝혔습니다.
-
-출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/trump-lee-g20-miami-meeting-/8234562.html>) · 2026-12-14 08:48 KST · 작성·제공: voadigital@voanews.com \(조상진\)
-
-## 첫 ‘북송선’ 배웅했던 오문자씨 “일본에서 다문화·다민족 공생 꿈꿔”
-
-> 1959년 12월14일, 재일동포를 태우고 북한으로 가는 첫 귀국선을 배웅했던 오문자씨는 이후 북송사업을 비판하는 입장으로 돌아서면서 힘든 세월을 보내야 했다.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/13/return-to-north-korea-ship-witness-reflects-on-her-past/>) · 2026-12-14 06:57 KST · 작성·제공: 마키노 요시히로 일본 히로시마대 객원교수
-
-## 북한에서 온 학생, 인도에서 온 선생님
-
-> “키오스크에서 오더 하시고요.
-
-출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/13/orth-korean-defectors-language-barriers/>) · 2026-12-13 15:21 KST · 작성·제공: 서울-조미영 nk@rfa.org
-
-## 다른 매체의 원문
-
-- [Africa: What Is At Stake for Africa At Trump's Controversial G20 Summit?](<https://allafrica.com/stories/202612140147.html>) · AllAfrica · allAfrica.com
-- [Malawi: Fuel Row Exposes a Cabinet At War With Itself, and Motorists Are Still in the Queue](<https://allafrica.com/stories/202612140144.html>) · AllAfrica · allAfrica.com
-- [Separate drone attacks in Colombia kill 6 soldiers and wound 9 others](<https://abcnews.com/International/wireStory/separate-drone-attacks-colombia-kill-6-soldiers-wound-138886804>) · ABC News 미국
-- [Fighters loyal to former state president take control of the Somali city of Baidoa](<https://abcnews.com/International/wireStory/fighters-loyal-former-state-president-control-somali-city-138886133>) · ABC News 미국
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8234912.html>) · 2026-12-15 03:51 KST
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
