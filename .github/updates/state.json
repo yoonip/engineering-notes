@@ -67,6 +67,7 @@
     "models:google-announcement:introducing-gemini-4-neon": "models:google-announcement:introducing-gemini-4-neon",
     "models:google-announcement:medgemma-2": "models:google-announcement:medgemma-2",
     "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update": "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update",
+    "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update": "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update",
     "models:https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis": "models:https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis",
     "models:https://huggingface.co/Qwen/Qwen4-35B-A3B": "models:https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "models:https://openai.com/index/gpt-6-for-everyone": "models:https://openai.com/index/gpt-6-for-everyone",
@@ -779,6 +780,7 @@
     "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103": "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103",
     "papers:https://news.mit.edu/2026/children-ai-and-chatbots-1201": "papers:https://news.mit.edu/2026/children-ai-and-chatbots-1201",
     "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+    "papers:https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214": "papers:https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
     "papers:https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208": "papers:https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
     "papers:https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": "papers:https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
     "papers:https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018": "papers:https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018",
@@ -844,6 +846,7 @@
     "products:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams": "products:https://blogs.nvidia.co.kr/blog/how-ai-is-helping-care-teams",
     "products:https://blogs.nvidia.co.kr/blog/ian-buck-gtc-dc-26": "products:https://blogs.nvidia.co.kr/blog/ian-buck-gtc-dc-26",
     "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26": "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26",
+    "products:https://blogs.nvidia.co.kr/blog/investing-when-models-keep-getting-better": "products:https://blogs.nvidia.co.kr/blog/investing-when-models-keep-getting-better",
     "products:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc": "products:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc",
     "products:https://blogs.nvidia.co.kr/blog/korea-physical-ai-ecosystem": "products:https://blogs.nvidia.co.kr/blog/korea-physical-ai-ecosystem",
     "products:https://blogs.nvidia.co.kr/blog/korea-secure-agentic-ai": "products:https://blogs.nvidia.co.kr/blog/korea-secure-agentic-ai",
@@ -866,6 +869,7 @@
     "products:https://blogs.nvidia.co.kr/blog/nvidia-open-models-advance-frontier-for-enterprises-and-industries": "products:https://blogs.nvidia.co.kr/blog/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
     "products:https://blogs.nvidia.co.kr/blog/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion": "products:https://blogs.nvidia.co.kr/blog/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion",
     "products:https://blogs.nvidia.co.kr/blog/open-model-risk-management-framework": "products:https://blogs.nvidia.co.kr/blog/open-model-risk-management-framework",
+    "products:https://blogs.nvidia.co.kr/blog/perplexity-computer-accelerated-computing-productivity": "products:https://blogs.nvidia.co.kr/blog/perplexity-computer-accelerated-computing-productivity",
     "products:https://blogs.nvidia.co.kr/blog/robotics-simulation-advancements-corl": "products:https://blogs.nvidia.co.kr/blog/robotics-simulation-advancements-corl",
     "products:https://blogs.nvidia.co.kr/blog/rtx-spark-press-event-seoul": "products:https://blogs.nvidia.co.kr/blog/rtx-spark-press-event-seoul",
     "products:https://blogs.nvidia.co.kr/blog/rubin-hpc": "products:https://blogs.nvidia.co.kr/blog/rubin-hpc",
@@ -890,6 +894,7 @@
     "products:https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule": "products:https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule",
     "products:https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix": "products:https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
     "products:https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution": "products:https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution",
+    "products:https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt": "products:https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
     "products:https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": "products:https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
     "products:https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition": "products:https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition",
     "products:https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation": "products:https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
@@ -916,6 +921,7 @@
     "products:https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support": "products:https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support",
     "products:https://developer.nvidia.com/blog/nvidia-rtx-spark-powers-neural-rendering-and-ai-characters-in-games": "products:https://developer.nvidia.com/blog/nvidia-rtx-spark-powers-neural-rendering-and-ai-characters-in-games",
     "products:https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents": "products:https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+    "products:https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin": "products:https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
     "products:https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1": "products:https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1",
     "products:https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0": "products:https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0",
     "products:https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents": "products:https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
@@ -2166,6 +2172,25 @@
           "title": "Introducing GPT‑6.3 Astra",
           "update": false,
           "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ],
+      "2026-12-15": [
+        {
+          "acquired_at": "2026-12-15T05:33:00.391502+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-12-14",
+          "date_label": "",
+          "first_seen": "2026-12-15T05:32:57.899953+00:00",
+          "group": "models",
+          "homepage": "https://api-docs.deepseek.com/",
+          "key": "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update",
+          "source_name": "DeepSeek",
+          "source_url": "https://api-docs.deepseek.com/updates/",
+          "summary_ko": "DeepSeek의 모델 관련 공식 발표입니다. 공개 제목·소개에서 평가·비용·실행 효율 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "DeepSeek-V4.1-Flash-1214 Update",
+          "update": false,
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update"
         }
       ]
     },
@@ -18718,6 +18743,28 @@
           "url": "https://arxiv.org/abs/2612.18767",
           "version": "1"
         }
+      ],
+      "2026-12-15": [
+        {
+          "acquired_at": "2026-12-15T05:35:02.705885+00:00",
+          "acquisition_method": "MIT News 공식 연구 소개 RSS",
+          "author": "Adam Zewe | MIT News",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-14T18:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-15T05:32:57.899953+00:00",
+          "group": "papers",
+          "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+          "key": "papers:https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+          "kind": "대학 연구 소개",
+          "source_name": "MIT News AI 연구 소개",
+          "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+          "summary_ko": "MIT News AI 연구 소개에서 공개한 논문·연구 소개입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+          "update": false,
+          "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214"
+        }
       ]
     },
     "products": {
@@ -21699,6 +21746,84 @@
           "update": false,
           "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
         }
+      ],
+      "2026-12-15": [
+        {
+          "acquired_at": "2026-12-15T05:34:52.958573+00:00",
+          "acquisition_method": "공식 한국어 블로그 RSS의 제목·소개",
+          "author": "NVIDIA Korea",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-15T04:19:31+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-15T05:32:57.899953+00:00",
+          "group": "products",
+          "homepage": "https://blogs.nvidia.co.kr/",
+          "key": "products:https://blogs.nvidia.co.kr/blog/investing-when-models-keep-getting-better",
+          "source_name": "NVIDIA 한국어 블로그",
+          "source_url": "https://blogs.nvidia.co.kr/feed/",
+          "summary_ko": "AI 모델이 몇 개월마다 발전하는 시대, 기업의 핵심 자산은 고유 데이터와 평가 체계입니다. Glean, Shopify 등이…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "AI 모델이 계속 발전할 때, 기업은 무엇에 투자해야 할까?",
+          "update": false,
+          "url": "https://blogs.nvidia.co.kr/blog/investing-when-models-keep-getting-better/"
+        },
+        {
+          "acquired_at": "2026-12-15T05:34:52.958573+00:00",
+          "acquisition_method": "공식 한국어 블로그 RSS의 제목·소개",
+          "author": "NVIDIA Korea",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-14T10:40:18+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-15T05:32:57.899953+00:00",
+          "group": "products",
+          "homepage": "https://blogs.nvidia.co.kr/",
+          "key": "products:https://blogs.nvidia.co.kr/blog/perplexity-computer-accelerated-computing-productivity",
+          "source_name": "NVIDIA 한국어 블로그",
+          "source_url": "https://blogs.nvidia.co.kr/feed/",
+          "summary_ko": "Perplexity Computer가 NVIDIA 가속 컴퓨팅과 Nemotron 오픈 모델로 클라우드부터 DGX Spark·RTX PC까지 에이전트를 구동합니다.…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "Perplexity Computer, NVIDIA 가속 컴퓨팅으로 구동… NVIDIA 임직원 업무 생산성도 높여",
+          "update": false,
+          "url": "https://blogs.nvidia.co.kr/blog/perplexity-computer-accelerated-computing-productivity/"
+        },
+        {
+          "acquired_at": "2026-12-15T05:34:52.303223+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Simon Jégou",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-14T17:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-15T05:32:57.899953+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 코딩·에이전트·도구 사용 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/"
+        },
+        {
+          "acquired_at": "2026-12-15T05:34:52.303223+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Zongfei Jing",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-14T17:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-15T05:32:57.899953+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+        }
       ]
     },
     "reports": {
@@ -24515,6 +24640,27 @@
           "update": false,
           "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327"
         }
+      ],
+      "2026-12-15": [
+        {
+          "acquired_at": "2026-12-15T05:34:50.045577+00:00",
+          "acquisition_method": "공식 RSS와 보안공지의 개요 및 원문의 공개 메타데이터",
+          "author": "",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-11",
+          "date_label": "공식 RSS 게시일",
+          "first_seen": "2026-12-11T03:45:29.715397+00:00",
+          "group": "tools",
+          "homepage": "https://www.boho.or.kr/",
+          "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73321",
+          "source_name": "KISA 보호나라 보안공지",
+          "source_url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "summary_ko": "Microsoft社는 자사 Internet Information Services(IIS)에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "Microsoft 제품 보안 업데이트 권고 (Microsoft IIS, CVE-2026-105519)",
+          "update": true,
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321"
+        }
       ]
     }
   },
@@ -25486,7 +25632,7 @@
       "canonical_url": "http://www.boho.or.kr:80",
       "date": "2026-12-11",
       "description": "Microsoft社는 자사 Internet Information Services(IIS)에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-      "title": "Microsoft 제품 보안 업데이트 권고"
+      "title": "Microsoft 제품 보안 업데이트 권고 (Microsoft IIS, CVE-2026-105519)"
     },
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73323": {
       "canonical_url": "http://www.boho.or.kr:80",
@@ -28714,6 +28860,10 @@
       "group": "models",
       "key": "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update"
     },
+    "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update": {
+      "group": "models",
+      "key": "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update"
+    },
     "https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis": {
       "group": "models",
       "key": "models:https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis"
@@ -28962,6 +29112,10 @@
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/ian-buck-sc26"
     },
+    "https://blogs.nvidia.co.kr/blog/investing-when-models-keep-getting-better": {
+      "group": "products",
+      "key": "products:https://blogs.nvidia.co.kr/blog/investing-when-models-keep-getting-better"
+    },
     "https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc": {
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc"
@@ -29049,6 +29203,10 @@
     "https://blogs.nvidia.co.kr/blog/open-model-risk-management-framework": {
       "group": "products",
       "key": "products:https://blogs.nvidia.co.kr/blog/open-model-risk-management-framework"
+    },
+    "https://blogs.nvidia.co.kr/blog/perplexity-computer-accelerated-computing-productivity": {
+      "group": "products",
+      "key": "products:https://blogs.nvidia.co.kr/blog/perplexity-computer-accelerated-computing-productivity"
     },
     "https://blogs.nvidia.co.kr/blog/robotics-simulation-advancements-corl": {
       "group": "products",
@@ -29145,6 +29303,10 @@
     "https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution"
+    },
+    "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt"
     },
     "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": {
       "group": "products",
@@ -29249,6 +29411,10 @@
     "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents"
+    },
+    "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin"
     },
     "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1": {
       "group": "products",
@@ -29457,6 +29623,10 @@
     "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": {
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+    },
+    "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214": {
+      "group": "papers",
+      "key": "papers:https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214"
     },
     "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208": {
       "group": "papers",
@@ -30173,8 +30343,14 @@
       "Last-Modified": "Tue, 03 Nov 2026 03:11:54 GMT"
     },
     "https://api-docs.deepseek.com/updates": {
-      "ETag": "\"c58990963b46c7eae2d9d2c4a047178a\"",
-      "Last-Modified": "Fri, 27 Nov 2026 07:29:07 GMT"
+      "ETag": "\"75de79b144ab4925d025679645c537d8\"",
+      "Last-Modified": "Mon, 14 Dec 2026 16:51:11 GMT"
+    },
+    "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
+      "ETag": "W/\"856b239644ff534b0d5d5dfe6af7aedce036a3292bdb52bd54e7ec7e9fbf214d\""
+    },
+    "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
+      "ETag": "W/\"aca7bde66131f3ae6ee7798251bebc0710f326f3a3fc0c44bc2db62f244216c3\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -30192,8 +30368,8 @@
       "Last-Modified": "Tue, 08 Dec 2026 16:11:28 GMT"
     },
     "https://blog.python.org/feeds/posts/default?alt=rss": {
-      "ETag": "\"6b182c30-5fe1\"",
-      "Last-Modified": "Tue, 08 Dec 2026 16:11:28 GMT"
+      "ETag": "\"6b2016f2-5ef8\"",
+      "Last-Modified": "Mon, 14 Dec 2026 16:18:58 GMT"
     },
     "https://blog.st.com/feed": {
       "Last-Modified": "Thu, 10 Dec 2026 14:34:36 GMT"
@@ -30204,8 +30380,8 @@
     "https://blogs.nvidia.co.kr/blog/rubin-hpc": {},
     "https://blogs.nvidia.co.kr/blog/slurm-quantum-computing-supercomputing": {},
     "https://blogs.nvidia.co.kr/feed": {
-      "ETag": "\"5a27bc28f93909fde773c5ce8d0eaaf7-gzip\"",
-      "Last-Modified": "Fri, 11 Dec 2026 04:52:58 GMT"
+      "ETag": "\"52a40c91b1dc78b4f04e58c16f5f496a-gzip\"",
+      "Last-Modified": "Tue, 15 Dec 2026 04:23:49 GMT"
     },
     "https://blogs.nvidia.co.kr/robots.txt": {
       "ETag": "\"168f-65ed3880e5f63-gzip\"",
@@ -30220,15 +30396,12 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
-    "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"VcdMTw\""
-    },
     "https://deepmind.google/robots.txt": {
-      "ETag": "\"bTllLA\""
+      "ETag": "\"psMGWg\""
     },
     "https://developer.nvidia.com/blog/feed": {
-      "ETag": "\"d33ed46660effc201a96338e302189e2\"",
-      "Last-Modified": "Fri, 11 Dec 2026 22:36:00 GMT"
+      "ETag": "\"443cb87fd008f662fdacc3dc1ffa56a2\"",
+      "Last-Modified": "Tue, 15 Dec 2026 00:07:43 GMT"
     },
     "https://developer.nvidia.com/robots.txt": {
       "ETag": "W/\"a221012ed37e844af211105107cd5154\""
@@ -30239,10 +30412,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345c8-UbIpJqSIQErhMIyz5X1rJfwnr30\""
+      "ETag": "W/\"345c8-aaWoqgXFLZPjD0f3og9JU+Kn+Fw\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40186-WTEBa1YY83Y2IR7CXn3rojlZ7ko\""
+      "ETag": "W/\"40186-JkkySn5xUbwPGRl3pdb4KJeV8JE\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -30287,16 +30460,16 @@
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
     },
     "https://news.mit.edu/robots.txt": {
-      "ETag": "W/\"1797234715\"",
-      "Last-Modified": "Mon, 14 Dec 2026 07:51:55 GMT"
+      "ETag": "W/\"1797311414\"",
+      "Last-Modified": "Tue, 15 Dec 2026 05:10:14 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797234975\"",
-      "Last-Modified": "Mon, 14 Dec 2026 07:56:15 GMT"
+      "ETag": "\"1797312269\"",
+      "Last-Modified": "Tue, 15 Dec 2026 05:24:29 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797235945\"",
-      "Last-Modified": "Mon, 14 Dec 2026 08:12:25 GMT"
+      "ETag": "\"1797312905\"",
+      "Last-Modified": "Tue, 15 Dec 2026 05:35:05 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -30304,13 +30477,13 @@
       "Last-Modified": "Wed, 28 Oct 2026 20:20:49 GMT"
     },
     "https://rss.arxiv.org/rss/cs.AI": {
-      "ETag": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+      "ETag": "d3feba86fdd213740cb0e7214d748a132f94224b0903e01c58cde36fdc881bd3"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "f6890b5b0d0055dfbfd50b788675632abefabe8ba9d9f338085c9c87a263b206"
+      "ETag": "38eec93616c4ae7dd7a80a5ded7e5f1c43e828875237ce9818848f12d204ce37"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
-      "ETag": "bad9cecace0018dfee1a8bb486ba9d8d7c1182904a38f0cc4c014128d7e3c54f"
+      "ETag": "9e962816c91a26c7dbd6179c19dc38c9932ba83f1edc7e8501dbff0665f1bc44"
     },
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": {},
     "https://www.anthropic.com/claude-haiku-5-5": {},
@@ -30431,7 +30604,6 @@
       "Last-Modified": "Wed, 11 Nov 2026 07:37:17 GMT"
     },
     "https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH": {},
-    "https://www.kari.re.kr/kor/89/pblc/RSCHRPTP": {},
     "https://www.kari.re.kr/robots.txt": {
       "Last-Modified": "Wed, 16 Sep 2026 04:30:16 GMT"
     },
@@ -30460,8 +30632,8 @@
     },
     "https://www.kimi.com/en/blog": {},
     "https://www.kimi.com/robots.txt": {
-      "ETag": "W/\"18f-1a2735a51db\"",
-      "Last-Modified": "Mon, 14 Dec 2026 07:00:28 GMT"
+      "ETag": "W/\"18f-1a274ad2556\"",
+      "Last-Modified": "Mon, 14 Dec 2026 13:10:34 GMT"
     },
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000": {},
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94918&mid=a10306040000": {},
@@ -30472,7 +30644,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0143ce6665bf7c26c1d76edefa5dc74f8\""
+      "ETag": "\"0a04e89a3142bf89fe4541d7078319f64\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -30587,10 +30759,17 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"fa5bc3cfa6733753b712831e15e17f38\"",
-      "Last-Modified": "Mon, 14 Dec 2026 05:40:27 GMT"
+      "ETag": "\"549fcf15acf2714f843a4a2cbfdc5e79\"",
+      "Last-Modified": "Tue, 15 Dec 2026 01:40:18 GMT"
     },
-    "https://www.ocw-openmatters.org/robots.txt": {},
+    "https://www.ocw-openmatters.org/feed": {
+      "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
+      "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
+    },
+    "https://www.ocw-openmatters.org/robots.txt": {
+      "ETag": "\"065a733f5-0;;;\"",
+      "Last-Modified": "Wed, 17 Jan 2024 01:57:09 GMT"
+    },
     "https://www.spri.kr/posts/view/23959?code=AI-Brief": {},
     "https://www.spri.kr/posts/view/24022?code=magazine": {},
     "https://www.spri.kr/posts/view/24023?code=AI-Brief": {},
@@ -30609,47 +30788,47 @@
   },
   "robots": {
     "https://api-docs.deepseek.com/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\nAllow: /\n\nSitemap: https://api-docs.deepseek.com/sitemap.xml\nSitemap: https://api-docs.deepseek.com/zh-cn/sitemap.xml\n"
     },
     "https://api.github.com/robots.txt": {
-      "day": "2026-12-13",
+      "day": "2026-12-15",
       "rules": ""
     },
     "https://blog.google/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "\n\n\n\nUser-agent: *\nDisallow: /search/?\nDisallow: /intl/*/search/?\nDisallow: /search?\nDisallow: /intl/*/search?\n\nSitemap: https://blog.google/sitemap.xml\n\n"
     },
     "https://blog.python.org/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": ""
     },
     "https://blog.st.com/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://blog.st.com/sitemap_index.xml\n"
     },
     "https://blogs.nvidia.co.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "#\n# Welcome to the NVIDIA Blog\n#\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@%#@#////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@//////////@@@@@@@@@@@@///////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@//////@@@@@@@@/////////@@@@@@@///////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@//////@@@@@@//////@@@@@@@//////@@@@@@////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@//////@@@@@//////@@@@///@@@@@@@/////&@@@@@//////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@//////@@@@////@@@@@@@/////@@@@/////@@@@@@///////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@/////@@@@/////@@@@@////////////@@@@@///////@//////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@//////@@@@/////@@@/////////@@@@@///////@@@@@@@@//////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@//////@@@@@/////@@@@@@@@@@////////@@@@@@@@@@@//////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@//////@@@@@@@/////////////@@@@@@@@@@@///////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@/////////%/////@@@@@@@@@@@@@/////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@&///@@@@@@@@///////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#\n# We dig it when people read our code! Check out the jobs while you're here.\n# https://www.nvidia.com/en-us/about-nvidia/careers/\n#\n# Or check out our YouTube channel for our latest\n# https://www.youtube.com/user/nvidia\n#\n# Last updated 20 October 2026 by MK\n\n# AI / LLM crawlers & fetchers\n\nUser-Agent: *\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\n\n# Global RSS Feeds \nSitemap: https://blogs.nvidia.com/feed/\nSitemap: https://developer.nvidia.com/blog/feed/\nSitemap: https://nvidianews.nvidia.com/releases.xml\nSitemap: https://blogs.nvidia.de/feed/\nSitemap: https://blogs.nvidia.fr/feed/\nSitemap: https://blogs.nvidia.cn/feed/\nSitemap: https://developer.nvidia.com/zh-cn/blog/feed/\nSitemap: https://blogs.nvidia.co.jp/feed/\nSitemap: https://developer.nvidia.com/ja-jp/blog/feed/\nSitemap: https://blogs.nvidia.co.kr/feed/\nSitemap: https://blogs.nvidia.com.tw/feed/\nSitemap: https://blog.nvidia.com.br/feed/\nSitemap: https://la.blogs.nvidia.com/feed/\nSitemap: https://nvidianews.nvidia.com/rss\nSitemap: https://blogs.nvidia.cn/blog/category/news/feed/\nSitemap: https://developer.nvidia.cn/zh-cn/blog/feed\n\n# Global Blog Sitemaps\nSitemap: https://blogs.nvidia.com/sitemap_index.xml\nSitemap: https://blogs.nvidia.co.jp/sitemap_index.xml\nSitemap: https://blog.nvidia.com.br/sitemap_index.xml\nSitemap: https://blogs.nvidia.co.kr/sitemap_index.xml\nSitemap: https://blogs.nvidia.com.tw/sitemap_index.xml\nSitemap: https://blogs.nvidia.cn/sitemap_index.xml\nSitemap: https://blogs.nvidia.fr/sitemap_index.xml\nSitemap: https://la.blogs.nvidia.com/sitemap_index.xml\nSitemap: https://blogs.nvidia.de/sitemap_index.xml\nLLMs.txt: https://blogs.nvidia.com/llms.txt\n\nUser-agent: Googlebot\nUser-agent: Googlebot Smartphone\nUser-agent: Google AdsBot\nUser-agent: Bingbot\nDisallow: /*.md$\nDisallow: /*.llms.txt\n\nUser-agent: *\nDisallow: /email-verify/*\nDisallow: /forms/*\nDisallow: /*.swf$\n\n# Parameters\nDisallow: /*[?&]AccessToken=*\nDisallow: /*[?&]_bhlid=*\nDisallow: /*[?&]campaign_id=*\nDisallow: /*[?&]cid=*\nDisallow: /*[?&]dysig_tid=*\nDisallow: /*[?&]eid=*\nDisallow: /*[?&]emc=*\nDisallow: /*[?&]es_id=*\nDisallow: /*[?&]excludes=*\nDisallow: /*[?&]gad_source=*\nDisallow: /*[?&]gl=*\nDisallow: /*[?&]hstc=*\nDisallow: /*[?&]instance_id=*\nDisallow: /*[?&]jso=*\nDisallow: /*[?&]lang=*\nDisallow: /*[?&]link=*\nDisallow: /*[?&]linkId=*\nDisallow: /*[?&]lx=*\nDisallow: /*[?&]mod=*\nDisallow: /*[?&]ncid=*\nDisallow: /*[?&]nl=*\nDisallow: /*[?&]nvid=*\nDisallow: /*[?&]nv_excludes=*\nDisallow: /*[?&]nv_next_ids=*\nDisallow: /*[?&]page=*\nDisallow: /*[?&]preview_id=*\nDisallow: /*[?&]q=*\nDisallow: /*[?&]reader=*\nDisallow: /*[?&]ref=*\nDisallow: /*[?&]regcode=*\nDisallow: /*[?&]regi_id=*\nDisallow: /*[?&]section=*\nDisallow: /*[?&]segment_id=*\nDisallow: /*[?&]srsltid=*\nDisallow: /*[?&]target=*\nDisallow: /*[?&]topicpage=*\nDisallow: /*[?&]user_id=*\nDisallow: /*[?&]utm*\n\n# AI / LLM crawlers & fetchers\n\nUser-Agent: *\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\n\nUser-agent: ai2bot\nUser-agent: anthropic-ai\nUser-agent: Amazonbot\nUser-agent: Amazon-kendra\nUser-agent: Applebot-extended\nUser-agent: AutoGPT\nUser-agent: BedrockBot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: Chatglm-spider\nUser-agent: ChatGPT\nUser-agent: ChatGPT-User\nUser-agent: Claudebot\nUser-agent: Claude-user\nUser-agent: Claude-search\nUser-agent: Claude-web\nUser-agent: Cohere-ai\nUser-agent: Cotoyogi\nUser-agent: Deepseek\nUser-agent: Deepseek Chat\nUser-agent: Deepseekbot\nUser-agent: DuckAssistBot\nUser-agent: DuckDuckBot\nUser-agent: FacebookBot\nUser-agent: Geminiios\nUser-agent: Google-Extended\nUser-agent: Googleagent-manier\nUser-agent: GPTBot\nUser-agent: Grok\nUser-agent: ia-archiver\nUser-agent: iaskbot\nUser-agent: iaskspider\nUser-agent: ICC-crawler\nUser-agent: Linerbot\nUser-agent: Metaaib\nUser-agent: Meta-externalagent\nUser-agent: Meta-externalfetcher\nUser-agent: Meta-llama\nUser-agent: Mistralai-user\nUser-agent: NovaAct\nUser-agent: OAI-Searchbot\nUser-agent: Pangubot\nUser-agent: Perplexity\nUser-agent: PerplexityBot\nUser-agent: Perplexity-user\nUser-agent: Phindbot\nUser-agent: PoeBot\nUser-agent: Qwen\nUser-agent: Sogou\nUser-agent: Timpibot\nUser-agent: Tongyi\nUser-agent: Wenxiaobai\nUser-agent: Xinghuo\nUser-agent: Youbot\nUser-agent: Yuanbaobot\nAllow: /*.md$\nAllow: /*.llms.txt\n"
     },
     "https://deepmind.google/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\nAllow: /\n\nSitemap: https://deepmind.google/sitemap.xml\n"
     },
     "https://developer.nvidia.com/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "#\n# Welcome to NVIDIA Developer Zone\n#\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@%#@#////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@//////////@@@@@@@@@@@@///////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@//////@@@@@@@@/////////@@@@@@@///////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@//////@@@@@@//////@@@@@@@//////@@@@@@////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@//////@@@@@//////@@@@///@@@@@@@/////&@@@@@//////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@//////@@@@////@@@@@@@/////@@@@/////@@@@@@///////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@/////@@@@/////@@@@@////////////@@@@@///////@//////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@//////@@@@/////@@@/////////@@@@@///////@@@@@@@@//////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@//////@@@@@/////@@@@@@@@@@////////@@@@@@@@@@@//////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@//////@@@@@@@/////////////@@@@@@@@@@@///////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@/////////%/////@@@@@@@@@@@@@/////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@&///@@@@@@@@///////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@///////////////////////////////////@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n#\n# We dig it when people read our code! Check out the jobs while you're here.\n# https://www.nvidia.com/en-us/about-nvidia/careers/\n#\n# Check out our YouTube channel for our latest\n# https://www.youtube.com/user/nvidia\n#\n# Last updated 4 Jun 2026 by AW\n\nUser-agent: *\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\nAllow: /llms.txt$\nAllow: /*/llms.txt$\nAllow: /*.md$\nSitemap: https://developer.nvidia.com/sitemap_index.xml\nSitemap: https://www.nvidia.com/sitemap_index.xml\nSitemap: https://build.nvidia.com/sitemap.xml\nSitemap: https://docs.nvidia.com/bsp-sitemap.xml\nSitemap: https://docs.nvidia.com/nvidia_sitemap_index.xml\nSitemap: https://docs.nvidia.com/s3-sitemap-index.xml\n\nUser-agent: Googlebot\nUser-agent: Googlebot Smartphone\nUser-agent: Google AdsBot\nUser-agent: Bingbot\nDisallow: /*.md$\nDisallow: /*.llms.txt$\n\n# GSC Parameters\nUser-agent: *\nDisallow: /*[?&]AMJnQtSpH=*\nDisallow: /*[?&]__prclt=*\nDisallow: /*[?&]_bg=*\nDisallow: /*[?&]_bt=*\nDisallow: /*[?&]_hsenc=*\nDisallow: /*[?&]_hsmi=*\nDisallow: /*[?&]_lrsc=*\nDisallow: /*[?&]adbid=*\nDisallow: /*[?&]adbpl=*\nDisallow: /*[?&]adbpr=*\nDisallow: /*[?&]adbsc=*\nDisallow: /*[?&]amp;utm_medium=*\nDisallow: /*[?&]amp;utm_source=*\nDisallow: /*[?&]by8Vk=*\nDisallow: /*[?&]cat=*\nDisallow: /*[?&]cm_cat=*\nDisallow: /*[?&]cm_ite=*\nDisallow: /*[?&]cm_pla=*\nDisallow: /*[?&]cm_ven=*\nDisallow: /*[?&]dysig_tid=*\nDisallow: /*[?&]es_id=*\nDisallow: /*[?&]fbclid=*\nDisallow: /*[?&]filter_by=*\nDisallow: /*[?&]gad_source=*\nDisallow: /*[?&]gclid=*\nDisallow: /*[?&]gh_src=*\nDisallow: /*[?&]hsCtaTracking=*\nDisallow: /*[?&]infl_anl=*\nDisallow: /*[?&]linkId=*\nDisallow: /*[?&]mkt_tok=*\nDisallow: /*[?&]ncid=*\nDisallow: /*[?&]network=*\nDisallow: /*[?&]nvid=*\nDisallow: /*[?&]org=*\nDisallow: /*[?&]p=*\nDisallow: /*[?&]reader=*\nDisallow: /*[?&]ref=*\nDisallow: /*[?&]rel=*\nDisallow: /*[?&]sfdcid=*\nDisallow: /*[?&]source=*\nDisallow: /*[?&]spm=*\nDisallow: /*[?&]szn-session=*\nDisallow: /*[?&]trk=*\nDisallow: /*[?&]userID=*\nDisallow: /*[?&]utm*\n\n# CSS, JS, Images\nAllow: /misc/*.css$\nAllow: /misc/*.css?\nAllow: /misc/*.js$\nAllow: /misc/*.js?\nAllow: /misc/*.gif\nAllow: /misc/*.jpg\nAllow: /misc/*.jpeg\nAllow: /misc/*.png\nAllow: /modules/*.css$\nAllow: /modules/*.css?\nAllow: /modules/*.js$\nAllow: /modules/*.js?\nAllow: /modules/*.gif\nAllow: /modules/*.jpg\nAllow: /modules/*.jpeg\nAllow: /modules/*.png\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /themes/*.css$\nAllow: /themes/*.css?\nAllow: /themes/*.js$\nAllow: /themes/*.js?\nAllow: /themes/*.gif\nAllow: /themes/*.jpg\nAllow: /themes/*.jpeg\nAllow: /themes/*.png\n\n# Directories\nDisallow: /includes/\nDisallow: /profiles/\nDisallow: /scripts/\n\n# Files\nDisallow: /CHANGELOG.txt\nDisallow: /cron.php\nDisallow: /INSTALL.mysql.txt\nDisallow: /INSTALL.pgsql.txt\nDisallow: /INSTALL.sqlite.txt\nDisallow: /install.php\nDisallow: /INSTALL.txt\nDisallow: /LICENSE.txt\nDisallow: /MAINTAINERS.txt\nDisallow: /update.php\nDisallow: /UPGRADE.txt\nDisallow: /xmlrpc.php\n\n# Paths (clean URLs)\nDisallow: /pt-br/\nDisallow: /es-la/\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips/\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/\n\n# Paths (no clean URLs)\nDisallow: /?q=admin/\nDisallow: /?q=comment/reply/\nDisallow: /?q=filter/tips/\nDisallow: /?q=node/add/\nDisallow: /?q=search/\nDisallow: /?q=user/*\n\n# DevZone\nDisallow: /buy-jetson?*\nDisallow: /taxonomy/term/\nDisallow: /*.woff$\nDisallow: /*.woff2$\n\n"
     },
     "https://futures.kaist.ac.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\nUser-agent: *\r\nAllow:/\r\nSitemap: https://futures.kaist.ac.kr/sitemap.php"
     },
     "https://huggingface.co/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\nAllow: /\n\nSitemap: https://huggingface.co/sitemap.xml\n"
     },
     "https://ifs.snu.ac.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\r\nAllow: /\r\nDisallow:/webdata"
     },
     "https://ksp.etri.re.kr/robots.txt": {
@@ -30657,63 +30836,63 @@
       "rules": "Sitemap: https://ksp.etri.re.kr/ksp/sitemap.xml\n\nUser-agent: *\nDisallow: /ksp/funding/\nDisallow: /ksp/edr/\nDisallow: /ksp/rcp/\nDisallow: /ksp/git/\n\nUser-agent: Mediapartners-Google*\nDisallow: /\n\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: fast\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\n\n"
     },
     "https://news.mit.edu/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "#\r\n# robots.txt\r\n#\r\n# This file is to prevent the crawling and indexing of certain parts\r\n# of your site by web crawlers and spiders run by sites like Yahoo!\r\n# and Google. By telling these \"robots\" where not to go on your site,\r\n# you save bandwidth and server resources.\r\n#\r\n# This file will be ignored unless it is at the root of your host:\r\n# Used:    http://example.com/robots.txt\r\n# Ignored: http://example.com/site/robots.txt\r\n#\r\n# For more information about the robots.txt standard, see:\r\n# http://www.robotstxt.org/robotstxt.html\r\n\r\nUser-agent: *\r\n# CSS, JS, Images\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n# Directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\n# Files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n# Paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: /search/\r\nDisallow: /user/register/\r\nDisallow: /user/password/\r\nDisallow: /user/login/\r\nDisallow: /user/logout/\r\n# Paths (no clean URLs)\r\nDisallow: /index.php/admin/\r\nDisallow: /index.php/comment/reply/\r\nDisallow: /index.php/filter/tips\r\nDisallow: /index.php/node/add/\r\nDisallow: /index.php/search/\r\nDisallow: /index.php/user/password/\r\nDisallow: /index.php/user/register/\r\nDisallow: /index.php/user/login/\r\nDisallow: /index.php/user/logout/\r\n\r\nDisallow: /source/\r\nDisallow: /article-type/\r\nDisallow: /author/\r\nDisallow: /keyword/\r\nDisallow: /nav-browse/\r\nDisallow: /press-contact/\r\nDisallow: /user/"
     },
     "https://openai.com/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\nAllow: /\nDisallow: /microsoft-for-startups/\n\nSitemap: https://openai.com/sitemap.xml"
     },
     "https://rss.arxiv.org/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": ""
     },
     "https://www.anthropic.com/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-Agent: *\nAllow: /\n\nSitemap: https://www.anthropic.com/sitemap.xml\n"
     },
     "https://www.boho.or.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: googlebot\nAllow: /*/subPage.do\nAllow: /*/bbs/list.do\nAllow: /*/report/list.do\nAllow: /*/consult/consultForm.do\n\n\nUser-agent: Yeti\nAllow: /*/subPage.do\nAllow: /*/bbs/list.do\nAllow: /*/report/list.do\nAllow: /*/consult/consultForm.do\n"
     },
     "https://www.kari.re.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\nAllow: /\nSitemap: https://www.kari.re.kr/sitemap.xml\n"
     },
     "https://www.kdi.re.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\nAllow:/\n"
     },
     "https://www.kimi.com/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "Sitemap: https://www.kimi.com/sitemap.xml\nSitemap: https://www.kimi.com/sitemap/sitemap-ug.xml\n\nUser-agent: *\nAllow: /\nDisallow: /_prefill_chat\nDisallow: /api\nDisallow: /apiv2-files\nDisallow: /apiv2\nDisallow: /chat/\nAllow: /apiv2/kimi.gateway.slides.v1.SlidesService/ListStyles\nClean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&utm_id&gclid&fbclid&yclid&msclkid&dclid&_ga&_isid /\n"
     },
     "https://www.kistep.re.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: Googlebot\r\nDisallow: /\r\n\r\nUser-agent: Yeti\r\nDisallow: /aivorySearch.es\r\n\r\nUser-agent: Daum\r\nDisallow: /aivorySearch.es\r\n\r\nUser-agent: Bingbot\r\nDisallow: /aivorySearch.es\r\n\r\nUser-agent: *\r\nAllow: /\r\n"
     },
     "https://www.kmooc.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\nAllow: /"
     },
     "https://www.lgbr.co.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": ""
     },
     "https://www.mcee.go.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: GoogleOther \r\nDisallow:/\r\n\r\nUser-agent: AionBot \r\nDisallow:/\r\n\r\nUser-agent: * \r\nDisallow:/sodamphew/\r\nDisallow:/sodamphew2/\r\nDisallow:/upload_private/\r\nDisallow:/upload/\r\nDisallow:/search/\r\nDisallow:/kor/webzine/\r\nDisallow:/daegu/wangpicheon/\r\nDisallow:/WEB-INF/jsp/mob/webzine/\r\nDisallow:/api/\r\nDisallow:/file/readDownloadFile.do\r\nDisallow:/file/readDownloadFile4.do\r\nDisallow:/*/readDownloadFile.do\r\nDisallow:/*/readDownloadFile1.do\r\nDisallow:/*/readDownloadFile2.do\r\nDisallow:/*/readDownloadFile3.do\r\nDisallow:/*/readDownloadFile4.do\r\nDisallow:/*/readDownloadFile5.do\r\nDisallow:/home/file/readDownloadFile\r\nDisallow:/m/file/readDownloadFile\r\nDisallow:/*newsRead.do\r\nDisallow:/*newsList.do\r\nDisallow:/*policy_data/\r\n#DaumWebMasterTool:d7c01b148661a8d96e8a6006131c5056bf9a23686f8968242790f354f0dfcfbf:SgQVtKE0+akmA+AR7suRxg=="
     },
     "https://www.nasa.gov/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: usasearch\nCrawl-delay: 1\nAllow: /\n\nUser-agent: *\nAllow: /"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
-      "day": "2026-12-14",
-      "rules": ""
+      "day": "2026-12-15",
+      "rules": "user-agent: * \ndisallow: \ncrawl-delay: 60\n"
     },
     "https://www.spri.kr/robots.txt": {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "rules": "User-agent: *\nDisallow:\nAllow: /\n"
     }
   },
@@ -38711,6 +38890,10 @@
       "list_fingerprint": "6b05cff13c1aa332f4f23b1580ae0dd8c913b8b62894f5fbe6be5764cc9e6442",
       "status": "posted"
     },
+    "deepseek:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update": {
+      "list_fingerprint": "c39619aa29bc22b48715105342e500aa1a28b737b5eb69336103a22dd8f530fb",
+      "status": "posted"
+    },
     "deepseek:https://api-docs.deepseek.com/updates#deepseek-v41-flash-release": {
       "list_fingerprint": "db65176a8e57a7dbcbb7a59dfdb12487c8f335b70a64d2f76ae022e3ede5a9ac",
       "status": "older_material"
@@ -39744,7 +39927,7 @@
       "status": "posted"
     },
     "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73321": {
-      "list_fingerprint": "505f7d2cb5bc35857741f43f5d14dc921fcf29f390b81647e0472514de9d6789",
+      "list_fingerprint": "63efed8bcc02d93d76cab031b87874f1748403b96f3005006ae0d4d34057cafa",
       "status": "posted"
     },
     "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73323": {
@@ -40301,6 +40484,10 @@
       "list_fingerprint": "ccb75a7541dee1fc3a0bbdb7439079d6446d58f6b883dbf2a2b51038375e7d80",
       "status": "posted"
     },
+    "mit-ai-research:https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214": {
+      "list_fingerprint": "66a9812202fa94f2295095f6d6b6eb6cae676783bb42260526515dea1aba0bd8",
+      "status": "posted"
+    },
     "mit-ai-research:https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208": {
       "list_fingerprint": "26d4e8821291763ac0225e33660a70ffab7f61f75df228ba60c38c143bc86640",
       "status": "posted"
@@ -40472,6 +40659,12 @@
       "first_seen": "2026-10-29T03:34:54.131044+00:00",
       "language": "en",
       "url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1017-update"
+    },
+    "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update": {
+      "fingerprint": "c39619aa29bc22b48715105342e500aa1a28b737b5eb69336103a22dd8f530fb",
+      "first_seen": "2026-12-15T05:32:57.899953+00:00",
+      "language": "en",
+      "url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update"
     },
     "models:https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis": {
       "fingerprint": "b2eef5f053d340d644800697b2686f58f041a534a629ca4a1348b8db9341b055",
@@ -40713,6 +40906,10 @@
       "list_fingerprint": "835493e8cd5720e59c3b49b5dd4cef7974361ad58ba0a5f764618ab0ef0e58e0",
       "status": "posted"
     },
+    "nvidia-korea:https://blogs.nvidia.co.kr/blog/investing-when-models-keep-getting-better": {
+      "list_fingerprint": "7f81603b374f340580e758beadb12d346197495efd9d0bed5ec66fc0efbe2ea3",
+      "status": "posted"
+    },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc": {
       "list_fingerprint": "ec46a06706b6d9fcdf4347a6201bf86519cd7bea6c3677b07441ae99afdb7688",
       "status": "posted"
@@ -40799,6 +40996,10 @@
     },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/open-model-risk-management-framework": {
       "list_fingerprint": "bdeddd0b3dc4cafb4918bca24f2738e8fb5303e3f249a6ada0c146d39e11c477",
+      "status": "posted"
+    },
+    "nvidia-korea:https://blogs.nvidia.co.kr/blog/perplexity-computer-accelerated-computing-productivity": {
+      "list_fingerprint": "a7edfee5fef7446ec8f108275d229614302d08f86b740c013b41192fc09c302e",
       "status": "posted"
     },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/robotics-simulation-advancements-corl": {
@@ -41003,6 +41204,10 @@
     },
     "nvidia-technical:https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution": {
       "list_fingerprint": "500fdd31753a2bd0973ccfae7f53ddfbefaae1b610e926c97a154708eef82de6",
+      "status": "posted"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt": {
+      "list_fingerprint": "4418d290970092768e96a1bd6498d84ada00a71938131ede8c5282b44e43186d",
       "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/doca-gpunetio-gda-ki-unified-gpu-networking": {
@@ -41275,6 +41480,10 @@
     },
     "nvidia-technical:https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents": {
       "list_fingerprint": "51c4d8d3242f1c4bc7d759b88f674385ec0117da3c5fb9c088fc032d9954bcac",
+      "status": "posted"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin": {
+      "list_fingerprint": "e2cf8d4456f428a5d5f5f00e637ce9a3667edf72235bd9271abb8803b427444d",
       "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/nvidia-vera-rubin-and-blackwell-set-a-new-standard-for-agentic-ai-performance-per-watt": {
@@ -45995,6 +46204,12 @@
       "language": "en",
       "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
     },
+    "papers:https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214": {
+      "fingerprint": "66a9812202fa94f2295095f6d6b6eb6cae676783bb42260526515dea1aba0bd8",
+      "first_seen": "2026-12-15T05:32:57.899953+00:00",
+      "language": "en",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214"
+    },
     "papers:https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208": {
       "fingerprint": "26d4e8821291763ac0225e33660a70ffab7f61f75df228ba60c38c143bc86640",
       "first_seen": "2026-12-08T20:45:58.867688+00:00",
@@ -46385,6 +46600,12 @@
       "language": "ko",
       "url": "https://blogs.nvidia.co.kr/blog/ian-buck-sc26/"
     },
+    "products:https://blogs.nvidia.co.kr/blog/investing-when-models-keep-getting-better": {
+      "fingerprint": "7f81603b374f340580e758beadb12d346197495efd9d0bed5ec66fc0efbe2ea3",
+      "first_seen": "2026-12-15T05:32:57.899953+00:00",
+      "language": "ko",
+      "url": "https://blogs.nvidia.co.kr/blog/investing-when-models-keep-getting-better/"
+    },
     "products:https://blogs.nvidia.co.kr/blog/jensen-huang-agent-safety-panel-gtc-dc": {
       "fingerprint": "ec46a06706b6d9fcdf4347a6201bf86519cd7bea6c3677b07441ae99afdb7688",
       "first_seen": "2026-12-04T08:40:31.565640+00:00",
@@ -46516,6 +46737,12 @@
       "first_seen": "2026-12-03T13:44:33.429070+00:00",
       "language": "ko",
       "url": "https://blogs.nvidia.co.kr/blog/open-model-risk-management-framework/"
+    },
+    "products:https://blogs.nvidia.co.kr/blog/perplexity-computer-accelerated-computing-productivity": {
+      "fingerprint": "a7edfee5fef7446ec8f108275d229614302d08f86b740c013b41192fc09c302e",
+      "first_seen": "2026-12-15T05:32:57.899953+00:00",
+      "language": "ko",
+      "url": "https://blogs.nvidia.co.kr/blog/perplexity-computer-accelerated-computing-productivity/"
     },
     "products:https://blogs.nvidia.co.kr/blog/robotics-simulation-advancements-corl": {
       "fingerprint": "19252e78a3ab6fd60e6b75b0d2efd5a69386d120a6e442d86314e7e961e16f56",
@@ -46660,6 +46887,12 @@
       "first_seen": "2026-11-03T01:44:27.211737+00:00",
       "language": "en",
       "url": "https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution/"
+    },
+    "products:https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt": {
+      "fingerprint": "4418d290970092768e96a1bd6498d84ada00a71938131ede8c5282b44e43186d",
+      "first_seen": "2026-12-15T05:32:57.899953+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/"
     },
     "products:https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": {
       "fingerprint": "880cac5d4bc41575594e2b32402edd615866f0e3dd5343447ebc113b2116c37d",
@@ -46816,6 +47049,12 @@
       "first_seen": "2026-12-02T11:10:17.903227+00:00",
       "language": "en",
       "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/"
+    },
+    "products:https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin": {
+      "fingerprint": "e2cf8d4456f428a5d5f5f00e637ce9a3667edf72235bd9271abb8803b427444d",
+      "first_seen": "2026-12-15T05:32:57.899953+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
     },
     "products:https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1": {
       "fingerprint": "b40abfa0a1f498fef15c21aa14614f06aa293587d9c8a634d06d1c9d41033ec8",
@@ -48254,7 +48493,7 @@
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320"
     },
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73321": {
-      "fingerprint": "ea6936955906c1a167e6e36d962648e9fb46953971aec3c3f02217a5b5d836d0",
+      "fingerprint": "51b3a6bef048f7004d90098583481435fb210d062ad278922beb39b2335aab76",
       "first_seen": "2026-12-11T03:45:29.715397+00:00",
       "language": "ko",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321"
