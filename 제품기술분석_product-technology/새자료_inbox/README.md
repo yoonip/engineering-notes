@@ -1,34 +1,48 @@
 # 제품·기술 새 자료
 
-반영: 2026-12-16 10:30 KST
+반영: 2026-12-17 06:54 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry
+## Streaming Market Data at Scale with NVIDIA Holoscan Finance
 
 NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다.
 
-출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/>) · RSS·Atom 발행 시각: 2026-12-16 03:00 KST
+출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/>) · RSS·Atom 발행 시각: 2026-12-17 02:00 KST
 
-RSS·Atom 표기 작성자: Phillip Singh
+RSS·Atom 표기 작성자: Bruce Hashemian
 
-가져온 시각: 2026-12-16 10:29:58 KST
+가져온 시각: 2026-12-17 06:54:22 KST
 
 수집 경로: [공식 목록·피드](<https://developer.nvidia.com/blog/feed/>) · 방법: 공식 기술 블로그 Atom의 제목·소개
 
 개요: 제목·공개 정보에 따른 한국어 안내
 
-## NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents
+## Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills
 
-NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 에이전트·도구 사용 주제를 다룹니다.
+NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 코딩·에이전트·도구 사용 주제를 다룹니다.
 
-출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/>) · RSS·Atom 발행 시각: 2026-12-16 01:00 KST
+출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/>) · RSS·Atom 발행 시각: 2026-12-17 02:00 KST
 
-RSS·Atom 표기 작성자: Udi Karpas
+RSS·Atom 표기 작성자: Shokoufeh Monejzi Kouchak
 
-가져온 시각: 2026-12-16 10:29:58 KST
+가져온 시각: 2026-12-17 06:54:22 KST
+
+수집 경로: [공식 목록·피드](<https://developer.nvidia.com/blog/feed/>) · 방법: 공식 기술 블로그 Atom의 제목·소개
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Build Your Next AI Project Using Open Models on NVIDIA Jetson
+
+NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 이미지·영상 처리·로봇·모빌리티 주제를 다룹니다.
+
+출처: [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) · [원문](<https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/>) · RSS·Atom 발행 시각: 2026-12-17 01:00 KST
+
+RSS·Atom 표기 작성자: Aditya Sahu
+
+가져온 시각: 2026-12-17 06:54:22 KST
 
 수집 경로: [공식 목록·피드](<https://developer.nvidia.com/blog/feed/>) · 방법: 공식 기술 블로그 Atom의 제목·소개
 
