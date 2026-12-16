@@ -933,6 +933,7 @@
     "products:https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents": "products:https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents",
     "products:https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos": "products:https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos",
     "products:https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos": "products:https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos",
+    "products:https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson": "products:https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
     "products:https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference": "products:https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference",
     "products:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile": "products:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
     "products:https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os": "products:https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os",
@@ -957,6 +958,7 @@
     "products:https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins": "products:https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins",
     "products:https://developer.nvidia.com/blog/keep-distributed-training-running-with-automated-workload-recovery": "products:https://developer.nvidia.com/blog/keep-distributed-training-running-with-automated-workload-recovery",
     "products:https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5": "products:https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5",
+    "products:https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills": "products:https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
     "products:https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one": "products:https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one",
     "products:https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine": "products:https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine",
     "products:https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control": "products:https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control",
@@ -989,6 +991,7 @@
     "products:https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics": "products:https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
     "products:https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus": "products:https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus",
     "products:https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot": "products:https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot",
+    "products:https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance": "products:https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance",
     "products:https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map": "products:https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map",
     "products:https://developer.nvidia.com/blog/tackling-gpu-bottlenecks-in-plane-wave-dft-with-k-point-batching-and-mixed-precision": "products:https://developer.nvidia.com/blog/tackling-gpu-bottlenecks-in-plane-wave-dft-with-k-point-batching-and-mixed-precision",
     "products:https://developer.nvidia.com/blog/unlocking-tensor-core-performance-for-machine-learning-interatomic-potentials": "products:https://developer.nvidia.com/blog/unlocking-tensor-core-performance-for-machine-learning-interatomic-potentials",
@@ -22951,6 +22954,65 @@
           "update": false,
           "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
         }
+      ],
+      "2026-12-17": [
+        {
+          "acquired_at": "2026-12-16T21:54:22.914394+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Aditya Sahu",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-16T16:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-16T21:53:28.962293+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 이미지·영상 처리·로봇·모빌리티 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/"
+        },
+        {
+          "acquired_at": "2026-12-16T21:54:22.914394+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Shokoufeh Monejzi Kouchak",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-16T17:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-16T21:53:28.962293+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 코딩·에이전트·도구 사용 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+        },
+        {
+          "acquired_at": "2026-12-16T21:54:22.914394+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Bruce Hashemian",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-16T17:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-16T21:53:28.962293+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+        }
       ]
     },
     "reports": {
@@ -30658,6 +30720,10 @@
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos"
     },
+    "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson"
+    },
     "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference"
@@ -30753,6 +30819,10 @@
     "https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5"
+    },
+    "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills"
     },
     "https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one": {
       "group": "products",
@@ -30881,6 +30951,10 @@
     "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot"
+    },
+    "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance"
     },
     "https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map": {
       "group": "products",
@@ -31745,10 +31819,10 @@
       "Last-Modified": "Wed, 16 Dec 2026 10:14:28 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"6112ac3d3f20e8fa2d690e780f6530c76868f31ec7a546fae4d5cce77943ba19\""
+      "ETag": "W/\"545596736a70941fda7f93dc11515d87a184ef9a8f89b56b0c81132dd85cd31a\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"a2a2b62357c2a48a25ecdd4499f440ce80f374e6536d5a528157bb099a712e54\""
+      "ETag": "W/\"4eff887c2063bb8cadd306d986cb02ef5f0737e3197e75763c1bd3a325e0dec9\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -31770,7 +31844,7 @@
       "Last-Modified": "Tue, 15 Dec 2026 18:17:53 GMT"
     },
     "https://blog.st.com/feed": {
-      "Last-Modified": "Thu, 10 Dec 2026 14:34:36 GMT"
+      "Last-Modified": "Wed, 16 Dec 2026 14:11:48 GMT"
     },
     "https://blog.st.com/robots.txt": {},
     "https://blogs.nvidia.co.kr/blog/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout": {},
@@ -31794,12 +31868,15 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
+    "https://deepmind.google/blog/rss.xml": {
+      "ETag": "\"OEvabQ\""
+    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"Pu5Z4w\""
     },
     "https://developer.nvidia.com/blog/feed": {
-      "ETag": "\"cc1b7c6fd0164b816c20b52bdc5d0a62\"",
-      "Last-Modified": "Tue, 15 Dec 2026 22:56:08 GMT"
+      "ETag": "\"d9ec5ab7978d70abf3996d58f721b5cd\"",
+      "Last-Modified": "Wed, 16 Dec 2026 17:00:00 GMT"
     },
     "https://developer.nvidia.com/robots.txt": {
       "ETag": "W/\"a221012ed37e844af211105107cd5154\""
@@ -31810,10 +31887,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345c8-GpeA16SGjvf0Y1NiGh2jWNdLBvE\""
+      "ETag": "W/\"345d7-Gwx+Trl1pPbpLpzlERTVYipnzvo\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40184-CNnToTe80x9jawfASwY1eVFV/bc\""
+      "ETag": "W/\"40184-G8m0zthTC+DXx3f3+E0RcEd6SzA\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -31853,6 +31930,7 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1578": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -31862,12 +31940,12 @@
       "Last-Modified": "Wed, 16 Dec 2026 01:24:54 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797423913\"",
-      "Last-Modified": "Wed, 16 Dec 2026 12:25:13 GMT"
+      "ETag": "\"1797458008\"",
+      "Last-Modified": "Wed, 16 Dec 2026 21:53:28 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797423943\"",
-      "Last-Modified": "Wed, 16 Dec 2026 12:25:43 GMT"
+      "ETag": "\"1797458071\"",
+      "Last-Modified": "Wed, 16 Dec 2026 21:54:31 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -32045,7 +32123,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0ecd17b4a8af613649e6c89066781e585\""
+      "ETag": "\"0a33b64003158468ac7119d3940699bbc\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -32160,12 +32238,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"107a15e4bf234189401ff5e655108734\"",
-      "Last-Modified": "Wed, 16 Dec 2026 11:40:20 GMT"
-    },
-    "https://www.ocw-openmatters.org/feed": {
-      "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
-      "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
+      "ETag": "\"abe4cc0763813d6d92c761e26e1ac670\"",
+      "Last-Modified": "Wed, 16 Dec 2026 21:42:21 GMT"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
       "ETag": "\"065a733f5-0;;;\"",
@@ -32233,7 +32307,7 @@
       "rules": "User-agent: *\r\nAllow: /\r\nDisallow:/webdata"
     },
     "https://ksp.etri.re.kr/robots.txt": {
-      "day": "2026-12-13",
+      "day": "2026-12-16",
       "rules": "Sitemap: https://ksp.etri.re.kr/ksp/sitemap.xml\n\nUser-agent: *\nDisallow: /ksp/funding/\nDisallow: /ksp/edr/\nDisallow: /ksp/rcp/\nDisallow: /ksp/git/\n\nUser-agent: Mediapartners-Google*\nDisallow: /\n\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: fast\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\n\n"
     },
     "https://news.mit.edu/robots.txt": {
@@ -43135,6 +43209,10 @@
       "list_fingerprint": "1e60770e308e595b7cae4417ed9d1b6080457cadb9c5b078ae406903c4ad6199",
       "status": "posted"
     },
+    "nvidia-technical:https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson": {
+      "list_fingerprint": "0f024b76dea1481b23a882cc616e7532178d5d59fa46fa036af17ee13cb9d847",
+      "status": "posted"
+    },
     "nvidia-technical:https://developer.nvidia.com/blog/building-a-memory-driven-agent-with-nvidia-nemoclaw": {
       "list_fingerprint": "2e8193db873dd839cfa8892781d5b0642e85171a975c0b4d7184c384605adffe",
       "status": "older_material"
@@ -43423,6 +43501,10 @@
       "list_fingerprint": "aff1ee10a781f5b91e6b17c428c72ba52d7994f78e5c50491daad892777f7b00",
       "status": "posted"
     },
+    "nvidia-technical:https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills": {
+      "list_fingerprint": "9de0b43a5404215ad9a415168ce611c68a9174f314f7054a1b203786a947cd6b",
+      "status": "posted"
+    },
     "nvidia-technical:https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one": {
       "list_fingerprint": "4331313706958a977c157a4159142d713b003eedde084b0dcb32950f7262e2ee",
       "status": "posted"
@@ -43649,6 +43731,10 @@
     },
     "nvidia-technical:https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot": {
       "list_fingerprint": "1280f6dc69109d286985323f2fc70f24638d151e9f2ecb5301a22e5eaebc7a50",
+      "status": "posted"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance": {
+      "list_fingerprint": "d99bba05a922ac1694d40b12a6ee007c097a80fc033ca843443b3c1a4147f912",
       "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map": {
@@ -49143,6 +49229,12 @@
       "language": "en",
       "url": "https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos/"
     },
+    "products:https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson": {
+      "fingerprint": "0f024b76dea1481b23a882cc616e7532178d5d59fa46fa036af17ee13cb9d847",
+      "first_seen": "2026-12-16T21:53:28.962293+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/"
+    },
     "products:https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference": {
       "fingerprint": "9f658e8d1dfac53d1c5f9f27daec08acf128bc5c3b206633bc205453038352eb",
       "first_seen": "2026-11-17T23:05:30.717250+00:00",
@@ -49286,6 +49378,12 @@
       "first_seen": "2026-11-09T22:38:44.829266+00:00",
       "language": "en",
       "url": "https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5/"
+    },
+    "products:https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills": {
+      "fingerprint": "9de0b43a5404215ad9a415168ce611c68a9174f314f7054a1b203786a947cd6b",
+      "first_seen": "2026-12-16T21:53:28.962293+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
     },
     "products:https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one": {
       "fingerprint": "4331313706958a977c157a4159142d713b003eedde084b0dcb32950f7262e2ee",
@@ -49478,6 +49576,12 @@
       "first_seen": "2026-11-10T20:57:46.116023+00:00",
       "language": "en",
       "url": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot/"
+    },
+    "products:https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance": {
+      "fingerprint": "d99bba05a922ac1694d40b12a6ee007c097a80fc033ca843443b3c1a4147f912",
+      "first_seen": "2026-12-16T21:53:28.962293+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
     },
     "products:https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map": {
       "fingerprint": "8b4e4b7975f38a0abf974f5f47f43b7a1e6447f3317a0cb3638916d193c3280c",
