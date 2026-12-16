@@ -1,6 +1,6 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-16 10:12 KST
+갱신: 2026-12-16 21:26 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
 
@@ -8,17 +8,41 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008895207&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-16 09:55 KST · 작성·제공: ha@sbs.co.kr\(하정연 기자\)
 
+## '탄핵 반발' 법원장 첫 사의…판사들 유감 표명 잇따라
+
+> 조희대 대법원장에 대한 탄핵소추 이후 처음으로 현직 법원장이 사의를 밝혔습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896475&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-16 19:53 KST · 작성·제공: yongil@sbs.co.kr\(신용일\)
+
 ## 정점식 "曺 비상계엄날 부작위 책임 물으려면 문형배도 똑같이"
 
 > 국민의힘 정점식 원내대표는 16일 더불어민주당의 조희대 대법원장 탄핵 소추 의결서에 담긴 탄핵 사유와 ...
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261216056200001>) · 2026-12-16 09:51 KST · 작성·제공: 김연정
 
+## 헌재, 내일 첫 평의서 탄핵심판 큰 틀 논의…증인 규모가 속도 좌우
+
+> 헌법재판소가 22일까지 국회 소추인단과 조희대 대법원장 측에 입증계획과 증거목록을 제출하라고 요구한 가운데 17일 조 대법원장 탄핵심판의 첫 평의를 연다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261216/135211882/1>) · 2026-12-16 20:51 KST
+
 ## 서로 통행 막고 "오지 마"…반포 아파트 전쟁 무슨 일
 
 > 반포의 대장 아파트라고 불리는 두 아파트 단지에서 일어나는 출입 관련 갈등을 담은 이야기입니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008894701&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-16 09:31 KST · 작성·제공: jdono@sbs.co.kr\(조제행 기자\)
+
+## 국내 최대 여성단체도 “조희대 탄핵 기각해야”…18일 헌재 앞 회견
+
+> 국내 최대 규모의 여성단체가 헌법재판소 앞에서 조희대 대법원장 탄핵소추안 기각을 촉구하는 기자회견을 연다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261216/135213602/1>) · 2026-12-16 20:38 KST
+
+## 트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯
+
+> 이재명 대통령이 우리 시간으로 오는 19일, 트럼프 미국 대통령과 한미정상회담을 갖습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896482&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-16 20:22 KST · 작성·제공: blue@sbs.co.kr\(강청완\)
 
 ## 오세훈·추경호·이철우·박완수 공동성명…"대법원장 탄핵 중단"
 
@@ -32,15 +56,39 @@
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261216059700001>) · 2026-12-16 09:56 KST · 작성·제공: 박경준
 
+## 틈새 노린 외교전…"사랑합니다" 회의장서 깜짝 편지
+
+> 세계 정상들이 한자리에 모인 만큼 G20 회의장 곳곳에선 틈새를 노린 약식 외교전이 치열하게 펼쳐졌습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896483&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-16 20:46 KST · 작성·제공: ha@sbs.co.kr\(하정연\)
+
 ## 변호사 안 쓰고 챗GPT로?…결과는 '승소'
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008895039&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-16 09:30 KST · 작성·제공: whee0429@partner.sbs.co.kr\(배준휘 에디터\)
+
+## 曺탄핵소추 이후 현직 법원장 첫 사의…‘법관 줄사표’ 신호탄?
+
+> 조희대 대법원장에 대한 탄핵소추안이 가결된 이후 현직 법원장이 처음으로 사의를 표명했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261216/135212570/1>) · 2026-12-16 20:47 KST
 
 ## 헌재, 17일 첫 전원재판부 평의…曺 탄핵심판 진행상황 논의
 
 > 헌법재판소가 오는 17일 전원재판부 평의를 열고 조희대 대법원장 탄핵 심판에 대해 논의한다.
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261216042200004>) · 2026-12-16 09:12 KST · 작성·제공: 이영섭
+
+## 현직 법원장 사의·중앙지법 판사회의 추진…曺탄핵 후폭풍 계속
+
+> 조희대 대법원장 탄핵소추 이후 현직 법원장이 처음으로 사의를 표명하고 서울중앙지법이 전체판사회의 소집을 추진하...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261216177900004>) · 2026-12-16 19:24 KST · 작성·제공: 이밝음
+
+## 광주지법 판사들도 대법원장 탄핵소추 입장 표명키로…23일 발표
+
+> 조희대 대법원장 탄핵소추 정국에서 광주지방법원 판사들도 공동 입장을 발표하기로 했다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261216177600054>) · 2026-12-16 19:06 KST · 작성·제공: 정회성
 
 ## 삼척시, 다중이용시설 감염병 확산 차단…정기 소독 독려
 
@@ -53,6 +101,18 @@
 > 인천 중고차 수출단지 내 사업장에서 70대 남성이 작업 중 사고로 숨졌다.
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261216052800065>) · 2026-12-16 09:38 KST · 작성·제공: 홍현기
+
+## 금양그린파워 "강동그린에너지 주식 108억원에 취득"
+
+> \(서울=연합뉴스\) 코스닥 상장사 금양그린파워\[282720\]는 수소연료전지 관련 사업 업체 강동그린에너지의 주식 16만주를 108억원에 취득한다고...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261216170500008>) · 2026-12-16 21:00 KST · 작성·제공: 증권부
+
+## 사법연수원 법관교수들 "부당한 대법원장 탄핵에 깊은 우려"
+
+> 사법연구원 법관교수들이 조희대 대법원장의 탄핵소추가 부당하다며 우려와 유감을 표명했다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261216173100004>) · 2026-12-16 18:21 KST · 작성·제공: 김빛나
 
 ## 진실화해위, 한국전쟁 전후 민간인 희생사건 5건 진실규명 결정
 
