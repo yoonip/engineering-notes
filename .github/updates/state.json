@@ -972,9 +972,12 @@
     "products:https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition": "products:https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition",
     "products:https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation": "products:https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
     "products:https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas": "products:https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas",
+    "products:https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch": "products:https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
     "products:https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages": "products:https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages",
     "products:https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory": "products:https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory",
+    "products:https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl": "products:https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl",
     "products:https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension": "products:https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension",
+    "products:https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology": "products:https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
     "products:https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": "products:https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
     "products:https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations": "products:https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations",
     "products:https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform": "products:https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform",
@@ -1100,6 +1103,7 @@
     "tools:https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.8": "tools:https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.8",
     "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.3.2": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.3.2",
     "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0",
+    "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72244": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72244",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72245": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72245",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72246": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72246",
@@ -23655,6 +23659,63 @@
           "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
           "update": false,
           "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        },
+        {
+          "acquired_at": "2026-12-17T21:27:59.712561+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Lavinia Ghita",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-17T18:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-17T21:27:06.762244+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/"
+        },
+        {
+          "acquired_at": "2026-12-17T21:27:59.712561+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Daniel Rodriguez",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-17T17:39:15+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-17T21:27:06.762244+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Flexible Floating Point Precision and Analysis in CCCL",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/"
+        },
+        {
+          "acquired_at": "2026-12-17T21:27:59.712561+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Cameron Afzal",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-17T17:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-17T21:27:06.762244+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 에이전트·도구 사용 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/"
         }
       ]
     },
@@ -26611,6 +26672,27 @@
           "title": "Cisco 제품 보안 업데이트 권고",
           "update": false,
           "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331"
+        }
+      ],
+      "2026-12-18": [
+        {
+          "acquired_at": "2026-12-17T21:27:58.494432+00:00",
+          "acquisition_method": "공식 저장소의 공개 Releases API(안정판)",
+          "date": "2026-12-17T18:16:29+00:00",
+          "date_label": "공식 릴리스 게시 시각",
+          "first_seen": "2026-12-17T21:27:06.762244+00:00",
+          "group": "tools",
+          "homepage": "https://github.com/zephyrproject-rtos/zephyr/releases",
+          "key": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1",
+          "kind": "공식 안정판 릴리스",
+          "published_kind": "official_release",
+          "source_name": "Zephyr Project",
+          "source_url": "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20",
+          "summary_ko": "Zephyr Project에서 공개한 도구·보안 공지입니다. 공개 제목·소개에서 개발 도구·시스템 소프트웨어 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Zephyr 4.5.1",
+          "update": false,
+          "url": "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1"
         }
       ]
     }
@@ -31597,6 +31679,10 @@
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas"
     },
+    "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch"
+    },
     "https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages"
@@ -31605,9 +31691,17 @@
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory"
     },
+    "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl"
+    },
     "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension"
+    },
+    "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology"
     },
     "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": {
       "group": "products",
@@ -31860,6 +31954,10 @@
     "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0": {
       "group": "tools",
       "key": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0"
+    },
+    "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1": {
+      "group": "tools",
+      "key": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1"
     },
     "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
       "group": "models",
@@ -32660,10 +32758,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"e38298955a7fc511f7e352dfaedd746a063960a15b0d73b7ae4eb1fb18d6951c\""
+      "ETag": "W/\"334c4cdb7728eb8a5bb05d6c4dcaafb7c499c134b039a231ea637d38deae643f\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"73c55a56e992c004a3d2f8444f5152ae0ecc337324b644a1108ee7331b5a0809\""
+      "ETag": "W/\"6ee331cb219b4a90febe3b1dcec5aabcc6e279bc72f418f51bc83e8b836b16b5\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -32709,15 +32807,12 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
-    "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"GVtyFw\""
-    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"4CVlqw\""
     },
     "https://developer.nvidia.com/blog/feed": {
-      "ETag": "\"5f25cb8144473c30a7527db124bc64fb\"",
-      "Last-Modified": "Thu, 17 Dec 2026 16:06:12 GMT"
+      "ETag": "\"7cd5a6d7df94729b0b28e5a4da342676\"",
+      "Last-Modified": "Thu, 17 Dec 2026 19:36:37 GMT"
     },
     "https://developer.nvidia.com/robots.txt": {
       "ETag": "W/\"a221012ed37e844af211105107cd5154\""
@@ -32728,10 +32823,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345e7-UGXqzRoWBQbLV252gxluGASObqU\""
+      "ETag": "W/\"345e7-WGOoLmPpV8eJYWcMX+LTHrNj6XQ\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40186-OevCoIXTKZ9MQDzBYlgRCay5Ybw\""
+      "ETag": "W/\"40186-pya/ApQ2exWNsYkmOFcoXpHIAHM\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -32771,6 +32866,7 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1578": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -32780,12 +32876,12 @@
       "Last-Modified": "Thu, 17 Dec 2026 02:25:11 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797525525\"",
-      "Last-Modified": "Thu, 17 Dec 2026 16:38:45 GMT"
+      "ETag": "\"1797542688\"",
+      "Last-Modified": "Thu, 17 Dec 2026 21:24:48 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797526307\"",
-      "Last-Modified": "Thu, 17 Dec 2026 16:51:47 GMT"
+      "ETag": "\"1797542887\"",
+      "Last-Modified": "Thu, 17 Dec 2026 21:28:07 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -32796,7 +32892,7 @@
       "ETag": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "2f8a1f5e0b49717f8a97089d9f67c538831a5ff49850fa3203a7c3417475ba6d"
+      "ETag": "befaeadf14274f79071fe8d5ec01bc278a73a37460557eff1b6e4f045634378c"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
       "ETag": "4ca3a519b9618a5073d982fb8f7410346c978ccf1f1f3a3be77dedbd43edb9f0"
@@ -32965,7 +33061,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"076f36665d94245c0383d5a1c7f2eafea\""
+      "ETag": "\"0c566dcfcda4147171ada7e74c558cf4d\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -33080,8 +33176,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"ba249a15b8bb8978ea3a6069cc367619\"",
-      "Last-Modified": "Thu, 17 Dec 2026 16:16:30 GMT"
+      "ETag": "\"82a3e9d879650922a95e8bcdc6a9c85d\"",
+      "Last-Modified": "Thu, 17 Dec 2026 20:59:47 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -44404,6 +44500,10 @@
       "list_fingerprint": "c7304e36afe816848aed300402cf816edf6953f7e15d10730f2c81ebb41fe815",
       "status": "posted"
     },
+    "nvidia-technical:https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch": {
+      "list_fingerprint": "e538ad76d377e3f6b12ce8c9b0dd159eba4f32d9b0666816cbdc697454f8afdf",
+      "status": "posted"
+    },
     "nvidia-technical:https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-for-saudi-arabic-dialects-with-a-path-to-other-languages": {
       "list_fingerprint": "2227f01ae0d3ce879dc620a938b11fb57dcbf3919d9c88cf6c4c2a9af7be014f",
       "status": "bootstrap_skipped"
@@ -44414,6 +44514,10 @@
     },
     "nvidia-technical:https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory": {
       "list_fingerprint": "47b554d55bda3fb9a9fa1f25f2a7eee360c52670fb81da927ddc289fb0744528",
+      "status": "posted"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl": {
+      "list_fingerprint": "ebd21319827ae51f0b0a1bc45f3e2574fdb161d394a49bf26bc89509f5accaac",
       "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/from-wafer-out-to-first-token-codifying-supply-chain-expertise-with-nemotron-and-palantir-foundry": {
@@ -44435,6 +44539,10 @@
     "nvidia-technical:https://developer.nvidia.com/blog/gpu-accelerated-clustering-for-financial-instruments-at-scale": {
       "list_fingerprint": "d807cae7ffa3518b417ebb6a17a795a7faa6f040508a79d6def6a310a83da831",
       "status": "older_material"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology": {
+      "list_fingerprint": "9fd9dd746977234f54258a7ec4eb552c4740b140ec5c8f44144cd69e83e5e283",
+      "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/high-throughput-structure-prediction-with-bionemo-inference-runtime": {
       "list_fingerprint": "4daccef8c6aae6317697e47a6c0def1da3ed4fbef42078ba2c312bce8551b787",
@@ -50526,6 +50634,12 @@
       "language": "en",
       "url": "https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas/"
     },
+    "products:https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch": {
+      "fingerprint": "e538ad76d377e3f6b12ce8c9b0dd159eba4f32d9b0666816cbdc697454f8afdf",
+      "first_seen": "2026-12-17T21:27:06.762244+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/"
+    },
     "products:https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages": {
       "fingerprint": "98559625fad74686d8d8017f18e36ceee41eb227751a7c961e536cac9c585ebe",
       "first_seen": "2026-10-29T04:12:29.166428+00:00",
@@ -50538,11 +50652,23 @@
       "language": "en",
       "url": "https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory/"
     },
+    "products:https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl": {
+      "fingerprint": "ebd21319827ae51f0b0a1bc45f3e2574fdb161d394a49bf26bc89509f5accaac",
+      "first_seen": "2026-12-17T21:27:06.762244+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/"
+    },
     "products:https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension": {
       "fingerprint": "1216bf203409b4d72c45b1c938e6a4ad83418f5636ae3dcabb9afd9f26f3b02e",
       "first_seen": "2026-11-23T22:51:48.180106+00:00",
       "language": "en",
       "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/"
+    },
+    "products:https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology": {
+      "fingerprint": "9fd9dd746977234f54258a7ec4eb552c4740b140ec5c8f44144cd69e83e5e283",
+      "first_seen": "2026-12-17T21:27:06.762244+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/"
     },
     "products:https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": {
       "fingerprint": "2e635d13bfbf4709b97ac4b4e04959a18f0b5ad96c44ed3ca41c90dd4777b7d8",
@@ -51528,6 +51654,12 @@
       "language": "en",
       "url": "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0"
     },
+    "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1": {
+      "fingerprint": "bd6b76779bed0dcf4ba708c708a3a517cb3f32e847974f2ccff36179e9f3770a",
+      "first_seen": "2026-12-17T21:27:06.762244+00:00",
+      "language": "en",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1"
+    },
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72244": {
       "fingerprint": "0999eb6992c5bbd4001fe63183e57f53d116f958357a9a2f069afc6fb73da254",
       "first_seen": "2026-10-29T04:12:29.166428+00:00",
@@ -52314,6 +52446,10 @@
     },
     "zephyr-releases:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0": {
       "list_fingerprint": "7fe3be758befd535f1758288d461ccb964354ced0b2f4483255c4db11e6454fe",
+      "status": "posted"
+    },
+    "zephyr-releases:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1": {
+      "list_fingerprint": "bd6b76779bed0dcf4ba708c708a3a517cb3f32e847974f2ccff36179e9f3770a",
       "status": "posted"
     }
   },
