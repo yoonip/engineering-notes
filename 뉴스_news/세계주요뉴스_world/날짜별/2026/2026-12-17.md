@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-17 06:44 KST
+갱신: 2026-12-17 11:25 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -21,6 +21,36 @@
 > 중국군 및 군 관련 기관에서 엔비디아 반도체칩 확보를 모색하는 실태가 중국군 조달 자료를 통해 일부 드러났...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217008900071>) · 2026-12-17 06:08 KST · 작성·제공: 백나리
+
+## 日총선 낙선 오자와, 야권 신당 추진…참의원 판도 변화 주목
+
+> 일본의 오자와 이치로\(84\) 전 중의원 의원 측근인 입헌민주당 참의원 의원 5명이 신당 창당을 염두에 두고 탈...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217076800009>) · 2026-12-17 10:54 KST · 작성·제공: 최이락
+
+## 이스라엘 오발로 시리아 유엔평화유지군 네팔대원 4명 사망\(종합2보\)
+
+> 이스라엘군의 포탄 오발로 16일\(현지시간\) 시리아 남부 완충지대 내 유엔 시설이 피격돼 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217000752079>) · 2026-12-17 10:42 KST · 작성·제공: 오수진
+
+## 中전문가 "내년 미중 고위급 교류 안정…개별 현안 마찰 늘 듯"
+
+> 도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 올해 네 차례 정상회담을 통해 양국 관계의 안정 기반을...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217057200083>) · 2026-12-17 10:05 KST · 작성·제공: 한종구
+
+## 이제 파쇄기도 소용없다?…20분 만에 그대로 복원한 AI
+
+> 중요한 서류를 버릴 때 파쇄기로 갈아버리고는 하죠.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896712&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-17 11:24 KST · 작성·제공: hkk@sbs.co.kr\(고희경 기자\)
+
+## 시리아 남부서 이스라엘군 포격으로 유엔 평화유지군 4명 사망
+
+> 시리아 남부에서 이스라엘군 포격으로 유엔 평화유지군 소속 네팔 출신 병사 4명이 사망하고 다수가 부상했습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8236840.html>) · 2026-12-17 06:47 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
 ## 미한 18일 네 번째 정상회담…핵잠수함·전작권·대미 투자 등 현안 산적
 
@@ -52,6 +82,18 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8236770.html>) · 2026-12-17 03:00 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 미 “북한 등 FIFA 참가 여행객 맞이할 준비 완료”
+
+> 미국 국무부는 다음 달 미국에서 열리는 2027 국제축구연맹\(FIFA\) 여자 챔피언스컵 결선에 진출한 북한의 ‘내고향여자축구단’을 포함한 여행객들을 맞이할 준비가 돼 있다고 RFA에 밝혔다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/17/north-korea-women-soccer-fifa-champions-cup-us/>) · 2026-12-17 10:10 KST · 작성·제공: 워싱턴 - 자민 앤더슨 andersonj@rfa.org
+
+## 쿠바, 미국과 긴장 고조 속 ‘수감자 석방’ 시작
+
+> 쿠바가 크리스마스, 성탄절을 앞두고 수감자 709명을 석방하겠다고 발표했습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8236839.html>) · 2026-12-17 06:48 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
 ## 러 구인사이트에 ‘북한 인력 관리직’…“북 노동자는 공개 상품”
 
 > 러시아 주요 기업들이 구인 플랫폼에 ‘북한 노동자 관리, 이민국 동행’ 등을 내건 인력 관리직 공고를 잇달아 게시했다. ‘학생 비자’ 위장을 넘어 기업이 노동자 통제에 직접…
@@ -63,6 +105,12 @@
 > 이번 G20 정상회의가 이렇게 성과 없이 끝난 건, 트럼프 미국 대통령이 자신의 권력과 부를 과시하는 쇼를 펼쳤기 때문이란 비판이 나오고 있습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896481&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-16 23:27 KST · 작성·제공: leekang@sbs.co.kr\(이강\)
+
+## 다른 매체의 원문
+
+- [Vote by Philippine senators to oust or acquit VP Duterte will have impact](<https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226>) · ABC News 미국
+- [Africa: Visa-Free Travel for Africans Reaches Historic High in Africa Says 2026 Visa Openness Index](<https://allafrica.com/stories/202612170010.html>) · AllAfrica · allAfrica.com
+- [Cuba frees 700 prisoners as Trump turns up pressure](<https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure>) · NPR
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
