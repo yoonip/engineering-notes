@@ -1,8 +1,20 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-17 11:25 KST
+갱신: 2026-12-17 18:51 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 中 "미중 무역휴전 연장할 것…소통 강화·상호 우려 존중"\(종합\)
+
+> 중국 정부는 미중 양국이 내년 1월 만료되는 '무역 전쟁 휴전' 합의를 추가로 연장할 것이라고 17일 밝혔...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217160251083>) · 2026-12-17 17:34 KST · 작성·제공: 정성조
+
+## 中 "미중 무역휴전 연장할 것…양국 기업에 양호한 환경 제공"
+
+> 중국 정부는 미중 양국이 내년 1월 만료되는 '무역 전쟁 휴전' 합의를 추가 연장할 것이라고 17일 밝혔다...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217160200083>) · 2026-12-17 16:45 KST · 작성·제공: 정성조
 
 ## 美기술주, 마이크론-애플 계약·中 협력설에 급등
 
@@ -15,6 +27,10 @@
 > 인공지능\(AI\) 관련 반도체주가 큰 폭으로 반등하면서 뉴욕증시 3대 지수가 16일\(현지시간\) 일제히 상승했다...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217010100072>) · 2026-12-17 06:13 KST · 작성·제공: 임수정
+
+## \[속보\] 中상무부 "미중, 무역 휴전 합의 연장할 것"
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217153600083>) · 2026-12-17 16:20 KST · 작성·제공: 정성조
 
 ## 중국군 비기밀 입찰 살펴보니…곳곳에 '엔비디아칩' 확보 시도
 
@@ -40,11 +56,27 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217057200083>) · 2026-12-17 10:05 KST · 작성·제공: 한종구
 
+## '고속 역주행' 포르쉐 충돌해 화염…20대 탑승자 사망
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008897679&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-17 18:44 KST · 작성·제공: sha@sbs.co.kr\(손형안\)
+
+## "4시간 전 신고했는데" 한인 경비원 사망…섬뜩한 전말
+
+> 미국 로스앤젤레스 코리아타운에서 경비원인 85살 남성을 폭행해 숨지게 한 남성이 경찰에 체포됐습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008897222&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-17 18:44 KST · 작성·제공: sha@sbs.co.kr\(손형안\)
+
 ## 이제 파쇄기도 소용없다?…20분 만에 그대로 복원한 AI
 
 > 중요한 서류를 버릴 때 파쇄기로 갈아버리고는 하죠.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896712&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-17 11:24 KST · 작성·제공: hkk@sbs.co.kr\(고희경 기자\)
+
+## 미중 정상 만찬서 미묘한 온도차…미북 정상회담 셈법 달랐나
+
+> 중국은 미국과 달리 만찬 결과를 당국 공식발표로 공개했는데, 이는 중국의 역내 영향력 제고를 위한 차원으로 분석된다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/17/trump-china-g20-apec-north-korea/>) · 2026-12-17 17:22 KST · 작성·제공: 서울-목용재 moky@rfa.org
 
 ## 시리아 남부서 이스라엘군 포격으로 유엔 평화유지군 4명 사망
 
@@ -63,6 +95,12 @@
 > 미국 플로리다주 마이애미에서 열린 주요 20개국\(G20\) 정상회의가 15일\(현지 시간\) 폐막한 직후 도널드 트럼프 미 대통령과 시진핑\(習近平\) 중국 국가주석이 별도 만찬을 겸한 정상회담을 가졌다.
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261217/135214804/2>) · 2026-12-17 04:30 KST
+
+## 벨라루스, 북한에 군사협력 ‘러브콜’…“러시아 핵심적 역할 할 것”
+
+> 벨라루스 대통령이 북한의 국방기술을 자국 방위산업 발전에 활용하고 싶다는 뜻을 밝힌 데 이어 군 장성 출신 인사를 북한 주재 대사로 임명하면서 양국 간 군사협력 가능성이…
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/17/belarus-has-publicly-expressed-interest-north-korea-military-technology/>) · 2026-12-17 18:47 KST · 작성·제공: 서울-김지수 kimjis@rfa.org
 
 ## 미·한 국방 “내년 초 SCM서 전작권 전환 목표 발표 논의 진전”
 
@@ -106,8 +144,16 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896481&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-16 23:27 KST · 작성·제공: leekang@sbs.co.kr\(이강\)
 
+## 베트남 여성 출산율, 1.9명으로 사상 최저…인구 유지에 필요한 2.1명 5년 연속 하회
+
+> 베트남의 합계출산율이 2026년 여성 1인당 1.9명으로 떨어져 역대 최저치를 기록했다고 현지 뉴스 매체 VN익스프레스가 17일 보건부 발표를 인용해 보도했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261217/135221558/1>) · 2026-12-17 18:32 KST
+
 ## 다른 매체의 원문
 
+- [U.N. Secretary-General Guterres warns of escalating conflicts in farewell speech](<https://www.npr.org/2026/12/17/nx-s1-6081512/u-n-secretary-general-guterres-warns-of-escalating-conflicts-in-farewell-speech>) · NPR
+- [Amid U.S. pressure, Cuba agrees to release over 700 prisoners](<https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners>) · NPR
 - [Vote by Philippine senators to oust or acquit VP Duterte will have impact](<https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226>) · ABC News 미국
 - [Africa: Visa-Free Travel for Africans Reaches Historic High in Africa Says 2026 Visa Openness Index](<https://allafrica.com/stories/202612170010.html>) · AllAfrica · allAfrica.com
 - [Cuba frees 700 prisoners as Trump turns up pressure](<https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure>) · NPR
