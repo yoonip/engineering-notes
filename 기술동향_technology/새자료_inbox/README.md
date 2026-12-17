@@ -1,22 +1,22 @@
 # 기술 동향 새 자료
 
-반영: 2026-12-10 06:35 KST
+반영: 2026-12-17 11:44 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## SW중심사회 · 2026년 12월호
+## AI 브리프 · 2026년 11월호
 
-> 목차: 중규모 기업의 DX,어떤 SW 인력이 필요한가? : DX 단계와 성숙도 영역에 따른 인력 구성과 지원 방안 중간-이호준 지역 주력 산업과…
+> 목차: 정책·법제 ▹ 미국 중간선거 쟁점으로 떠오른 데이터센터 규제와 전력비 부담 ▹ 미국, AI 반도체 수출과 원격 접근 통제하며 공급망…
 
-출처: [SPRi SW중심사회](<https://www.spri.kr/>) · [원문](<https://www.spri.kr/posts/view/24049?code=magazine>) · 공식 페이지 표기일: 2026-12-09
+출처: [SPRi AI 브리프](<https://www.spri.kr/>) · [원문](<https://www.spri.kr/posts/view/24050?code=AI-Brief>) · 공식 페이지 표기일: 2026-12-17
 
-[발행 기관의 PDF](<https://www.spri.kr/download/23929>)
+[발행 기관의 PDF](<https://www.spri.kr/download/23935>)
 
-가져온 시각: 2026-12-10 06:35:00 KST
+가져온 시각: 2026-12-17 11:44:17 KST
 
-수집 경로: [공식 목록·피드](<https://www.spri.kr/posts?code=magazine>) · 방법: 공식 간행물 목록·상세 목차
+수집 경로: [공식 목록·피드](<https://www.spri.kr/posts?code=AI-Brief>) · 방법: 공식 간행물 목록·상세 목차
 
 개요: 공식 한국어 소개 발췌
 
