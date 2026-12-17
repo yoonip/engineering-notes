@@ -963,6 +963,8 @@
     "products:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile": "products:https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
     "products:https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os": "products:https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os",
     "products:https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule": "products:https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule",
+    "products:https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay": "products:https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+    "products:https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx": "products:https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
     "products:https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix": "products:https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
     "products:https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution": "products:https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution",
     "products:https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt": "products:https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
@@ -23614,6 +23616,46 @@
           "update": false,
           "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
         }
+      ],
+      "2026-12-18": [
+        {
+          "acquired_at": "2026-12-17T16:51:39.533138+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "William Markito Oliveira",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-17T16:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-17T16:50:18.945391+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 에이전트·도구 사용 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/"
+        },
+        {
+          "acquired_at": "2026-12-17T16:51:39.533138+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Victor Stone",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-17T16:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-17T16:50:18.945391+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 이미지·영상 처리·비용·실행 효율 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
       ]
     },
     "reports": {
@@ -31519,6 +31561,14 @@
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule"
     },
+    "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay"
+    },
+    "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx"
+    },
     "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix"
@@ -32610,10 +32660,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"e3d278705452ef7d5ce209af7cf99381722c443afc8d3b7de8ee0239ea87d2ae\""
+      "ETag": "W/\"e38298955a7fc511f7e352dfaedd746a063960a15b0d73b7ae4eb1fb18d6951c\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"407aad74e60c9894b716741ae898f8bf34802270d02d002c957c6471d7fbfb01\""
+      "ETag": "W/\"73c55a56e992c004a3d2f8444f5152ae0ecc337324b644a1108ee7331b5a0809\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -32660,14 +32710,14 @@
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
     "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"Ox__WA\""
+      "ETag": "\"GVtyFw\""
     },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"4CVlqw\""
     },
     "https://developer.nvidia.com/blog/feed": {
-      "ETag": "\"d9ec5ab7978d70abf3996d58f721b5cd\"",
-      "Last-Modified": "Wed, 16 Dec 2026 17:00:00 GMT"
+      "ETag": "\"5f25cb8144473c30a7527db124bc64fb\"",
+      "Last-Modified": "Thu, 17 Dec 2026 16:06:12 GMT"
     },
     "https://developer.nvidia.com/robots.txt": {
       "ETag": "W/\"a221012ed37e844af211105107cd5154\""
@@ -32678,10 +32728,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345d7-dni073wXYEw0cJ9LKutgstO5Au8\""
+      "ETag": "W/\"345e7-UGXqzRoWBQbLV252gxluGASObqU\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40185-DgtW1KBGQE90ZO5fTewAfsckgfc\""
+      "ETag": "W/\"40186-OevCoIXTKZ9MQDzBYlgRCay5Ybw\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -32721,7 +32771,6 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1578": {},
-    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -32731,12 +32780,12 @@
       "Last-Modified": "Thu, 17 Dec 2026 02:25:11 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797502066\"",
-      "Last-Modified": "Thu, 17 Dec 2026 10:07:46 GMT"
+      "ETag": "\"1797525525\"",
+      "Last-Modified": "Thu, 17 Dec 2026 16:38:45 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797503104\"",
-      "Last-Modified": "Thu, 17 Dec 2026 10:25:04 GMT"
+      "ETag": "\"1797526307\"",
+      "Last-Modified": "Thu, 17 Dec 2026 16:51:47 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -32747,7 +32796,7 @@
       "ETag": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "befaeadf14274f79071fe8d5ec01bc278a73a37460557eff1b6e4f045634378c"
+      "ETag": "2f8a1f5e0b49717f8a97089d9f67c538831a5ff49850fa3203a7c3417475ba6d"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
       "ETag": "4ca3a519b9618a5073d982fb8f7410346c978ccf1f1f3a3be77dedbd43edb9f0"
@@ -32916,7 +32965,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0d79be97ba4d8a9a58b1cfeb2ed54a064\""
+      "ETag": "\"076f36665d94245c0383d5a1c7f2eafea\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -33031,8 +33080,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"25f7b5cef370488317aaca0b93c2c9dc\"",
-      "Last-Modified": "Thu, 17 Dec 2026 05:40:18 GMT"
+      "ETag": "\"ba249a15b8bb8978ea3a6069cc367619\"",
+      "Last-Modified": "Thu, 17 Dec 2026 16:16:30 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -44263,6 +44312,10 @@
       "list_fingerprint": "94916dd80bd80105034b45fef883d6d70a21c90bd0a0fecb329bd4463c8eda9f",
       "status": "bootstrap_skipped"
     },
+    "nvidia-technical:https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay": {
+      "list_fingerprint": "c990f745a914e102d7b28a156b028174dcc30b2028e339d02ecac40d2842fac7",
+      "status": "posted"
+    },
     "nvidia-technical:https://developer.nvidia.com/blog/cuda-python-1-0-stable-apis-one-foundation-full-platform-access": {
       "list_fingerprint": "e12f5eadc33eb22aee717441343dbb515cf65bf0d50ff7e27d24108a6c748759",
       "status": "older_material"
@@ -44270,6 +44323,10 @@
     "nvidia-technical:https://developer.nvidia.com/blog/cuda-toolkit-13-4-adds-windows-on-arm-support-and-greater-control-over-shared-gpus": {
       "list_fingerprint": "33ef261a9827e9990f3bb3543f85bcf152effa4aad1304b229d531dc122514a0",
       "status": "older_material"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx": {
+      "list_fingerprint": "83bb8e60b5a9cb732feea7678782d43099c495b362befdd9b1e99f463d5b7731",
+      "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/dense-vs-moe-models-active-parameters-throughput-and-when-to-choose-each": {
       "list_fingerprint": "4d3b66da4b5ec3d74230b7622e257ae0d3e12535519b3d4435a6bd27bfdc189e",
@@ -50414,6 +50471,18 @@
       "first_seen": "2026-11-23T22:51:48.180106+00:00",
       "language": "en",
       "url": "https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule/"
+    },
+    "products:https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay": {
+      "fingerprint": "c990f745a914e102d7b28a156b028174dcc30b2028e339d02ecac40d2842fac7",
+      "first_seen": "2026-12-17T16:50:18.945391+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/"
+    },
+    "products:https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx": {
+      "fingerprint": "83bb8e60b5a9cb732feea7678782d43099c495b362befdd9b1e99f463d5b7731",
+      "first_seen": "2026-12-17T16:50:18.945391+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
     },
     "products:https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix": {
       "fingerprint": "2c9d4d9d58209834466aa8a3cc626cfbd4aff0bab135087c24fb2c7a1a77ef88",
