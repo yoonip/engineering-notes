@@ -1,14 +1,34 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-19 03:55 KST
+갱신: 2026-12-19 07:47 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
+
+## 고려대 2천 명 "탄핵 규탄…대법원장 추종자 아냐"
+
+> 어제 새벽 고려대학교 학생 2천여 명이 모여 학생총회를 열고, 조희대 대법원장 탄핵 소추를 규탄하는 결의안을 채택했습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900337&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 07:37 KST · 작성·제공: one@sbs.co.kr\(박세원\)
 
 ## \[한국은 지금\] 조 대법원장 탄핵 규탄 집단 행동 전국 대학으로 확산
 
 > 한국 내 주요 뉴스를 전해 드리는 \`한국은 지금’ 시간입니다.
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237583.html>) · 2026-12-19 01:33 KST · 작성·제공: voadigital@voanews.com \(윤국한\)
+
+## 미한 정상회담 마러라고 개최…트럼프 “무역 합의 없으면 주한미군 철수할 수도”
+
+> 도널드 트럼프 미국 대통령과 이재명 한국 대통령이 18일 마러라고에서 정상회담을 갖고 동맹 강화와 경제·안보 등 양국 협력 확대 방안을 논의합니다.
+
+출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237703.html>) · 2026-12-19 07:03 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 트럼프 "한국, 공짜 군 지원 받고 적자 안겨"…주한미군 철수 거론
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900401&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 07:21 KST · 작성·제공: blue@sbs.co.kr\(강청완 기자\)
+
+## "파마 중 흘러내려" 손님 화상…사과했던 미용사 '돌변'
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896467&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 07:44 KST · 작성·제공: fortuna@sbs.co.kr\(조지현\)
 
 ## 고려대·서울대 이어 연세대도 '대법원장 탄핵규탄' 학생총회 연다
 
@@ -27,6 +47,38 @@
 > 국내 최대 규모의 여성단체인 한국여성단체협의회\(여협\)가 18일 헌법재판소 앞에서 기자회견을 열고 조희대 대법원장 탄핵 기각을 촉구했다.
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261218/135228992/2>) · 2026-12-19 01:40 KST
+
+## \[속보\] 韓美정상회담 시작…李대통령-트럼프 네 번째 대좌
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219005600001>) · 2026-12-19 06:18 KST · 작성·제공: 임형섭
+
+## \[속보\] 李대통령, 마러라고 회담장 도착…곧 트럼프와 韓美정상회담
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219005400001>) · 2026-12-19 06:10 KST · 작성·제공: 임형섭
+
+## 曺탄핵 현실화에 다시 모이는 판사들…입장수위·사직규모 촉각
+
+> 조희대 대법원장 탄핵소추 이후 전국 법원 판사들이 잇달아 입장을 내는 가운데 판사회의 입장문 수위와 정기인사를...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261218171900004>) · 2026-12-19 06:00 KST · 작성·제공: 이밝음
+
+## 영국 의회, 북한 해외 노동자 실태 논의…인권단체 “미국식 규제 도입해야”
+
+> 영국 의회에서 북한의 해외 강제노동 문제와 대응 방안이 논의됐습니다.
+
+출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237694.html>) · 2026-12-19 06:34 KST · 작성·제공: voadigital@voanews.com \(조진우\)
+
+## 트럼프 “무역적자 계속 땐 미군 철수”…李 “우리 스스로 방어”
+
+> 도널드 트럼프 미국 대통령이 18일\(현지 시간\) 이재명 대통령과 정상회담에서 무역적자를 이유로 주한미군 철수를 거론했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261219/135229374/1>) · 2026-12-19 06:56 KST
+
+## \[속보\]트럼프, 李 앞에서 “주한미군은 군사적 퍼주기…시정 안되면 미군 떠날수”
+
+> 트럼프, 李 앞에서 “주한미군은 군사적 퍼주기…시정 안되면 미군 떠날수”
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261219/135229386/1>) · 2026-12-19 06:54 KST
 
 ## 체이널리시스 “북한, 올해 가상화폐 80억 달러 탈취…사상 최대”
 

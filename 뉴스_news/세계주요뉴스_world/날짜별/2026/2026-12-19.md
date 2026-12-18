@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-19 03:55 KST
+갱신: 2026-12-19 07:47 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -16,11 +16,31 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219001200072>) · 2026-12-19 01:40 KST · 작성·제공: 임수정
 
+## 뉴욕증시, AI 불안 완화에 사흘째 상승…나스닥 1.9%↑\(종합\)
+
+> 미국과 중국 간 반도체 갈등 완화 기대 속에 기술주가 반등세를 이어가면서 뉴욕증시 3대 지수가 18일\(현지시...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219008951072>) · 2026-12-19 07:25 KST · 작성·제공: 임수정
+
 ## 전도연 이어 설경구도 美비평가단체서 수상…플로리다協 주연상
 
 > 이창동 감독의 영화 '가능한 사랑'에 출연한 배우 설경구가 미국 지역 비평가 단체로부터 첫 남우주연상...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219003400075>) · 2026-12-19 03:10 KST · 작성·제공: 김경윤
+
+## 백악관, 한국 대미 투자 성과 부각…“미국 에너지 패권 강화”
+
+> 미국 백악관이 미한 정상회담에 앞서 한국과의 무역 합의와 대규모 대미 투자 약속을 도널드 트럼프 대통령의 주요 경제적 성과로 부각했습니다.
+
+출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237679.html>) · 2026-12-19 05:49 KST · 작성·제공: voadigital@voanews.com \(조은정\)
+
+## \[속보\] 트럼프 "한국, 공짜 군사지원 받고 美에 막대한 적자 안겨"
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219013500071>) · 2026-12-19 06:48 KST · 작성·제공: 박성민
+
+## \[속보\] 트럼프, 무역적자 불만 표하며 주한미군 철수 가능성 거론
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219013300071>) · 2026-12-19 06:46 KST · 작성·제공: 백나리
 
 ## 우크라 공습에 ‘크림대교 철도 운행’ 일시 중단
 
@@ -34,11 +54,21 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261219/135229224/1>) · 2026-12-19 01:55 KST
 
+## \[속보\]트럼프 “韓 핵잠, 적절한 시기에 계속 논의” 즉답 피해
+
+> 도널드 트럼프 미국 대통령은 18일\(현지 시간\) 한국 핵추진잠수함 도입과 관련해 “적절한 시기에 계속 논의할 것”이라고 말했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261219/135229510/1>) · 2026-12-19 07:45 KST
+
 ## 다른 매체의 원문
 
+- [Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit](<https://allafrica.com/stories/202612180442.html>) · AllAfrica · allAfrica.com
 - [Man deported from US to Equatorial Guinea told he'll be sent home despite risks](<https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797>) · ABC News 미국
+- [Middle East, 2026: Five key pivot points that reshaped the region](<https://www.csmonitor.com/World/Middle-East/2026/1218/mideast-iran-israel-war-trump-2026?icid=rss>) · The Christian Science Monitor
 - [Afghan women are crafting new livelihoods in New Delhi](<https://www.csmonitor.com/World/2026/1218/silaiwali-afghanistan-women?icid=rss>) · The Christian Science Monitor
 - [In Israel, using wastewater to bring back the birds](<https://www.csmonitor.com/World/Middle-East/2026/1218/israel-birds-migration-wastewater?icid=rss>) · The Christian Science Monitor
+- [Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth](<https://allafrica.com/stories/202612180472.html>) · AllAfrica · allAfrica.com
+- [Kurds walk path of reconciliation with Turkish state, but trust is elusive](<https://www.csmonitor.com/World/Middle-East/2026/1218/turkey-kurds-pkk-ocalan-reconciliation?icid=rss>) · The Christian Science Monitor
 - [Nigeria: Supreme Court Dismisses Appeal Against NDC's Registration](<https://allafrica.com/stories/202612180423.html>) · AllAfrica · allAfrica.com
 - [Zimbabwe: Zanu-PF Women's League Commissar in U.S.$70k Land Fraud Storm](<https://allafrica.com/stories/202612180413.html>) · AllAfrica · allAfrica.com
 
