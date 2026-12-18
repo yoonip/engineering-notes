@@ -16,6 +16,7 @@
     "industry:https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings": "industry:https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings",
     "industry:https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module": "industry:https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module",
     "industry:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team": "industry:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team",
+    "industry:https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies": "industry:https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
     "industry:https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation": "industry:https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation",
     "industry:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts": "industry:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts",
     "industry:https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview": "industry:https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview",
@@ -1642,6 +1643,25 @@
         }
       ],
       "2026-12-19": [
+        {
+          "acquired_at": "2026-12-18T23:00:41.879044+00:00",
+          "acquisition_method": "공식 기술 분야 RSS의 제목·발행일·소개",
+          "author": "Daniel Boyette",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-18T20:21:49+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-18T22:59:26.034448+00:00",
+          "group": "industry",
+          "homepage": "https://www.nasa.gov/technology/",
+          "key": "industry:https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+          "source_name": "NASA 기술 자료",
+          "source_url": "https://www.nasa.gov/technology/feed/",
+          "summary_ko": "NASA 기술 자료에서 공개한 산업 기술 자료입니다. 공개 제목·소개에서 우주·항공 시스템 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "update": false,
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+        },
         {
           "acquired_at": "2026-12-18T19:12:40.307346+00:00",
           "acquisition_method": "공식 기술 분야 RSS의 제목·발행일·소개",
@@ -33547,6 +33567,10 @@
       "group": "industry",
       "key": "industry:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team"
     },
+    "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies": {
+      "group": "industry",
+      "key": "industry:https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies"
+    },
     "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation": {
       "group": "industry",
       "key": "industry:https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation"
@@ -33606,10 +33630,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"f9a99d5753960a393fb05e4a24b791205c2341107d1caab94b124fafd2028483\""
+      "ETag": "W/\"31f144862e898c85efaa55d420b888c3b005c9dac9b34db80a62c8a34918b077\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"aa30c5f682f20a95d611e4e0e2398a2e0adaa35b9a7aa03a91b2498f33ce7ab7\""
+      "ETag": "W/\"1108c966d96cafb461492137801687538c744e61722263c736b90a87a188cabd\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -33671,10 +33695,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345e7-FgtuFbQ9mjcogCI4f01QQmXNAzw\""
+      "ETag": "W/\"345e7-vfzru/j+hCmIOaOE/V3W8xSx15w\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40186-vx8ylB0RKO7LJkF9gdenJwWTq8I\""
+      "ETag": "W/\"40186-sewtlfRXtZmenxKVRrcZH2aO1Pg\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -33723,12 +33747,12 @@
       "Last-Modified": "Fri, 18 Dec 2026 00:40:57 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797621081\"",
-      "Last-Modified": "Fri, 18 Dec 2026 19:11:21 GMT"
+      "ETag": "\"1797634314\"",
+      "Last-Modified": "Fri, 18 Dec 2026 22:51:54 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797621172\"",
-      "Last-Modified": "Fri, 18 Dec 2026 19:12:52 GMT"
+      "ETag": "\"1797634875\"",
+      "Last-Modified": "Fri, 18 Dec 2026 23:01:15 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -33914,7 +33938,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0bc9dc96dd4b774300a6f6b940e72438e\""
+      "ETag": "\"073433f8b95f4f37811553eea807ab3c3\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -34023,14 +34047,13 @@
     },
     "https://www.lgbr.co.kr/business/list.do": {},
     "https://www.lgbr.co.kr/economy/list.do": {},
-    "https://www.mcee.go.kr/home/web/board/rss.do?boardMasterId=939&menuId=10598": {},
     "https://www.mcee.go.kr/robots.txt": {
       "Last-Modified": "Fri, 27 Nov 2026 00:21:43 GMT"
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"0d2aa3e3018d3262cb051a1841fc3d52\"",
-      "Last-Modified": "Fri, 18 Dec 2026 19:09:07 GMT"
+      "ETag": "\"530681c53361aca66795735ffa0d2bb5\"",
+      "Last-Modified": "Fri, 18 Dec 2026 22:40:21 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -43497,6 +43520,12 @@
       "language": "en",
       "url": "https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team/"
     },
+    "industry:https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies": {
+      "fingerprint": "e857cf029c92feaf1db9c89f78a3edabe1ddece75652ca3b28663d6943f78d62",
+      "first_seen": "2026-12-18T22:59:26.034448+00:00",
+      "language": "en",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+    },
     "industry:https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation": {
       "fingerprint": "5ef09f397600de6e737728c67199a12ad4432f32988f6c22e213744f3b781164",
       "first_seen": "2026-12-09T21:33:59.182069+00:00",
@@ -45085,6 +45114,10 @@
     },
     "nasa-technology:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team": {
       "list_fingerprint": "2a334b3d68c148514db47ea8f37861f5bf0caa96f8c908186a8f56aa69f7d293",
+      "status": "posted"
+    },
+    "nasa-technology:https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies": {
+      "list_fingerprint": "e857cf029c92feaf1db9c89f78a3edabe1ddece75652ca3b28663d6943f78d62",
       "status": "posted"
     },
     "nasa-technology:https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation": {
