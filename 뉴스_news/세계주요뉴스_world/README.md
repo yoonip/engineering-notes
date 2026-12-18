@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-18 15:36 KST
+갱신: 2026-12-18 22:53 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -44,6 +44,18 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218011600071>) · 2026-12-18 06:09 KST · 작성·제공: 백나리
 
+## 전쟁 장기화에 이란 경제 10.8% 역성장…한파 속 에너지난 심화
+
+> 지난 2월 발발한 미국 주도 전쟁과 해상 봉쇄가 장기화하면서 이란력 기준 올해 상반기\(3월 중순~9월 중순...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218170700079>) · 2026-12-18 19:51 KST · 작성·제공: 김상훈
+
+## 일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생
+
+> \(서울=연합뉴스\) 18일 오후 9시 55분\(한국시간\) 일본 홋카이도 아사히카와시 동쪽 372km 해역에서 규모 7.2의 지진이 발생했다고 기상청...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218176900530>) · 2026-12-18 22:05 KST · 작성·제공: 기상뉴스
+
 ## 美 11월 수입물가 전월대비 0.8% '예상 밖 상승'
 
 > 11월 미국 수입물가가 시장 전망과 달리 크게 올랐다.
@@ -67,6 +79,12 @@
 > 페루 안데스산맥에서 산사태가 발생해 최소 13명이 사망했다.
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218001200087>) · 2026-12-18 00:29 KST · 작성·제공: 송광호
+
+## EU, 폭발 참사 세르비아 피해 복구에 870억원 지원키로
+
+> 유럽연합\(EU\)이 대규모 폭발 참사가 일어난 세르비아 피해 복구를 위해 6천만 유로\(약 865억원\)를 지원...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218163700098>) · 2026-12-18 18:33 KST · 작성·제공: 현윤경
 
 ## 러트닉은 베선트탓·앨리스황 기소 엇박자…트럼프정부 자중지란
 
@@ -120,11 +138,23 @@
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/18/north-korea-hacking-ai-binance-crypto/>) · 2026-12-18 14:18 KST · 작성·제공: 서울-목용재 moky@rfa.org
 
+## 日 홋카이도 인근 해역서 규모 7.2 지진…쓰나미 발생 위험
+
+> 18일 오후 9시 54분\(현지시간\)쯤 일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261218/135229017/1>) · 2026-12-18 22:26 KST
+
 ## 북 농촌 주민들 돈 없어 병원 포기...의사들은 진료비 낮다며 인상 주장
 
 > 북한 농촌 지역 주민들이 진료비 부담으로 병원에 가는 것을 꺼리고 있다.
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/18/north-korea-rural-area-hospital-medical-consultation-fees/>) · 2026-12-18 10:52 KST · 작성·제공: 서울-안창규 nk@rfa.org
+
+## ‘북한군 포로 송환 기여’ 3인 활동가에 ‘인권수호상’
+
+> 세계탈북민디아스포라협의회는 이병림 겨레얼통일연대 산하 정치범수용소해체운동본부 본부장, 강동완 사단법인 통일한국 대표, 정베드로 북한정의연대 대표 등 3인에게 ‘인권수호상'을 수여했다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/18/russia-ukraine-war-zelensky-north-korean-pows/>) · 2026-12-18 17:27 KST · 작성·제공: 서울-목용재 moky@rfa.org
 
 ## 주한미군 군무원, 기밀 불법 보유 혐의로 美정부에 고발당해
 
@@ -132,11 +162,23 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261218/135223570/1>) · 2026-12-18 09:26 KST
 
+## 옛날 떡국 떡은 왜 동그랬을까?
+
+> 옛날 떡국 떡은 왜 동그랬을까?
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/18/korea-traditional-rice-cake/>) · 2026-12-18 17:00 KST · 작성·제공: 서울-이예진 nk@rfa.org
+
 ## 떴다\! 남북 풍선 봉사단
 
 > 풍선을 꼬아 꽃과 강아지를 만들고 아이들과 어르신들에게 웃음을 선물합니다.
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/17/korean-balloon-volunteers/>) · 2026-12-17 19:06 KST · 작성·제공: 서울-이애리 nk@rfa.org
+
+## 탈북민단체 ‘통합방위법 개정안’ 반발…“북한 당국 악용 가능성”
+
+> 탈북민들은 개정안에 명시돼 있는 ‘중대한 비정치적 범죄’의 규명 방법이 명확하지 않다며 해당 조항이 북한 당국에 의해 악용될 소지가 있음을 지적했다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/18/human-rights-defector-security-arrest/>) · 2026-12-18 16:39 KST · 작성·제공: 서울-목용재 moky@rfa.org
 
 ## EU, 틱톡에 2조7500억 원 과징금 부과…“강박적인 이용 부추겨”
 
@@ -159,7 +201,10 @@
 ## 다른 매체의 원문
 
 - [European Central Bank raises rates by a quarter point to contain inflation](<https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251>) · ABC News 미국
+- [Mozambique: Censored Post-election Protest Film Now on YouTube](<https://allafrica.com/stories/202612180393.html>) · AllAfrica · allAfrica.com
 - [Nigeria: Why Nigeria Ranked Second On Global Conflict Index](<https://allafrica.com/stories/202612180145.html>) · AllAfrica · allAfrica.com
+- [Germany approves sweeping intelligence overhaul](<https://abcnews.com/International/wireStory/germany-approves-sweeping-intelligence-overhaul-amid-rising-russian-139035014>) · ABC News 미국
+- [Japan adopts security strategy calling for record spending and more military buildup](<https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195>) · ABC News 미국
 - [Police in Haiti tout victories against gangs as human rights concerns escalate](<https://abcnews.com/International/wireStory/police-haiti-tout-victories-gangs-human-rights-concerns-139018852>) · ABC News 미국
 - [South Africa: ConCourt to Clarify ANC Candidates List Ruling - South African News Briefs - December 18, 2026](<https://allafrica.com/stories/202612180132.html>) · AllAfrica · allAfrica.com
 - [Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants](<https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564>) · ABC News 미국
