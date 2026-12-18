@@ -1240,7 +1240,9 @@
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73332": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73332",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73333": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73333",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73334": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73334",
-    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73335": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73335"
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73335": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73335",
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73336": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73336",
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73337": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73337"
   },
   "days": {
     "industry": {
@@ -27279,6 +27281,44 @@
           "title": "Fortinet 제품 보안 업데이트 권고",
           "update": false,
           "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73335"
+        },
+        {
+          "acquired_at": "2026-12-18T14:18:08.476517+00:00",
+          "acquisition_method": "공식 RSS와 보안공지의 개요 및 원문의 공개 메타데이터",
+          "author": "",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-18",
+          "date_label": "공식 RSS 게시일",
+          "first_seen": "2026-12-18T14:16:46.365273+00:00",
+          "group": "tools",
+          "homepage": "https://www.boho.or.kr/",
+          "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73336",
+          "source_name": "KISA 보호나라 보안공지",
+          "source_url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "summary_ko": "SonicWall社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "SonicWall 제품 보안 업데이트 권고",
+          "update": false,
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73336"
+        },
+        {
+          "acquired_at": "2026-12-18T14:18:07.320042+00:00",
+          "acquisition_method": "공식 RSS와 보안공지의 개요 및 원문의 공개 메타데이터",
+          "author": "",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-18",
+          "date_label": "공식 RSS 게시일",
+          "first_seen": "2026-12-18T14:16:46.365273+00:00",
+          "group": "tools",
+          "homepage": "https://www.boho.or.kr/",
+          "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73337",
+          "source_name": "KISA 보호나라 보안공지",
+          "source_url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "summary_ko": "OpenJS 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "Node.js 제품 보안 업데이트 권고",
+          "update": false,
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337"
         }
       ]
     }
@@ -28330,6 +28370,18 @@
       "date": "2026-12-18",
       "description": "Fortinet社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
       "title": "Fortinet 제품 보안 업데이트 권고"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73336": {
+      "canonical_url": "http://www.boho.or.kr:80",
+      "date": "2026-12-18",
+      "description": "SonicWall社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+      "title": "SonicWall 제품 보안 업데이트 권고"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73337": {
+      "canonical_url": "http://www.boho.or.kr:80",
+      "date": "2026-12-18",
+      "description": "OpenJS 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1] o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+      "title": "Node.js 제품 보안 업데이트 권고"
     },
     "https://www.kdi.re.kr/research/economy?pub_no=18120": {
       "date": "",
@@ -33293,6 +33345,14 @@
       "group": "tools",
       "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73335"
     },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73336": {
+      "group": "tools",
+      "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73336"
+    },
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73337": {
+      "group": "tools",
+      "key": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73337"
+    },
     "https://www.kari.re.kr/attach/3181da6980fb4c8de5e62b07facc651a/9a9db098b587ee18b321c826f3707a49": {
       "group": "industry",
       "key": "industry:https://www.kari.re.kr/attach/3181da6980fb4c8de5e62b07facc651a/9a9db098b587ee18b321c826f3707a49"
@@ -33468,10 +33528,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"5e4f3a5b71b20bbdaa6cc2fabf25b3c3657ca8800ed841f5988d03218ca48da6\""
+      "ETag": "W/\"d4c3ecd0f7b108973b5874387192785cb60556f02c1660de8356d85355680110\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"30078c82a012e07bcd7449436a10c58d9d320e07b2d77ea78367847410303f09\""
+      "ETag": "W/\"2f5f1a572dc1db788f5a58646d17f98ae424b0801c84c74030845f30c63426e2\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -33517,9 +33577,6 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
-    "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"EVprzw\""
-    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"yR-eWw\""
     },
@@ -33536,10 +33593,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345e7-G7ykxBkctIfN+lEvSaWb9I+2qfg\""
+      "ETag": "W/\"345e7-hS46XOAy2Vhu00zqzNIGLKtfVIs\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40186-YquBOpElMMSZ9lf2M3LKQkPy0A8\""
+      "ETag": "W/\"40186-vx8ylB0RKO7LJkF9gdenJwWTq8I\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -33588,12 +33645,12 @@
       "Last-Modified": "Fri, 18 Dec 2026 00:40:57 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797575980\"",
-      "Last-Modified": "Fri, 18 Dec 2026 06:39:40 GMT"
+      "ETag": "\"1797603016\"",
+      "Last-Modified": "Fri, 18 Dec 2026 14:10:16 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797577685\"",
-      "Last-Modified": "Fri, 18 Dec 2026 07:08:05 GMT"
+      "ETag": "\"1797602928\"",
+      "Last-Modified": "Fri, 18 Dec 2026 14:08:48 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -33730,11 +33787,15 @@
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73333": {},
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73334": {},
     "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73335": {},
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73336": {},
+    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73337": {},
     "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133": {},
     "https://www.boho.or.kr/robots.txt": {
       "ETag": "W/\"243-1794382637620\"",
       "Last-Modified": "Wed, 11 Nov 2026 07:37:17 GMT"
     },
+    "https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH": {},
+    "https://www.kari.re.kr/kor/89/pblc/RSCHRPTP": {},
     "https://www.kari.re.kr/robots.txt": {
       "Last-Modified": "Wed, 16 Sep 2026 04:30:16 GMT"
     },
@@ -33746,6 +33807,7 @@
     "https://www.kdi.re.kr/research/economy?pub_no=18914": {},
     "https://www.kdi.re.kr/research/economy?pub_no=19180": {},
     "https://www.kdi.re.kr/research/economy?pub_no=19321": {},
+    "https://www.kdi.re.kr/research/monTrends": {},
     "https://www.kdi.re.kr/research/monTrends?pub_no=19028": {},
     "https://www.kdi.re.kr/research/monTrends?pub_no=19073": {},
     "https://www.kdi.re.kr/research/monTrends?pub_no=19115": {},
@@ -33774,7 +33836,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0d2c7c90da4a1f8b0da9a943d72526da7\""
+      "ETag": "\"0114e82af8beb9a1ed4225762398bcc25\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -33883,13 +33945,18 @@
     },
     "https://www.lgbr.co.kr/business/list.do": {},
     "https://www.lgbr.co.kr/economy/list.do": {},
+    "https://www.mcee.go.kr/home/web/board/rss.do?boardMasterId=939&menuId=10598": {},
     "https://www.mcee.go.kr/robots.txt": {
       "Last-Modified": "Fri, 27 Nov 2026 00:21:43 GMT"
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"3ce6f7ed898e1793e8c8cc5aea828980\"",
-      "Last-Modified": "Fri, 18 Dec 2026 06:40:04 GMT"
+      "ETag": "\"fb7309577f5d6a110ea3379363d1edbf\"",
+      "Last-Modified": "Fri, 18 Dec 2026 13:40:46 GMT"
+    },
+    "https://www.ocw-openmatters.org/feed": {
+      "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
+      "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
       "ETag": "\"065a733f5-0;;;\"",
@@ -44116,6 +44183,14 @@
       "list_fingerprint": "a9119aee50b00b83cc134af1da4fbe974edcf49558e3254e86997da8b6d4de5e",
       "status": "posted"
     },
+    "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73336": {
+      "list_fingerprint": "42be39ed602281c1efb7bb97f96ab6c4d7d51a99620f4230f67c154d439051d1",
+      "status": "posted"
+    },
+    "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73337": {
+      "list_fingerprint": "9f2dc3662324b9fd29a1d619d409a326514b98e433f9d5d1a85abfa5bda06cc0",
+      "status": "posted"
+    },
     "kistep-technology-brief:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=93860&mid=a10306040000": {
       "list_fingerprint": "d8d15543a49c2c241f17085238c50bbbc61e603451d3734f26ff9c1f1821d2ae",
       "status": "older_material"
@@ -53417,6 +53492,18 @@
       "first_seen": "2026-12-18T07:03:01.279761+00:00",
       "language": "ko",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73335"
+    },
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73336": {
+      "fingerprint": "b33c3147a0f336502f4c4d3e2ff88bee822084e116bb83c8c6e2aa92cc710927",
+      "first_seen": "2026-12-18T14:16:46.365273+00:00",
+      "language": "ko",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73336"
+    },
+    "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73337": {
+      "fingerprint": "c9c99865b03c6be477846a0af79462ae792a9893e993f1c9d5c2bab2c9b0d669",
+      "first_seen": "2026-12-18T14:16:46.365273+00:00",
+      "language": "ko",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337"
     },
     "zai:https://huggingface.co/zai-org/GLM-4-32B-0414": {
       "list_fingerprint": "668099737dbb9d78c04a151552a14b44e342232eb86aaf585c3669bf90b8b004",
