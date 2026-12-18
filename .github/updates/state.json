@@ -17,6 +17,7 @@
     "industry:https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module": "industry:https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module",
     "industry:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team": "industry:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team",
     "industry:https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation": "industry:https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation",
+    "industry:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts": "industry:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts",
     "industry:https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview": "industry:https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview",
     "industry:https://www.nasa.gov/news-release/nasa-announces-ka-band-satellite-relay-awards-for-space-communications": "industry:https://www.nasa.gov/news-release/nasa-announces-ka-band-satellite-relay-awards-for-space-communications",
     "industry:https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions": "industry:https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
@@ -1031,6 +1032,7 @@
     "products:https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap": "products:https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap",
     "products:https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo": "products:https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo",
     "products:https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands": "products:https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands",
+    "products:https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo": "products:https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
     "products:https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency": "products:https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency",
     "products:https://developer.nvidia.com/blog/run-gpu-powered-black-hole-interferometry-with-nvidia-cuphoton": "products:https://developer.nvidia.com/blog/run-gpu-powered-black-hole-interferometry-with-nvidia-cuphoton",
     "products:https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx": "products:https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
@@ -1123,6 +1125,7 @@
     "tools:https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.7": "tools:https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.7",
     "tools:https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.8": "tools:https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.8",
     "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.3.2": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.3.2",
+    "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.3": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.3",
     "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0",
     "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.1",
     "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72244": "tools:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72244",
@@ -1636,6 +1639,27 @@
           "title": "전력망 건설이 지역주민의 소득으로··· 고창·장성에서 상생기반 전력망 추진",
           "update": false,
           "url": "https://www.mcee.go.kr/home/web/board/read.do;jsessionid=-8HLxIjgy5D3v_30ZRD9ViGWfvb11pN0S-FzZZ9s.mehome1?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1915150"
+        }
+      ],
+      "2026-12-19": [
+        {
+          "acquired_at": "2026-12-18T19:12:40.307346+00:00",
+          "acquisition_method": "공식 기술 분야 RSS의 제목·발행일·소개",
+          "author": "Loura Hall",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-18T15:42:24+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-18T19:11:24.278061+00:00",
+          "group": "industry",
+          "homepage": "https://www.nasa.gov/technology/",
+          "key": "industry:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts",
+          "source_name": "NASA 기술 자료",
+          "source_url": "https://www.nasa.gov/technology/feed/",
+          "summary_ko": "NASA 기술 자료에서 공개한 산업 기술 자료입니다. 공개 제목·소개에서 로봇·모빌리티 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+          "update": false,
+          "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
         }
       ]
     },
@@ -24229,6 +24253,27 @@
           "update": false,
           "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/"
         }
+      ],
+      "2026-12-19": [
+        {
+          "acquired_at": "2026-12-18T19:12:44.268727+00:00",
+          "acquisition_method": "공식 기술 블로그 Atom의 제목·소개",
+          "author": "Alec Flowers",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-18T17:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-18T19:11:24.278061+00:00",
+          "group": "products",
+          "homepage": "https://developer.nvidia.com/blog/",
+          "key": "products:https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+          "source_name": "NVIDIA Technical Blog",
+          "source_url": "https://developer.nvidia.com/blog/feed/",
+          "summary_ko": "NVIDIA Technical Blog에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 추론 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+          "update": false,
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
+        }
       ]
     },
     "reports": {
@@ -27319,6 +27364,27 @@
           "title": "Node.js 제품 보안 업데이트 권고",
           "update": false,
           "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337"
+        }
+      ],
+      "2026-12-19": [
+        {
+          "acquired_at": "2026-12-18T19:12:43.336048+00:00",
+          "acquisition_method": "공식 저장소의 공개 Releases API(안정판)",
+          "date": "2026-12-18T18:31:42+00:00",
+          "date_label": "공식 릴리스 게시 시각",
+          "first_seen": "2026-12-18T19:11:24.278061+00:00",
+          "group": "tools",
+          "homepage": "https://github.com/zephyrproject-rtos/zephyr/releases",
+          "key": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.3",
+          "kind": "공식 안정판 릴리스",
+          "published_kind": "official_release",
+          "source_name": "Zephyr Project",
+          "source_url": "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20",
+          "summary_ko": "Zephyr Project에서 공개한 도구·보안 공지입니다. 공개 제목·소개에서 개발 도구·시스템 소프트웨어 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Zephyr 4.4.3",
+          "update": false,
+          "url": "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.3"
         }
       ]
     }
@@ -32577,6 +32643,10 @@
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands"
     },
+    "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo": {
+      "group": "products",
+      "key": "products:https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo"
+    },
     "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency": {
       "group": "products",
       "key": "products:https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency"
@@ -32696,6 +32766,10 @@
     "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.3.2": {
       "group": "tools",
       "key": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.3.2"
+    },
+    "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.3": {
+      "group": "tools",
+      "key": "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.3"
     },
     "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0": {
       "group": "tools",
@@ -33477,6 +33551,10 @@
       "group": "industry",
       "key": "industry:https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation"
     },
+    "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts": {
+      "group": "industry",
+      "key": "industry:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts"
+    },
     "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview": {
       "group": "industry",
       "key": "industry:https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview"
@@ -33528,10 +33606,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"d4c3ecd0f7b108973b5874387192785cb60556f02c1660de8356d85355680110\""
+      "ETag": "W/\"f9a99d5753960a393fb05e4a24b791205c2341107d1caab94b124fafd2028483\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"2f5f1a572dc1db788f5a58646d17f98ae424b0801c84c74030845f30c63426e2\""
+      "ETag": "W/\"aa30c5f682f20a95d611e4e0e2398a2e0adaa35b9a7aa03a91b2498f33ce7ab7\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -33581,8 +33659,8 @@
       "ETag": "\"yR-eWw\""
     },
     "https://developer.nvidia.com/blog/feed": {
-      "ETag": "\"8a9213cd7649f1aca4349f3cf8bcbe79\"",
-      "Last-Modified": "Thu, 17 Dec 2026 21:44:29 GMT"
+      "ETag": "\"8cb16232babe6bee8cd7c6a020656016\"",
+      "Last-Modified": "Fri, 18 Dec 2026 17:40:22 GMT"
     },
     "https://developer.nvidia.com/robots.txt": {
       "ETag": "W/\"a221012ed37e844af211105107cd5154\""
@@ -33593,7 +33671,7 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345e7-hS46XOAy2Vhu00zqzNIGLKtfVIs\""
+      "ETag": "W/\"345e7-FgtuFbQ9mjcogCI4f01QQmXNAzw\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
       "ETag": "W/\"40186-vx8ylB0RKO7LJkF9gdenJwWTq8I\""
@@ -33645,12 +33723,12 @@
       "Last-Modified": "Fri, 18 Dec 2026 00:40:57 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797603016\"",
-      "Last-Modified": "Fri, 18 Dec 2026 14:10:16 GMT"
+      "ETag": "\"1797621081\"",
+      "Last-Modified": "Fri, 18 Dec 2026 19:11:21 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797602928\"",
-      "Last-Modified": "Fri, 18 Dec 2026 14:08:48 GMT"
+      "ETag": "\"1797621172\"",
+      "Last-Modified": "Fri, 18 Dec 2026 19:12:52 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -33836,7 +33914,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0114e82af8beb9a1ed4225762398bcc25\""
+      "ETag": "\"0bc9dc96dd4b774300a6f6b940e72438e\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -33951,8 +34029,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"fb7309577f5d6a110ea3379363d1edbf\"",
-      "Last-Modified": "Fri, 18 Dec 2026 13:40:46 GMT"
+      "ETag": "\"0d2aa3e3018d3262cb051a1841fc3d52\"",
+      "Last-Modified": "Fri, 18 Dec 2026 19:09:07 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -43425,6 +43503,12 @@
       "language": "en",
       "url": "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/"
     },
+    "industry:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts": {
+      "fingerprint": "540c2cf9553769366c99710c9191deba234e0b8e52676e5deaf0fbf10cfdaeaf",
+      "first_seen": "2026-12-18T19:11:24.278061+00:00",
+      "language": "en",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+    },
     "industry:https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview": {
       "fingerprint": "78e5d36a85517edffadd8fc7174ac1855879f7f8c7e5c0e0eb0a634417803877",
       "first_seen": "2026-12-09T21:33:59.182069+00:00",
@@ -45007,6 +45091,10 @@
       "list_fingerprint": "5ef09f397600de6e737728c67199a12ad4432f32988f6c22e213744f3b781164",
       "status": "posted"
     },
+    "nasa-technology:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts": {
+      "list_fingerprint": "540c2cf9553769366c99710c9191deba234e0b8e52676e5deaf0fbf10cfdaeaf",
+      "status": "posted"
+    },
     "nasa-technology:https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview": {
       "list_fingerprint": "78e5d36a85517edffadd8fc7174ac1855879f7f8c7e5c0e0eb0a634417803877",
       "status": "posted"
@@ -45825,6 +45913,10 @@
     },
     "nvidia-technical:https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands": {
       "list_fingerprint": "c0caf0b3091b411159753d334e32fe472ad2269e6eb3d9e3e5974dfe2ad31d99",
+      "status": "posted"
+    },
+    "nvidia-technical:https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo": {
+      "list_fingerprint": "c125f4c72fdcae668328eba16da5718d6fe73e6a3fd55b4583fd7138e5dad31a",
       "status": "posted"
     },
     "nvidia-technical:https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency": {
@@ -51999,6 +52091,12 @@
       "language": "en",
       "url": "https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands/"
     },
+    "products:https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo": {
+      "fingerprint": "c125f4c72fdcae668328eba16da5718d6fe73e6a3fd55b4583fd7138e5dad31a",
+      "first_seen": "2026-12-18T19:11:24.278061+00:00",
+      "language": "en",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
+    },
     "products:https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency": {
       "fingerprint": "66df587ac432896ffe598b1ddf2f0222bf207fca383cf0592baa194a4d3e6729",
       "first_seen": "2026-12-08T20:45:58.867688+00:00",
@@ -52784,6 +52882,12 @@
       "first_seen": "2026-10-30T20:59:11.051787+00:00",
       "language": "en",
       "url": "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.3.2"
+    },
+    "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.3": {
+      "fingerprint": "46596fdf228254c7b66dc49fef934cb00c9868e800b5df358177c8786a672583",
+      "first_seen": "2026-12-18T19:11:24.278061+00:00",
+      "language": "en",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.3"
     },
     "tools:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0": {
       "fingerprint": "7fe3be758befd535f1758288d461ccb964354ced0b2f4483255c4db11e6454fe",
@@ -53616,6 +53720,10 @@
     "zephyr-releases:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.2": {
       "list_fingerprint": "1f09db1d3c5655c60bef85b928a79180f840d1cbc8137188958c40b6359fd800",
       "status": "older_material"
+    },
+    "zephyr-releases:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.4.3": {
+      "list_fingerprint": "46596fdf228254c7b66dc49fef934cb00c9868e800b5df358177c8786a672583",
+      "status": "posted"
     },
     "zephyr-releases:https://github.com/zephyrproject-rtos/zephyr/releases/tag/v4.5.0": {
       "list_fingerprint": "7fe3be758befd535f1758288d461ccb964354ced0b2f4483255c4db11e6454fe",
