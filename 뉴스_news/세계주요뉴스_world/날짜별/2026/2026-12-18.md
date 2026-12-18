@@ -1,8 +1,14 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-18 06:13 KST
+갱신: 2026-12-18 09:39 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 로비비 8배 늘리고 관료 퇴출 압박…엔비디아의 수출통제 허물기
+
+> 미국 인공지능\(AI\) 반도체 기업 엔비디아가 대중 반도체 수출통제를 완화하기 위해 자사에 비판적인 정부 관료...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218026100072>) · 2026-12-18 08:53 KST · 작성·제공: 임수정
 
 ## 美상무 "국가안보에 미온적 아냐"…中 수출통제 부실 비판 반박
 
@@ -20,11 +26,23 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218011600071>) · 2026-12-18 06:09 KST · 작성·제공: 백나리
 
+## 美 11월 수입물가 전월대비 0.8% '예상 밖 상승'
+
+> 11월 미국 수입물가가 시장 전망과 달리 크게 올랐다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218021900009>) · 2026-12-18 07:50 KST · 작성·제공: 황정우
+
 ## 美상원 이어 하원도 중국車금지법 가결…트럼프 서명 여부 주목
 
 > 미국에서 중국산 자동차의 수입·판매·제조를 금지하는 법안이 연방의회를 빠르게 통과하면서 도널드 트럼프...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218009500075>) · 2026-12-18 05:43 KST · 작성·제공: 김경윤
+
+## 젤렌스키, 트럼프 '우크라 종전 안 원해' 주장에 "터무니없다"
+
+> 볼로디미르 젤렌스키 우크라이나 대통령은 17일\(현지시간\) 우크라이나가 종전을 원하지 않는다는 도널드 트럼프 미...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218033600009>) · 2026-12-18 09:05 KST · 작성·제공: 이신영
 
 ## 페루 안데스 산사태로 주택 23채 매몰…최소 13명 사망
 
@@ -56,6 +74,12 @@
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237251.html>) · 2026-12-18 05:09 KST · 작성·제공: voadigital@voanews.com \(Michael Lipin\)
 
+## FATF “북한, 멕시코 교육기관과 과학기술 협력 추진…제재 위반 우려에 무산”
+
+> 북한이 멕시코 교육기관과 과학기술 분야 협력을 추진했지만, 유엔 대북제재 위반 우려로 협약이 무산됐던 것으로 나타났습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237275.html>) · 2026-12-18 07:09 KST
+
 ## 나토 사무총장 “우크라이나 지원은 여전히 최우선 과제”
 
 > 마르크 뤼터 나토 사무총장은 우크라이나에 대한 군사 지원이 여전히 최우선 과제라고 밝혔습니다.
@@ -67,6 +91,12 @@
 > 유럽연합\(EU\)이 중독성 설계를 문제 삼아 동영상 앱 틱톡에 20억 달러가 넘는 벌금을 부과했습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237180.html>) · 2026-12-18 02:30 KST
+
+## 주한미군 군무원, 기밀 불법 보유 혐의로 美정부에 고발당해
+
+> 미국 법무부가 주한미군 소속 미 국방부 군무원을 기밀 국방정보 불법 보유 혐의로 형사 고발했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261218/135223570/1>) · 2026-12-18 09:26 KST
 
 ## 떴다\! 남북 풍선 봉사단
 
@@ -80,6 +110,12 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261218/135222547/1>) · 2026-12-18 01:03 KST
 
+## “올해 가상화폐 100억달러 털려…86%가 북한 소행”
+
+> 올해 해킹으로 도난당한 가상화폐 규모가 100억 달러\(약 13조4000억 원\)로 사상 최고치를 경신했다는 분석이 나왔다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261218/135223460/1>) · 2026-12-18 08:43 KST
+
 ## 다른 매체의 원문
 
 - [European Central Bank raises rates by a quarter point to contain inflation](<https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251>) · ABC News 미국
@@ -88,7 +124,11 @@
 - [EU Commission president visits Serbia after deadly factory blast](<https://abcnews.com/International/wireStory/eu-commission-president-visits-serbia-after-deadly-factory-139003107>) · ABC News 미국
 - [Romania says it foiled Russian sabotage plots targeting its defense and energy sectors](<https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453>) · ABC News 미국
 - [Ethiopia: TPLF Rejects Ethiopia's Constitutional Revision, Urges AU to Reconsider Endorsement](<https://allafrica.com/stories/202612170584.html>) · AllAfrica · allAfrica.com
+- [The EU fines TikTok $2 billion over its 'addictive' design](<https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok>) · NPR
 - [Finland says Russian intelligence targeted government workers’ Signal accounts](<https://abcnews.com/International/wireStory/finland-russian-intelligence-targeted-government-workers-signal-accounts-139000921>) · ABC News 미국
+- [Latin America, 2026: How the US sought to ‘restore American preeminence’](<https://www.csmonitor.com/World/Americas/2026/1217/maduro-venezuela-cuba-latin-america-yearend-review?icid=rss>) · The Christian Science Monitor
+- [Carney says cyberattacks could cut off cities as Canada urges citizens to prepare](<https://abcnews.com/International/wireStory/carney-cyberattacks-cut-off-cities-canada-urges-citizens-139017452>) · ABC News 미국
+- [Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism](<https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692>) · ABC News 미국
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
