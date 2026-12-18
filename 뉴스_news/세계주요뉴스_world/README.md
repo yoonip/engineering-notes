@@ -1,14 +1,26 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-18 09:39 KST
+갱신: 2026-12-18 15:36 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 中의 한국산 수입 10년새 7.7% 증가…반도체 60% 급증
+
+> 중국의 한국산 주요 제품 수입액이 지난 10년간 7.7% 증가한 것으로 나타났다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218113800083>) · 2026-12-18 15:02 KST · 작성·제공: 한종구
 
 ## 로비비 8배 늘리고 관료 퇴출 압박…엔비디아의 수출통제 허물기
 
 > 미국 인공지능\(AI\) 반도체 기업 엔비디아가 대중 반도체 수출통제를 완화하기 위해 자사에 비판적인 정부 관료...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218026100072>) · 2026-12-18 08:53 KST · 작성·제공: 임수정
+
+## 대만 美대표부, '엔비디아 칩 대규모 中유입' 본국에 경고\(종합\)
+
+> 대만 주재 미국 외교 당국자들이 대만을 거점으로 엔비디아의 첨단 인공지능\(AI\) 반도체가 중국으...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218051751009>) · 2026-12-18 14:25 KST · 작성·제공: 이봉석
 
 ## 美상무 "국가안보에 미온적 아냐"…中 수출통제 부실 비판 반박
 
@@ -19,6 +31,12 @@
 ## \[속보\] 美상무, 반도체 中유출 의혹 앨리스 황에 "곧 기소될 것"
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261217191800071>) · 2026-12-17 23:30 KST · 작성·제공: 이유미
+
+## CATL, 美국방부의 '중국군 지원 기업' 지정에 소송전
+
+> 중국 배터리 제조업체 CATL\(닝더스다이\)이 자사를 중국군 지원 기업 명단에 올린 미 국방부\(전쟁부\)를 상...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261218121700089>) · 2026-12-18 15:33 KST · 작성·제공: 차병섭
 
 ## 트럼프, 미중 무역휴전 연장에 "올바른 합의하면 그럴 것"
 
@@ -74,6 +92,10 @@
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237251.html>) · 2026-12-18 05:09 KST · 작성·제공: voadigital@voanews.com \(Michael Lipin\)
 
+## 중국 아역 출신 유명 배우 룽쯔산, 성폭행 혐의로 체포
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008899716&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-18 15:17 KST · 작성·제공: leekang@sbs.co.kr\(이강\)
+
 ## FATF “북한, 멕시코 교육기관과 과학기술 협력 추진…제재 위반 우려에 무산”
 
 > 북한이 멕시코 교육기관과 과학기술 분야 협력을 추진했지만, 유엔 대북제재 위반 우려로 협약이 무산됐던 것으로 나타났습니다.
@@ -91,6 +113,18 @@
 > 유럽연합\(EU\)이 중독성 설계를 문제 삼아 동영상 앱 틱톡에 20억 달러가 넘는 벌금을 부과했습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237180.html>) · 2026-12-18 02:30 KST
+
+## 체이널리시스 “북, 가상자산 범죄 핵심 세력...올해 10조 탈취”
+
+> 올해 전세계 가상자산 도난 사건 피해액의 86%를 차지하는 규모로, 가상자산 탈취가 국제사회의 대북제재를 우회하는 북한의 주요 외화벌이 루트로 자리잡았음을 의미한다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/18/north-korea-hacking-ai-binance-crypto/>) · 2026-12-18 14:18 KST · 작성·제공: 서울-목용재 moky@rfa.org
+
+## 북 농촌 주민들 돈 없어 병원 포기...의사들은 진료비 낮다며 인상 주장
+
+> 북한 농촌 지역 주민들이 진료비 부담으로 병원에 가는 것을 꺼리고 있다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/18/north-korea-rural-area-hospital-medical-consultation-fees/>) · 2026-12-18 10:52 KST · 작성·제공: 서울-안창규 nk@rfa.org
 
 ## 주한미군 군무원, 기밀 불법 보유 혐의로 美정부에 고발당해
 
@@ -110,6 +144,12 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261218/135222547/1>) · 2026-12-18 01:03 KST
 
+## 뉴스위크, 오픈AI에 “저작물 무단 사용”…언론계 첫 집단소송
+
+> 1933년 설립된 미국 시사주간지 뉴스위크가 오픈AI에 “저작물을 무단으로 학습에 사용했다”며 언론계 최초로 집단소송을 제기했다고 17일\(현지시간\) 밝혔다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261218/135225531/1>) · 2026-12-18 15:17 KST
+
 ## “올해 가상화폐 100억달러 털려…86%가 북한 소행”
 
 > 올해 해킹으로 도난당한 가상화폐 규모가 100억 달러\(약 13조4000억 원\)로 사상 최고치를 경신했다는 분석이 나왔다.
@@ -119,8 +159,11 @@
 ## 다른 매체의 원문
 
 - [European Central Bank raises rates by a quarter point to contain inflation](<https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251>) · ABC News 미국
+- [Nigeria: Why Nigeria Ranked Second On Global Conflict Index](<https://allafrica.com/stories/202612180145.html>) · AllAfrica · allAfrica.com
 - [Police in Haiti tout victories against gangs as human rights concerns escalate](<https://abcnews.com/International/wireStory/police-haiti-tout-victories-gangs-human-rights-concerns-139018852>) · ABC News 미국
+- [South Africa: ConCourt to Clarify ANC Candidates List Ruling - South African News Briefs - December 18, 2026](<https://allafrica.com/stories/202612180132.html>) · AllAfrica · allAfrica.com
 - [Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants](<https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564>) · ABC News 미국
+- [South Africa: South African Refugees in US Live Between Hope and Regret](<https://allafrica.com/stories/202612180128.html>) · AllAfrica · allAfrica.com
 - [EU Commission president visits Serbia after deadly factory blast](<https://abcnews.com/International/wireStory/eu-commission-president-visits-serbia-after-deadly-factory-139003107>) · ABC News 미국
 - [Romania says it foiled Russian sabotage plots targeting its defense and energy sectors](<https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453>) · ABC News 미국
 - [Ethiopia: TPLF Rejects Ethiopia's Constitutional Revision, Urges AU to Reconsider Endorsement](<https://allafrica.com/stories/202612170584.html>) · AllAfrica · allAfrica.com
