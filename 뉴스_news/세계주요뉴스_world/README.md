@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-20 03:26 KST
+갱신: 2026-12-20 07:09 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -9,6 +9,18 @@
 > 4년 넘게 미궁에 빠진 미국 연방대법원의 '낙태권 폐기' 판결문 초안 유출 사건을 둘러싸고 연방대법원과 법무...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220000700072>) · 2026-12-20 01:12 KST · 작성·제공: 임수정
+
+## \[특파원 시선\] 내년 G7 정상회의도 트럼프 리조트서 열릴까
+
+> 2019년 8월 도널드 트럼프 미국 대통령은 차기 주요7개국\(G7\) 정상회의 개최 장소로 본인 소유의 골프...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219004700071>) · 2026-12-20 07:00 KST · 작성·제공: 백나리
+
+## \[뉴욕증시-주간전망\] 산타 랠리 기대 속 PCE 인플레 지표 주목
+
+> 이번 주\(12월 21~25일, 이하 미 동부시간\) 뉴욕증시는 연말 '산타 랠리'에 대한 기대감 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220005900009>) · 2026-12-20 07:00 KST · 작성·제공: 국제뉴스공용1
 
 ## 중국서 11년 만에 메르스 환자 발생…1명 사망
 
@@ -28,11 +40,11 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220001700081>) · 2026-12-20 02:45 KST · 작성·제공: 김정은
 
-## 이스라엘 가자지구 공격으로 3명 사망…예멘서도 공습으로 7명 숨져
+## 中 AI 베끼기에 칼빼든 앤트로픽…"기술격차 불과 6∼12개월"
 
-> 이스라엘군의 공격으로 가자지구에서 여성과 소녀를 포함해 팔레스타인인 3명이 숨지고 예멘에서도 공습으로 7명이 사망하는 등 중동 지역에서 무력 충돌이 계속되고 있습니다.
+> 인공지능\(AI\) 모델 '클로드' 개발사 앤트로픽이 중국의 자사 모델 베끼기 차단에 나섰다.
 
-출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237871.html>) · 2026-12-20 00:17 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220003100091>) · 2026-12-20 05:42 KST · 작성·제공: 권영전
 
 ## 프랑스서 생활비 상승 항의 시위…경찰 7만 명 배치
 
@@ -40,11 +52,27 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237907.html>) · 2026-12-20 03:20 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 엔비디아 이사회 "젠슨 황 복귀 어쩔 수 없었다"
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008901037&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-20 04:09 KST · 작성·제공: koohee@sbs.co.kr\(정구희\)
+
+## 이스라엘 가자지구 공격으로 8명 사망…예멘서도 공습으로 10명 숨져
+
+후속 내용이 반영된 기사입니다.
+
+> 이스라엘군의 잇단 공격으로 가자지구에서 팔레스타인인 8명이 숨지고 예멘에서도 공습으로 10명이 사망하는 등 중동 지역에서 무력 충돌이 계속되고 있습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237871.html>) · 2026-12-20 00:17 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
 ## 다른 매체의 원문
 
 - [Ecuador searches for the missing after heavy rains turbocharged by El Niño](<https://abcnews.com/International/wireStory/ecuador-searches-missing-after-heavy-rains-turbocharged-el-139062389>) · ABC News 미국
+- [Small crowds defy bans on cost-of-living protests as France deploys 70,000 police](<https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss>) · The Christian Science Monitor
+- [Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions](<https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423>) · ABC News 미국
 - [Romanian president blames Russia for drone attacks against 3 ships in Black Sea](<https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914>) · ABC News 미국
 - [5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina](<https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309>) · ABC News 미국
+- [Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office](<https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667>) · ABC News 미국
+- [Suspect charged in Kyiv car bombing that killed a military commander](<https://abcnews.com/International/wireStory/ukraine-charges-suspect-kyiv-car-bomb-killed-military-139057642>) · ABC News 미국
 - [As in-laws take their property, these widows have no time to mourn](<https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya>) · NPR
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
