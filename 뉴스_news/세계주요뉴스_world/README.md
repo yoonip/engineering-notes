@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-19 11:11 KST
+갱신: 2026-12-19 16:55 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -52,6 +52,12 @@
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237679.html>) · 2026-12-19 05:49 KST · 작성·제공: voadigital@voanews.com \(조은정\)
 
+## 美 추가 수출규제 대상에 대만인 설립 등 日기업 3곳 포함
+
+> 미국 상무부가 메가스피드 인도네시아 법인을 포함해 수출통제 명단에 새로 올린 47개 기관·기업에 일본 정부의...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219047300073>) · 2026-12-19 15:19 KST · 작성·제공: 조성미
+
 ## \[속보\] 트럼프 "한국, 공짜 군사지원 받고 美에 막대한 적자 안겨"
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219013500071>) · 2026-12-19 06:48 KST · 작성·제공: 박성민
@@ -59,6 +65,22 @@
 ## \[속보\] 트럼프, 무역적자 불만 표하며 주한미군 철수 가능성 거론
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219013300071>) · 2026-12-19 06:46 KST · 작성·제공: 백나리
+
+## \[한미정상회담\] 외신 "주한미군 철수 위협, 무역적자 줄이기 협상 전술"
+
+> 주요 외신은 18일\(현지시간\) 미국 플로리다주 마러라고에서 열린 한미정상회담에서 도널드 트럼프 미국 대통령이 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219044700009>) · 2026-12-19 14:48 KST · 작성·제공: 김아람
+
+## 유력 대선주자였던 필리핀 부통령 "탄핵 수용"…시위 자제 당부
+
+> 필리핀의 유력한 차기 대선 주자로 꼽혔으나 출처가 불분명한 재산을 보유한 의혹으로 최근 탄핵된 세라 두테...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219034100104>) · 2026-12-19 11:15 KST · 작성·제공: 손현규
+
+## '폐렴 입원' 70대 사망…중국서 11년 만에 메르스 확진
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900729&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 13:14 KST · 작성·제공: cjkh@sbs.co.kr\(조기호\)
 
 ## 우크라 공습에 ‘크림대교 철도 운행’ 일시 중단
 
@@ -71,6 +93,12 @@
 > 프랑스에서 고물가에 항의하는 전국적인 시위가 예고되면서 당국이 대규모 치안 병력을 동원하기로 했다.
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261219/135229224/1>) · 2026-12-19 01:55 KST
+
+## 트럼프 “내년 김정은과 회동 잡힐 듯”...한국에는 미군 철수 압박
+
+> 이재명 한국 대통령과 도널드 트럼프 미국 대통령이 정상회담을 열고 한반도 정세와 안보 현안을 논의했다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/19/us-korea-summit-trump-kim-meeting-troop-withdrawal-trade/>) · 2026-12-19 12:27 KST · 작성·제공: 워싱턴-김경수 kimk@rfa.org
 
 ## \[속보\]트럼프 “韓 핵잠, 적절한 시기에 계속 논의” 즉답 피해
 
@@ -90,10 +118,17 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261219/135229606/1>) · 2026-12-19 08:24 KST
 
+## 윤봉길 의사 암장지 안내판에 ‘살인범’ 낙서…보훈부 “훼손 경위 파악 중”
+
+> 윤봉길 의사의 암장지 및 순국비 안내판이 ‘살인범’\(殺人犯\) 등 낙서로 훼손됐다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261219/135230261/1>) · 2026-12-19 16:07 KST
+
 ## 다른 매체의 원문
 
 - [Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit](<https://allafrica.com/stories/202612180442.html>) · AllAfrica · allAfrica.com
 - [Man deported from US to Equatorial Guinea told he'll be sent home despite risks](<https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797>) · ABC News 미국
+- [Russian drones have turned a Ukrainian city into a kill zone](<https://abcnews.com/International/wireStory/russian-drones-turned-ukrainian-city-kill-zone-remaining-139056250>) · ABC News 미국
 - [Middle East, 2026: Five key pivot points that reshaped the region](<https://www.csmonitor.com/World/Middle-East/2026/1218/mideast-iran-israel-war-trump-2026?icid=rss>) · The Christian Science Monitor
 - [Afghan women are crafting new livelihoods in New Delhi](<https://www.csmonitor.com/World/2026/1218/silaiwali-afghanistan-women?icid=rss>) · The Christian Science Monitor
 - [Hundreds in Gambia mark International Migrants Day](<https://abcnews.com/International/wireStory/hundreds-gambia-mark-international-migrants-day-honoring-africans-139051184>) · ABC News 미국
@@ -105,6 +140,9 @@
 - [Zimbabwe: Zanu-PF Women's League Commissar in U.S.$70k Land Fraud Storm](<https://allafrica.com/stories/202612180413.html>) · AllAfrica · allAfrica.com
 - [Death toll at explosion-hit coal mine in eastern India rises to 42](<https://abcnews.com/International/wireStory/death-toll-explosion-hit-coal-mine-eastern-india-139030258>) · ABC News 미국
 - [Prague shoppers snap up 'imperfect' Christmas trees from Czech forests](<https://abcnews.com/International/wireStory/prague-shoppers-snap-imperfect-christmas-trees-czech-forests-139037431>) · ABC News 미국
+- [Uganda: Chief Justice Celebrates Dr Bigirimana's Legacy, Honours Ms Kasande and Welcomes New Secretary to the Judiciary](<https://allafrica.com/stories/202612180418.html>) · AllAfrica · allAfrica.com
+- [Uganda: Another Life Lost At Nyagak As Leaders Renew Calls to Tarmac 119km Nebbi-Zombo-Vurra Road](<https://allafrica.com/stories/202612180417.html>) · AllAfrica · allAfrica.com
+- [Africa: They Need a Runway](<https://allafrica.com/stories/202612180416.html>) · AllAfrica · allAfrica.com
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 

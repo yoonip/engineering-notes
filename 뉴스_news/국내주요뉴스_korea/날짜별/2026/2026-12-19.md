@@ -1,6 +1,6 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-19 11:11 KST
+갱신: 2026-12-19 16:55 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
 
@@ -16,6 +16,10 @@
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219028700004>) · 2026-12-19 10:39 KST · 작성·제공: 최원정
 
+## "무분별한 탄핵 방지" 고교생 질문에…답 피한 헌재소장
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900761&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 15:48 KST · 작성·제공: dong@sbs.co.kr\(동은영\)
+
 ## \[한국은 지금\] 조 대법원장 탄핵 규탄 집단 행동 전국 대학으로 확산
 
 > 한국 내 주요 뉴스를 전해 드리는 \`한국은 지금’ 시간입니다.
@@ -27,6 +31,12 @@
 > 도널드 트럼프 미국 대통령과 이재명 한국 대통령이 18일 마러라고에서 정상회담을 갖고 동맹 강화와 경제·안보 등 양국 협력 확대 방안을 논의합니다.
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237703.html>) · 2026-12-19 07:03 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## \[한미정상회담\] 미국산 에너지 추가 구매 추진…알래스카 사업엔 이견
+
+> 한국이 미국과 무역 불균형 해소 방안의 하나로 미국산 액화천연가스\(LNG\)와 원유 등 에너...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219047400003>) · 2026-12-19 16:43 KST · 작성·제공: 김동호
 
 ## 與법사위원 "曺탄핵 추진과정서 숙의·국민설득 부족…죄송·송구"
 
@@ -46,15 +56,49 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900616&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 10:34 KST · 작성·제공: chef@sbs.co.kr\(한성희\)
 
+## 자는 아들 깨워 뺨 때리고…"아무도 믿지 마" 10년간 학대
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900829&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 16:01 KST · 작성·제공: jwlee@sbs.co.kr\(이재원\)
+
 ## '윤의사' 위에 '살인범' 긁어놨다…암장지에 남긴 낙서
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900561&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 10:09 KST · 작성·제공: newsservice@sbs.co.kr\(김은진\)
+
+## 미한 정상회담…트럼프 대통령, ‘무역적자·방위비 협력’ 강조· ‘북한 대화 의지’ 재확인
+
+> 도널드 트럼프 미국 대통령과 이재명 한국 대통령이 플로리다주 마러라고에서 두 시간 동안 정상회담을 열고 무역적자와 주한미군 주둔 비용, 조선·원자력 협력, 미북 대화 등을 논의했습니다.
+
+출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/trump-lee-mar-a-lago-summit-wrap-/8237830.html>) · 2026-12-19 14:30 KST · 작성·제공: voadigital@voanews.com \(조상진\)
 
 ## 지금까지 나온 치매약은 뭔가요, 그럼? \[지식의 발견\]
 
 > '치매 치료제'라는 이름으로 이미 나온 약들이 있습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896444&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 09:52 KST · 작성·제공: stillyoung@sbs.co.kr\(최재영 기자\)
+
+## 김상욱 울산시장 "대법원장 정치적 비판과 탄핵은 구별돼야"
+
+> 김상욱 울산시장은 19일 조희대 대법원장 탄핵소추안 국회 가결과 관련해 "정치적 비판과 탄핵은 구별돼야 한다"...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219047900057>) · 2026-12-19 15:35 KST · 작성·제공: 장지현
+
+## 고교생 "무분별한 탄핵 방지제도 필요한가"…헌재소장 답변 피해\(종합\)
+
+> 조희대 대법원장 탄핵심판 사건 재판장인 김상환 헌법재판소장이 무분별한 탄핵소추를 막기 위한 장치를 묻는 고등학...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219028751004>) · 2026-12-19 12:55 KST · 작성·제공: 최원정
+
+## 이화여대도 학생총회 소집 요건 충족…대법원장 탄핵 안건 논의
+
+> 이화여대 재학생들로 구성된 '이화여대 학생총회 소집 요구 연서명 추진단'\(추진단\)이 학생총회 소집을 요구하고 ...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219046700004>) · 2026-12-19 15:22 KST · 작성·제공: 김동한
+
+## “고려대생 2000명이 남기고 간 쓰레기”…사진 한 장에 ‘경악’
+
+> 고려대 학생들이 새벽 시간대 학생총회를 열어 조희대 대법원장 탄핵소추 규탄을 공식 결의한 뒤 깨끗하게 광장을 치우고 떠난 사실이 알려져 화제다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261219/135230238/2>) · 2026-12-19 15:35 KST
 
 ## 고려대·서울대 이어 연세대도 '대법원장 탄핵규탄' 학생총회 연다
 
@@ -73,6 +117,12 @@
 > 국내 최대 규모의 여성단체인 한국여성단체협의회\(여협\)가 18일 헌법재판소 앞에서 기자회견을 열고 조희대 대법원장 탄핵 기각을 촉구했다.
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261218/135228992/2>) · 2026-12-19 01:40 KST
+
+## 고교생 “탄핵 남용 막을 방법 뭔가요”…김상환 헌재소장 “답변할 수 없는 상황이라”
+
+> 김상환 헌법재판소장이 19일 국회의 탄핵소추권 행사에 따른 책임과 남용을 막을 제도적 장치에 대한 질문에 “답변할 수 있는 상황이 아니다”라며 즉답을 피했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261219/135230229/2>) · 2026-12-19 15:12 KST
 
 ## \[속보\] 韓美정상회담 시작…李대통령-트럼프 네 번째 대좌
 
@@ -117,6 +167,12 @@
 > 트럼프, 李 앞에서 “주한미군은 군사적 퍼주기…시정 안되면 미군 떠날수”
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261219/135229386/1>) · 2026-12-19 06:54 KST
+
+## BTS, 재키량 추모 "누구의 생명도 무분별한 폭력으로 희생 안돼"
+
+> 그룹 방탄소년단\(BTS\)이 지난달 미국 뉴욕 지하철에서 10대 흑인 청소년들의 폭행으로 사망한 중국계 남성 재...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219048400005>) · 2026-12-19 15:40 KST · 작성·제공: 김선우
 
 ## 유전자 검사 평생 한 번이면 끝…IOC, 성별 확인 도입
 
