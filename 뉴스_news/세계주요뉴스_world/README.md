@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-19 16:55 KST
+갱신: 2026-12-19 23:11 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -78,6 +78,30 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219034100104>) · 2026-12-19 11:15 KST · 작성·제공: 손현규
 
+## \[한미정상회담\] 외신 "북미회담 준비 불분명…김정은, 응할 유인 줄어"\(종합\)
+
+> 주요 외신은 18일\(현지시간\) 미국 플로리다주 마러라고에서 열린 한미정상회담에서 도널드 트럼프 미국 대통령이 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219044751009>) · 2026-12-19 19:27 KST · 작성·제공: 김아람
+
+## 담배 3천갑 실은 밀수 풍선, 리투아니아 공항서 여객기와 충돌
+
+> 19일 오전 2시10분께\(현지시간\) 리투아니아 카우나스 공항에 담배 3천 갑을 실은 밀수용 풍선이 떨어져 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219061200082>) · 2026-12-19 22:17 KST · 작성·제공: 김계연
+
+## '젤렌스키 정적' 잘루즈니 대선 준비하나…주영대사 사임
+
+> 볼로디미르 젤렌스키 우크라이나 대통령의 정치적 라이벌이자 유력한 대권 주자인 발레리 잘루즈니 영국 주재 대...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219056300082>) · 2026-12-19 18:23 KST · 작성·제공: 김계연
+
+## 15분 만에 현장 사망…한국계 교사 숨지자 '분노'
+
+> 미국 샌프란시스코에서 한국계 교사가 미국 세관 요원의 총에 맞아 숨지는 일이 벌어졌습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900911&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 21:38 KST · 작성·제공: leekang@sbs.co.kr\(이강\)
+
 ## '폐렴 입원' 70대 사망…중국서 11년 만에 메르스 확진
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900729&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 13:14 KST · 작성·제공: cjkh@sbs.co.kr\(조기호\)
@@ -128,18 +152,24 @@
 
 - [Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit](<https://allafrica.com/stories/202612180442.html>) · AllAfrica · allAfrica.com
 - [Man deported from US to Equatorial Guinea told he'll be sent home despite risks](<https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797>) · ABC News 미국
+- [France deploys 70,000 police, imposes restrictions ahead of cost of living protests](<https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120>) · ABC News 미국
 - [Russian drones have turned a Ukrainian city into a kill zone](<https://abcnews.com/International/wireStory/russian-drones-turned-ukrainian-city-kill-zone-remaining-139056250>) · ABC News 미국
 - [Middle East, 2026: Five key pivot points that reshaped the region](<https://www.csmonitor.com/World/Middle-East/2026/1218/mideast-iran-israel-war-trump-2026?icid=rss>) · The Christian Science Monitor
 - [Afghan women are crafting new livelihoods in New Delhi](<https://www.csmonitor.com/World/2026/1218/silaiwali-afghanistan-women?icid=rss>) · The Christian Science Monitor
 - [Hundreds in Gambia mark International Migrants Day](<https://abcnews.com/International/wireStory/hundreds-gambia-mark-international-migrants-day-honoring-africans-139051184>) · ABC News 미국
 - [In Israel, using wastewater to bring back the birds](<https://www.csmonitor.com/World/Middle-East/2026/1218/israel-birds-migration-wastewater?icid=rss>) · The Christian Science Monitor
 - [Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth](<https://allafrica.com/stories/202612180472.html>) · AllAfrica · allAfrica.com
+- [These widows lost nearly everything. They want to ensure that never happens to others](<https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya>) · NPR
 - [In Italy, a new generation of peace activists pushes back as European countries rearm](<https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm>) · NPR
 - [Kurds walk path of reconciliation with Turkish state, but trust is elusive](<https://www.csmonitor.com/World/Middle-East/2026/1218/turkey-kurds-pkk-ocalan-reconciliation?icid=rss>) · The Christian Science Monitor
 - [Nigeria: Supreme Court Dismisses Appeal Against NDC's Registration](<https://allafrica.com/stories/202612180423.html>) · AllAfrica · allAfrica.com
 - [Zimbabwe: Zanu-PF Women's League Commissar in U.S.$70k Land Fraud Storm](<https://allafrica.com/stories/202612180413.html>) · AllAfrica · allAfrica.com
+- [China cancels 'Dune: Part Three' premiere and some screenings](<https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289>) · ABC News 미국
 - [Death toll at explosion-hit coal mine in eastern India rises to 42](<https://abcnews.com/International/wireStory/death-toll-explosion-hit-coal-mine-eastern-india-139030258>) · ABC News 미국
 - [Prague shoppers snap up 'imperfect' Christmas trees from Czech forests](<https://abcnews.com/International/wireStory/prague-shoppers-snap-imperfect-christmas-trees-czech-forests-139037431>) · ABC News 미국
+- [Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official](<https://allafrica.com/stories/202612180407.html>) · AllAfrica · allAfrica.com
+- [Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia](<https://allafrica.com/stories/202612180405.html>) · AllAfrica · allAfrica.com
+- [Namibia: Sporting Bodies Map Out Ambitions for 2027](<https://allafrica.com/stories/202612180425.html>) · AllAfrica · allAfrica.com
 - [Uganda: Chief Justice Celebrates Dr Bigirimana's Legacy, Honours Ms Kasande and Welcomes New Secretary to the Judiciary](<https://allafrica.com/stories/202612180418.html>) · AllAfrica · allAfrica.com
 - [Uganda: Another Life Lost At Nyagak As Leaders Renew Calls to Tarmac 119km Nebbi-Zombo-Vurra Road](<https://allafrica.com/stories/202612180417.html>) · AllAfrica · allAfrica.com
 - [Africa: They Need a Runway](<https://allafrica.com/stories/202612180416.html>) · AllAfrica · allAfrica.com
