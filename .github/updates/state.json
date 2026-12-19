@@ -1083,6 +1083,9 @@
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1574",
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1577",
     "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1578": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1578",
+    "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1579",
+    "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1580",
+    "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1581",
     "reports:https://www.kdi.re.kr/research/economy?pub_no=18120": "reports:https://www.kdi.re.kr/research/economy?pub_no=18120",
     "reports:https://www.kdi.re.kr/research/economy?pub_no=18331": "reports:https://www.kdi.re.kr/research/economy?pub_no=18331",
     "reports:https://www.kdi.re.kr/research/economy?pub_no=18476": "reports:https://www.kdi.re.kr/research/economy?pub_no=18476",
@@ -24546,6 +24549,62 @@
           "update": false,
           "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1578"
         }
+      ],
+      "2026-12-20": [
+        {
+          "acquired_at": "2026-12-19T18:42:32.890113+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-11",
+          "date_label": "",
+          "first_seen": "2026-12-19T18:41:48.862240+00:00",
+          "group": "reports",
+          "homepage": "https://ksp.etri.re.kr/",
+          "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1579",
+          "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1579.pdf",
+          "source_name": "ETRI 보고서",
+          "source_url": "https://ksp.etri.re.kr/ksp/plan-report/search",
+          "summary_ko": "이 연구는 2015~2025년 미국 등록특허를 활용해 Quantum–AI 기술융합의 수준·구조·진화를 분석하고, 국가와 기업이 융합공간에서 차지하는 위상과 그 변화경로를 비교하였다. 이를 위해 WIPO…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "Quantum–AI 기술융합의 구조와 진화",
+          "update": false,
+          "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579"
+        },
+        {
+          "acquired_at": "2026-12-19T18:42:31.135383+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-12",
+          "date_label": "",
+          "first_seen": "2026-12-19T18:41:48.862240+00:00",
+          "group": "reports",
+          "homepage": "https://ksp.etri.re.kr/",
+          "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1580",
+          "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1580.pdf",
+          "source_name": "ETRI 보고서",
+          "source_url": "https://ksp.etri.re.kr/ksp/plan-report/search",
+          "summary_ko": "ETRI 수행 연구개발 및 표준화 사업 등을 통해 창출된 성과 및 활동을 대상으로, ETRI 12대 전략기술별 표준화 추진 현황을 조사하고…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "ETRI 표준체계 및 선도전략 2026",
+          "update": false,
+          "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580"
+        },
+        {
+          "acquired_at": "2026-12-19T18:42:32.046046+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-12",
+          "date_label": "",
+          "first_seen": "2026-12-19T18:41:48.862240+00:00",
+          "group": "reports",
+          "homepage": "https://ksp.etri.re.kr/",
+          "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1581",
+          "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1581.pdf",
+          "source_name": "ETRI 보고서",
+          "source_url": "https://ksp.etri.re.kr/ksp/plan-report/search",
+          "summary_ko": "본 보고서는 AGI 발전에서 RSI가 갖는 의미를 살펴보고, 최근 기술의 성과와 한계를 바탕으로 자기개선의 지속과 확장을 위한 핵심…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "AGI를 향한 RSI(재귀적 자기개선) 기술혁신과 미래 연구방향",
+          "update": false,
+          "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581"
+        }
       ]
     },
     "technology": {
@@ -27740,6 +27799,30 @@
       "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1578.pdf",
       "title": "휴머노이드 상용화 현 수준 진단 및 문제해결 방향",
       "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1578"
+    },
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": {
+      "canonical_url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579",
+      "date": "2026-11",
+      "description": "이 연구는 2015~2025년 미국 등록특허를 활용해 Quantum–AI 기술융합의 수준·구조·진화를 분석하고, 국가와 기업이 융합공간에서 차지하는 위상과 그 변화경로를 비교하였다. 이를 위해 WIPO 35개 기술분야에 AI와 Quantum을 더한 37개 기술체계를 구성하고, 공출현 규모(Raw)와 상대적 결합강도(O/E), 네트워크, 기술융합공간을 함께 분석하였다. 분석 결과 Quantum–AI 직접 융합특허는 2015년 6건에서 2025년 179건으로 늘었고, 전체 기간의 O/E는 8.73으로 높은 선택적 결합을 보였다. 시기별 O/E는 낮아졌지만 모든 기간에서 기대수준을 크게 웃돌았다. 두 기술은 Computer technology를 공통 기반으로 하면서도, AI는 정보처리·ICT 기술과, Quantum은 반도체·나노·기초통신 기술과 주로 융합하였다. 융합구조는 핵심 융합축을 유지하면서 주변 연결이 조금씩 재편되는 방식으로 진화하였다. 주체별로는 국가 수준에서 미국 중심의 집중이 강해진 반면, 기업 수준에서는 참여가 넓어지고 활동이 분산되었다. 특히 한국은 AI 관련 융합에서만 특화를 보였다. 이러한 결과는 Quantum–AI 융합 전략에서 양적 확대뿐",
+      "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1579.pdf",
+      "title": "Quantum–AI 기술융합의 구조와 진화",
+      "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579"
+    },
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": {
+      "canonical_url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580",
+      "date": "2026-12",
+      "description": "ETRI 수행 연구개발 및 표준화 사업 등을 통해 창출된 성과 및 활동을 대상으로, ETRI 12대 전략기술별 표준화 추진 현황을 조사하고 분석하였으며, 12대 전략기술 전 분야에 대하여 표준화 역량과 표준개발 단계에 따른 선점, 선도, 확산, 추격의 전략유형과 분야별 대응전략을 제시함",
+      "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1580.pdf",
+      "title": "ETRI 표준체계 및 선도전략 2026",
+      "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580"
+    },
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": {
+      "canonical_url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581",
+      "date": "2026-12",
+      "description": "본 보고서는 AGI 발전에서 RSI가 갖는 의미를 살펴보고, 최근 기술의 성과와 한계를 바탕으로 자기개선의 지속과 확장을 위한 핵심 난제와 미래 연구 방향을 제시한다. 1장에서는 RSI의 재부상 배경과 AGI 발전 경로를 살펴보고, 개선 범위의 개방성과 개선 과정의 자율성을 두 가지 분석 차원으로 설정한다. 2장에서는 이 두 차원을 바탕으로 자기생성 학습, 에이전트 기반 자기변형, AI 연구개발 자동화의 세 가지 기술 접근에 관한 기술혁신 동향과 주요 성과 및 한계를 분석한다. 3장에서는 앞서 분석한 기술적 한계를 평가·검증, 연구 판단, 지속학습과 안정적 자기변형, 일반화, 안전·통제의 다섯 가지 핵심 난제로 구체화하고 미래 연구방향을 제안한다.",
+      "pdf_url": "https://ksp.etri.re.kr/ksp/plan-report/file/1581.pdf",
+      "title": "AGI를 향한 RSI(재귀적 자기개선) 기술혁신과 미래 연구방향",
+      "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581"
     },
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
       "canonical": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -32839,6 +32922,18 @@
       "group": "reports",
       "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1578"
     },
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": {
+      "group": "reports",
+      "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1579"
+    },
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": {
+      "group": "reports",
+      "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1580"
+    },
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": {
+      "group": "reports",
+      "key": "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1581"
+    },
     "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119": {
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119"
@@ -33629,12 +33724,6 @@
       "ETag": "\"f3f8a3abbb76124cec746c704876e5c7\"",
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
-    "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"5c76b9eebc5a07b59d04cc0342d511d077e8c4ca7e954408da72a4e65607a212\""
-    },
-    "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"6ec8e6b02ff554e185b976310b1905bf3b69b5a734249da97f8e5af48e9084f4\""
-    },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
     "https://blog.google/robots.txt": {},
@@ -33680,7 +33769,7 @@
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
     "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"WUNdBQ\""
+      "ETag": "\"9V11lA\""
     },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"8VUrBA\""
@@ -33698,10 +33787,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345e6-CghtjX0MQUdBU2CXP0GAhCRfVhU\""
+      "ETag": "W/\"345e6-gc9V9YRMra0Xs/Ix/eimCxfgaxA\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"40187-iEUzxAGrG7LLIDV6x35A1bK+mp0\""
+      "ETag": "W/\"40187-9H8QaEYTkO2US6I2v8thxKcgKrg\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -33741,6 +33830,10 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1574": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1577": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1578": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -33750,12 +33843,12 @@
       "Last-Modified": "Sat, 19 Dec 2026 02:07:18 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797689222\"",
-      "Last-Modified": "Sat, 19 Dec 2026 14:07:02 GMT"
+      "ETag": "\"1797704540\"",
+      "Last-Modified": "Sat, 19 Dec 2026 18:22:20 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797689235\"",
-      "Last-Modified": "Sat, 19 Dec 2026 14:07:15 GMT"
+      "ETag": "\"1797705705\"",
+      "Last-Modified": "Sat, 19 Dec 2026 18:41:45 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -33941,7 +34034,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"069957529e103077032332b49bdbdb354\""
+      "ETag": "\"01ac645daf02fb38efa3bcb1ece7b81cf\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -34048,18 +34141,13 @@
     "https://www.kmooc.kr/view/course/detail/21517": {
       "ETag": "\"0c0c501038a9ecc606b08c9faa2ec493a\""
     },
-    "https://www.mcee.go.kr/home/web/board/rss.do?boardMasterId=939&menuId=10598": {},
     "https://www.mcee.go.kr/robots.txt": {
       "Last-Modified": "Fri, 27 Nov 2026 00:21:43 GMT"
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"cea670f3ef0c06c2e4f7af775d628810\"",
-      "Last-Modified": "Sat, 19 Dec 2026 13:40:11 GMT"
-    },
-    "https://www.ocw-openmatters.org/feed": {
-      "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
-      "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
+      "ETag": "\"c4eef9dc31101f35f6b529ddd8ecedd9\"",
+      "Last-Modified": "Sat, 19 Dec 2026 16:51:37 GMT"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
       "ETag": "\"065a733f5-0;;;\"",
@@ -34128,7 +34216,7 @@
       "rules": "User-agent: *\r\nAllow: /\r\nDisallow:/webdata"
     },
     "https://ksp.etri.re.kr/robots.txt": {
-      "day": "2026-12-17",
+      "day": "2026-12-19",
       "rules": "Sitemap: https://ksp.etri.re.kr/ksp/sitemap.xml\n\nUser-agent: *\nDisallow: /ksp/funding/\nDisallow: /ksp/edr/\nDisallow: /ksp/rcp/\nDisallow: /ksp/git/\n\nUser-agent: Mediapartners-Google*\nDisallow: /\n\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: fast\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\n\n"
     },
     "https://news.mit.edu/robots.txt": {
@@ -43298,6 +43386,18 @@
       "list_fingerprint": "d7742ba0bff0800ebd38cd0797be2826dff8bc0880a3f3148747a1b03a149683",
       "status": "posted"
     },
+    "etri-reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": {
+      "list_fingerprint": "064f666f02dd7519d5d6a01277d0937465f5fbedc0fd03c33f6b8059664a2aeb",
+      "status": "posted"
+    },
+    "etri-reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": {
+      "list_fingerprint": "6099ea35af001e27b4baefdd52844794d9cddc8e0683f050cb6600024ed908fc",
+      "status": "posted"
+    },
+    "etri-reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": {
+      "list_fingerprint": "846253fcbd081eb316c6cf82f38dc909e9e444b0e767c243a4f8783e36ba2f8d",
+      "status": "posted"
+    },
     "google-deepmind:https://deepmind.google/blog/ai-co-clinician": {
       "list_fingerprint": "37d22e8b539605278c991069f97ba55471c0e3ccd9ac596c0ae3c552fa1444e3",
       "status": "older_material"
@@ -52435,6 +52535,24 @@
       "first_seen": "2026-12-11T21:17:22.085239+00:00",
       "language": "ko",
       "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1578"
+    },
+    "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": {
+      "fingerprint": "d37653e7e3f0fe3c3361e8d3fb3d72e9565c03f3150cf595fc5320c06aae2011",
+      "first_seen": "2026-12-19T18:41:48.862240+00:00",
+      "language": "ko",
+      "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579"
+    },
+    "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": {
+      "fingerprint": "677ff3d79e4ca8cec143133272699f55e1065677644c7e4bb02281f15674e1d1",
+      "first_seen": "2026-12-19T18:41:48.862240+00:00",
+      "language": "ko",
+      "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580"
+    },
+    "reports:https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": {
+      "fingerprint": "e5e0b8d943173441ccb3f25b562adabc89681502bc51d001b47e63c7aa1942ae",
+      "first_seen": "2026-12-19T18:41:48.862240+00:00",
+      "language": "ko",
+      "url": "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581"
     },
     "reports:https://www.kdi.re.kr/research/economy?pub_no=19321": {
       "fingerprint": "cf84fa7c34f5a088f2339bcfd731f180d6c5c8354eecedf7e0a25cff362c0208",
