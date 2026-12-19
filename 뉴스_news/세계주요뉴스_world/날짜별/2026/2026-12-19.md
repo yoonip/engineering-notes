@@ -1,8 +1,20 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-19 07:47 KST
+갱신: 2026-12-19 11:11 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 미중 무역전쟁 재발 우려 속 美최대 LA항 '밀어내기 선적'
+
+> 미국과 중국의 무역휴전을 둘러싼 불확실성에 고율관세를 우려한 '밀어내기 선적'이 감지되고 있다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219031300009>) · 2026-12-19 10:46 KST · 작성·제공: 장재은
+
+## 트럼프, 미중 무역휴전 연장 여부에 "中에 몇가지 요구한 상태"
+
+> 도널드 트럼프 미국 대통령은 18일\(현지시간\) '미중 무역전쟁'의 휴전을 연장할지를 놓고 중국 측에 몇 가...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219028100071>) · 2026-12-19 10:24 KST · 작성·제공: 홍정규
 
 ## 엔비디아, AI 클라우드 하위 고객까지 심사 요구…수출통제 강화
 
@@ -15,6 +27,12 @@
 > 하워드 러트닉 미국 상무장관이 출석한 미 의회의 엔비디아 사태 청문회에서 중국이 반도체 전쟁에서 미국 약점을...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219001200072>) · 2026-12-19 01:40 KST · 작성·제공: 임수정
+
+## 중국서 11년 만에 메르스 확진…3명 감염·1명 사망
+
+> 중국에서 11년 만에 중동호흡기증후군\(MERS·메르스\) 확진자가 발생해 1명이 숨졌다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219026400083>) · 2026-12-19 09:17 KST · 작성·제공: 한종구
 
 ## 뉴욕증시, AI 불안 완화에 사흘째 상승…나스닥 1.9%↑\(종합\)
 
@@ -60,17 +78,33 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261219/135229510/1>) · 2026-12-19 07:45 KST
 
+## 중국서 11년 만에 메르스 확진자 발생…3명 감명·1명 사망
+
+> 중국에서 11년 만에 중동호흡기증후군\(MERS\) 확진자가 나와 1명이 사망했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261219/135229918/1>) · 2026-12-19 10:44 KST
+
+## 백악관, 정상회담 직전 “한국이 에너지 분야 2000억 달러 투자” 치적 자료 배포
+
+> 미국 백악관은 18일\(현지 시간\) 한미 정상회담이 열리기 직전 홍보자료를 통해 “도널드 트럼프 대통령은 한국과의 견고한 관계를 바탕으로 미국 국민에게 실제 성과를 가져오고 있다”며 “대통령은 오늘…
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261219/135229606/1>) · 2026-12-19 08:24 KST
+
 ## 다른 매체의 원문
 
 - [Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit](<https://allafrica.com/stories/202612180442.html>) · AllAfrica · allAfrica.com
 - [Man deported from US to Equatorial Guinea told he'll be sent home despite risks](<https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797>) · ABC News 미국
 - [Middle East, 2026: Five key pivot points that reshaped the region](<https://www.csmonitor.com/World/Middle-East/2026/1218/mideast-iran-israel-war-trump-2026?icid=rss>) · The Christian Science Monitor
 - [Afghan women are crafting new livelihoods in New Delhi](<https://www.csmonitor.com/World/2026/1218/silaiwali-afghanistan-women?icid=rss>) · The Christian Science Monitor
+- [Hundreds in Gambia mark International Migrants Day](<https://abcnews.com/International/wireStory/hundreds-gambia-mark-international-migrants-day-honoring-africans-139051184>) · ABC News 미국
 - [In Israel, using wastewater to bring back the birds](<https://www.csmonitor.com/World/Middle-East/2026/1218/israel-birds-migration-wastewater?icid=rss>) · The Christian Science Monitor
 - [Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth](<https://allafrica.com/stories/202612180472.html>) · AllAfrica · allAfrica.com
+- [In Italy, a new generation of peace activists pushes back as European countries rearm](<https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm>) · NPR
 - [Kurds walk path of reconciliation with Turkish state, but trust is elusive](<https://www.csmonitor.com/World/Middle-East/2026/1218/turkey-kurds-pkk-ocalan-reconciliation?icid=rss>) · The Christian Science Monitor
 - [Nigeria: Supreme Court Dismisses Appeal Against NDC's Registration](<https://allafrica.com/stories/202612180423.html>) · AllAfrica · allAfrica.com
 - [Zimbabwe: Zanu-PF Women's League Commissar in U.S.$70k Land Fraud Storm](<https://allafrica.com/stories/202612180413.html>) · AllAfrica · allAfrica.com
+- [Death toll at explosion-hit coal mine in eastern India rises to 42](<https://abcnews.com/International/wireStory/death-toll-explosion-hit-coal-mine-eastern-india-139030258>) · ABC News 미국
+- [Prague shoppers snap up 'imperfect' Christmas trees from Czech forests](<https://abcnews.com/International/wireStory/prague-shoppers-snap-imperfect-christmas-trees-czech-forests-139037431>) · ABC News 미국
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 

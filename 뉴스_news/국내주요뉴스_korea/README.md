@@ -1,6 +1,6 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-19 07:47 KST
+갱신: 2026-12-19 11:11 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
 
@@ -9,6 +9,12 @@
 > 어제 새벽 고려대학교 학생 2천여 명이 모여 학생총회를 열고, 조희대 대법원장 탄핵 소추를 규탄하는 결의안을 채택했습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900337&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 07:37 KST · 작성·제공: one@sbs.co.kr\(박세원\)
+
+## 청소년들 만난 헌재소장 "헌법은 민주공화국 받치는 주춧돌"
+
+> 조희대 대법원장 탄핵심판 사건 재판장인 김상환 헌법재판소장이 19일 청소년들과 만나 헌법을 '민주공화국의 주춧...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219028700004>) · 2026-12-19 10:39 KST · 작성·제공: 최원정
 
 ## \[한국은 지금\] 조 대법원장 탄핵 규탄 집단 행동 전국 대학으로 확산
 
@@ -22,6 +28,12 @@
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237703.html>) · 2026-12-19 07:03 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 與법사위원 "曺탄핵 추진과정서 숙의·국민설득 부족…죄송·송구"
+
+> 더불어민주당 소속의 국회 법제사법위 위원인 김남희 의원은 19일 자당 주도의 조희대 대법원장 탄핵소추와 관련,...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219031500001>) · 2026-12-19 10:58 KST · 작성·제공: 김정진
+
 ## 트럼프 "한국, 공짜 군 지원 받고 적자 안겨"…주한미군 철수 거론
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900401&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 07:21 KST · 작성·제공: blue@sbs.co.kr\(강청완 기자\)
@@ -29,6 +41,20 @@
 ## "파마 중 흘러내려" 손님 화상…사과했던 미용사 '돌변'
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896467&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 07:44 KST · 작성·제공: fortuna@sbs.co.kr\(조지현\)
+
+## 트럼프 '주한미군' 압박 속…이 대통령 "우리 스스로 방어"
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900616&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 10:34 KST · 작성·제공: chef@sbs.co.kr\(한성희\)
+
+## '윤의사' 위에 '살인범' 긁어놨다…암장지에 남긴 낙서
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008900561&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 10:09 KST · 작성·제공: newsservice@sbs.co.kr\(김은진\)
+
+## 지금까지 나온 치매약은 뭔가요, 그럼? \[지식의 발견\]
+
+> '치매 치료제'라는 이름으로 이미 나온 약들이 있습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008896444&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-19 09:52 KST · 작성·제공: stillyoung@sbs.co.kr\(최재영 기자\)
 
 ## 고려대·서울대 이어 연세대도 '대법원장 탄핵규탄' 학생총회 연다
 
@@ -56,6 +82,12 @@
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219005400001>) · 2026-12-19 06:10 KST · 작성·제공: 임형섭
 
+## 제주항공 참사 조사 경과에 유족 반발…연내 설명회 차질
+
+> 제주항공 12·29 참사 유가족들이 사고 조사 자료가 부실하다며 보완을 요구하면서 연내 예정됐던 사고 조사...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219032700054>) · 2026-12-19 11:05 KST · 작성·제공: 민현기
+
 ## 曺탄핵 현실화에 다시 모이는 판사들…입장수위·사직규모 촉각
 
 > 조희대 대법원장 탄핵소추 이후 전국 법원 판사들이 잇달아 입장을 내는 가운데 판사회의 입장문 수위와 정기인사를...
@@ -74,17 +106,39 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261219/135229374/1>) · 2026-12-19 06:56 KST
 
+## 서대문구 빌라 ‘담뱃불’ 화재 피해자 20대 여성 사망
+
+> 서울 서대문구의 한 빌라에서 담뱃불로 인한 화재가 발생해 심정지 상태로 병원에 이송됐던 20대 여성이 끝내 숨졌다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261219/135229909/1>) · 2026-12-19 10:38 KST
+
 ## \[속보\]트럼프, 李 앞에서 “주한미군은 군사적 퍼주기…시정 안되면 미군 떠날수”
 
 > 트럼프, 李 앞에서 “주한미군은 군사적 퍼주기…시정 안되면 미군 떠날수”
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261219/135229386/1>) · 2026-12-19 06:54 KST
 
+## 유전자 검사 평생 한 번이면 끝…IOC, 성별 확인 도입
+
+> 국제올림픽위원회\(IOC\)가 2028 로스앤젤레스\(LA\) 올림픽부터 여성 참가 자격을 확인하는 성별 검증 절차를...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219028600007>) · 2026-12-19 10:04 KST · 작성·제공: 이대호
+
 ## 체이널리시스 “북한, 올해 가상화폐 80억 달러 탈취…사상 최대”
 
 > 올해 전 세계에서 해킹으로 탈취된 가상화폐가 100억 달러를 넘어섰다는 보고서가 나왔습니다.
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237586.html>) · 2026-12-19 01:36 KST · 작성·제공: voadigital@voanews.com \(조진우\)
+
+## \[속보\] 소방 "대전 숙박시설 화재로 1명 심정지"
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219029300063>) · 2026-12-19 10:03 KST · 작성·제공: 정윤덕
+
+## 李대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가
+
+> 한미정상회담을 위해 미국을 방문 중인 이재명 대통령은 19일 강금실 국가정보원장과 홍익표 통일부 장...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261219029900001>) · 2026-12-19 10:13 KST · 작성·제공: 설승은
 
 ## FBI “북한 해커, 가짜 회사 내세워 암호화폐 탈취 시도”
 
