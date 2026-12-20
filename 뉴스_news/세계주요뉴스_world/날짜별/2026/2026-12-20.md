@@ -1,8 +1,14 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-20 09:58 KST
+갱신: 2026-12-20 15:20 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 인도 탄광 폭발 사고 사망자 50명으로 늘어…8명 매몰 추정
+
+> 최근 인도 탄광에서 발생한 대규모 폭발 사고 사망자 수가 50명으로 늘었다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220024500104>) · 2026-12-20 11:45 KST · 작성·제공: 손현규
 
 ## '낙태권 판결문' 유출 수사 두고 美대법원·법무부 이례적 갈등
 
@@ -22,6 +28,12 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261219004700071>) · 2026-12-20 07:00 KST · 작성·제공: 백나리
 
+## \[쇼츠\] 미군, 마약선 또 폭파…"생존자 3명 본국 이송"
+
+> \(서울=연합뉴스\) 미군이 18일\(현지시간\) 동태평양에서 마약 밀매에 연루된 것으로 의심되는 선박을 공격해 폭파했지만, 탑승자 3명이 생존해 구조...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220035400704>) · 2026-12-20 15:05 KST · 작성·제공: 류재갑
+
 ## \[뉴욕증시-주간전망\] 산타 랠리 기대 속 PCE 인플레 지표 주목
 
 > 이번 주\(12월 21~25일, 이하 미 동부시간\) 뉴욕증시는 연말 '산타 랠리'에 대한 기대감 ...
@@ -33,6 +45,10 @@
 > 중국에서 11년 만에 중동호흡기증후군\(MERS·메르스\) 감염 사례가 확인돼 환자 3명 가운데 1명이 숨졌습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237862.html>) · 2026-12-19 23:43 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 세계의 날씨\(12월20일\)
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220034100009>) · 2026-12-20 15:00 KST · 작성·제공: 국제뉴스공용1
 
 ## "美항공청, 일부 항공관제 AI로 대체 추진…관제사 비상시 개입"
 
@@ -82,17 +98,38 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8237871.html>) · 2026-12-20 00:17 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 회전목마는 공짜인데 내 지갑은 왜?
+
+> 조선시대 왕궁인 경복궁의 정문, 광화문 앞에 펼쳐진 광장에는 이순신 장군과 세종대왕 동상이 자리하고 있죠.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/20/gwanghwamun-christmas-market/>) · 2026-12-20 11:36 KST · 작성·제공: 서울-이애리 nk@rfa.org
+
+## 사표 던진 구글 연구원의 경고…“AI 체르노빌 사태 올 수도”
+
+> 통제 불가능한 인공지능\(AI\)에 대한 공포가 커지는 가운데 AI 기술이 옛 소련의 체르노빌 원전 사고와 맞먹는 대형 참사를 초래할 수 있다는 경고가 제기됐다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261220/135231663/1>) · 2026-12-20 13:30 KST
+
+## 홀란에게 한번씩은 다 먹혔다…EPL 26개 구단 상대 모두 득점 진기록
+
+> 잉글랜드 프리미어리그\(EPL\)로 올라온다는 건 ‘괴물 공격수’ 엘링 홀란\(26·맨체스터시티\)에게 골을 내준다는 뜻이다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261220/135231749/1>) · 2026-12-20 14:38 KST
+
 ## 다른 매체의 원문
 
 - [Rare reporting from inside Sudan's Darfur region amid civil war](<https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war>) · NPR
 - [Ecuador searches for the missing after heavy rains turbocharged by El Niño](<https://abcnews.com/International/wireStory/ecuador-searches-missing-after-heavy-rains-turbocharged-el-139062389>) · ABC News 미국
 - [Small crowds defy bans on cost-of-living protests as France deploys 70,000 police](<https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss>) · The Christian Science Monitor
 - [Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions](<https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423>) · ABC News 미국
+- [Zapatistas join Mexico’s searching mothers in historic march for the disappeared](<https://abcnews.com/International/wireStory/zapatistas-join-mexicos-searching-mothers-historic-march-disappeared-139068126>) · ABC News 미국
 - [Romanian president blames Russia for drone attacks against 3 ships in Black Sea](<https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914>) · ABC News 미국
 - [5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina](<https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309>) · ABC News 미국
 - [Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office](<https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667>) · ABC News 미국
 - [Suspect charged in Kyiv car bombing that killed a military commander](<https://abcnews.com/International/wireStory/ukraine-charges-suspect-kyiv-car-bomb-killed-military-139057642>) · ABC News 미국
+- [Crowds in France defy bans on cost of living protests as 70,000 police are deployed](<https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120>) · ABC News 미국
 - [As in-laws take their property, these widows have no time to mourn](<https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya>) · NPR
+- [China cancels 'Dune: Part Three' screenings after designer's comments on Dalai Lama](<https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289>) · ABC News 미국
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
