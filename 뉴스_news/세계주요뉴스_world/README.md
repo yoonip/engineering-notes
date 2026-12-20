@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-21 03:23 KST
+갱신: 2026-12-21 07:24 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -10,17 +10,35 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221001600079>) · 2026-12-21 02:12 KST · 작성·제공: 김상훈
 
+## 트럼프의 뒤끝…"내 탄핵 찬성한 의원들 1명 빼고 다 물러났다"
+
+> 도널드 트럼프 미국 대통령은 20일\(현지시간\) 집권 1기에 자신의 탄핵에 찬성했던 의원들이 거의 다 자리에...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221008000071>) · 2026-12-21 07:14 KST · 작성·제공: 백나리
+
 ## 프랑스 대선 날짜 변경되나…내무장관 "며칠 내 결정"
 
 > 에마뉘엘 마크롱 프랑스 대통령이 내년 대통령 선거의 최종 일정을 앞으로 며칠 안에 결정할 것이라고 선거 주무...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221001800081>) · 2026-12-21 03:04 KST · 작성·제공: 김정은
 
+## '둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록
+
+> 마블 시리즈 새 영화 '어벤져스: 둠스데이'\(이하 둠스데이\)가 개봉 첫 주말에 북미에서만 5천억원에 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221002500075>) · 2026-12-21 04:27 KST · 작성·제공: 김경윤
+
 ## "매출 40% 추락" 연말 대목 시위에 佛상인들 '망연자실'
 
 > 프랑스에서 크리스마스 방학이 시작된 지난 19일 전국적으로 다시 한번 고물가 항의 시위가 열리면서 상인들의 ...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221000200081>) · 2026-12-21 00:25 KST · 작성·제공: 김정은
+
+## 美상원서 中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과
+
+> 미국 연방상원에서 중국의 첨단 인공지능\(AI\) 장비·기술 접근을 막는 수출통제법안이 통과됐다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221001900071>) · 2026-12-21 04:10 KST · 작성·제공: 백나리
 
 ## 인도·파키스탄, 국경 총격 사망 사건으로 외교관 맞초치
 
@@ -34,10 +52,17 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8238113.html>) · 2026-12-21 01:35 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 북한이 일본 방위력 강화에 격렬히 반응하는 이유
+
+> 핵·재래식 군사력을 부쩍 강화하고 있는 북한이 일본의 안보 3문서 개정을 명분 삼아 무력 증강에 더 속도를 내면서 대미 협상 지렛대를 확보하려 할 것으로 전문가들은 내다봤다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/20/nk-military-buildup-japan-security-reforms/>) · 2026-12-21 06:00 KST · 작성·제공: 마키노 요시히로 일본 히로시마대 객원교수
+
 ## 다른 매체의 원문
 
 - [Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say](<https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126>) · ABC News 미국
 - [Africa: Fixing The Missing Continental Layer for Immunization](<https://allafrica.com/stories/202612200055.html>) · AllAfrica · allAfrica.com
+- [Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate](<https://abcnews.com/International/wireStory/israeli-city-celebrates-interfaith-holiday-arab-jewish-tensions-139076267>) · ABC News 미국
 - [A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand](<https://abcnews.com/International/wireStory/water-crisis-amazon-tests-brazils-reliance-hydropower-data-139073026>) · ABC News 미국
 - [Hezbollah supporters stream into Beirut for anti-government protest](<https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest>) · NPR
 - [NATO weighs security needs on its eastern flank as new challenges loom](<https://abcnews.com/International/wireStory/war-peace-nato-weighs-security-eastern-flank-new-139069880>) · ABC News 미국
