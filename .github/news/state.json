@@ -1,422 +1,6 @@
 {
   "schema_version": 1,
   "articles": {
-    "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127": {
-      "title": "Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says",
-      "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
-      "published_at": "2026-12-05T19:20:20+00:00",
-      "feed_rank": 7,
-      "source_id": "abc-us",
-      "source_name": "ABC News 미국",
-      "group": "world",
-      "summary_mode": "link_only",
-      "homepage": "https://abcnews.com/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 6.194352403333333,
-      "key": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": true,
-      "history": [
-        {
-          "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
-          "seen_at": "2026-12-05T09:05:22.569311+00:00"
-        }
-      ],
-      "day": "2026-12-06"
-    },
-    "https://www.voakorea.com/a/8231562.html": {
-      "title": "영국 정보기관 수장 “우크라이나 전쟁서 러시아군 60만 명 이상 사망”",
-      "url": "https://www.voakorea.com/a/8231562.html",
-      "published_at": "2026-12-05T21:24:12+00:00",
-      "group": "world",
-      "classification_basis": "rss_category:세계",
-      "credit": "voadigital@voanews.com (VOA 뉴스)",
-      "excerpt": "영국 해외 담당 정보기관인 비밀정보국(MI6) 국장이 러시아가 우크라이나를 전면 침공한 이후 지금까지 러시아군 60만 명 이상이 사망했다고 밝혔습니다.",
-      "feed_rank": 0,
-      "source_id": "voa-ko-world",
-      "source_name": "VOA 한국어 · 세계",
-      "summary_mode": "feed",
-      "homepage": "https://voakorea.com/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 51.30879684777778,
-      "key": "https://www.voakorea.com/a/8231562.html",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261206014000009": {
-      "title": "세계의 날씨(12월6일)",
-      "url": "https://www.yna.co.kr/view/AKR20261206014000009",
-      "published_at": "2026-12-06T00:01:07+00:00",
-      "credit": "국제뉴스공용1",
-      "feed_rank": 0,
-      "source_id": "yonhap-world",
-      "source_name": "연합뉴스 국제",
-      "group": "world",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/international/all",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 45.924074625555555,
-      "key": "https://www.yna.co.kr/view/AKR20261206014000009",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261206013100091": {
-      "title": "\"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인단 '쾌재'",
-      "url": "https://www.yna.co.kr/view/AKR20261206013100091",
-      "published_at": "2026-12-06T00:00:43+00:00",
-      "credit": "권영전",
-      "excerpt": "젠슨 황 엔비디아 최고경영자(CEO)가 미 연방 상하원 청문회에서 한 증언과 진술이 투자자들의 집단 ...",
-      "feed_rank": 1,
-      "source_id": "yonhap-world",
-      "source_name": "연합뉴스 국제",
-      "group": "world",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/international/all",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 45.76740795888889,
-      "key": "https://www.yna.co.kr/view/AKR20261206013100091",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261206003200087": {
-      "title": "관측 이래 '최악' 엘니뇨…홍수·가뭄에 돈다발 푸는 남미 정부",
-      "url": "https://www.yna.co.kr/view/AKR20261206003200087",
-      "published_at": "2026-12-05T21:47:16+00:00",
-      "credit": "송광호",
-      "excerpt": "기상 관측 이래 사상 최악의 '슈퍼 엘니뇨'가 중남미를 강타하면서 역내 국가들이 홍수와 가뭄 피해에 맞...",
-      "feed_rank": 14,
-      "source_id": "yonhap-world",
-      "source_name": "연합뉴스 국제",
-      "group": "world",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/international/all",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 45.593241292222224,
-      "key": "https://www.yna.co.kr/view/AKR20261206003200087",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879490&plink=RSSLINK&cooper=RSSREADER": {
-      "title": "2차 세계대전 이후 처음…두건 씌워 14명이 총 쐈다",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879490&plink=RSSLINK&cooper=RSSREADER",
-      "published_at": "2026-12-05T23:46:00+00:00",
-      "group": "world",
-      "classification_basis": "rss_category:국제",
-      "credit": "jwlee@sbs.co.kr(이재원)",
-      "feed_rank": 1,
-      "source_id": "sbs",
-      "source_name": "SBS 뉴스",
-      "summary_mode": "feed",
-      "homepage": "https://news.sbs.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 41.522130181111116,
-      "key": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879490&plink=RSSLINK&cooper=RSSREADER",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879374&plink=RSSLINK&cooper=RSSREADER": {
-      "title": "남부·제주 중심 비…전국 강풍 주의 [날씨]",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879374&plink=RSSLINK&cooper=RSSREADER",
-      "published_at": "2026-12-05T23:29:00+00:00",
-      "credit": "newsservice@sbs.co.kr(SBS)",
-      "excerpt": "12월에 이례적인 호우가 쏟아졌습니다.",
-      "feed_rank": 0,
-      "source_id": "sbs",
-      "source_name": "SBS 뉴스",
-      "group": "korea",
-      "summary_mode": "feed",
-      "homepage": "https://news.sbs.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 41.388796847777776,
-      "key": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879374&plink=RSSLINK&cooper=RSSREADER",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879481&plink=RSSLINK&cooper=RSSREADER": {
-      "title": "\"한 달 300개씩\" 좀비처럼…대문에 버젓이 \"합법 이용\"",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879481&plink=RSSLINK&cooper=RSSREADER",
-      "published_at": "2026-12-05T23:11:00+00:00",
-      "group": "korea",
-      "classification_basis": "rss_category:사회",
-      "credit": "jwlee@sbs.co.kr(이재원)",
-      "feed_rank": 2,
-      "source_id": "sbs",
-      "source_name": "SBS 뉴스",
-      "summary_mode": "feed",
-      "homepage": "https://news.sbs.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 40.78879684777778,
-      "key": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879481&plink=RSSLINK&cooper=RSSREADER",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261205045900001": {
-      "title": "9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박",
-      "url": "https://www.yna.co.kr/view/AKR20261205045900001",
-      "published_at": "2026-12-05T21:36:00+00:00",
-      "credit": "김정진",
-      "excerpt": "더불어민주당이 정기국회 종료(9일)를 앞두고 조희대 대법원장에 대한 탄핵 추진을 위한 채비를 서...",
-      "feed_rank": 4,
-      "source_id": "yonhap-politics",
-      "source_name": "연합뉴스",
-      "group": "korea",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 38.90546351444444,
-      "key": "https://www.yna.co.kr/view/AKR20261205045900001",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261206011800007": {
-      "title": "빙속 박지우, 3차 월드컵 여자 1,500m 16위",
-      "url": "https://www.yna.co.kr/view/AKR20261206011800007",
-      "published_at": "2026-12-05T23:29:55+00:00",
-      "credit": "이영호",
-      "excerpt": "한국 여자 스피드스케이팅 '장거리 간판' 박지우(강원도청)가 2026-2027 국제빙상경기연맹(ISU) 스피드...",
-      "feed_rank": 2,
-      "source_id": "yonhap-sports",
-      "source_name": "연합뉴스",
-      "group": "korea",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 37.104074625555555,
-      "key": "https://www.yna.co.kr/view/AKR20261206011800007",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261204133400054": {
-      "title": "호남반도체 실행 국면…기업 입주협약 등 핵심 절차 속도",
-      "url": "https://www.yna.co.kr/view/AKR20261204133400054",
-      "published_at": "2026-12-05T23:42:00+00:00",
-      "credit": "박철홍",
-      "excerpt": "이재명 대통령의 강력한 추진 의지에 이어 광주 군공항 무안 이전 합의까지 이뤄지면서 호남권 반도체 클러스터...",
-      "feed_rank": 5,
-      "source_id": "yonhap-industry",
-      "source_name": "연합뉴스",
-      "group": "korea",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 36.855463514444445,
-      "key": "https://www.yna.co.kr/view/AKR20261204133400054",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261204118600054": {
-      "title": "호남 반도체산단 전력망 구축 본격화…설계·공사 입찰 잇따라",
-      "url": "https://www.yna.co.kr/view/AKR20261204118600054",
-      "published_at": "2026-12-05T23:41:00+00:00",
-      "credit": "손상원",
-      "excerpt": "호남 반도체 산업단지에 필요한 전력 공급 기반 조성이 본격화했다.",
-      "feed_rank": 6,
-      "source_id": "yonhap-industry",
-      "source_name": "연합뉴스",
-      "group": "korea",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 36.68879684777778,
-      "key": "https://www.yna.co.kr/view/AKR20261204118600054",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261205034100001": {
-      "title": "與, 쟁점입법·曺탄핵 추진에 野반발…'한준호·강금실' 공방도 격화",
-      "url": "https://www.yna.co.kr/view/AKR20261205034100001",
-      "published_at": "2026-12-05T20:00:01+00:00",
-      "credit": "박수윤",
-      "excerpt": "2028년 총선을 앞두고 내년도 정부 예산안 처리에 합심했던 여야가 다시 11·23 개각 인사청문회와 ...",
-      "feed_rank": 11,
-      "source_id": "yonhap-politics",
-      "source_name": "연합뉴스",
-      "group": "korea",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 36.255741292222226,
-      "key": "https://www.yna.co.kr/view/AKR20261205034100001",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261205039900003": {
-      "title": "韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
-      "url": "https://www.yna.co.kr/view/AKR20261205039900003",
-      "published_at": "2026-12-05T21:25:01+00:00",
-      "credit": "송정은",
-      "excerpt": "한국 반도체 수출의 7분의 1가량이 베트남으로 향하는 것으로 나타났다.",
-      "feed_rank": 21,
-      "source_id": "yonhap-economy",
-      "source_name": "연합뉴스",
-      "group": "korea",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 36.17240795888889,
-      "key": "https://www.yna.co.kr/view/AKR20261205039900003",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261205041300001": {
-      "title": "국힘, 曺탄핵소추 대응 부심…계파갈등 속 단일대오 동력 우려",
-      "url": "https://www.yna.co.kr/view/AKR20261205041300001",
-      "published_at": "2026-12-05T20:00:00+00:00",
-      "credit": "박수윤",
-      "excerpt": "국민의힘이 더불어민주당의 조희대 대법원장 탄핵 추진에 맞서 대응 방안을 놓고 부심하고 있다.",
-      "feed_rank": 12,
-      "source_id": "yonhap-politics",
-      "source_name": "연합뉴스",
-      "group": "korea",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 36.105463514444445,
-      "key": "https://www.yna.co.kr/view/AKR20261205041300001",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.yna.co.kr/view/AKR20261205054700004": {
-      "title": "계엄 생중계 보고, 서버실 장악해도…내란 피고인 44% 무죄",
-      "url": "https://www.yna.co.kr/view/AKR20261205054700004",
-      "published_at": "2026-12-06T00:00:01+00:00",
-      "credit": "이밝음",
-      "excerpt": "12·3 비상계엄 관련 내란 혐의로 기소돼 하급심 판결이 나온 총 34명 중 15명(44%)이 무죄 선고를 받...",
-      "feed_rank": 14,
-      "source_id": "yonhap-society",
-      "source_name": "연합뉴스",
-      "group": "korea",
-      "summary_mode": "feed",
-      "homepage": "https://www.yna.co.kr/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 35.80574129222222,
-      "key": "https://www.yna.co.kr/view/AKR20261205054700004",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms": {
-      "title": "Young Nigerians going off campus and getting online as social media industry booms",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-      "published_at": "2026-12-05T22:48:43+00:00",
-      "credit": "Jewel Bright",
-      "feed_rank": 0,
-      "source_id": "npr",
-      "source_name": "NPR",
-      "group": "world",
-      "summary_mode": "link_only",
-      "homepage": "https://www.npr.org/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 10.717407958888888,
-      "key": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108": {
-      "title": "US Embassy warns that violent gang planning attacks in Guatemala City",
-      "url": "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108",
-      "published_at": "2026-12-05T21:17:30+00:00",
-      "feed_rank": 0,
-      "source_id": "abc-us",
-      "source_name": "ABC News 미국",
-      "group": "world",
-      "summary_mode": "link_only",
-      "homepage": "https://abcnews.com/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 9.197130181111111,
-      "key": "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422": {
-      "title": "Mass for Venezuela’s patron saint interrupted by political chants as bishop calls for elections",
-      "url": "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422",
-      "published_at": "2026-12-05T19:56:33+00:00",
-      "feed_rank": 1,
-      "source_id": "abc-us",
-      "source_name": "ABC News 미국",
-      "group": "world",
-      "summary_mode": "link_only",
-      "homepage": "https://abcnews.com/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 7.697963514444444,
-      "key": "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
-    "https://allafrica.com/stories/202612050083.html": {
-      "title": "Nigeria: NDI Pre-Election Mission to Nigeria Calls for Urgent Action to Enhance Public Confidence and Electoral Integrity",
-      "url": "https://allafrica.com/stories/202612050083.html",
-      "published_at": "2026-12-05T15:47:11+00:00",
-      "feed_rank": 0,
-      "source_id": "allafrica",
-      "source_name": "AllAfrica · allAfrica.com",
-      "group": "world",
-      "summary_mode": "link_only",
-      "homepage": "https://allafrica.com/",
-      "license_url": null,
-      "source_kind": "news",
-      "score": 7.691852403333334,
-      "key": "https://allafrica.com/stories/202612050083.html",
-      "seen_at": "2026-12-06T00:05:40.331348+00:00",
-      "update": false,
-      "history": [],
-      "day": "2026-12-06"
-    },
     "https://www.yna.co.kr/view/AKR20261206037400084": {
       "title": "호주서 또 상어 공격에 20대 서퍼 숨져…올해 6명째 사망",
       "url": "https://www.yna.co.kr/view/AKR20261206037400084",
@@ -14290,58 +13874,350 @@
       "update": false,
       "history": [],
       "day": "2026-12-20"
+    },
+    "https://www.yna.co.kr/view/AKR20261220006600009": {
+      "title": "호르무즈 물류 차질이 부른 두바이의 '성탄트리 공수작전'",
+      "url": "https://www.yna.co.kr/view/AKR20261220006600009",
+      "published_at": "2026-12-19T22:20:38+00:00",
+      "credit": "김아람",
+      "excerpt": "이란 전쟁 장기화로 호르무즈 해협의 해상 물류에 차질이 빚어지면서 아랍에미리트(UAE) 두바이 기업들이 크리스...",
+      "feed_rank": 7,
+      "source_id": "yonhap-world",
+      "source_name": "연합뉴스 국제",
+      "group": "world",
+      "summary_mode": "feed",
+      "homepage": "https://www.yna.co.kr/international/all",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 46.324112965833336,
+      "key": "https://www.yna.co.kr/view/AKR20261220006600009",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.yna.co.kr/view/AKR20261220012200072": {
+      "title": "흥남철수 美항해사 \"무기는 총 한정뿐…韓피란민들은 차분했다\"",
+      "url": "https://www.yna.co.kr/view/AKR20261220012200072",
+      "published_at": "2026-12-20T00:10:02+00:00",
+      "credit": "김연숙",
+      "excerpt": "\"우리 배 승조원은 고작 48명뿐이었고, 가진 무기라고는 선장님 금고에 들어있던 총 한 자...",
+      "feed_rank": 0,
+      "source_id": "yonhap-world",
+      "source_name": "연합뉴스 국제",
+      "group": "world",
+      "summary_mode": "feed",
+      "homepage": "https://www.yna.co.kr/international/all",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 45.197446299166664,
+      "key": "https://www.yna.co.kr/view/AKR20261220012200072",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.yna.co.kr/view/AKR20261220012500072": {
+      "title": "흥남바다 건넌 아이와 항해사…백발돼 76년만에 美서 재회",
+      "url": "https://www.yna.co.kr/view/AKR20261220012500072",
+      "published_at": "2026-12-20T00:10:01+00:00",
+      "credit": "김연숙",
+      "excerpt": "1950년 12월, 한겨울 흥남항을 빠져나온 여덟살 소년은 백발이 성성한 80대 노인이 됐...",
+      "feed_rank": 1,
+      "source_id": "yonhap-world",
+      "source_name": "연합뉴스 국제",
+      "group": "world",
+      "summary_mode": "feed",
+      "homepage": "https://www.yna.co.kr/international/all",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 45.04716852138889,
+      "key": "https://www.yna.co.kr/view/AKR20261220012500072",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.donga.com/news/Society/article/all/20261220/135231015/2": {
+      "title": "고려대 이어 서울대·연세대도 22일 학생총회…대학가 잇따라 ‘대법원장 탄핵 규탄’",
+      "url": "https://www.donga.com/news/Society/article/all/20261220/135231015/2",
+      "published_at": "2026-12-20T00:56:19+00:00",
+      "excerpt": "고려대 학생들이 18일 전체학생총회에서 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결한 데 이어 서울대와 연세대, 중앙대도 학생총회 개최 일정을 확정했다.",
+      "feed_rank": 0,
+      "source_id": "donga",
+      "source_name": "동아일보",
+      "group": "korea",
+      "summary_mode": "feed",
+      "homepage": "https://www.donga.com/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 41.96883518805556,
+      "key": "https://www.donga.com/news/Society/article/all/20261220/135231015/2",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.yna.co.kr/view/AKR20261218168400004": {
+      "title": "본궤도 못 오른 조희대 탄핵심판…헌재 신속 심리 가능할까",
+      "url": "https://www.yna.co.kr/view/AKR20261218168400004",
+      "published_at": "2026-12-20T00:00:02+00:00",
+      "credit": "이영섭",
+      "excerpt": "헌정사상 초유의 대법원장 탄핵 심판이 개시된 지 열흘이 지났지만 심리가 본궤도에 오르지 못했다.",
+      "feed_rank": 1,
+      "source_id": "yonhap-politics",
+      "source_name": "연합뉴스",
+      "group": "korea",
+      "summary_mode": "feed",
+      "homepage": "https://www.yna.co.kr/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 40.8807796325,
+      "key": "https://www.yna.co.kr/view/AKR20261218168400004",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901287&plink=RSSLINK&cooper=RSSREADER": {
+      "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901287&plink=RSSLINK&cooper=RSSREADER",
+      "published_at": "2026-12-20T00:40:00+00:00",
+      "group": "korea",
+      "classification_basis": "rss_category:경제",
+      "credit": "ho@sbs.co.kr(민경호)",
+      "excerpt": "노동시장이 고령화하면서 실업급여 수급자 3명 중 1명이 60세 이상인 것으로 나타났습니다.",
+      "feed_rank": 6,
+      "source_id": "sbs",
+      "source_name": "SBS 뉴스",
+      "summary_mode": "feed",
+      "homepage": "https://news.sbs.co.kr/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 40.79689074361111,
+      "key": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901287&plink=RSSLINK&cooper=RSSREADER",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901209&plink=RSSLINK&cooper=RSSREADER": {
+      "title": "구치소서 목 졸라 실신시키고…\"신고하면 죽인다\" 협박",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901209&plink=RSSLINK&cooper=RSSREADER",
+      "published_at": "2026-12-19T23:57:00+00:00",
+      "group": "korea",
+      "classification_basis": "rss_category:사회",
+      "credit": "newsservice@sbs.co.kr(김은진)",
+      "feed_rank": 3,
+      "source_id": "sbs",
+      "source_name": "SBS 뉴스",
+      "summary_mode": "feed",
+      "homepage": "https://news.sbs.co.kr/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 40.53022407694444,
+      "key": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901209&plink=RSSLINK&cooper=RSSREADER",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900019&plink=RSSLINK&cooper=RSSREADER": {
+      "title": "\"치매 모친 문 여는 시간\"…뇌과학자 아들 고백에 '울컥'",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900019&plink=RSSLINK&cooper=RSSREADER",
+      "published_at": "2026-12-19T23:31:00+00:00",
+      "group": "korea",
+      "classification_basis": "rss_category:사회",
+      "credit": "stillyoung@sbs.co.kr(최재영 기자)",
+      "excerpt": "혈관성 치매 진단을 받은 어머니를 위해, 뇌과학자 아들은 일상에서 무엇을 했을까요?",
+      "feed_rank": 1,
+      "source_id": "sbs",
+      "source_name": "SBS 뉴스",
+      "summary_mode": "feed",
+      "homepage": "https://news.sbs.co.kr/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 40.39689074361112,
+      "key": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900019&plink=RSSLINK&cooper=RSSREADER",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.donga.com/news/Society/article/all/20261220/135230682/1": {
+      "title": "“장한 고대생들, 뭐라도 드시라”…‘조희대 탄핵 규탄’ 학생들에 커피 선결제 ‘행렬’",
+      "url": "https://www.donga.com/news/Society/article/all/20261220/135230682/1",
+      "published_at": "2026-12-19T23:13:00+00:00",
+      "excerpt": "조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택한 고려대 학생들을 응원하기 위해 일반 시민들이 교내 카페에 커피값을 선결제하는 등 지지와 응원의 목소리를 간접적으로 전하고 있다.",
+      "feed_rank": 11,
+      "source_id": "donga",
+      "source_name": "동아일보",
+      "group": "korea",
+      "summary_mode": "feed",
+      "homepage": "https://www.donga.com/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 38.59689074361111,
+      "key": "https://www.donga.com/news/Society/article/all/20261220/135230682/1",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.donga.com/news/Entertainment/article/all/20261220/135230962/1": {
+      "title": "“할일 했을 뿐”…‘고성 산불’ 막은 배우 김민, 강원도 영상 70만뷰 돌파",
+      "url": "https://www.donga.com/news/Entertainment/article/all/20261220/135230962/1",
+      "published_at": "2026-12-20T00:38:44+00:00",
+      "excerpt": "강원 고성에서 산불 초기 진화에 나선 배우 김민의 이야기를 담은 강원특별자치도 공식 채널 영상이 누적 조회수 70만 회를 돌파했다.",
+      "feed_rank": 3,
+      "source_id": "donga",
+      "source_name": "동아일보",
+      "group": "korea",
+      "summary_mode": "feed",
+      "homepage": "https://www.donga.com/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 37.22577963249999,
+      "key": "https://www.donga.com/news/Entertainment/article/all/20261220/135230962/1",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.yna.co.kr/view/AKR20261217001400002": {
+      "title": "[호주 에너지전환] ③ 석탄발전소가 초대형 배터리로…호주 에너지전환 현장",
+      "url": "https://www.yna.co.kr/view/AKR20261217001400002",
+      "published_at": "2026-12-20T00:00:12+00:00",
+      "credit": "배영경",
+      "excerpt": "호주 최대도시 시드니에서 차로 1시간 30분가량을 달려 도착한 워라타 슈퍼 배터리 프로젝트 현장.",
+      "feed_rank": 0,
+      "source_id": "yonhap-economy",
+      "source_name": "연합뉴스",
+      "group": "korea",
+      "summary_mode": "feed",
+      "homepage": "https://www.yna.co.kr/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 37.03355741027778,
+      "key": "https://www.yna.co.kr/view/AKR20261217001400002",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.yna.co.kr/view/AKR20261217001100002": {
+      "title": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
+      "url": "https://www.yna.co.kr/view/AKR20261217001100002",
+      "published_at": "2026-12-20T00:00:11+00:00",
+      "credit": "배영경",
+      "excerpt": "호주의 재생에너지 산업은 정부가 주도하는 '넷제로'(탄소중립) 정책과 민간기업의 활발한 에너지 사업이 맞물려...",
+      "feed_rank": 1,
+      "source_id": "yonhap-economy",
+      "source_name": "연합뉴스",
+      "group": "korea",
+      "summary_mode": "feed",
+      "homepage": "https://www.yna.co.kr/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 36.8832796325,
+      "key": "https://www.yna.co.kr/view/AKR20261217001100002",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.yna.co.kr/view/AKR20261217000500002": {
+      "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주",
+      "url": "https://www.yna.co.kr/view/AKR20261217000500002",
+      "published_at": "2026-12-20T00:00:11+00:00",
+      "credit": "배영경",
+      "excerpt": "호주 남호주(SA)주는 전체 전력의 80% 가까이를 태양광·풍력 등으로 생산하는 재생에너지 선도 지역이다...",
+      "feed_rank": 2,
+      "source_id": "yonhap-economy",
+      "source_name": "연합뉴스",
+      "group": "korea",
+      "summary_mode": "feed",
+      "homepage": "https://www.yna.co.kr/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 36.7332796325,
+      "key": "https://www.yna.co.kr/view/AKR20261217000500002",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
+    },
+    "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war": {
+      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+      "published_at": "2026-12-19T22:27:10+00:00",
+      "credit": "Michael Levitt",
+      "feed_rank": 0,
+      "source_id": "npr",
+      "source_name": "NPR",
+      "group": "world",
+      "summary_mode": "link_only",
+      "homepage": "https://www.npr.org/",
+      "license_url": null,
+      "source_kind": "news",
+      "score": 13.483001854722222,
+      "key": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+      "seen_at": "2026-12-20T00:58:11.193323+00:00",
+      "update": false,
+      "history": [],
+      "day": "2026-12-20"
     }
   },
   "feeds": {
     "abc-us": {
-      "ETag": "W/\"Qog9oedFTlcs7MhObdlaAA==\""
+      "ETag": "W/\"68oLV0BTwJ/jIzS681hZ1A==\""
     },
     "allafrica": {
-      "Last-Modified": "Sat, 19 Dec 2026 22:00:00 GMT"
+      "Last-Modified": "Sun, 20 Dec 2026 00:45:00 GMT"
     },
     "yonhap-world": {
-      "ETag": "1797718169483",
-      "Last-Modified": "Sat, 19 Dec 2026 22:08:29 GMT"
+      "ETag": "1797728315271",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:29 GMT"
     },
     "yonhap": {
       "ETag": "1793599478517",
       "Last-Modified": "Mon, 02 Nov 2026 06:01:54 GMT"
     },
     "yonhap-politics": {
-      "ETag": "1797718180157",
-      "Last-Modified": "Sat, 19 Dec 2026 22:08:28 GMT"
+      "ETag": "1797728309519",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:28 GMT"
     },
     "yonhap-economy": {
-      "ETag": "1797718173360",
-      "Last-Modified": "Sat, 19 Dec 2026 22:08:28 GMT"
+      "ETag": "1797728300085",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:28 GMT"
     },
     "yonhap-industry": {
-      "ETag": "1797718193145",
-      "Last-Modified": "Sat, 19 Dec 2026 22:08:29 GMT"
+      "ETag": "1797728314637",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:29 GMT"
     },
     "yonhap-society": {
-      "ETag": "1797718170665",
-      "Last-Modified": "Sat, 19 Dec 2026 22:08:29 GMT"
+      "ETag": "1797728319591",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:29 GMT"
     },
     "yonhap-health": {
-      "ETag": "1797718179265",
-      "Last-Modified": "Sat, 19 Dec 2026 22:08:30 GMT"
+      "ETag": "1797728302676",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:30 GMT"
     },
     "yonhap-culture": {
-      "ETag": "1797718191790",
-      "Last-Modified": "Sat, 19 Dec 2026 22:08:29 GMT"
+      "ETag": "1797728291646",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:30 GMT"
     },
     "yonhap-sports": {
-      "ETag": "1797718191323",
-      "Last-Modified": "Sat, 19 Dec 2026 22:08:30 GMT"
+      "ETag": "1797728316543",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:30 GMT"
     },
     "yonhap-northkorea": {
-      "ETag": "1797718196754",
-      "Last-Modified": "Sat, 19 Dec 2026 22:08:28 GMT"
+      "ETag": "1797728300282",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:28 GMT"
     },
     "rfa-ko": {
-      "ETag": "W/\"523ec-LkogOoOucjgARD8zFHNvsEjSXEQ\"",
-      "Last-Modified": "Sat, 19 Dec 2026 22:07:16 GMT"
+      "ETag": "W/\"523ec-wLKaJnUuwiBsmyly3SKdTBjiVxI\"",
+      "Last-Modified": "Sun, 20 Dec 2026 00:56:41 GMT"
     }
   },
   "observed": {
@@ -25558,8 +25434,8 @@
       "at": "2026-12-19T07:55:19.426374+00:00"
     },
     "09c47e6d6a1d383fe3e31577d22579af9f02593f2e5522d8e7b7680d66bdca54": {
-      "fingerprint": "ced8c5199de6056f1d7706ab40ee59a1dab23e434002e8272a4940a4e1768f80",
-      "at": "2026-12-19T07:55:19.426374+00:00"
+      "fingerprint": "5ed6848979f065b6e4d68456896b2c2efa97c838da0cf2ea8193c2f502f6b91a",
+      "at": "2026-12-20T00:58:11.193323+00:00"
     },
     "dc6716a02f74f25c97db3140d83ce67fda7c7adb04b13e45b7c1a784078c0ee2": {
       "fingerprint": "21235b62237d2abf5f611ba9f138894ee571838bc3f675823a14598486eb64b7",
@@ -26672,6 +26548,514 @@
     "ee6f4c6d35da5c37c4e150030bb85bc9abf0c95a0b0676cffd9c4178ad1bae17": {
       "fingerprint": "edddcebeb18a881c44b061e7e832508e2c9cbb10499deccea71d5e057db97f7d",
       "at": "2026-12-19T22:09:28.478423+00:00"
+    },
+    "c7a5ace93166dfea82a06eb79cc26fa90396a3e19ee662d54464fc73eaed76a7": {
+      "fingerprint": "9a2430f7a03fd6848771bbd741ab6034ffbaae24c50d9433748d97e8145eda0b",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "b622786d2c947b8d25d2575590e7594b2ca00fc90b581dc8c181e42be5def9ed": {
+      "fingerprint": "4c50855264cfc1a6a5ccc43bf0b76aadbec9e63cf46520bb24da147f01e4bb30",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "388ca3f830eef939aa4202b1bc44406f21b3d418deda0264a6c77545b9da140f": {
+      "fingerprint": "4bd97d9e36ba0ac2762ef786945381416e896294dfcd6bdf71525ed7f167319b",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "307c6e6916452247dbccfda1551367608716f2571f36f174e817c4bc89750987": {
+      "fingerprint": "e384302aa6c3306e9fb122ccfeb8d14016c4a35c05c88eae88b14deffacb1a28",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "04b23b63320fba3df0aa71f5c2d2776920293921b104218a3b556ab6f7f10ac9": {
+      "fingerprint": "6f75bd10521d728b5ddf5e40d525f343cd9957a3b73a48c9b18e4607b29d3718",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "1072ca45936baf53db6fcab33bd1e9deaaea386faff629ba98ad6ab48da21c0d": {
+      "fingerprint": "875ee3bdddfc1170412f2e82f73a0af81261d07444f5c6485b68e828cfa7776c",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "8ace935bb4838dbadf14cc2a54bc9b14516ae667be55d15db1c9c2f8c030c935": {
+      "fingerprint": "ec3d43350aa70e402332b914e943a30cc03b3b378eb579bdc7660ec4211a7731",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "e4abc86076a5387d1194e5e45cd7e98b94d672fe8c22f66c8382fd3ffa0d5ac3": {
+      "fingerprint": "4df37c8e7c7030845d761353d91d6a508fa62c4e7920bac32ee6956aff223a74",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "9e9a57c4264060a29fce52d8b6fb0d2126268d2470d51d3eb5838aec6b4d7699": {
+      "fingerprint": "ec82597fea384b03710b1c115568f15632f2e303f520cec39a2fa4ddaf981314",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "16b1727a37c344c62fc2f105035c22759a5f909a8452e2aa98a92ac01654dc1e": {
+      "fingerprint": "cde7adeec703c4f277b2e4e44a63acc429505bec99eb389f0ec0e0aa87ea42f5",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "2d4ab5f54e060c4feda602ef0fa6d1f8c30d9433210f423fe9c76230a782566b": {
+      "fingerprint": "49883e16f8da050c1b5e1130ec8797d5b6f99c1b18d1d320c6244e90840fe628",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "ee69c66a0002abc566accf5e61d03aae84dde54102c74df2c80f24dfa6d6d79a": {
+      "fingerprint": "38dd98683e29f1192ea3e37a1647c40a093717cb136a75fdd4d69a1bc1050e7d",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "5ac0fdce2882d03f65e00f2072432b0fbe5cf027289ffb61c92494548be23c3a": {
+      "fingerprint": "2a653f7ac98991a3f6717aeedc8cf050cf60f605fdfd3f24d6b97b1cc77a19cf",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "c232171e77fedf94c287eb69b0b8f607b314a29c2d77788ce7d37a8018f2d2b7": {
+      "fingerprint": "d27bf5b70ab3e0ba67d53c2d9af54420930b1aa8209920be35b12e87d82a650f",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "dea794853ea27e64d1285a0e71f57d1d0332d7f3c7af65f4b4e2f17c1ca9fccc": {
+      "fingerprint": "eb57554a5d8a39d3742c0d1c23fe003e9210534a7e49b9a197f934ebefa25f33",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "f69906080fa4139b3e789a51faf32d5a40308011b8d87f6c15283b59a0bbb3a4": {
+      "fingerprint": "f524710c72bbcd54c41f7251fafe2bc7076ed961b1c2660b611411303675b979",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "7ea1bad80eea9b679d3ede8d6b0a8ccae5f4fed36595fe73a7b1dca2c778cb77": {
+      "fingerprint": "1c7f614dca15ef608fe858510721fa4fa6576a9b74701cecaf55de41480cb6eb",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "de4ae2fcbc3547569231f2151a853dffcba2882462ce384903c8d907f7b663ae": {
+      "fingerprint": "62c70cbd5642893e872b2ea5bc58a397864ac9d3a4e537cf5bc2f2b4c12d0be7",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "ed7851b08c757901be4c079b86690fb646c847af3c91fe36b65ab001f14a49ed": {
+      "fingerprint": "4e18f9fa3742dab3297a63ded9383f82d4c0ccb8820d5e51233da16960ba495b",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "72d5e341cc7a7988750e473eb037cd8a28287ab6da53458887c394a74fa0fc75": {
+      "fingerprint": "96722222e49f92cdece8d9fac7b185ed58fc0babe374903993bbbc3591df5537",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "261bf8d622f012ac7218977340274bb17fc57e076a52036533c28186589b5b07": {
+      "fingerprint": "b1e52c3685fe0ad3f2b12b2001e17ab199711893c1e43e8bed840dc2ef2e7370",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "38ac89f3545f77e217379ba9bb3a7da6da80b1193ada91c8d5fd8b4c26144d73": {
+      "fingerprint": "13be28b087796c81f3f168b9a6c3192f690c85db322561ccf188fb88329e961f",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "88b2b78caa0d02a3b954768c6928a90730c22135c48b9d50dbfc0c62534af92f": {
+      "fingerprint": "b307fcc5c9923a76c4a30153ea750df5a80b8af2956870c89699fc4a09c5829d",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "46a912227503b60f44eb69101fb59ffa10eb9605e1a9473cb77ea1b47cfd7142": {
+      "fingerprint": "479796e549cccf37aaca2dfc0c8d08fe69b97791bd18968a4e8cdd64cb6109f3",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "913633e4a0110e2244fce2d6bca838f21aa35046ffe550f630b393684c6a0c8b": {
+      "fingerprint": "5b884a63cf14095a349bbff2ce529357d2d3c8964f8c9f9c7f5e40925807b63e",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "ed958b4badbc066e8d14d68c816a7e18127993cfdbdd65880f079682ac41dd8e": {
+      "fingerprint": "846ff0cba0c5713e30d2efacc08d840b145f9c77ac308d24a4227f0987134cf6",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "97011a8417cb1e1f40d60f180dfb10be265e1c91036851f49d3ad9ab4efe99a0": {
+      "fingerprint": "2d87c949ff12e80bd705073708d8aef400665973fcda2ae0a0d3cdea749526d0",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "4cbc50e44dd3dfdf6c79807b99b445a1730cae0cb28c47d933c7d8ade9be8ea1": {
+      "fingerprint": "76efc779bdec7be39b2be914918507850fd52e9df83f153c32d2982139d45b1b",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "ae0c5fc69f3d386ecee1987cba1bd0cb1eca16827ec6b4f9503b0dfe87cd9259": {
+      "fingerprint": "86c4a4aa74097de92c8df7be4e52360687d33f033efcdc2069c2eb916c097de6",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "8f9428262382b6910f0a386d37ace505053f0108a484c6ee4e669eafa45e02a7": {
+      "fingerprint": "d3306c76684bf7bb6433c5af978fc7a6c317fdaa4a3da0114a4d1b345d21239a",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "70728207c837fa7d6a0b12f3e8e9b94a2e1b695fd4cc66b6f18c833572ed2864": {
+      "fingerprint": "bb17a796d137f1be72429d909d34b9f420a649a53b0ce51218a54ef4fd9ce64c",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "c81a73034ff307383df41a32df7feb5ea7ac00267b6337b0f76f7ef5c663917d": {
+      "fingerprint": "d9d83c9d184a82a9b42f599ab92272eab3db58e23284caa6a437487dceef6489",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "dcd1428cd137ee25dad18f5d8924b3682caf86d7a79df0e4c0e31795bdf02e1f": {
+      "fingerprint": "471b10a67a6dbd8af2e9cfeff880e96c9802ece60f3ad9e26a4036de62cc38b3",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "f6ace9453770db40a8fd69a68f138847663750bb4ff323dccd9511edf8a173ba": {
+      "fingerprint": "31c15df3ac1572cff527635ca1cfc9a444c92d0222b8b5fb464cddb385056be1",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "f3d348ffe34eedecd1275ca37f65f8c3da997851e542cd0b152760c28664d786": {
+      "fingerprint": "ab1466325ed8d01cee952d206173d13653fe640d26aa77338c3a88965cb34688",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "b5dfce45256e4bf40cb7d179491c1ee1c95663ee6e6d4b7fe8a644b459e713b5": {
+      "fingerprint": "2081dfe3830741bab18e7d79ef529cf74a23cfc894ebee3108ac31b34cd39b69",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "dd2df9951ee33b4e171cb9cd26e926de46c114fd3036d627f18d9d420fe1ab01": {
+      "fingerprint": "4822c67976164dad1dd6d5bde17f0f77aa8f88730d0126fd0dff841e3f4f8dd4",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "914289f23b2da51534a365ffdceae226f44c2cbaacec30824b68874ee31f2a5b": {
+      "fingerprint": "4f1b7457384794b2824bd623811506673dfa0e22e5e3d635a30e68359451e6c2",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "58698577fa6217758a60f7ba95a3c0055c653e94f37b78d99aeb369e0ba52b7d": {
+      "fingerprint": "fb1ce641430575f88ea16a30f3272792032869b324339f7e6537346806f69cff",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "412bf9fb9c5e50fd6b0bbf909add927cb2441bca7eca8d19ae21538b2383a8b7": {
+      "fingerprint": "7338e995b11f1fc9c66a160f0d3da4a43bcbb7b50b6debc64fb98fe80a164b1e",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "446deb748be2e25cad943729eb4aa31a76539f31afe504f5a941a0a5b5f0990f": {
+      "fingerprint": "603a357e8301276504955f5f073fbbee204164295bac57ed81f14fb6d0d9f798",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "69aaf6ebf094aea001ab3304e1b8e2c9c72128cb46723fa14be882b1a62099e6": {
+      "fingerprint": "ac6065f875401fc5da26b3f7ad6b39b241ea8e8798cd559c9e10e6e342e04e2e",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "9ee83ced9aceff8ee19fc978d747c17370ee58b3b932bae552bd02c618e8bcce": {
+      "fingerprint": "e45a1db52cc4f7d3e4069005c6d02d4eeb7f2b8ee96956ba0b14ca6109c73582",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "0fb581bd1eefead71998881a3a61ec96859181dd2c83a86b0b764fc77d7fddba": {
+      "fingerprint": "ca6ebc3ded5218a74511ff35a6dfc77f78f679722751ab84e30ddf888b6e72be",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "f15aebe2dfd3bc809e22d0d161074e15d54c20f2b35cf196d210c0d7b75fdd74": {
+      "fingerprint": "3a82b405c236b25b9a6515a123e70c58c0a6715b7e2312d5f3546200f176c807",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "5a461bb5a7d82f4e72b667e076ae482f1fa7da19171a661035869b5a73b13f24": {
+      "fingerprint": "eae3261b4d15a11e9129d25fc80afebbaf4f2a7954cc95cac78f0b8266eba769",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "9499e3f1cb2fff7c88d93003fce5da04d5c45dd3f91be6e9e00853f51f6f75b7": {
+      "fingerprint": "2982c46914a360b19e00f51baf3bdac69322b8c7ac0a656f19104d4fdf155a9b",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "2abeac9cab7f0642287828bac59b6e51237959700ce078454a607bdae055ce56": {
+      "fingerprint": "157f7609d2b2e584bac2c0fd514936c276a9cba5db443d2960a1e7f19ddf2e21",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "18026b0fde131a83795571c4eaec550d70beac4874e2a3bcdf03cdc2fa985c57": {
+      "fingerprint": "c370bbf3e60a2bdc5733725c8d02997128d927d0790cfeebc0ebddd16bbba932",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "3ecbf0e703a95ed55a39f79a2086ac58151c9cd4fdb20515a4cb4e690c655783": {
+      "fingerprint": "3af53813cffa44cb80f563e827e85200863f7600b1f60b3e0168557d6636a93e",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "64adc6ddede02a6e5fc3513f373a8ec0c1897110809b0da23c2c1c2ceabd33ed": {
+      "fingerprint": "42f4fbba391aa351aab0f19a25ddacad197b3b4d41fb9c49cdc95255f209bc8f",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "3399cdd24ca9383f7bf36486018d05773c16691c566bd142061b0042a9259e89": {
+      "fingerprint": "4b2c65e200f32063a39bd981d2c164da105f113e40e18387530d825cd3acb208",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "16f3a15d5f53da3ad3ea3e660563a31678e701bfb87cbae9f2bc86cd66af892e": {
+      "fingerprint": "2982e310cd603025ca6b659ddd6796ae0d054c4e4e8db39a0e55f73e6dd89de2",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "ea66a3a0505b49ae33cc73b2916ab993e35f0439a8ce39cd382283d401b15cb5": {
+      "fingerprint": "72429ca1b04f50a590b4295ae9a0dd3301e53f845167d280f942e1f81167d77c",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "357cc63e5d95ddedfb3e7f644ad6863ac32f626f0b3fecb3969528bfb2c7fc56": {
+      "fingerprint": "881dda28b9eb59f73d2db1a8bed8d61dd1639dfa5d91f223b6da3792bbe265a7",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "fc46cc79a00f9e53e9f501b59d9c468a87a981c5f4f8b4363fb478ad1d4a65cf": {
+      "fingerprint": "81a7ffa978ebf8e83358666414fd015c2bc6e1194ddf7f57b910ca62585bb7c4",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "a7ed2f76922baa61282a67728658414fa6496f2f553ebcea2085b55721626ab1": {
+      "fingerprint": "0df6d54c28ecd036ea816e3849d94185c91c4d8b5642c2c36f9860bf4c1b00fc",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "9c13667fafbf9497aa7ee4af3a114b74f072aab28ad145421783949e25731346": {
+      "fingerprint": "aa3a6071afd02d21c3ec48781e25c42001e96194d73d9e58e56c3e61075a3417",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "bbf0bf75d748737b829b65c7bfd7a05352dd09355e3eba59d9692e0d27c19e58": {
+      "fingerprint": "65727223f770a6624b54ddb1916c65f3ee6b904264aa921d4a66b4153ca5bf62",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "f55297f03457dcd2b9c7013eec49888984f33b9a21d6fd5f6d63c0464915ddad": {
+      "fingerprint": "96ec9b0a7b7e41370b56ffc935b7aeb38426284d0b8c1946e5a8b7f3ab62b17c",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "994588dd2b4dafcb05a46957d57aedbeb9767ee7d002cce6c69c257ce0190072": {
+      "fingerprint": "4537f2aa0f84ece4a566bb1206d1ebe9dc30f46b6d701187758b5c4c633d6415",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "68fbd5a1d5c3298a666d5b9bfc23eccb9410f7507d0a3dcc186b38c50a2ffba5": {
+      "fingerprint": "2a4174a91dd30bd8d74dbc6963acb7826dcf8b21c2854a8099a1360761867149",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "9bf657d31bd80048f543e5cedaa1e5b1c07e6183d354749073e7af444b713853": {
+      "fingerprint": "42bd5fd65d51b3c7438eb18daee8df7a5188ea6b0b41ee19bb21c5c1e26e9fd9",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "e330f89da832a80a71051d07e17d6002b7f368ce67596c88045d9756a9c876e6": {
+      "fingerprint": "2d2b068e30928eaa36b43bf965c5de0a58a72e8c37aea92e77d75f68d816a079",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "f6edb79390d22a4421615b71fecc8eca913594768f9ff0ef751bc7ced997a099": {
+      "fingerprint": "87d22c65e13b2adf8983920d2a21f6fc3aec6800de65d8b3622126babf1ea112",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "149040a4ea9c42e7eca126727bb7426450a7d8f1577f44d34c6c26473bd0575e": {
+      "fingerprint": "bd4cd3e81c56547dcc4f7800aa20c88e896f0d7c04346a013988d3b5152e8297",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "16c94cf38190358ae32f8e9d1cae589aed894498070c128bb63bbc4d86cadff9": {
+      "fingerprint": "497bf895b83a2365abd06c73b33dbd2c6ba39b10b6cc689801ddc834546ed456",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "97554eb28ae9f6034f2ca305981eac4ee33a830851b66371078ff67ef6823c04": {
+      "fingerprint": "51fb594ebf70af669cc79fc35387885e4269b9a19b1382535ed2cdc706caa505",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "1a4a4bf77bd82d2b96cd53a3716ca99120e62d62f7d8201bfe16fbfe2cdac216": {
+      "fingerprint": "2ef6437775d06be18185b181ee8f0cd0b51e7cc5f2d355089ff55fb1c459420d",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "40fa52b41b4de68e26c8ff7df1ef48324e86df416857b4cde67796741f7dde2a": {
+      "fingerprint": "e083b41d6ee57a52f70e96324df3fa4d521faaca270b03634e00d6f9998c71b1",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "b699e561d8cfa23a43cddeae8b9f5c94791eed106b7e0c70f578560cf0b9ca5a": {
+      "fingerprint": "34f3afb7cbe8f6668f6ab69f85f70d99c2a20d07effd829448df181a68afe4cd",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "33de1e5a7128b99eeeee57087f6d179c68a8dc6f8edf3883728162451db71f31": {
+      "fingerprint": "86913f8c7e82635ceb3b8bf71b71d86adedbc61a3d4475480b0448040e138184",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "b2d0acb5554511a36ada7c862654510426ff9d28611de0a9f46d83e135034201": {
+      "fingerprint": "9d600d6cf9adbe68e79ce45750925e0dbe3cca80d78690707af3d12d24153807",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "d7a6ae818b0ab463b76305d95331d5cd86d34de07a9f3be6eff7582690e9b2fa": {
+      "fingerprint": "e47e0429d71780bf5f698dbe09ee56f6e3dba533259668df8bf815fff2ff1457",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "6bc43a766edf99c8f9dec6f4c95642e897e094b84fb294e2222a5ad0357b4927": {
+      "fingerprint": "d1ef1a40f8af02c140516f2e45e5017d612a5f727794048808f08bb1ef3d9425",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "217eba900433347cdf15c9f6b0bc9b0880298c0200d0cd3a8dc45fb3dc451a3f": {
+      "fingerprint": "111c8a4fef31784a969c98c3939b96f8a767acadb51679b7e6e5ce7b611779be",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "a1041d1ec1c33de5f14d8df5a02189344371a5777cf1411bdf14af3cee8f9b8a": {
+      "fingerprint": "341128b01feecf3ce49a3c785469cd17e0018b6e416f8790544fd68b09214505",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "2e8f7201ca266576a7e28fa53753c7b54305ec3fe55db85cb47145f0a18e6dfd": {
+      "fingerprint": "749cecb308e71cff586cdbfa1fac2e35208114bf981ecc405088c030a802b730",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "a6b0d068b09a380b999563c6e3886735007c16c4667044959b6c2beb82b01dd0": {
+      "fingerprint": "13e48edead0822171cfe8036e132598f0debe78b3a93e03260d87d72aa7d8e47",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "e65435cd13ea01323725eec24210265f075912d6787d1774cf2f365fa0560e8a": {
+      "fingerprint": "76e4b539e012017ddc7e513f8223133e5693db1474f2bce2076479abe3e75af5",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "f7e00a3f2b68844339b08f78a78a1699e5c9a7fa85780c4c7dde1d440a0dc358": {
+      "fingerprint": "3a77c559f0b37f4c4800055705ac052d4761b1544785a2ecb44e144f5feb80b9",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "0199b8b7da55cef5e3b2294760479c505f3334b08db61224fa553618e3866f5c": {
+      "fingerprint": "70f3ec9d4d0c3edf97c30f8d327b43314cdce7a3e7e21eb93dc4871c9ff6a383",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "a2d3103a455f441121b59564da22da923a845ca35e3c574af15ea9a2d3ed6511": {
+      "fingerprint": "02d310938ccf4131f93e0c6f402a9c288ddca6c62834e8c3d556ab1ace344a50",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "bca78e0b1c852c2d596195a677a2b9306978612620d90689de79c4e7cc86757d": {
+      "fingerprint": "2e127e35147392df2a750f2488a5533a536041131d809aa1a78d2de67aefd20a",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "9c937cfdbed24f25b6ebaf9e85ff54e52e6503def0855e3548ab215373553625": {
+      "fingerprint": "525ea536d886b9b2651b97a044f483530cf83ad742836f01f03de87db3502d08",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "d8124733bf9c980c87124982ad06ac51ee68883e02794f90223b1d966608dfc6": {
+      "fingerprint": "44cec6f1609a3a545890adc439246e433671f18d9b5a368f568f7ec1435fb65b",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "240ef518250f5fb22e03916b8806d437497703b0fe7f22990f874a7e3ee46bc5": {
+      "fingerprint": "93309b90a59afc0a9dbafb51323dd6acc58b58db59f0f6d733cd780ee9c89c85",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "8b4a391ff4d9cd21633e5fd620653c5aa7146bc9c350b4ae369d4a336da34639": {
+      "fingerprint": "f799d129cac6fb6cd0b04041d3e40c8682405aea143e66c19c11d12d27a38779",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "534ad1d88f2b5babf437bc327e055515ff157ca507e0676ba808b617e192efe1": {
+      "fingerprint": "c5a610de7ac884389198a5720a832b2d2cde9299f6790c48033b741a2443791b",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "cc732e784c945b2735e7d1bfb79d61092f934a52154179a2c2326a9d47fa15d2": {
+      "fingerprint": "1afd30e8a09322043af0cce3693c9491d0f97b8acd93f6dd06e5626e0bda2ee7",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "8f46e971f39bb53cee298d69de384fe6e4fb4694f15e7c9af3e3bf804e3145e3": {
+      "fingerprint": "bb3e3eebd44704c2e0f2652853d0e7641b557cb74fd3a57344a9a8bf66841e8c",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "8b79492fa2af2bd24de8d6c4497de2a57e52cb18510b678a65c659a3ee56254b": {
+      "fingerprint": "f106299e3c857defc52afbef7f9527b9f7980c3b4aeb332eaf68166851e5d6cc",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "fd56a959f7b01d6f60a49df3c3eac0b965225315998afed958af6aaa5e5e9c63": {
+      "fingerprint": "6d7e84e8212c0a63a62588c70ab87ab4eefe6de20b0154d0e546f09fc4d981ad",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "5bdf165f50385df01e62d6d486428dd9a125d4c99352f53e8cac300696f269b7": {
+      "fingerprint": "37905a93e119199a163960871575c4a22321d666fe08cef9119131696c442e21",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "872975a215b22a1c70a0e913945e4e3dd190d3876ac4515e11864abc16da46a6": {
+      "fingerprint": "64343b5e1bb6ea98bed6e10c04902880558a03980bc429b4b331fe91b28e376e",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "69a3522964367d19dffb6c5456e3d3660c5429a4f2a1ccfc32eebefc89afccf1": {
+      "fingerprint": "b7e8064452842895aae487c92d9e0fbd4b38f6d28d4bd508a8bba7abfd8dad2d",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "3c9b7766d26a75a063c541d7262ab0ff2d3fd29cee9637ac43fb9016ba1203a3": {
+      "fingerprint": "d6c286c00f9b732bf60943473bf6a42e31d2d476e7e4a4ccb52350dfa31d09ea",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "5deecea58135c13fc064c71466746625fbabb053fd2d05cb177cf8e59d63356d": {
+      "fingerprint": "642a4b64c35c94040d1a482c2fe0eeeedc6d80105fb85f522abb01e4983d17df",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "9e5c124ed54cfd7bb8bcc39938feaffba11a3fe19ee8781d3884f6eaf5a3bb41": {
+      "fingerprint": "3a2c5bd6b7668a696bef46292c1a201769ebc81fc105613cebbf92efb737f1b0",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "cdd53899529545c8709ab913ec9c02b9fa18e93010b6440a5555d2b36766637d": {
+      "fingerprint": "070a8988171e084768770414cf047e81b5a4a90481892b91d5f3b948dfc7cf96",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "d1d4b2f9d67e2c3b25a7d29adbc3fe4cc4d7a46dc52ff60c0ffb3bafe57d66c1": {
+      "fingerprint": "b6dc29d3b1e4c11a7d97bd55f941cd80220114c078b05620a50f21c50ee2f0f7",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "323fd98c62ef888985f95c68a892e41c2e8524840fd4623efcbe2d2c23cd9786": {
+      "fingerprint": "30e73fae5acc68d3aa68e206988064443115d5de50bd3d9c58a070ebef07001a",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "db8020ba46a9e181f353f507a769580b3d2237c081a65c50fc9d4158dadd23cd": {
+      "fingerprint": "0ad04a9d54fa2d92d6a1f0d0d8cd82446507f0a3c9c3c381da5f6ffb4463f7be",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "9278e6683e912060c4e672d12094b65f8ff05c862a6e4204c032f54d041a99a9": {
+      "fingerprint": "5a0e3540e90899b8d062300e2e61fef206e1051e06f36323d10be1615f0493bf",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "fe89b48410e0ea96d7ad183f2159b2a7f54b40a4f652be0dec49eacfc6e0c8f6": {
+      "fingerprint": "3f4c947fb9fe806def2f59cf78c66acc613ea720579f9298db1c0b54b29e8f94",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "85f9103dd7d5fc306562a58014ca08d812bc83e45f675ff6030ed99a1435bb69": {
+      "fingerprint": "5469ba9b8cc3c81b3ce11aa0ddb3f6bb1f1c26cd4e475a5ec0f04685be0e433a",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "f7255530f8f020d7dacde63805cde35411cd8871d9c905742ad2020ec8b2d448": {
+      "fingerprint": "7996e8a53449e28a092a671062b4437f73b976c96be2c915fe5330ab481b67fc",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "d939d7d02ede825d62e14db67a03b0271bb7d1a61984d03c113e173054ae4ced": {
+      "fingerprint": "0b95bb188310f293e9597646ebb005212f1b5202f69a4db40739fe418a9ead40",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "d7bf2043ed7e1e1fb5426ccd2084d531a06824ce9d14f4fdcabc43ca5ebd6757": {
+      "fingerprint": "c65c49536bbff38ae34a9c9de0da2b72440bfeda6595f5ec31b8904f19843a0c",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "3b52bc6a423f1e9c7c4af5617ca5dac4b282cbaa85ff6e717ac51d45cd1c08c6": {
+      "fingerprint": "6986a0db77e815db1961cc8c2a83d9de07e28fbc89310d6279ff6016128fa10d",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "d9b5f1d54d8f3c7c6e26f98cee5f88fdafc8c40e5a8d7762788b31a5bb9f5345": {
+      "fingerprint": "6294a956010e88511f05783887498f36b9199290f042740e5f4a97f44eaf5516",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "884de09fa8e5d5eb8cd086b53a5cd1d93ffd0f56475c660735138ebb031895a4": {
+      "fingerprint": "956584451a876894b7ab9324cc1f34574b1393cb835e6858caf218a6aa1ea837",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "63ff9b678d844fedef15649347891c38fafceec4302fa2b36f67f89764601368": {
+      "fingerprint": "03a5cb60e66b8ff434c5e5361856f29e36e8f3f5cad7ae6747815bead6769f5f",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "d74bb6d9d65d68d4385eb30073bbf3a0655e0d2c5e55394f253ff6ffaf85a776": {
+      "fingerprint": "4d09a0fa26fe628e136fced108666dcfb14e0f3a7a582dc3a0e17750147a79dc",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "f0768e2cf6b50db81d4049908b37f97cae7efa6889c351f0b0b1c7cd16e27d2a": {
+      "fingerprint": "4d2908c7ff6194d0f0c1cb3b810ed27df9d92f87417db9a46c7fd952a4c085ff",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "b112be767e12ada0bb2b27f24ee6119ceb48e3a9c645baaf75f482e186db1718": {
+      "fingerprint": "a3a280b8b86a998369bfadffca0428398db6fe53c135ed584fc91992846af0fd",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "a01b1f8802a0129c559bf1893642a261e5c17a4efe5a30734b3ad98828922a8b": {
+      "fingerprint": "1ba7f9dfc408afbd1dd04f9e7c2c0a3e77cf0ab5d523a0d30fb82929a160b2fa",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "9df899f47a171cae855f1c714627d77baf8b3d747a9357f455dc02cdbdd48671": {
+      "fingerprint": "ae4a90254b400f7a6ac7c446691e2a78e78660076eb6b4cb7bcef82669373281",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "c6707c09a065f1a07f29463e9432ffd6b726f97509c4cb826c8697ec1e977fec": {
+      "fingerprint": "49999a6d743f49c8d974ce192ecf3e0ea655eb24ca3062c8fc6dc2bd6742d8bb",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "56eb604242f845eb5a4fb32fa29b38e3119639ac82b48856ce34b34665777ae4": {
+      "fingerprint": "fbcdbbc47c7d973a6f9263481601e97f638705f7946facaf02ed1e035c5995bb",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "739640f54900fd4a938db928dbde318095c13dcb0ede72a703497a438b042468": {
+      "fingerprint": "75960dbab0eeb9d5ef293556475915c87d86183caaff4cab4850a2f5f62ec238",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "6ee15472e98ca09561c934b3985b25c1f79f23a523819c94d4567d4b3d4a46a0": {
+      "fingerprint": "70211ddd6acef7ec4bd641d2a16ddfb2db6d03c59600293c8fef39fb332d901c",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "39d886654f6f5dce6085590fe9e1d5806ee9653180cc89e482a2a499d14c92ac": {
+      "fingerprint": "9079ac902aaf5366306eb3e8a185827443278b49b1bfacf15a6fb485ef1eb99f",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "ac7532652a6fd79665417c06984a5bba636ad189e8d72899902c22247f26988a": {
+      "fingerprint": "fc4afe93c01ecef24d435504c8f8d5adbb41e53e3ddd2b88ddf73db161132a9f",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "91bcd49187b6abcc7d526f933e2f61934f91e38e4f5ba0d91eefd72c868e0c27": {
+      "fingerprint": "36868d9961b3c52f33f50322daeb8f904c151c9b3f75b02f60a81d9b71c47bd3",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "b13a3a0c04fe072804c71b1087dec9a1afc749a5053081b6124805058922e69d": {
+      "fingerprint": "da7865d56e9fefe8729d61f9d4b71f859833464608b4a580dc22deed820cef76",
+      "at": "2026-12-20T00:58:11.193323+00:00"
+    },
+    "72025fe71b683f9d3890619b8262b4cb554799f987e10c2a0ba0a6df56016437": {
+      "fingerprint": "79d60736046535acbfe34d1e027702b61c60fd0ec774ebabe8fd12cfc4da0c1b",
+      "at": "2026-12-20T00:58:11.193323+00:00"
     }
   }
 }

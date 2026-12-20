@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-20 07:09 KST
+갱신: 2026-12-20 09:58 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -9,6 +9,12 @@
 > 4년 넘게 미궁에 빠진 미국 연방대법원의 '낙태권 폐기' 판결문 초안 유출 사건을 둘러싸고 연방대법원과 법무...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220000700072>) · 2026-12-20 01:12 KST · 작성·제공: 임수정
+
+## 호르무즈 물류 차질이 부른 두바이의 '성탄트리 공수작전'
+
+> 이란 전쟁 장기화로 호르무즈 해협의 해상 물류에 차질이 빚어지면서 아랍에미리트\(UAE\) 두바이 기업들이 크리스...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220006600009>) · 2026-12-20 07:20 KST · 작성·제공: 김아람
 
 ## \[특파원 시선\] 내년 G7 정상회의도 트럼프 리조트서 열릴까
 
@@ -33,6 +39,18 @@
 > 미국 연방항공청\(FAA\)이 항공관제사 업무 일부를 인공지능\(AI\)으로 대체하는 방안을 내부적으로 검토 중인 ...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220001800072>) · 2026-12-20 02:51 KST · 작성·제공: 임수정
+
+## 흥남철수 美항해사 "무기는 총 한정뿐…韓피란민들은 차분했다"
+
+> "우리 배 승조원은 고작 48명뿐이었고, 가진 무기라고는 선장님 금고에 들어있던 총 한 자...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220012200072>) · 2026-12-20 09:10 KST · 작성·제공: 김연숙
+
+## 흥남바다 건넌 아이와 항해사…백발돼 76년만에 美서 재회
+
+> 1950년 12월, 한겨울 흥남항을 빠져나온 여덟살 소년은 백발이 성성한 80대 노인이 됐...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220012500072>) · 2026-12-20 09:10 KST · 작성·제공: 김연숙
 
 ## \[르포\] "휴가 갈 돈도 없어 거리로"…성탄방학 첫날 파리서 '생활비 시위'
 
@@ -66,6 +84,7 @@
 
 ## 다른 매체의 원문
 
+- [Rare reporting from inside Sudan's Darfur region amid civil war](<https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war>) · NPR
 - [Ecuador searches for the missing after heavy rains turbocharged by El Niño](<https://abcnews.com/International/wireStory/ecuador-searches-missing-after-heavy-rains-turbocharged-el-139062389>) · ABC News 미국
 - [Small crowds defy bans on cost-of-living protests as France deploys 70,000 police](<https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss>) · The Christian Science Monitor
 - [Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions](<https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423>) · ABC News 미국
