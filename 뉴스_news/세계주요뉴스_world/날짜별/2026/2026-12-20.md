@@ -1,8 +1,20 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-20 15:20 KST
+갱신: 2026-12-20 22:19 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 브뤼셀, 에너지 효율 낮은 주택에 물가 연동 임대료 인상 불허
+
+> 벨기에 수도 브뤼셀에서는 앞으로 에너지 등급이 낮은 주택의 경우에는 임대료를 물가와 연동해 올리지 못하게 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220048100098>) · 2026-12-20 18:42 KST · 작성·제공: 현윤경
+
+## 中사회과학원 부원장 "내년 경제성장률 4.5∼4.6% 전망"
+
+> 중국의 국책 연구기관인 사회과학원 고위 관계자가 내년 중국 경제가 올해와 비슷한 4.5∼4.6%의 성장률을...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220055100083>) · 2026-12-20 21:11 KST · 작성·제공: 한종구
 
 ## 인도 탄광 폭발 사고 사망자 50명으로 늘어…8명 매몰 추정
 
@@ -21,6 +33,12 @@
 > 이란 전쟁 장기화로 호르무즈 해협의 해상 물류에 차질이 빚어지면서 아랍에미리트\(UAE\) 두바이 기업들이 크리스...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220006600009>) · 2026-12-20 07:20 KST · 작성·제공: 김아람
+
+## 美, 한국·일본·대만 등 47곳 수출통제 명단에…메가스피드 동남아 계열사도
+
+> 미국이 중국의 인공지능\(AI\) 반도체 우회 수입을 차단하기 위해 한국, 일본, 대만 등의 유통업체와 클라우드 서비스 업체를 제재 대상에 추가했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261220/135234745/1>) · 2026-12-20 22:18 KST
 
 ## \[특파원 시선\] 내년 G7 정상회의도 트럼프 리조트서 열릴까
 
@@ -74,6 +92,12 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220001700081>) · 2026-12-20 02:45 KST · 작성·제공: 김정은
 
+## 佛 시위 중 기물파손 '연대 배상' 법안, 2월 하원 심의
+
+> 전국적인 시위 가운데 발생한 약탈과 폭력 행위로 몸살을 앓은 프랑스에서 기물을 직접 파손하지 않아도 해당 무...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261220054500081>) · 2026-12-20 21:06 KST · 작성·제공: 김정은
+
 ## 中 AI 베끼기에 칼빼든 앤트로픽…"기술격차 불과 6∼12개월"
 
 > 인공지능\(AI\) 모델 '클로드' 개발사 앤트로픽이 중국의 자사 모델 베끼기 차단에 나섰다.
@@ -104,6 +128,12 @@
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/20/gwanghwamun-christmas-market/>) · 2026-12-20 11:36 KST · 작성·제공: 서울-이애리 nk@rfa.org
 
+## 한국 목욕탕에서 문득 북한을 떠올린 이유
+
+> 서울 서대문구의 숯가마 찜질방을 찾아 뜨끈한 숯가마에서 땀을 빼고 고구마와 가래떡을 구워 먹는 한국의 목욕 문화를 체험한다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/20/south-korean-sauna-north-korean-memories/>) · 2026-12-20 17:01 KST · 작성·제공: 서울-조미영 nk@rfa.org
+
 ## 사표 던진 구글 연구원의 경고…“AI 체르노빌 사태 올 수도”
 
 > 통제 불가능한 인공지능\(AI\)에 대한 공포가 커지는 가운데 AI 기술이 옛 소련의 체르노빌 원전 사고와 맞먹는 대형 참사를 초래할 수 있다는 경고가 제기됐다.
@@ -119,9 +149,12 @@
 ## 다른 매체의 원문
 
 - [Rare reporting from inside Sudan's Darfur region amid civil war](<https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war>) · NPR
+- [Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine](<https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829>) · ABC News 미국
 - [Ecuador searches for the missing after heavy rains turbocharged by El Niño](<https://abcnews.com/International/wireStory/ecuador-searches-missing-after-heavy-rains-turbocharged-el-139062389>) · ABC News 미국
 - [Small crowds defy bans on cost-of-living protests as France deploys 70,000 police](<https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss>) · The Christian Science Monitor
+- [Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks](<https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172>) · ABC News 미국
 - [Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions](<https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423>) · ABC News 미국
+- [Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts](<https://abcnews.com/International/wireStory/free-brazilian-gym-offers-workouts-whey-protein-dignity-139071171>) · ABC News 미국
 - [Zapatistas join Mexico’s searching mothers in historic march for the disappeared](<https://abcnews.com/International/wireStory/zapatistas-join-mexicos-searching-mothers-historic-march-disappeared-139068126>) · ABC News 미국
 - [Romanian president blames Russia for drone attacks against 3 ships in Black Sea](<https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914>) · ABC News 미국
 - [5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina](<https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309>) · ABC News 미국
