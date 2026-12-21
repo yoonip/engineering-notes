@@ -1,8 +1,14 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-21 11:05 KST
+갱신: 2026-12-21 17:55 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 中, 美상원 반도체 수출통제법 통과에 반발…"단호히 조치할 것"
+
+> 중국 정부가 자국의 첨단 인공지능\(AI\) 장비·기술 접근을 막는 미국 의회의 수출통제법 입법을 '불법 제재...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221145300083>) · 2026-12-21 17:16 KST · 작성·제공: 정성조
 
 ## '무장해제' 반발 헤즈볼라 반정부 시위 중 총격…최소 2명 사망
 
@@ -27,6 +33,18 @@
 > 최근 발생한 대규모 탄약 공장 폭발 사건의 원인을 조사하고 있는 세르비아가 진상 규명을 위해 국제 사회의 지원...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221052300009>) · 2026-12-21 10:51 KST · 작성·제공: 현영복
+
+## \[영상\] 간쑤지진 현장서 책 발견하고 감격…"쇼 아니냐" 中 네티즌 비판
+
+> \(서울=연합뉴스\) 중국 당국이 지진으로 62명이 숨진 피해 현장에서 마르크스·엥겔스 선집을 발견하는 영상을 공개했다가 보여주기식 연출이라는 비판...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221141500704>) · 2026-12-21 17:07 KST · 작성·제공: 진혜숙
+
+## 필리핀 대통령, 탄핵당한 부통령 후임에 코미디언출신 측근 지명
+
+> 페르디난드 마르코스 필리핀 대통령이 최근 탄핵당한 세라 두테르테 전 부통령의 후임으로 코미디언 출신 측근...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221136900104>) · 2026-12-21 16:48 KST · 작성·제공: 손현규
 
 ## "올해 크리스마스 시즌 세계 항공 여행객 역대 최다"
 
@@ -68,11 +86,33 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008902259&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-21 10:02 KST · 작성·제공: minpyo@sbs.co.kr\(김민표\)
 
+## AI에 증권투자 맡겼더니?…"몇 주 만에 3분의 1 손실"
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008903209&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-21 17:40 KST · 작성·제공: youngah@sbs.co.kr\(김영아\)
+
+## 신압록강대교 개통 뒤 북한 ‘간이통관 저가물품’ 대중 수출 2위
+
+> 북한의 11월 대중 간이통관 저가 물품 수출액이 약 1천277만 달러로 전월의 3.5배에 달했다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/21/north-korea-china-trade-yalu-bridge-exports/>) · 2026-12-21 15:30 KST · 작성·제공: 서울-김태이 kimt@rfa.org
+
 ## 우크라이나, 크림대교 또 공격…"모든 통행 완전히 중단"
 
 > 우크라이나의 새로운 공격으로 러시아 본토와 러시아가 점령 중인 흑해 크림반도를 잇는 전략적 요충지 크림대교의 통행이 완전히 중단됐다고 우크라이나 측이 20일 밝혔습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8238113.html>) · 2026-12-21 01:35 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 잠만 잘 자도 상 준다?
+
+> 칼바람에도 시민들로 가득 찬 광화문광장.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/21/seoul-winter-festival-2026/>) · 2026-12-21 17:13 KST · 작성·제공: 서울-이예진 nk@rfa.org
+
+## 올해 김정은 수행인사 1∙2∙3위, 군∙군수 관련 인사
+
+> 김정은 위원장 수행인사 상위 3명 모두 군과 군수 분야 인사라는 점에서 북한의 올해 정책적 행보가 핵∙재래식 전력 증강 등 군 관련 분야에 치우쳐져 있었다는 것을…
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/21/north-korea-kim-icbm-slbm/>) · 2026-12-21 16:46 KST · 작성·제공: 서울-목용재 moky@rfa.org
 
 ## 북한이 일본 방위력 강화에 격렬히 반응하는 이유
 
@@ -82,7 +122,10 @@
 
 ## 다른 매체의 원문
 
+- [Burundi: Burundi Denies Rebel Allegations of Drone Attacks in Eastern DR Congo](<https://allafrica.com/stories/202612210239.html>) · AllAfrica · allAfrica.com
 - [Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say](<https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126>) · ABC News 미국
+- [Philippine president names senator ally to replace ousted vice president](<https://abcnews.com/International/wireStory/philippine-president-names-senator-ally-replace-ousted-vice-139084674>) · ABC News 미국
+- [Nigeria: APC Campaign Faults Bloomberg Report, Says Atiku, Obi Have No Path to Victory](<https://allafrica.com/stories/202612210265.html>) · AllAfrica · allAfrica.com
 - [Africa: Fixing The Missing Continental Layer for Immunization](<https://allafrica.com/stories/202612200055.html>) · AllAfrica · allAfrica.com
 - [Hunger and child malnutrition worsening in Haiti, aid worker warns](<https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns>) · NPR
 - [Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate](<https://abcnews.com/International/wireStory/israeli-city-celebrates-interfaith-holiday-arab-jewish-tensions-139076267>) · ABC News 미국
