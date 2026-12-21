@@ -1,0 +1,190 @@
+Author: Yoon Il Pyung | Email: dlfvud777@naver.com | GitHub: https://github.com/yoonip
+
+XDMA 7 Series | One-DWORD Memory Write with a four-DWORD header
+===============================================================
+
+Purpose
+-------
+Reproduce an early TLAST at the generated 64-bit TX formatter boundary.
+No PCIe device, driver, root access, JTAG or bitstream is required. The
+test runs at module level. It does not simulate the entire XDMA subsystem.
+The RQ interface is internal. Please review the stimulus assumptions below.
+
+Run the unmodified module
+-------------------------
+Use an empty writable directory with a short ASCII path. Copy generate.tcl,
+minimal_tx.sv and optionally observe.sv into that directory. Use a Vivado
+2025.2 shell with the 7 Series/Zynq-7000 target installed. A 2024.1 shell
+generates the comparison version. Use a different empty directory for
+each version. Commands below are individual shell commands, not Tcl.
+
+  vivado -mode batch -source generate.tcl
+
+Check for AUDIT_GENERATED and fresh_dma_req.sv. The Tcl creates ./fresh,
+fresh.xci, fresh_dma_req.sv and normal tool logs. It uses the installed IP
+catalog, sets 15 explicit values, disables the IP cache and checks AXI-MM.
+It never opens a hardware target. Keep generated files local.
+
+  xvlog -sv minimal_tx.sv fresh_dma_req.sv
+  xelab -mt off work.minimal_tx -s check_tx
+  xsim check_tx -runall
+
+Alternative using Icarus Verilog 11.0 after IP generation
+
+  iverilog -g2012 -s minimal_tx -o check.vvp minimal_tx.sv fresh_dma_req.sv
+  vvp check.vvp
+
+Single failing vector, or the low-address control
+
+  vvp check.vvp +case=2
+  vvp check.vvp +case=1
+
+Optional Icarus waveform capture
+
+  iverilog -g2012 -s minimal_tx -s observe -o wave.vvp minimal_tx.sv fresh_dma_req.sv observe.sv
+  vvp wave.vvp
+
+Read the test output
+--------------------
+The test expects correct packets and deliberately calls $fatal if a check
+fails. In the observed unmodified versions, the full run printed six
+RESULT lines and SUMMARY mismatches=3 followed by Formatter assertion
+failed. Icarus returned 1. XSim returned 0 despite that message. Use each
+RESULT line and the SUMMARY line for the verdict. A tool error,
+a timeout, a missing RESULT line or some other mismatch is inconclusive.
+A corrected formatter should give six clean cases and SUMMARY mismatches=0.
+The number in a subset run is the mismatch count in that subset only.
+
+ID   Host DMA address    Data    Expected TX beats    Observed    TLAST
+1    000000008EFDA000    1 DW            2                2         01
+2    000000038EFDA000    1 DW            3                2         01
+3    000000038EFDA000    2 DW            3                3         001
+4    000000008EFDA000    2 DW            3                3         001
+5    00000004587C0000    1 DW            3                2         01
+6    0000000100000000    1 DW            3                2         01
+
+Cases 1 and 2 differ only in the upper address. Cases 2 and 3 use the
+same destination. Case 5 reuses the address allocated in the diagnostic
+hardware run. Case 6 tests an address exactly at 4 GiB. The low-address
+hardware run used a different actual DMA address from synthetic case 1.
+The generated 4.2 revision 2 module used here had 35,996 bytes and SHA-256
+2f81d1b7b733ea28df2aad789b5c86c444f4c31440d8b814fb7603d96f3d0a66
+Generation with 2024.1 produced 4.1 revision 29. Only the version comment
+on line 53 differed in this file. XSim 2025.2 and Icarus on Linux ran both
+source versions. 2024.1 was used for generation on Windows.
+
+Stimulus and checker
+--------------------
+Start a fresh packet after reset. Source data changes on falling edges.
+Check input and output handshakes on rising edges. The first accepted RQ
+beat contains the aligned host DMA address. The second contains a Memory
+Write descriptor, type 1, tag 0x80, length 1 or 2. The third presents the
+payload with the end marker. RQ keep is in DWORDs. For one DW the input
+mask is 01 binary on the third beat, first BE is F and last BE is 0. For
+two DW the mask is 11 binary and both byte enables are F. TX ready is tied
+high. The checker builds the expected header and valid data words, checks
+the full byte mask and TLAST on each accepted TX beat and counts beats.
+It keeps observing after TLAST to catch extra or duplicate endings. The
+fixture assumes no digest or prefixes. No stalls or packet overlap in
+this focused test. RQ stimulus was reconstructed, not captured in hardware.
+
+Waveform guide
+---------------
+stock_io.vcd was captured by observe.sv in an Icarus run of the original
+4.2 formatter. It contains testbench-facing signals only. Timescale 1 ps.
+test_id selects the case. For case 2 examine rising edges at 236, 244,
+252 and 260 ns. src_v and accept[0] mark RQ transfers. src, src_k,
+src_last and side carry data, DWORD enables, last and user fields.
+On TX read out_v, tx, valid_bytes and eop as TVALID, TDATA, TKEEP and
+TLAST. The output accepts the address and asserts eop at 252 ns while the
+RQ input accepts the payload. No output transfer occurs at 260 ns. Case 3
+shows the additional beat at 428 ns. The VCD is simulation data. The CSV
+sample numbers below refer to a separate FPGA integrated logic analyzer.
+
+Supporting records
+------------------
+stock_xsim.txt and stock_icarus.txt contain selected console output from
+the strict unmodified 4.2 run. simulation_matrix.csv and simulation_tx.csv
+contain the 30 results and all accepted output beats for five variants.
+The two simulators agreed. Both stock variants can be generated locally.
+The other rows are results of independent diagnostic changes in 4.2.
+The state_only variant changes the next-state choice at line 275. The
+end_only variant changes TLAST at line 426. The both variant combines them. For a one-DW
+payload and four-DW header, use TX_NEW for the remaining data and leave
+TLAST low on the address beat. These observations are for AMD review.
+This archive contains no edited or generated AMD source or vendor patch.
+
+hardware_matrix.csv lists archived results from the AX7015B. Each row
+identifies the bitstream by a SHA-256 prefix. A4, A4_low and A12 share
+one instrumented unmodified design. A4_low used a different driver binary
+to limit the host DMA address to 32 bits. A4, A12 and B4 used the same
+driver binary. C2H Control bit 25 was not logged at launch. B4 is a distinct locally modified
+build. C4, C8, C12 and C16 share a second unmodified instrumented build.
+Host addresses are DMA addresses from the descriptor. The buffer column
+lists bytes in increasing address order. Fatal values are cumulative root
+port AER counters before and after the individual request.
+
+hardware_windows.csv contains selected rows from four 1024-sample ILA
+captures, indexed within each run. Short column names identify probe
+values. Data and addresses are hexadecimal. Count only TX beats with both
+valid and ready asserted. K[7] alone was probed, so the entire hardware
+TKEEP mask is not directly known. TRN is a downstream FPGA boundary.
+The archived RVALID probe was inverted on the monitored path. Its raw
+value is preserved here. Samples 462-463 and 489-490 cover the DDR
+address and return data. ARBURST was not probed. Samples 511-516 cover
+the outgoing Memory Write and the downstream TRN end flag. Do not infer valid data from idle bus values.
+These earlier tests had no PCIe serial analyzer or direct RQ/state probe. These records
+are independent of this package's simulator runs.
+
+SHA256SUMS covers all other files in the archive. It can be checked in
+the extracted directory with sha256sum -c SHA256SUMS.
+
+21 December 2026 follow-up
+---------------------------
+The following four vectors use a separate testbench with its own IDs.
+To run them on an unmodified 4.2 rev 2 module, generate fresh_dma_req.sv
+as above, then run in the directory with replay_tx.sv:
+
+  xvlog -sv replay_tx.sv fresh_dma_req.sv
+  xelab -mt off work.replay_tx -s unit
+  xsim unit -runall
+
+  iverilog -g2012 -s replay_tx -o test.vvp replay_tx.sv fresh_dma_req.sv
+  vvp test.vvp
+
+ID   ILA run    Host DMA address   Length     Stock beats / required
+ 1   L12        00000000fffdf000   12 bytes          3 / 3
+ 2   L4         00000000fffde000    4 bytes          2 / 2
+ 3   H12        0000007ffffdf000   12 bytes          4 / 4
+ 4   H4         0000007ffffde000    4 bytes          2 / 3
+
+On the unmodified module I got SUMMARY mismatches=1 and a fatal assertion
+in case 4. The Icarus process exited 1 and XSim exited 0. The local
+experiment gave zero mismatches. followup_tx.txt contains the TX, RESULT
+and SUMMARY lines shared by both simulators. As in minimal_tx.sv, RQ
+inputs are reconstructed, reset separates cases and TX ready stays high.
+For 12 bytes the last RQ beat uses only its low DWORD. These internal
+stimuli and timing are assumptions for AMD review.
+
+followup_launch.csv and followup_samples.csv are from HARDWARE WITH THE
+LOCAL CHANGE, using a 24-probe ILA and an instrumented driver. These are
+separate from the 2 December A4 and B4 runs. The application used a
+page-aligned 4096-byte buffer prefilled with A5. Requested bytes matched,
+remaining bytes stayed A5. The entries show DMA addresses, not host
+physical addresses. L and H are separate Linux boots with different
+DMA address allocation. H used the iommu.forcedac=1 boot parameter.
+The board-free tests need no host reconfiguration.
+
+launch: pre is read before writing Control, start is the value supplied
+to the write, post is read after the driver's normal Status read. Bit 25
+is clear at these three points. ARBURST[1] was tied low in the netlist.
+Status and Alignments are hexadecimal. AER lists root port counters.
+samples: decimal sample indices in separate 1024-sample captures, fields
+in hex except indices. The trigger at sample 384 is ARVALID && ARREADY
+at card address 0x20000000. Probe ARBURST[0] was 1 on that edge. The two
+internal channel control taps are supplementary. The driver identifies
+C2H0. An accepted read has empty_r=0 and rready=1, because the routed
+signal is the FIFO empty flag. For TX use tx_valid=tx_ready=1.
+keep7 is TKEEP[7] only. The final upper DWORD on H4 and H12 is outside
+the advertised length. Sample 384 is not time-aligned with historical
+trigger 512. L/H did not probe RQ. All hardware measurements are internal.

@@ -1,0 +1,3 @@
+run,bytes,host_dma_hex,host_bytes_hex,control_pre,control_start,control_post,status,alignments,arburst1_netlist
+R12,12,0000007ffffdf000,2024fbef16147f3f4118fefb,00000000,00f83e1f,00f83e1f,00000001,00010140,0
+R4,4,0000007ffffde000,2024fbef,00f83e1e,00f83e1f,00f83e1f,00000001,00010140,0

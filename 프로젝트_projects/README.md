@@ -13,6 +13,7 @@
 | [Embedded validation lab](embedded-validation-lab/README.md) | RV32I CPU, Arm·STM32·ESP32 펌웨어, UART 자동화 | RTL 14회, QEMU 실행, STM32 빌드, UART 검사 10개 |
 | [FPGA validation harness](fpga-validation-harness/README.md) | FPGA 입력·출력 프레임, ADC 오류 시나리오, 검증 자동화 | RTL 64샘플, Python 오류·프레임 검사 |
 | [AX7015B DMA 검증](ax7015b-post-silicon-validation/README.md) | 실제 ILA 데이터, RAM 제어, Linux 스택 경고 | 첫 왕복 256바이트 비교, 변조 검출과 빌드 기록 대조 |
+| [XDMA의 4바이트 전송과 조기 종료](ax7015b-xdma-c2h-early-tlast/README.md) | PCIe 쓰기 요청의 주소와 데이터 경계에서 TLAST 추적 | 실물 수신값·동일 입력 재생·AMD 제보 원문과 첨부 자료 |
 | [AXI 쓰기 대기 시간 검산](ax7015b-fpga-soc-lab/README.md) | 주소 대기와 데이터 수락이 겹치는 경우 | 수정판 정상 2,016조건과 실물 필터 16개 배치 |
 | [AX7015B 부분 재구성](ax7015b-dfx-frame-accounting/README.md) | 연산 회로 교체 중 처리·폐기한 내부 프레임 | 실물 교체 4회와 오류 주입 5건, 저장 자료 반례 |
 | [HDMI 화소 오류와 화면 정지](ax7015b-hdmi-loopback/README.md) | 외부 케이블로 되받은 영상의 진행과 무결성 | 720p 영상 4개 구간, 화소 반전과 태그 고정 검출 |
@@ -74,6 +75,7 @@ These projects connect circuits, firmware, integer reference models and machine-
 | [Embedded validation lab](embedded-validation-lab/README.md) | RV32I CPU, Arm/STM32/ESP32 firmware and UART automation | Fourteen RTL runs, QEMU execution, STM32 build and ten UART tests |
 | [FPGA validation harness](fpga-validation-harness/README.md) | Input/output frames, ADC fault scenarios and automated validation | Sixty-four RTL samples and Python fault/frame checks |
 | [AX7015B DMA validation](ax7015b-post-silicon-validation/README.md) | Captured ILA transfers, RAM and kernel stack diagnostics | 256-byte round trip and a one-bit negative control |
+| [Early TLAST on a 4-byte XDMA write](ax7015b-xdma-c2h-early-tlast/README.md) | Trace the PCIe address and payload boundary on a 64-bit interface | Hardware captures, recorded-input replay and the AMD submission |
 | [AXI write progress](ax7015b-fpga-soc-lab/README.md) | Concurrent address stalls and data acceptance | 2,016 valid simulation schedules and 16 hardware filter batches |
 | [AX7015B partial reconfiguration](ax7015b-dfx-frame-accounting/README.md) | Frame accounting during module swaps | Four hardware swaps, five injected errors and offline counterexamples |
 | [HDMI errors and frozen frames](ax7015b-hdmi-loopback/README.md) | Pixel integrity and frame progression over a physical loop | Four 720p windows with bit inversion and a frozen tag |

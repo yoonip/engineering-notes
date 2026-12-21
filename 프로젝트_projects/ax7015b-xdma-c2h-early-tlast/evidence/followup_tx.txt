@@ -1,0 +1,37 @@
+Unmodified 4.2 rev 2
+TX id=1 beat=1 data=010080ff40000003 keep=ff last=0
+TX id=1 beat=2 data=2024fbeffffdf000 keep=ff last=0
+TX id=1 beat=3 data=4118fefb16147f3f keep=ff last=1
+RESULT id=1 addr=00000000fffdf000 len_dw=3 rq=4 want=3 got=3 mismatch=0
+TX id=2 beat=1 data=0100800f40000001 keep=ff last=0
+TX id=2 beat=2 data=2024fbeffffde000 keep=ff last=1
+RESULT id=2 addr=00000000fffde000 len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=3 beat=1 data=010080ff60000003 keep=ff last=0
+TX id=3 beat=2 data=fffdf0000000007f keep=ff last=0
+TX id=3 beat=3 data=16147f3f2024fbef keep=ff last=0
+TX id=3 beat=4 data=4000efce4118fefb keep=0f last=1
+RESULT id=3 addr=0000007ffffdf000 len_dw=3 rq=4 want=4 got=4 mismatch=0
+TX id=4 beat=1 data=0100800f60000001 keep=ff last=0
+TX id=4 beat=2 data=fffde0000000007f keep=ff last=1
+RESULT id=4 addr=0000007ffffde000 len_dw=1 rq=3 want=3 got=2 mismatch=1
+SUMMARY mismatches=1
+
+Local two-condition experiment
+TX id=1 beat=1 data=010080ff40000003 keep=ff last=0
+TX id=1 beat=2 data=2024fbeffffdf000 keep=ff last=0
+TX id=1 beat=3 data=4118fefb16147f3f keep=ff last=1
+RESULT id=1 addr=00000000fffdf000 len_dw=3 rq=4 want=3 got=3 mismatch=0
+TX id=2 beat=1 data=0100800f40000001 keep=ff last=0
+TX id=2 beat=2 data=2024fbeffffde000 keep=ff last=1
+RESULT id=2 addr=00000000fffde000 len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=3 beat=1 data=010080ff60000003 keep=ff last=0
+TX id=3 beat=2 data=fffdf0000000007f keep=ff last=0
+TX id=3 beat=3 data=16147f3f2024fbef keep=ff last=0
+TX id=3 beat=4 data=4000efce4118fefb keep=0f last=1
+RESULT id=3 addr=0000007ffffdf000 len_dw=3 rq=4 want=4 got=4 mismatch=0
+TX id=4 beat=1 data=0100800f60000001 keep=ff last=0
+TX id=4 beat=2 data=fffde0000000007f keep=ff last=0
+TX id=4 beat=3 data=16147f3f2024fbef keep=0f last=1
+RESULT id=4 addr=0000007ffffde000 len_dw=1 rq=3 want=3 got=3 mismatch=0
+SUMMARY mismatches=0
+

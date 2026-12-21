@@ -1,0 +1,13 @@
+Vivado 2025.2 generated formatter SHA-256
+2f81d1b7b733ea28df2aad789b5c86c444f4c31440d8b814fb7603d96f3d0a66
+XSim and Icarus Verilog, matching transcript from tb_stock_rq.sv
+
+R12 TX sample=433 data=010080ff60000003 keep=ff stock_last=0 live_last=0 bytes=8
+R12 TX sample=434 data=fffdf0000000007f keep=ff stock_last=0 live_last=0 bytes=16
+R12 TX sample=435 data=16147f3f2024fbef keep=ff stock_last=0 live_last=0 bytes=24
+R12 TX sample=436 data=4000efce4118fefb keep=0f stock_last=1 live_last=1 bytes=28
+R12 MATCH expected=28 observed=28
+R4 TX sample=432 data=0100800f60000001 keep=ff stock_last=0 live_last=0 bytes=8
+R4 TX sample=433 data=fffde0000000007f keep=ff stock_last=1 live_last=0 bytes=16
+R4 EARLY_LAST_AT_ADDRESS sample=433 expected=20 observed=16
+STOCK_REPLAY_COMPLETE R12=MATCH R4=EARLY_LAST_AT_ADDRESS

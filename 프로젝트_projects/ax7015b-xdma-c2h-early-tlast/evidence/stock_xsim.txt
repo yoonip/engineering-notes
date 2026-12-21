@@ -1,0 +1,22 @@
+TX id=1 beat=1 data=0100800f40000001 keep=ff last=0
+TX id=1 beat=2 data=2024fbef8efda000 keep=ff last=1
+RESULT id=1 addr=000000008efda000 len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=2 beat=1 data=0100800f60000001 keep=ff last=0
+TX id=2 beat=2 data=8efda00000000003 keep=ff last=1
+RESULT id=2 addr=000000038efda000 len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=3 beat=1 data=010080ff60000002 keep=ff last=0
+TX id=3 beat=2 data=8efda00000000003 keep=ff last=0
+TX id=3 beat=3 data=16147f3f2024fbef keep=ff last=1
+RESULT id=3 addr=000000038efda000 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=4 beat=1 data=010080ff40000002 keep=ff last=0
+TX id=4 beat=2 data=2024fbef8efda000 keep=ff last=0
+TX id=4 beat=3 data=0000000016147f3f keep=0f last=1
+RESULT id=4 addr=000000008efda000 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=5 beat=1 data=0100800f60000001 keep=ff last=0
+TX id=5 beat=2 data=587c000000000004 keep=ff last=1
+RESULT id=5 addr=00000004587c0000 len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=6 beat=1 data=0100800f60000001 keep=ff last=0
+TX id=6 beat=2 data=0000000000000001 keep=ff last=1
+RESULT id=6 addr=0000000100000000 len_dw=1 rq=3 want=3 got=2 mismatch=1
+SUMMARY mismatches=3
+Fatal: Formatter assertion failed

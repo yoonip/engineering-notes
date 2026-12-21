@@ -1,0 +1,107 @@
+Author: Yoon Il Pyung | Email: dlfvud777@naver.com | GitHub: https://github.com/yoonip
+
+Replay of captured RQ inputs against the unmodified 64-bit formatter
+==================================================================
+
+Question
+--------
+Does a 4-DW Memory Write with a 1-DW payload terminate at the address beat?
+R12 is the 3-DW payload control. Both destination DMA addresses exceed 4 GiB.
+The test includes the observed one-cycle stall at the formatter output.
+
+Files
+-----
+tb_stock_rq.sv      Testbench only. No vendor RTL or local RTL changes.
+stock_vectors.txt   Prebuilt, sanitized vectors for the two short captures.
+make_vectors.py     Optional converter from the public rq_capture.csv.
+
+Run from one working directory
+------------------------------
+Use a fresh directory with the three files above and the supplied generate.tcl.
+After sourcing the Vivado 2025.2 environment, generate a clean XDMA instance.
+The resulting fresh_dma_req.sv must declare design_1_xdma_0_0_dma_req.
+Do not edit that file or add a second definition of the module.
+
+  vivado -mode batch -source generate.tcl
+
+Skip that step if fresh_dma_req.sv has already been generated. The testbench
+uses a relative path to stock_vectors.txt. Keep it in the current directory.
+
+Option A. XSim
+
+  xvlog -sv fresh_dma_req.sv tb_stock_rq.sv
+  xelab work.tb_stock_rq -s stock -mt off
+  xsim stock -runall
+
+Option B. Icarus Verilog
+
+  iverilog -g2012 -s tb_stock_rq -o stock.vvp fresh_dma_req.sv tb_stock_rq.sv
+  vvp stock.vvp
+
+Optional vector integrity check with Python 3 and the public CSV
+
+  python3 -I -B make_vectors.py rq_capture.csv stock_vectors.txt
+
+The converter checks the existing file or creates it when missing. It refuses
+to overwrite a different file. SHA-256 of stock_vectors.txt with LF endings
+9c7e6bb0ad7562998fcc21e9b0988452bf7ab9445682f65e054cff86d731830a
+
+Expected observations for the investigated 2025.2 build
+------------------------------------------------------
+R12 MATCH expected=28 observed=28
+R4 TX sample=432 data=0100800f60000001 keep=ff stock_last=0 live_last=0 bytes=8
+R4 TX sample=433 data=fffde0000000007f keep=ff stock_last=1 live_last=0 bytes=16
+R4 EARLY_LAST_AT_ADDRESS sample=433 expected=20 observed=16
+STOCK_REPLAY_COMPLETE R12=MATCH R4=EARLY_LAST_AT_ADDRESS
+
+Check the final line in addition to the process exit status. R4=MATCH would
+mean this issue did not reproduce with the supplied module. A fatal diagnostic
+or missing completion line makes the comparison inconclusive.
+
+How to read sample 433
+----------------------
+The first accepted TX beat contains DW0=60000001 and DW1=0100800f.
+DW0 describes a 4-DW header and one data DW, requiring 16+4=20 bytes. At
+sample 433 the formatter accepts the RQ payload while transmitting the two
+address DWORDs. The low 32 bits of its TX bus are 0000007f, the high 32 bits
+are fffde000. Together they represent destination 0x0000007ffffde000.
+That beat completes only the 16-byte header. A formatter that asserts TLAST
+there closes the packet before the required payload. The measured local
+formatter kept TLAST low and accepted its final payload beat at sample 434.
+The registered mux presented this payload on final TX at sample 435.
+
+Capture and scope
+-----------------
+The input came from the instrumented local build, which ran on hardware.
+Only a freshly generated, unmodified formatter runs in this simulation.
+The live_last column is a reference value from the local pre-mux observation.
+Use the original build ID and generated source hash when reporting a result.
+
+The two vector windows run from sample 384 through final TX acceptance,
+inclusive. R12 covers 384..437 and R4 covers 384..435. Each window has a
+synthetic six-clock reset before the recorded idle cycles. Rising edges at
+125 MHz sample every recorded cycle. RQ VALID in the public CSV is already
+normalized. Data at invalid positions has been sanitized. The testbench
+infers RQ TKEEP from the known length. That input was not probed and is
+unused in the reviewed 64-bit path. Only the used RQ TUSER fields are
+reconstructed, byte enables in [7:0] and sequence in [27:24]. All others
+are zero. The dedicated formatter TX READY is replayed even during stalls.
+
+Each block begins with decimal payload bytes and row count. Each remaining
+line begins with a decimal sample index followed by these hexadecimal fields
+in order, separated by spaces.
+
+  RQ_DATA RQ_VALID RQ_LAST BYTE_ENABLES SEQUENCE BUS DEVICE FUNCTION
+  RESET REQUEST_TX_READY LIVE_RQ_READY LIVE_TX_VALID LIVE_TX_LAST
+  EXPECTED_DATA EXPECTED_KEEP
+
+The expected data and byte mask apply on accepted pre-mux TX beats only.
+The converter calculates them from the descriptor and RQ payload, then
+checks the valid bytes against the captured final TX data one cycle later.
+Full expected TKEEP is derived. Only final TX TKEEP[7] was probed.
+The testbench ignores the unused upper half of a 4-byte final beat.
+
+After a divergent accepted TLAST, a complete endpoint could change its
+sequence feedback or arbitration. The checker stops comparing at that edge.
+This result concerns one formatter with recorded inputs. It does not imply
+a new unmodified end-to-end transfer or a measurement of physical PCIe traffic.

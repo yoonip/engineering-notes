@@ -1,0 +1,89 @@
+TX id=12 beat=1 data=0100800840000001 keep=ff last=0
+TX id=12 beat=2 data=2024fbef8efda07c keep=ff last=1
+RESULT id=12 addr=000000008efda07c len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=13 beat=1 data=0100800c40000001 keep=ff last=0
+TX id=13 beat=2 data=2024fbef8efda07c keep=ff last=1
+RESULT id=13 addr=000000008efda07c len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=14 beat=1 data=0100800e40000001 keep=ff last=0
+TX id=14 beat=2 data=2024fbef8efda07c keep=ff last=1
+RESULT id=14 addr=000000008efda07c len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=15 beat=1 data=0100800f40000001 keep=ff last=0
+TX id=15 beat=2 data=2024fbef8efda07c keep=ff last=1
+RESULT id=15 addr=000000008efda07c len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=16 beat=1 data=010080ff40000002 keep=ff last=0
+TX id=16 beat=2 data=2024fbef8efda078 keep=ff last=0
+TX id=16 beat=3 data=0000000016147f3f keep=0f last=1
+RESULT id=16 addr=000000008efda078 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=18 beat=1 data=0100800140000001 keep=ff last=0
+TX id=18 beat=2 data=2024fbef8efda100 keep=ff last=1
+RESULT id=18 addr=000000008efda100 len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=19 beat=1 data=0100800340000001 keep=ff last=0
+TX id=19 beat=2 data=2024fbef8efda100 keep=ff last=1
+RESULT id=19 addr=000000008efda100 len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=20 beat=1 data=0100800740000001 keep=ff last=0
+TX id=20 beat=2 data=2024fbef8efda100 keep=ff last=1
+RESULT id=20 addr=000000008efda100 len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=21 beat=1 data=0100800f40000001 keep=ff last=0
+TX id=21 beat=2 data=2024fbef8efda100 keep=ff last=1
+RESULT id=21 addr=000000008efda100 len_dw=1 rq=3 want=2 got=2 mismatch=0
+TX id=22 beat=1 data=0100801f40000002 keep=ff last=0
+TX id=22 beat=2 data=2024fbef8efda100 keep=ff last=0
+TX id=22 beat=3 data=0000000016147f3f keep=0f last=1
+RESULT id=22 addr=000000008efda100 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=23 beat=1 data=0100803f40000002 keep=ff last=0
+TX id=23 beat=2 data=2024fbef8efda100 keep=ff last=0
+TX id=23 beat=3 data=0000000016147f3f keep=0f last=1
+RESULT id=23 addr=000000008efda100 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=24 beat=1 data=0100807f40000002 keep=ff last=0
+TX id=24 beat=2 data=2024fbef8efda100 keep=ff last=0
+TX id=24 beat=3 data=0000000016147f3f keep=0f last=1
+RESULT id=24 addr=000000008efda100 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=25 beat=1 data=010080ff40000002 keep=ff last=0
+TX id=25 beat=2 data=2024fbef8efda100 keep=ff last=0
+TX id=25 beat=3 data=0000000016147f3f keep=0f last=1
+RESULT id=25 addr=000000008efda100 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=112 beat=1 data=0100800860000001 keep=ff last=0
+TX id=112 beat=2 data=8efda07c00000003 keep=ff last=1
+RESULT id=112 addr=000000038efda07c len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=113 beat=1 data=0100800c60000001 keep=ff last=0
+TX id=113 beat=2 data=8efda07c00000003 keep=ff last=1
+RESULT id=113 addr=000000038efda07c len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=114 beat=1 data=0100800e60000001 keep=ff last=0
+TX id=114 beat=2 data=8efda07c00000003 keep=ff last=1
+RESULT id=114 addr=000000038efda07c len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=115 beat=1 data=0100800f60000001 keep=ff last=0
+TX id=115 beat=2 data=8efda07c00000003 keep=ff last=1
+RESULT id=115 addr=000000038efda07c len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=116 beat=1 data=010080ff60000002 keep=ff last=0
+TX id=116 beat=2 data=8efda07800000003 keep=ff last=0
+TX id=116 beat=3 data=16147f3f2024fbef keep=ff last=1
+RESULT id=116 addr=000000038efda078 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=118 beat=1 data=0100800160000001 keep=ff last=0
+TX id=118 beat=2 data=8efda10000000003 keep=ff last=1
+RESULT id=118 addr=000000038efda100 len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=119 beat=1 data=0100800360000001 keep=ff last=0
+TX id=119 beat=2 data=8efda10000000003 keep=ff last=1
+RESULT id=119 addr=000000038efda100 len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=120 beat=1 data=0100800760000001 keep=ff last=0
+TX id=120 beat=2 data=8efda10000000003 keep=ff last=1
+RESULT id=120 addr=000000038efda100 len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=121 beat=1 data=0100800f60000001 keep=ff last=0
+TX id=121 beat=2 data=8efda10000000003 keep=ff last=1
+RESULT id=121 addr=000000038efda100 len_dw=1 rq=3 want=3 got=2 mismatch=1
+TX id=122 beat=1 data=0100801f60000002 keep=ff last=0
+TX id=122 beat=2 data=8efda10000000003 keep=ff last=0
+TX id=122 beat=3 data=16147f3f2024fbef keep=ff last=1
+RESULT id=122 addr=000000038efda100 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=123 beat=1 data=0100803f60000002 keep=ff last=0
+TX id=123 beat=2 data=8efda10000000003 keep=ff last=0
+TX id=123 beat=3 data=16147f3f2024fbef keep=ff last=1
+RESULT id=123 addr=000000038efda100 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=124 beat=1 data=0100807f60000002 keep=ff last=0
+TX id=124 beat=2 data=8efda10000000003 keep=ff last=0
+TX id=124 beat=3 data=16147f3f2024fbef keep=ff last=1
+RESULT id=124 addr=000000038efda100 len_dw=2 rq=3 want=3 got=3 mismatch=0
+TX id=125 beat=1 data=010080ff60000002 keep=ff last=0
+TX id=125 beat=2 data=8efda10000000003 keep=ff last=0
+TX id=125 beat=3 data=16147f3f2024fbef keep=ff last=1
+RESULT id=125 addr=000000038efda100 len_dw=2 rq=3 want=3 got=3 mismatch=0
+SCOPE_DONE cases=26 mismatches=8
