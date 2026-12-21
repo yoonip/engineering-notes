@@ -917,6 +917,7 @@
     "products:https://blog.st.com/electronica-2026": "products:https://blog.st.com/electronica-2026",
     "products:https://blog.st.com/ganspin1102-ganspin1105": "products:https://blog.st.com/ganspin1102-ganspin1105",
     "products:https://blog.st.com/neuromorphic-tactile-systems-artifical-skins": "products:https://blog.st.com/neuromorphic-tactile-systems-artifical-skins",
+    "products:https://blog.st.com/openstlinux": "products:https://blog.st.com/openstlinux",
     "products:https://blog.st.com/physical-ai-electronica-2026": "products:https://blog.st.com/physical-ai-electronica-2026",
     "products:https://blog.st.com/rust-mems-drivers": "products:https://blog.st.com/rust-mems-drivers",
     "products:https://blog.st.com/smart-power-distribution": "products:https://blog.st.com/smart-power-distribution",
@@ -24827,6 +24828,27 @@
           "update": false,
           "url": "https://blogs.nvidia.co.kr/blog/neurips-open-models-research/"
         }
+      ],
+      "2026-12-22": [
+        {
+          "acquired_at": "2026-12-21T19:22:12.797134+00:00",
+          "acquisition_method": "공식 기술 블로그 RSS의 제목·소개",
+          "author": "David Civera",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-21T14:00:50+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-21T19:20:58.451300+00:00",
+          "group": "products",
+          "homepage": "https://blog.st.com/",
+          "key": "products:https://blog.st.com/openstlinux",
+          "source_name": "STMicroelectronics 기술 블로그",
+          "source_url": "https://blog.st.com/feed/",
+          "summary_ko": "STMicroelectronics 기술 블로그에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 비용·실행 효율 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "OpenSTLinux 7.0: New power management capabilities baked into the OS to create low-power and efficient solutions",
+          "update": false,
+          "url": "https://blog.st.com/openstlinux/"
+        }
       ]
     },
     "reports": {
@@ -32864,6 +32886,10 @@
       "group": "products",
       "key": "products:https://blog.st.com/neuromorphic-tactile-systems-artifical-skins"
     },
+    "https://blog.st.com/openstlinux": {
+      "group": "products",
+      "key": "products:https://blog.st.com/openstlinux"
+    },
     "https://blog.st.com/physical-ai-electronica-2026": {
       "group": "products",
       "key": "products:https://blog.st.com/physical-ai-electronica-2026"
@@ -34403,10 +34429,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"267a9c80eb41e114a6679e9d2332f3bee6552de26a39401ea4ea7d07b3ec1af4\""
+      "ETag": "W/\"2a1f78aa8ad6407b94b272d66bc8912c897f7e971250a09716d2333e17c7e7d3\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"52b0bff342b46dec852694205369f62fa72e34a42c6752e94652dc2c707ef1bf\""
+      "ETag": "W/\"e20901bee2b676c57450787931acee848001d88160a412b9e39349559e4d49b8\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -34426,6 +34452,9 @@
     "https://blog.python.org/feeds/posts/default?alt=rss": {
       "ETag": "\"6b218451-5ef3\"",
       "Last-Modified": "Tue, 15 Dec 2026 18:17:53 GMT"
+    },
+    "https://blog.st.com/feed": {
+      "Last-Modified": "Wed, 16 Dec 2026 14:11:48 GMT"
     },
     "https://blog.st.com/robots.txt": {},
     "https://blogs.nvidia.co.kr/blog/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout": {},
@@ -34449,12 +34478,15 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
+    "https://deepmind.google/blog/rss.xml": {
+      "ETag": "\"fta0bw\""
+    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"G2mGzQ\""
     },
     "https://developer.nvidia.com/blog/feed": {
-      "ETag": "\"8cb16232babe6bee8cd7c6a020656016\"",
-      "Last-Modified": "Fri, 18 Dec 2026 17:40:22 GMT"
+      "ETag": "\"2a3246071218e3db4f925c957eb57b5b\"",
+      "Last-Modified": "Mon, 21 Dec 2026 18:00:31 GMT"
     },
     "https://developer.nvidia.com/robots.txt": {
       "ETag": "W/\"a221012ed37e844af211105107cd5154\""
@@ -34465,10 +34497,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345e6-Mya1cy0IhosoNVg0V3A6h1eyOmE\""
+      "ETag": "W/\"345e6-cIqxxtJ5y+6RRgtGEkupGrp9QfM\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"401b7-+EY0HG9oXxZjahooFY16z6T7hK0\""
+      "ETag": "W/\"401b6-l73HYNK3M5VWZOyiZbxCnSDpTyM\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -34511,7 +34543,6 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": {},
-    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -34521,12 +34552,12 @@
       "Last-Modified": "Mon, 21 Dec 2026 02:11:01 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797845141\"",
-      "Last-Modified": "Mon, 21 Dec 2026 09:25:41 GMT"
+      "ETag": "\"1797880914\"",
+      "Last-Modified": "Mon, 21 Dec 2026 19:21:54 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797844712\"",
-      "Last-Modified": "Mon, 21 Dec 2026 09:18:32 GMT"
+      "ETag": "\"1797880941\"",
+      "Last-Modified": "Mon, 21 Dec 2026 19:22:21 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -34714,7 +34745,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"04abab81219f266820ab79103e6d04f21\""
+      "ETag": "\"03fd29ecbdebdb97eea83263189b038e0\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -34829,8 +34860,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"df1fa4a733c95b24a48432fa2dcadd95\"",
-      "Last-Modified": "Mon, 21 Dec 2026 05:40:12 GMT"
+      "ETag": "\"f034e94ec187798c5adf78b069270806\"",
+      "Last-Modified": "Mon, 21 Dec 2026 19:02:33 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -52394,6 +52425,12 @@
       "language": "en",
       "url": "https://blog.st.com/neuromorphic-tactile-systems-artifical-skins/"
     },
+    "products:https://blog.st.com/openstlinux": {
+      "fingerprint": "4ca10ef8e9020aa2d635bdcf72c306bf635abcac8aafb75b35f0ba3ef94973bc",
+      "first_seen": "2026-12-21T19:20:58.451300+00:00",
+      "language": "en",
+      "url": "https://blog.st.com/openstlinux/"
+    },
     "products:https://blog.st.com/physical-ai-electronica-2026": {
       "fingerprint": "7c97770f633dc4c7b8d1690aa32cd1d0dc240832bbb75a663ee380e3618ac95b",
       "first_seen": "2026-11-26T15:39:17.509921+00:00",
@@ -53818,6 +53855,10 @@
     },
     "st-technical:https://blog.st.com/neuromorphic-tactile-systems-artifical-skins": {
       "list_fingerprint": "d9716410881570c5a242f844ab4eece120b74cb2e47d743a20cedd530e56b181",
+      "status": "posted"
+    },
+    "st-technical:https://blog.st.com/openstlinux": {
+      "list_fingerprint": "4ca10ef8e9020aa2d635bdcf72c306bf635abcac8aafb75b35f0ba3ef94973bc",
       "status": "posted"
     },
     "st-technical:https://blog.st.com/physical-ai": {
