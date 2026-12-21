@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-21 07:24 KST
+갱신: 2026-12-21 11:05 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -21,6 +21,24 @@
 > 에마뉘엘 마크롱 프랑스 대통령이 내년 대통령 선거의 최종 일정을 앞으로 며칠 안에 결정할 것이라고 선거 주무...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221001800081>) · 2026-12-21 03:04 KST · 작성·제공: 김정은
+
+## 세르비아, 러시아 개입 의혹 탄약공장 폭발 사고 국제조사 요청
+
+> 최근 발생한 대규모 탄약 공장 폭발 사건의 원인을 조사하고 있는 세르비아가 진상 규명을 위해 국제 사회의 지원...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221052300009>) · 2026-12-21 10:51 KST · 작성·제공: 현영복
+
+## "올해 크리스마스 시즌 세계 항공 여행객 역대 최다"
+
+> 중동전쟁에 따른 연료비 급등 여파에도 올해 크리스마스 연휴 항공 여행객이 역대 최다를 기록할 전망이라고 파이낸...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221036100009>) · 2026-12-21 10:06 KST · 작성·제공: 설원태
+
+## 스페이스X, '더블 캐치' 시험발사 하루 연기…연료 누출에 중단
+
+> 스페이스X가 우주선 1·2단을 전부 회수하는 이른바 '더블 캐치' 도전을 하루 뒤로 미뤘다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261221037700075>) · 2026-12-21 09:44 KST · 작성·제공: 김경윤
 
 ## '둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록
 
@@ -46,6 +64,10 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8238116.html>) · 2026-12-21 01:44 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 스페이스X, 우주선 1·2단 모두 회수 '더블 캐치' 도전 하루 연기
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008902259&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-21 10:02 KST · 작성·제공: minpyo@sbs.co.kr\(김민표\)
+
 ## 우크라이나, 크림대교 또 공격…"모든 통행 완전히 중단"
 
 > 우크라이나의 새로운 공격으로 러시아 본토와 러시아가 점령 중인 흑해 크림반도를 잇는 전략적 요충지 크림대교의 통행이 완전히 중단됐다고 우크라이나 측이 20일 밝혔습니다.
@@ -62,6 +84,7 @@
 
 - [Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say](<https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126>) · ABC News 미국
 - [Africa: Fixing The Missing Continental Layer for Immunization](<https://allafrica.com/stories/202612200055.html>) · AllAfrica · allAfrica.com
+- [Hunger and child malnutrition worsening in Haiti, aid worker warns](<https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns>) · NPR
 - [Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate](<https://abcnews.com/International/wireStory/israeli-city-celebrates-interfaith-holiday-arab-jewish-tensions-139076267>) · ABC News 미국
 - [A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand](<https://abcnews.com/International/wireStory/water-crisis-amazon-tests-brazils-reliance-hydropower-data-139073026>) · ABC News 미국
 - [Hezbollah supporters stream into Beirut for anti-government protest](<https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest>) · NPR
