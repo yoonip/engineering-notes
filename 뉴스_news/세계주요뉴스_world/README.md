@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-22 03:57 KST
+갱신: 2026-12-22 10:26 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -9,6 +9,18 @@
 > 2027년 미국 물가는 에너지 충격 완화와 긴축 통화정책의 영향으로 오름세가 둔화하겠지만, 미 연방준비제도\(...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261222005100072>) · 2026-12-22 03:49 KST · 작성·제공: 김연숙
+
+## 中매체 "美 반도체 수출통제법은 종이호랑이…韓 자율성 지켜야"
+
+> 미국 의회가 중국에 대한 인공지능\(AI\) 반도체 수출 통제 강화 방안을 통과시키자 중국은 미국의 조치가 실효성...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261222048000009>) · 2026-12-22 09:37 KST · 작성·제공: 이상현
+
+## 첫 단추 끼운 스페이스X '더블 캐치'…1단 추진체 귀환 성공
+
+> 일론 머스크의 항공우주 기업 스페이스X가 역사상 첫 '더블 캐치'\(우주선 1·2단 동시 회수\)에 한 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261222063300075>) · 2026-12-22 10:11 KST · 작성·제공: 김경윤
 
 ## 美전문가 "삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식"\(종합\)
 
@@ -21,6 +33,12 @@
 > 미국 상원이 중국에 대한 최첨단 인공지능\(AI\) 반도체 수출 규제를 강화하는 법안을 통과시켰습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-congress-nvidia-chips-/8238469.html>) · 2026-12-22 02:47 KST · 작성·제공: voadigital@voanews.com \(최원기\)
+
+## 석유 장악해 무기고 채운 이란 군부… "제재 속 권력 이동"
+
+> 이란 군부가 제재와 전쟁 속에서 석유 판매와 인프라를 장악해 군사력을 키웠으며 그 비용을 일반 국민에 전가해 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261222056900009>) · 2026-12-22 09:57 KST · 작성·제공: 강훈상
 
 ## 美전문가 "美, 韓핵잠에 의지 없어…한미 전략적 신뢰 부족"
 
@@ -46,6 +64,18 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/world---christmas-traditions/8238481.html>) · 2026-12-22 03:04 KST · 작성·제공: voadigital@voanews.com \(이조은\)
 
+## 합의문 없이 끝난 한미 회담…미 전문가들 “통상·방위비 압박 본격화”
+
+> 지난 18일 한미 정상회담에서 도널드 트럼프 대통령이 통상 불균형과 안보를 한데 묶어 청구서를 내밀면서 무역수지 조정과 방위비 분담 문제가 향후 동맹 협상의 핵심 변수로 부상할…
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/21/us-rok-summit-experts-usfk-trade-nk/>) · 2026-12-22 08:14 KST · 작성·제공: 워싱턴-김경수 kimk@rfa.org
+
+## 미·이스라엘 정상, 22일 플로리다서 회담… 하마스 무장 해제·가자 철수 의제
+
+> 도널드 트럼프 미국 대통령이 가디 아이젠코트 신임 이스라엘 총리와 만나 이란 문제와 가자지구 휴전 방안을 논의합니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8238511.html>) · 2026-12-22 04:01 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
 ## 디자이너 한마디에…"선 넘었다" 시사회 전면 취소
 
 > 개봉과 동시에 전 세계에서 주목을 받고 있는 SF 영화 듄 파트3가 중국에서 정치적 논란에 휩싸였습니다.
@@ -58,9 +88,17 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261222/135243404/1>) · 2026-12-22 03:47 KST
 
+## 레바논, 베이루트항 폭발 사건 관련 전직 관리 9명 체포
+
+> 2020년 베이루트항 폭발 사건을 수사해 온 레바논 판사가 오랫동안 기다려 온 기소장을 냈으며, 전직 군·안보 관리 9명이 체포됐습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/beirut-port-blast-indictment/8238562.html>) · 2026-12-22 05:43 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
 ## 다른 매체의 원문
 
 - [South Sudan: Famine Projected in Three Areas of South Sudan As UN Agencies Call for Urgent Action](<https://allafrica.com/stories/202612210766.html>) · AllAfrica · allAfrica.com
+- [Homicides in Jamaica on pace to fall below 500 for 1st time since 1989](<https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491>) · ABC News 미국
+- [How Estonia guards against becoming the next Ukraine](<https://www.csmonitor.com/World/Europe/2026/1221/estonia-narva-russia-language-ukraine-invasion-citizens?icid=rss>) · The Christian Science Monitor
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
