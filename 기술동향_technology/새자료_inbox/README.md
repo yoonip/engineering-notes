@@ -1,24 +1,22 @@
 # 기술 동향 새 자료
 
-반영: 2026-12-17 19:25 KST
+반영: 2026-12-22 18:26 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## AI 브리프 · 2026년 12월호
+## 국가 첨단기술 보호 동향과 대응 전략
 
-기존 자료의 소개 내용이 갱신되었습니다.
+> 미·중 기술패권 경쟁이 심해지면서 반도체, 인공지능\(AI\), 양자, 첨단소재처럼 민간과 군사 분야에서 함께 쓰이는 이중용도 기술이 늘고 있습니다. 기술은 도면,…
 
-> 목차: 정책·법제 ▹ 미국 중간선거 쟁점으로 떠오른 데이터센터 규제와 전력비 부담 ▹ 미국, AI 반도체 수출과 원격 접근 통제하며 공급망…
+출처: [KISTEP 기술동향브리프](<https://www.kistep.re.kr/>) · [원문](<https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&list_no=94971&act=view>) · 공식 페이지 표기일: 2026-12-22
 
-출처: [SPRi AI 브리프](<https://www.spri.kr/>) · [원문](<https://www.spri.kr/posts/view/24050?code=AI-Brief>) · 공식 페이지 표기일: 2026-12-17
+[발행 기관의 PDF](<https://www.kistep.re.kr/boardDownload.es?bid=0031&list_no=94971&seq=1>)
 
-[발행 기관의 PDF](<https://www.spri.kr/download/23935>)
+가져온 시각: 2026-12-22 18:26:32 KST
 
-가져온 시각: 2026-12-17 19:24:38 KST
-
-수집 경로: [공식 목록·피드](<https://www.spri.kr/posts?code=AI-Brief>) · 방법: 공식 간행물 목록·상세 목차
+수집 경로: [공식 목록·피드](<https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&cg_code=C03>) · 방법: 공식 기술동향브리프 목록·소개문
 
 개요: 공식 한국어 소개 발췌
 
