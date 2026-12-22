@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-23 01:46 KST
+갱신: 2026-12-23 06:58 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -10,9 +10,27 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223001200071>) · 2026-12-23 01:35 KST · 작성·제공: 백나리
 
+## 뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓
+
+> 22일\(현지시간\) 미국 뉴욕증시가 지난 4거래일간의 상승세를 마감했다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223009800072>) · 2026-12-23 06:35 KST · 작성·제공: 김연숙
+
+## 대중 수출통제 강화에 美기술주 휘청…반도체지수 장중 6%대↓
+
+> 중국의 첨단 인공지능\(AI\) 기술 접근을 제한하기 위한 수출통제 강화 법안이 미국 의회를 통과하면서 22일\(...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223006800072>) · 2026-12-23 05:19 KST · 작성·제공: 임수정
+
 ## 뉴욕증시, 반도체 수출통제법 통과에 혼조 출발
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223000300009>) · 2026-12-23 00:01 KST · 작성·제공: 국제뉴스공용1
+
+## 美 수출통제 불똥, AI 데이터센터 관련주 강타
+
+> 미국의 대중 수출통제 강화 충격이 22일\(현지시간\) 인공지능\(AI\) 클라우드와 광통신, 냉각장비 등 AI 데이...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223010900009>) · 2026-12-23 06:37 KST · 작성·제공: 정주호
 
 ## 美 칩통제법에 글로벌 파장…中 보복 예고, 유럽·日 강력 반발
 
@@ -26,11 +44,39 @@
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8238807.html>) · 2026-12-23 00:29 KST · 작성·제공: voadigital@voanews.com \(조상진\)
 
+## 뉴욕증시, 美반도체 수출규제-엔비디아 강등에 일제히 하락
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261223/135251724/1>) · 2026-12-23 06:47 KST
+
 ## 미국, ‘중국 대리 활동’ 중남미 인사 9명 비자 취소
 
 > 미국이 중남미 지역에서 중국을 대신해 활동하며 미국의 이익을 훼손한 혐의로 벨리즈, 자메이카, 파나마, 트리니다드토바고 출신 전직 관리와 기업인 등 9명의 비자를 취소했습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-trump-visas/8238822.html>) · 2026-12-23 01:21 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 젤렌스키 "우크라 개발 탄도미사일로 러 군사 목표물 첫 타격 성공"
+
+> 우크라이나가 자체 개발한 탄도미사일로 러시아 군사 목표물을 처음 타격하는 데 성공했다고 볼로디미르 젤렌스키 대통령이 밝혔습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-russia-ukraine/8238915.html>) · 2026-12-23 04:04 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 북 여성 노동자, 러시아 산업 전반 파견 확대
+
+> 그동안 러시아에 벌목장과 건설 현장 등에 남성 중심의 북한 노동자가 많았다면, 최근에는 식품 제조, 봉제, 축산, 건설 등 다양한 산업 전반으로 북한 여성 노동자들의 파견이…
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/22/nk-women-worker-russia-internship-sanctions-human-rights/>) · 2026-12-23 06:30 KST · 작성·제공: 워싱턴-노정민 nohj@rfa.org
+
+## 트럼프 제안에도 계속되는 침묵…미북 회담 ‘안갯속’
+
+> 도널드 트럼프 미국 대통령의 거듭된 대화 제안에도 북한의 무응답 기조가 계속되고 있다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/22/us-north-korea-2027-summit-prospects-dim/>) · 2026-12-23 03:48 KST · 작성·제공: 워싱턴-김경수 kimk@rfa.org
+
+## 네타냐후 “美 없이 이란 공습 준비, 아이젠코트가 취소” 진실 공방
+
+> 22일\(한국 시간 23일\) 미국 플로리다주 팜비치 마러라고 리조트에서 열릴 도널드 트럼프 미 대통령과 가디 아이젠코트 이스라엘 신임 총리의 첫 정상회담을 앞두고 아이젠코트 총리와 베냐민 네타냐후…
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261223/135250928/2>) · 2026-12-23 04:30 KST
 
 ## 북한의 ‘짝퉁 헬로키티’가 보여주는 것
 
@@ -41,9 +87,11 @@
 ## 다른 매체의 원문
 
 - [Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile](<https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534>) · ABC News 미국
+- [Gift for a US reporter: The inside scoop on Ukraine’s Christmas Eve special](<https://www.csmonitor.com/World/Europe/2026/1222/ukraine-carol-of-the-bells-christmas-shchedryk?icid=rss>) · The Christian Science Monitor
 - [As famine looms, the people of the world's youngest nation are losing hope](<https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan>) · NPR
 - [Nigeria: 2027 - We'll Back Candidates Committed to Protecting Lives - Northern Christians](<https://allafrica.com/stories/202612220523.html>) · AllAfrica · allAfrica.com
 - [Thousands cheer as sun rises over Stonehenge, marks return of longer daylight hours](<https://abcnews.com/International/wireStory/thousands-cheer-sun-rises-stonehenge-marks-return-longer-139119165>) · ABC News 미국
+- [Landslide kills at least 23 in Peru as El Niño brings heavy rains](<https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392>) · ABC News 미국
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
