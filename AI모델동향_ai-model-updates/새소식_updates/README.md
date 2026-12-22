@@ -1,18 +1,30 @@
 # 모델 발표
 
-반영: 2026-12-15 14:35 KST
+반영: 2026-12-22 10:47 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
-## DeepSeek-V4.1-Flash-1214 Update
+## Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
 
-DeepSeek의 모델 관련 공식 발표입니다. 공개 제목·소개에서 평가·비용·실행 효율 주제를 다룹니다.
+OpenAI의 모델 관련 공식 발표입니다. 공개 제목·소개에서 보안 주제를 다룹니다.
 
-출처: [DeepSeek](<https://api-docs.deepseek.com/>) · [원문](<https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update>) · 발표일: 2026-12-14
+출처: [OpenAI](<https://openai.com/>) · [원문](<https://openai.com/index/introducing-gpt-6-2-cyber>) · 발표일: 2026-12-21 09:00 KST
 
-가져온 시각: 2026-12-15 14:33:00 KST
+가져온 시각: 2026-12-22 10:45:45 KST
 
-수집 경로: [공식 목록·피드](<https://api-docs.deepseek.com/updates/>) · 방법: 공식 목록·공개 소개문
+수집 경로: [공식 목록·피드](<https://openai.com/news/rss.xml>) · 방법: 공식 RSS·Atom의 제목·소개문
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Introducing Claude Opus 5.6 and Claude Sonnet 5.6
+
+Anthropic의 모델 관련 공식 발표입니다. 공개 제목·소개에서 코딩 주제를 다룹니다.
+
+출처: [Anthropic](<https://www.anthropic.com/>) · [원문](<https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6>) · 발표일: 2026-12-21
+
+가져온 시각: 2026-12-22 10:45:46 KST
+
+수집 경로: [공식 목록·피드](<https://www.anthropic.com/news>) · 방법: 공식 목록·공개 소개문
 
 개요: 제목·공개 정보에 따른 한국어 안내
 
