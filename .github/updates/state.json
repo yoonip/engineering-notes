@@ -13,6 +13,7 @@
     "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1910800&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=": "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1910800&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=",
     "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1914090&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=": "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1914090&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=",
     "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1915150&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=": "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1915150&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=",
+    "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1917440&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=": "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1917440&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=",
     "industry:https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings": "industry:https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings",
     "industry:https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module": "industry:https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module",
     "industry:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team": "industry:https://www.nasa.gov/centers-and-facilities/johnson/reliable-robots-meet-johnsons-dexterous-robotics-team",
@@ -83,6 +84,7 @@
     "models:https://www.anthropic.com/claude-haiku-5-5": "models:https://www.anthropic.com/claude-haiku-5-5",
     "models:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": "models:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "models:https://www.anthropic.com/claude-sonnet-5-5": "models:https://www.anthropic.com/claude-sonnet-5-5",
+    "models:https://www.kimi.com/en/blog/kimi-k3-2-flash": "models:https://www.kimi.ai/blog/kimi-k3-2-flash",
     "papers:https://arxiv.org/abs/1507.04300": "papers:https://arxiv.org/abs/1507.04300",
     "papers:https://arxiv.org/abs/1607.02174": "papers:https://arxiv.org/abs/1607.02174",
     "papers:https://arxiv.org/abs/2308.07266": "papers:https://arxiv.org/abs/2308.07266",
@@ -1132,6 +1134,7 @@
     "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000",
     "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94918&mid=a10306040000": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94918&mid=a10306040000",
     "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94944&mid=a10306040000": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94944&mid=a10306040000",
+    "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94971&mid=a10306040000": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94971&mid=a10306040000",
     "technology:https://www.spri.kr/posts/view/23959?code=AI-Brief": "technology:https://www.spri.kr/posts/view/23959?code=AI-Brief",
     "technology:https://www.spri.kr/posts/view/24022?code=magazine": "technology:https://www.spri.kr/posts/view/24022?code=magazine",
     "technology:https://www.spri.kr/posts/view/24023?code=AI-Brief": "technology:https://www.spri.kr/posts/view/24023?code=AI-Brief",
@@ -1710,6 +1713,27 @@
           "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
           "update": false,
           "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+        }
+      ],
+      "2026-12-22": [
+        {
+          "acquired_at": "2026-12-22T09:26:40.424441+00:00",
+          "acquisition_method": "공식 보도자료 RSS; 제목의 에너지·전력 기술 주제로 선택",
+          "author": "심재욱",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-22T03:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-22T09:25:38.854307+00:00",
+          "group": "industry",
+          "homepage": "https://www.mcee.go.kr/",
+          "key": "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1917440&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=",
+          "source_name": "기후에너지환경부 에너지·전력 발표",
+          "source_url": "https://www.mcee.go.kr/home/web/board/rss.do?menuId=10598&boardMasterId=939",
+          "summary_ko": "▷ 기후부, 배터리 제조사, 유관기관 등과 에너지저장장치 보안 대응 강화 ▷ 배터리 생산시설, 통합발전소 플랫폼, 전력망 등의…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "에너지저장장치 생산부터 운영까지 민관이 함께 보안 위협에 대비한다",
+          "update": false,
+          "url": "https://www.mcee.go.kr/home/web/board/read.do;jsessionid=4Eo9Ppxv-aHraYD3cMWHIYYxLP-VcYhJiV2vPq2v.mehome1?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1917440"
         }
       ]
     },
@@ -2383,7 +2407,7 @@
       ],
       "2026-12-22": [
         {
-          "acquired_at": "2026-12-22T01:45:45.335122+00:00",
+          "acquired_at": "2026-12-22T09:25:39.672107+00:00",
           "acquisition_method": "공식 RSS·Atom의 제목·소개문",
           "author": "",
           "author_label": "RSS·Atom 표기 작성자",
@@ -2393,13 +2417,13 @@
           "group": "models",
           "homepage": "https://openai.com/",
           "key": "models:https://openai.com/index/introducing-gpt-6-2-cyber",
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/news/rss.xml",
-          "summary_ko": "OpenAI의 모델 관련 공식 발표입니다. 공개 제목·소개에서 보안 주제를 다룹니다.",
-          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "update": false,
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+          "source_name": "OpenAI 한국어",
+          "source_url": "https://openai.com/ko-KR/news/rss.xml",
+          "summary_ko": "취약점 연구와 바이너리 리버스 엔지니어링을 위한 OpenAI의 최신 사이버 보안 모델 GPT-6.2…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "Daybreak에서 제공하는 GPT‑6.2 Cyber와 사이버 보안에 중대한 영향을 미칠 수 있는 모델 소개",
+          "update": true,
+          "url": "https://openai.com/ko-KR/index/introducing-gpt-6-2-cyber"
         },
         {
           "acquired_at": "2026-12-22T01:45:46.719848+00:00",
@@ -2417,6 +2441,23 @@
           "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
           "update": false,
           "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "acquired_at": "2026-12-22T09:25:44.690712+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-12-22",
+          "date_label": "",
+          "first_seen": "2026-12-22T09:25:38.854307+00:00",
+          "group": "models",
+          "homepage": "https://www.kimi.com/",
+          "key": "models:https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "source_name": "Moonshot AI · Kimi",
+          "source_url": "https://www.kimi.com/en/blog/",
+          "summary_ko": "Moonshot AI · Kimi의 모델 관련 공식 발표입니다. 공개 제목·소개에서 추론·코딩·에이전트·도구 사용·이미지·영상 처리·비용·실행 효율 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+          "update": false,
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
         }
       ]
     },
@@ -24888,6 +24929,25 @@
           "title": "OpenSTLinux 7.0: New power management capabilities baked into the OS to create low-power and efficient solutions",
           "update": false,
           "url": "https://blog.st.com/openstlinux/"
+        },
+        {
+          "acquired_at": "2026-12-22T09:26:43.137790+00:00",
+          "acquisition_method": "공식 한국어 블로그 RSS의 제목·소개",
+          "author": "NVIDIA Korea",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-15T00:38:07+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-17T10:23:40.720103+00:00",
+          "group": "products",
+          "homepage": "https://blogs.nvidia.co.kr/",
+          "key": "products:https://blogs.nvidia.co.kr/blog/modu-ai-korea-sovereign-ai-inference",
+          "source_name": "NVIDIA 한국어 블로그",
+          "source_url": "https://blogs.nvidia.co.kr/feed/",
+          "summary_ko": "NVIDIA가 SK텔레콤·카카오·KT 컨소시엄의 전 국민 AI 서비스 ‘모두의 AI’를 지원합니다. NVIDIA Dynamo와 NVFP4로 국내 오픈 모델의…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "한국, NVIDIA와 ‘모두의 AI’로 전 국민에게 소버린 AI를 선보이다",
+          "update": true,
+          "url": "https://blogs.nvidia.co.kr/blog/modu-ai-korea-sovereign-ai-inference/"
         }
       ]
     },
@@ -25402,6 +25462,26 @@
           "title": "AI 브리프 · 2026년 12월호",
           "update": true,
           "url": "https://www.spri.kr/posts/view/24050?code=AI-Brief"
+        }
+      ],
+      "2026-12-22": [
+        {
+          "acquired_at": "2026-12-22T09:26:32.428341+00:00",
+          "acquisition_method": "공식 기술동향브리프 목록·소개문",
+          "date": "2026-12-22",
+          "date_label": "",
+          "first_seen": "2026-12-22T09:25:38.854307+00:00",
+          "group": "technology",
+          "homepage": "https://www.kistep.re.kr/",
+          "key": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94971&mid=a10306040000",
+          "pdf_url": "https://www.kistep.re.kr/boardDownload.es?bid=0031&list_no=94971&seq=1",
+          "source_name": "KISTEP 기술동향브리프",
+          "source_url": "https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&cg_code=C03",
+          "summary_ko": "미·중 기술패권 경쟁이 심해지면서 반도체, 인공지능(AI), 양자, 첨단소재처럼 민간과 군사 분야에서 함께 쓰이는 이중용도 기술이 늘고 있습니다. 기술은 도면,…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "국가 첨단기술 보호 동향과 대응 전략",
+          "update": false,
+          "url": "https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&list_no=94971&act=view"
         }
       ]
     },
@@ -29329,6 +29409,13 @@
       "title": "KDI 경제동향 2026.12",
       "url": "https://www.kdi.re.kr/research/monTrends?pub_no=19348"
     },
+    "https://www.kimi.com/en/blog/kimi-k3-2-flash": {
+      "canonical": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "canonical_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "date": "2026-12-22",
+      "description": "Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks.",
+      "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI"
+    },
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000": {
       "date": "2026-10-27",
       "description": "KISTEP 브리프 「대형 연구형 R&D 사업계획검토 제도의 이해 및 점검 주안점」은 대형 연구형 R&D 사업을 대상으로 도입된 사업계획검토 제도의 배경과 주요 내용, 초기 운영 결과와 향후 과제를 다룹니다. 사업계획검토는 연구개발부문 예비타당성조사 폐지 이후, 연구형 R&D의 특성을 반영해 신속하고 유연한 투자 의사결정을 지원하기 위해 마련된 제도입니다. 검토 대상은 총사업비 1,000억 원 이상이면서 국가 재정지원 규모가 500억 원 이상인 연구형 국가연구개발사업입니다. 계속사업은 해당 요건을 충족하고 과학기술정보통신부의 요청이 있는 경우 검토합니다. 예산심의에 앞서 정부지원의 필요성 및 시급성, 사업계획의 구체성, 유사 중복성, 사업규모의 적정성을 점검하며, 사업의 당락을 결정하기보다 기획의 미비점과 보완사항을 도출하는 데 중점을 둡니다. 본문에는 각 점검항목의 핵심질의와 사업기획 단계에서 준비할 사항도 담겨 있습니다. 2026년 첫 검토에는 총 187명의 전문가가 참여해 약 2.5개월간 12개 부처의 38개 사업을 점검했습니다. 주요 보완사항으로는 정부지원의 필요성과 시급성에 대한 객관적 근거 부족, 사업목표와 성과지표 간 연계성 미흡, 기존 사업과의",
@@ -29346,6 +29433,12 @@
       "description": "석유화학산업은 집적화된 생산 기반을 갖춘 제조업의 기반 산업입니다. 제조업 전반의 경쟁력을 지키려면 저탄소 전환과 고부가가치화가 필요합니다. 그런데 글로벌 공급과잉, 보호무역주의 강화, 탄소 비용 증가로 대외 환경이 급변하면서 범용 제품 중심의 기존 성장 방식은 한계에 부딪혔습니다. 이제 단기 구조조정에 치우친 정책을 핵심 감축기술 투자로 바꿔야 할 때입니다. 본 브리프는 석유화학산업 저탄소 분야의 기술·산업, 정책, 정부 R&D 투자 동향을 분석하고 분야별 시사점을 제시합니다. 먼저 기술·산업 동향을 보면, 저탄소 기술은 크게 연료 대체, 원료 대체, 신공정으로 나뉩니다. 이 가운데 나프타 분해시설(NCC)은 석유화학 전체 직접 배출량의 65%를 차지하므로, 감축 기여도가 큰 연료 대체 기술이 핵심입니다. 해외는 전기가열 분해로와 무탄소 연료 분야에서 이미 실증 단계에 들어섰지만, 국내는 연구 착수와 혼소 단계에 머물러 있습니다. 다만 저활용 유분 전환과 분리벽형 증류탑 등 일부 분야는 상용화 경험을 쌓았습니다. 정책 면에서도 해외와 국내의 지원 방식이 다릅니다. EU는 혁신기금, 일본은 경제이행채 같은 실증·상용화 전용 재원을 운용합니다. 우리나라는 탄소",
       "pdf_url": "https://www.kistep.re.kr/boardDownload.es?bid=0031&list_no=94944&seq=1",
       "title": "석유화학산업 저탄소 전환 R&D 추진 현황 및 시사점"
+    },
+    "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94971&mid=a10306040000": {
+      "date": "2026-12-22",
+      "description": "미·중 기술패권 경쟁이 심해지면서 반도체, 인공지능(AI), 양자, 첨단소재처럼 민간과 군사 분야에서 함께 쓰이는 이중용도 기술이 늘고 있습니다. 기술은 도면, 데이터, 인력, 학술교류 같은 비물리적 경로로도 옮겨 가므로 물자 중심의 기존 수출통제로는 유출을 막기 어렵습니다. 국제수출통제체제 역시 연 1회 회의와 합의를 거쳐 목록을 고치는 구조여서, 빠르게 발전하는 신흥기술을 제때 따라잡지 못합니다. 이런 한계 때문에 주요국은 독자적인 기술통제로 눈을 돌렸고, 우리나라도 국가안보와 산업경쟁력을 함께 아우르는 기술보호·통제체계가 필요한 시점입니다. 본 브리프는 주요국 동향과 국내 법령·제도를 분석하고, 첨단기술의 이중용도화에 맞설 개선 방향을 제시합니다. 먼저 주요국의 대응을 보면, 미국은 소프트웨어와 기술 자체를 통제 단위로 삼습니다. 신흥기술에는 임시통제번호를 부여하거나 특정 기업에 통지서한을 보내 신속하게 대응하는 방식입니다. 일본은 경제산업성이 중심이 되어, 정부와 민간이 사전보고와 대화로 국외 기술이전을 협의하는 제도를 두었고 중요관리대상기술 24개를 지정했습니다. 중국은 통제목록의 개정 주기를 줄이고 부처 간 조정기구를 가동 중입니다. 방식은 달라도",
+      "pdf_url": "https://www.kistep.re.kr/boardDownload.es?bid=0031&list_no=94971&seq=1",
+      "title": "국가 첨단기술 보호 동향과 대응 전략"
     },
     "https://www.kmooc.kr/view/course/detail/11495": {
       "date": "",
@@ -34325,6 +34418,10 @@
       "group": "reports",
       "key": "reports:https://www.kdi.re.kr/research/monTrends?pub_no=19348"
     },
+    "https://www.kimi.ai/blog/kimi-k3-2-flash": {
+      "group": "models",
+      "key": "models:https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000": {
       "group": "technology",
       "key": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000"
@@ -34336,6 +34433,10 @@
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94944&mid=a10306040000": {
       "group": "technology",
       "key": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94944&mid=a10306040000"
+    },
+    "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94971&mid=a10306040000": {
+      "group": "technology",
+      "key": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94971&mid=a10306040000"
     },
     "https://www.kmooc.kr/view/course/detail/20221": {
       "group": "learning",
@@ -34408,6 +34509,10 @@
     "https://www.mcee.go.kr/home/web/board/read.do?boardId=1915150&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=": {
       "group": "industry",
       "key": "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1915150&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue="
+    },
+    "https://www.mcee.go.kr/home/web/board/read.do?boardId=1917440&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=": {
+      "group": "industry",
+      "key": "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1917440&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue="
     },
     "https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings": {
       "group": "industry",
@@ -34484,10 +34589,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"c233b9d3f2da3f00fa1028dce4dd848372194f7df874f1a4a8d5c62db3b79ff3\""
+      "ETag": "W/\"0d871c307d17e7db3e3c408cc13a8f0fdf5f990fd8cf2878e9d9c48587a048e9\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"bf03a6355815760c442550b902bf8390ab31b34ddea9de86bf05730815d45fa5\""
+      "ETag": "W/\"4efad25a6a526e8e9f35cfcd7242fb43d4c16e217d3ae16b82ff3111b736e205\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -34517,8 +34622,8 @@
     "https://blogs.nvidia.co.kr/blog/rubin-hpc": {},
     "https://blogs.nvidia.co.kr/blog/slurm-quantum-computing-supercomputing": {},
     "https://blogs.nvidia.co.kr/feed": {
-      "ETag": "\"733c749a3543527680461bf7ea8bf828-gzip\"",
-      "Last-Modified": "Mon, 21 Dec 2026 01:26:32 GMT"
+      "ETag": "\"f2d2fe52b38866bf4b6796ce89a701e9-gzip\"",
+      "Last-Modified": "Tue, 22 Dec 2026 03:50:04 GMT"
     },
     "https://blogs.nvidia.co.kr/robots.txt": {
       "ETag": "\"168f-65ed3880e5f63-gzip\"",
@@ -34534,7 +34639,7 @@
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
     "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"w2jNmg\""
+      "ETag": "\"n-myWg\""
     },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"w2jNmg\""
@@ -34552,10 +34657,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"345e6-gHF9DYgOLQ///nuBvOBHfun6/Jk\""
+      "ETag": "W/\"345e6-G4Q+yh7HTOtTqJJDdkjSCAu6aMA\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"401b6-1eIeEsMr1k0d5sgBgiX7K3AVGM0\""
+      "ETag": "W/\"401b6-qWCQnEzsAHdNfcANtvnln7/oXF4\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -34598,6 +34703,7 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -34607,12 +34713,12 @@
       "Last-Modified": "Tue, 22 Dec 2026 01:37:25 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1797903480\"",
-      "Last-Modified": "Tue, 22 Dec 2026 01:38:00 GMT"
+      "ETag": "\"1797931426\"",
+      "Last-Modified": "Tue, 22 Dec 2026 09:23:46 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1797903070\"",
-      "Last-Modified": "Tue, 22 Dec 2026 01:31:10 GMT"
+      "ETag": "\"1797931610\"",
+      "Last-Modified": "Tue, 22 Dec 2026 09:26:50 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -34620,13 +34726,13 @@
       "Last-Modified": "Wed, 28 Oct 2026 20:20:49 GMT"
     },
     "https://rss.arxiv.org/rss/cs.AI": {
-      "ETag": "575fc5158f17d6a88b44f608603c13bbebcf148aeaebb8483972a9cc9c404771"
+      "ETag": "94d3910d053c4dcbd0a0e2a81aa27211e5048d748d6b067910a8d3df0e886c52"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "ae28451718744c1c2d3f1dff016b7793ce0bde9a525c330f9b34228cc5a5a690"
+      "ETag": "616aa435f460032a2698b8e10b1437a7fc5b6ff13185ae55fc9f69777874b8e1"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
-      "ETag": "df790aacde6c3caf785a950994199b4abb5a7c2d4fe89d79bbc14d1392600a69"
+      "ETag": "a693f2c647beb64d9faefe945d1e99f9d436ed9eb9c8ecb6de9bebe70f97949d"
     },
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": {},
     "https://www.anthropic.com/claude-haiku-5-5": {},
@@ -34788,6 +34894,7 @@
       "Last-Modified": "Wed, 29 Mar 2017 08:06:49 GMT"
     },
     "https://www.kimi.com/en/blog": {},
+    "https://www.kimi.com/en/blog/kimi-k3-2-flash": {},
     "https://www.kimi.com/robots.txt": {
       "ETag": "W/\"18f-1a297875eaf\"",
       "Last-Modified": "Mon, 21 Dec 2026 07:36:00 GMT"
@@ -34795,13 +34902,14 @@
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000": {},
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94918&mid=a10306040000": {},
     "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94944&mid=a10306040000": {},
+    "https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94971&mid=a10306040000": {},
     "https://www.kistep.re.kr/board.es?bid=0031&cg_code=C03&mid=a10306040000": {},
     "https://www.kistep.re.kr/robots.txt": {
       "ETag": "W/\"210-1769058782000\"",
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0f408d3848623cf13c8974e7124297b66\""
+      "ETag": "\"00f191f673687cedb58ef69b4e97bf95e\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -34916,8 +35024,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"cf2e3a19ebee0e8b6b915c046c7f474d\"",
-      "Last-Modified": "Tue, 22 Dec 2026 00:40:16 GMT"
+      "ETag": "\"d4c20d671cbdcf22364ac2afcaedf5e3\"",
+      "Last-Modified": "Tue, 22 Dec 2026 05:40:18 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -34990,7 +35098,7 @@
       "rules": "User-agent: *\r\nAllow: /\r\nDisallow:/webdata"
     },
     "https://ksp.etri.re.kr/robots.txt": {
-      "day": "2026-12-21",
+      "day": "2026-12-22",
       "rules": "Sitemap: https://ksp.etri.re.kr/ksp/sitemap.xml\n\nUser-agent: *\nDisallow: /ksp/funding/\nDisallow: /ksp/edr/\nDisallow: /ksp/rcp/\nDisallow: /ksp/git/\n\nUser-agent: Mediapartners-Google*\nDisallow: /\n\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: fast\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\n\n"
     },
     "https://news.mit.edu/robots.txt": {
@@ -44550,6 +44658,12 @@
       "language": "ko",
       "url": "https://www.mcee.go.kr/home/web/board/read.do;jsessionid=-8HLxIjgy5D3v_30ZRD9ViGWfvb11pN0S-FzZZ9s.mehome1?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1915150"
     },
+    "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1917440&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=": {
+      "fingerprint": "540801c87e6d68aabfda0dfd907da66f55e4a79119287329f2f7bda922c3a535",
+      "first_seen": "2026-12-22T09:25:38.854307+00:00",
+      "language": "ko",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do;jsessionid=4Eo9Ppxv-aHraYD3cMWHIYYxLP-VcYhJiV2vPq2v.mehome1?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1917440"
+    },
     "industry:https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings": {
       "fingerprint": "145a93fb5578c33c5e5a01158f5bdd1d3a215922df21a8153421ccbdb22c1ce6",
       "first_seen": "2026-11-09T22:38:44.829266+00:00",
@@ -44851,6 +44965,10 @@
     "kimi:https://www.kimi.com/en/blog/kimi-k3-1-pro": {
       "list_fingerprint": "8729dc60c5393361956e0f12f5eb2ecd6d8001ff4c31009ff658b6ee75cffaf7",
       "status": "existing_analysis"
+    },
+    "kimi:https://www.kimi.com/en/blog/kimi-k3-2-flash": {
+      "list_fingerprint": "39942cb30c8a6b0826509079b932b9ccdbc5fc37f862af510ede268b8a9ae142",
+      "status": "posted"
     },
     "kisa-security:https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=72232": {
       "list_fingerprint": "67e40f7d15fbd6a15c3b59a51614ad4fbb6c1f7154fa2d7851e993c4aef4c9a1",
@@ -45408,6 +45526,10 @@
       "list_fingerprint": "75f366724b7c5c5a45c29c4f014b06fa3a6ec8748164286c65851f02ad501f42",
       "status": "posted"
     },
+    "kistep-technology-brief:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94971&mid=a10306040000": {
+      "list_fingerprint": "8e8e155428694fc6dff777e45ff699720ccb0796ee1bee7833d18ae473bc2017",
+      "status": "posted"
+    },
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/11495": {
       "list_fingerprint": "83c4c13aa8298252f379277dde874b7c30c6d8254ae67053388266f27bbcca8a",
       "status": "older_material"
@@ -45870,6 +45992,10 @@
       "list_fingerprint": "39670b07192e762e3836ca7172f6007dbbe2766e4c40e769c5ccb76d68e9038e",
       "status": "posted"
     },
+    "mcee-energy:https://www.mcee.go.kr/home/web/board/read.do?boardId=1917440&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=": {
+      "list_fingerprint": "540801c87e6d68aabfda0dfd907da66f55e4a79119287329f2f7bda922c3a535",
+      "status": "posted"
+    },
     "mit-ai-research:https://news.mit.edu/2026/3-questions-best-path-forward-for-ai-academia-1008": {
       "list_fingerprint": "5dc6de3a36b22bd5541a8d2a6ba599ea938f86e55af984c8e2434f96226027c3",
       "status": "bootstrap_skipped"
@@ -46123,10 +46249,10 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
     },
     "models:https://openai.com/index/introducing-gpt-6-2-cyber": {
-      "fingerprint": "0f300752d98a4a989dacc3973eccb751aea9ccd5a62707673e8604771ed6ef1b",
+      "fingerprint": "fa911c70a173c41e7abdac2bca4b74b7c771bdf94ec40432a70daf01645ed01c",
       "first_seen": "2026-12-22T01:45:44.325722+00:00",
-      "language": "en",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      "language": "ko",
+      "url": "https://openai.com/ko-KR/index/introducing-gpt-6-2-cyber"
     },
     "models:https://openai.com/index/introducing-gpt-6-3-astra": {
       "fingerprint": "68d3cb53dc9e08df4e7d8dafce6004d4c228928fe7d8152189634a28086bd1ff",
@@ -46163,6 +46289,12 @@
       "first_seen": "2026-10-29T03:34:54.131044+00:00",
       "language": "en",
       "url": "https://www.anthropic.com/claude-sonnet-5-5"
+    },
+    "models:https://www.kimi.ai/blog/kimi-k3-2-flash": {
+      "fingerprint": "1146789cd29b753e515d54c608a936859a9722abff968fccfef1769a3261ada1",
+      "first_seen": "2026-12-22T09:25:38.854307+00:00",
+      "language": "en",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
     },
     "nasa-technology:https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest": {
       "list_fingerprint": "8bdbb081a30de6f68f5299ea27b581951d9bdd592e6c1a7cefa0a5f9dd437172",
@@ -46377,7 +46509,7 @@
       "status": "posted"
     },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/modu-ai-korea-sovereign-ai-inference": {
-      "list_fingerprint": "51802adc11acceb4c5fae124205600956342eea2c7cc94706e2f9770bce7905f",
+      "list_fingerprint": "1bdc90748d3a499f3a0a9027b5a1db856408f4cf085a8df4edbdf93e85141a02",
       "status": "posted"
     },
     "nvidia-korea:https://blogs.nvidia.co.kr/blog/neurips-open-models-research": {
@@ -47475,6 +47607,10 @@
     "openai-ko:https://openai.com/index/introducing-gpt-5-for-developers": {
       "list_fingerprint": "4fc5e7680fc1a1cd98fdb5009ff20cc082e4e2dfd976c24202482b95bc5a3ea6",
       "status": "older_material"
+    },
+    "openai-ko:https://openai.com/index/introducing-gpt-6-2-cyber": {
+      "list_fingerprint": "fa911c70a173c41e7abdac2bca4b74b7c771bdf94ec40432a70daf01645ed01c",
+      "status": "posted"
     },
     "openai-ko:https://openai.com/index/introducing-gpt-6-cyber": {
       "list_fingerprint": "91af4c4ed02383dd9307dd53b11bf0ab2ff109208bfdaa076d8ec133d9340da5",
@@ -52817,7 +52953,7 @@
       "url": "https://blogs.nvidia.co.kr/blog/mlperf-training-endpoints-vera-rubin/"
     },
     "products:https://blogs.nvidia.co.kr/blog/modu-ai-korea-sovereign-ai-inference": {
-      "fingerprint": "51802adc11acceb4c5fae124205600956342eea2c7cc94706e2f9770bce7905f",
+      "fingerprint": "1bdc90748d3a499f3a0a9027b5a1db856408f4cf085a8df4edbdf93e85141a02",
       "first_seen": "2026-12-17T10:23:40.720103+00:00",
       "language": "ko",
       "url": "https://blogs.nvidia.co.kr/blog/modu-ai-korea-sovereign-ai-inference/"
@@ -54037,6 +54173,12 @@
       "first_seen": "2026-12-07T08:50:00.287228+00:00",
       "language": "ko",
       "url": "https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&list_no=94944&act=view"
+    },
+    "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94971&mid=a10306040000": {
+      "fingerprint": "39e5ed6bbd190ffed19eda005b88fe138c251035499585896190b5c75c159754",
+      "first_seen": "2026-12-22T09:25:38.854307+00:00",
+      "language": "ko",
+      "url": "https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&list_no=94971&act=view"
     },
     "technology:https://www.spri.kr/posts/view/24031?code=AI-Brief": {
       "fingerprint": "b2b63d426e0775a0ec83a7487cfc66bee90792fc92ed025319bcd05193730eba",
