@@ -1,20 +1,20 @@
 # 제품·기술 새 자료
 
-반영: 2026-12-23 02:08 KST
+반영: 2026-12-24 03:07 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## Humanoid robot hand: products and guidelines to grasp the challenges and seize the solutions that hold onto the future
+## Humanoid robot joints: What does it take to propel innovation and steady the march of physical AI?
 
 STMicroelectronics 기술 블로그에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 로봇·모빌리티 주제를 다룹니다.
 
-출처: [STMicroelectronics 기술 블로그](<https://blog.st.com/>) · [원문](<https://blog.st.com/humanoid-robot-hand/>) · RSS·Atom 발행 시각: 2026-12-22 23:00 KST
+출처: [STMicroelectronics 기술 블로그](<https://blog.st.com/>) · [원문](<https://blog.st.com/humanoid-robot-joints/>) · RSS·Atom 발행 시각: 2026-12-23 23:08 KST
 
 RSS·Atom 표기 작성자: David Civera
 
-가져온 시각: 2026-12-23 02:07:52 KST
+가져온 시각: 2026-12-24 03:07:31 KST
 
 수집 경로: [공식 목록·피드](<https://blog.st.com/feed/>) · 방법: 공식 기술 블로그 RSS의 제목·소개
 
