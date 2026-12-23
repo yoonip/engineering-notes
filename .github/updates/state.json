@@ -36155,10 +36155,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"a0fa3f85b7816fcdafa9bb072c54d60db4d77d5185d20d112fbaf7da22f68cfe\""
+      "ETag": "W/\"ae660b158fb91358854bf33c7156348aa743faa40741bf369b521e4cdbf7984e\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"54115a0ba8193518cdaa3989b8054a425ccd73eba13c0bad91b01657ee4ad355\""
+      "ETag": "W/\"00d372f6cd069fea6e30b0fd6c9b14412e8a2f61c55d09e07286ded583098a66\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -36204,6 +36204,9 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
+    "https://deepmind.google/blog/rss.xml": {
+      "ETag": "\"ZU4afg\""
+    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"drUZew\""
     },
@@ -36220,10 +36223,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"3446e-TPwxmu3kXOFCyJMmocbepLD6U/0\""
+      "ETag": "W/\"3446e-p8IKxq2WJ+4PdkpjisUNUS4WURY\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"462f1-gqrUev3V0KxMbBDtlsZ2b6umgrU\""
+      "ETag": "W/\"462f1-ZVMrnji/sGkZG/fxMn3y8RJVKT4\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -36279,12 +36282,12 @@
       "Last-Modified": "Wed, 23 Dec 2026 02:41:01 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1798048666\"",
-      "Last-Modified": "Wed, 23 Dec 2026 17:57:46 GMT"
+      "ETag": "\"1798067607\"",
+      "Last-Modified": "Wed, 23 Dec 2026 23:13:27 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1798048851\"",
-      "Last-Modified": "Wed, 23 Dec 2026 18:00:51 GMT"
+      "ETag": "\"1798068370\"",
+      "Last-Modified": "Wed, 23 Dec 2026 23:26:10 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -36295,7 +36298,7 @@
       "ETag": "52696517f3db5f87f0059b609da09aa6bc77a6794f461f6722e5167d1265d9f3"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "3b5cbb4639d94eede275bba2e74cf88ab1126b08e4f3aa5c96827c9ed54a360f"
+      "ETag": "8ece51ef764451987d271ef767a64f4552a1d3ee802ec08496dd6d35039c921a"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
       "ETag": "8d8f4c34617d8be6175b874b5afb12ad13b2d40add0cbc48649f1f47fdadd71a"
@@ -36477,7 +36480,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"09d8c4b3d3b971a4707ffb2f5d766fe1d\""
+      "ETag": "\"02371abc8ed4b1c145adf1f7a520d699f\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -36592,8 +36595,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"cb21df75f1d233b7ce27d51a0905217b\"",
-      "Last-Modified": "Wed, 23 Dec 2026 17:43:16 GMT"
+      "ETag": "\"aa38c79219aafff06954e48e7c948e6e\"",
+      "Last-Modified": "Wed, 23 Dec 2026 23:11:01 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
