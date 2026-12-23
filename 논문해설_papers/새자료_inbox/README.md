@@ -1,10 +1,442 @@
 # 새 논문·연구 소개
 
-반영: 2026-12-23 02:08 KST
+반영: 2026-12-23 19:44 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
+
+## Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures
+
+arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 이미지·영상 처리·통신·신호 처리 주제를 다룹니다.
+
+출처: [arXiv 신호처리·통신 논문](<https://arxiv.org/list/eess.SP/recent>) · [원문](<https://arxiv.org/abs/2612.37699>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Adnan Armouti, Rajalakshmi Nandakumar
+
+가져온 시각: 2026-12-23 19:44:40 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/eess.SP>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## A Novel Low-Complexity ISAC Beamforming for Multiuser Massive MIMO
+
+arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.
+
+출처: [arXiv 신호처리·통신 논문](<https://arxiv.org/list/eess.SP/recent>) · [원문](<https://arxiv.org/abs/2612.37367>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Pavan Kumar Gadamsetty, Le-Nam Tran
+
+가져온 시각: 2026-12-23 19:44:40 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/eess.SP>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models
+
+arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·평가 주제를 다룹니다.
+
+출처: [arXiv AI 조사·평가 논문](<https://arxiv.org/list/cs.AI/recent>) · [원문](<https://arxiv.org/abs/2612.37295>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Filippo Cantucci, Rino Falcone
+
+가져온 시각: 2026-12-23 19:44:35 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AI>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## On the Performance of Joint Power Control and Distributed MMSE Design in Uplink Cell-Free Massive MIMO
+
+arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.
+
+출처: [arXiv 신호처리·통신 논문](<https://arxiv.org/list/eess.SP/recent>) · [원문](<https://arxiv.org/abs/2612.37256>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Meng Li, Le-Nam Tran
+
+가져온 시각: 2026-12-23 19:44:40 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/eess.SP>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Simulating Ultrasound Brain Sensing Through the Human Skull: An Open-Source Framework for Wearable BCI Design
+
+arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.
+
+출처: [arXiv 신호처리·통신 논문](<https://arxiv.org/list/eess.SP/recent>) · [원문](<https://arxiv.org/abs/2612.37103>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Adam Cohen Hillel
+
+가져온 시각: 2026-12-23 19:44:40 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/eess.SP>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Chip Design by Conversation: A 125 mm^2 NPU Array from RTL to Layout
+
+arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 반도체 주제를 다룹니다.
+
+출처: [arXiv 컴퓨터구조 논문](<https://arxiv.org/list/cs.AR/recent>) · [원문](<https://arxiv.org/abs/2612.36377>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Shaohua Dong
+
+가져온 시각: 2026-12-23 19:44:37 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AR>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## How Much of Agent-Benchmark Progress Is Certifiable?
+
+arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·평가·비용·실행 효율 주제를 다룹니다.
+
+출처: [arXiv AI 조사·평가 논문](<https://arxiv.org/list/cs.AI/recent>) · [원문](<https://arxiv.org/abs/2612.36344>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Ayan Chatterjee
+
+가져온 시각: 2026-12-23 19:44:35 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AI>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Aligning Rule-Governed Agents and Their Evaluation
+
+arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·평가 주제를 다룹니다.
+
+출처: [arXiv AI 조사·평가 논문](<https://arxiv.org/list/cs.AI/recent>) · [원문](<https://arxiv.org/abs/2612.36294>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Pankaj Malhotra, Sankalp Arora, Abhijeet Anand, Karan Yadav
+
+가져온 시각: 2026-12-23 19:44:35 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AI>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## LLM-PTP: A Transparent and Adaptive GPU+PIM Co-Design for LLM Inference
+
+arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·비용·실행 효율·GPU·가속기·메모리·캐시 주제를 다룹니다.
+
+출처: [arXiv 컴퓨터구조 논문](<https://arxiv.org/list/cs.AR/recent>) · [원문](<https://arxiv.org/abs/2612.36251>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Gang Liu, Guizhe Zhang, Junyan Hu, Jianguo Chen, Lixin Duan
+
+가져온 시각: 2026-12-23 19:44:37 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AR>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support
+
+arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 평가 주제를 다룹니다.
+
+출처: [arXiv AI 조사·평가 논문](<https://arxiv.org/list/cs.AI/recent>) · [원문](<https://arxiv.org/abs/2612.36246>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Haobo Liang, Wencan Zhang, Changsheng Ma, Mingwen Zhang, Yihao Qin, Yongfeng Tao, Kun Qiao, Minqiang Yang
+
+가져온 시각: 2026-12-23 19:44:35 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AI>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension
+
+arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·비용·실행 효율·메모리·캐시 주제를 다룹니다.
+
+출처: [arXiv 컴퓨터구조 논문](<https://arxiv.org/list/cs.AR/recent>) · [원문](<https://arxiv.org/abs/2612.36185>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Maoliang Li, Zimo Guo, Jiayu Chen, Hailong Zou, Zihao Zheng, Chenren Xu, Xiang Chen
+
+가져온 시각: 2026-12-23 19:44:37 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AR>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## CFR-bench: A benchmark for evaluating large language models on complex code reasoning
+
+arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·평가 주제를 다룹니다.
+
+출처: [arXiv AI 조사·평가 논문](<https://arxiv.org/list/cs.AI/recent>) · [원문](<https://arxiv.org/abs/2612.36165>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Ye Cao, Jiabao Zeng, Yujie Zheng, Jie Yang, Min Zhou
+
+가져온 시각: 2026-12-23 19:44:35 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AI>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Constructive Generation of Technology-Mapped Area--Delay Pareto Fronts for Prefix Adders
+
+arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다.
+
+출처: [arXiv 컴퓨터구조 논문](<https://arxiv.org/list/cs.AR/recent>) · [원문](<https://arxiv.org/abs/2612.35947>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Sergei Alexeevich Romanov, Dmitrii Minenkov, Dmitrii Kaplun
+
+가져온 시각: 2026-12-23 19:44:37 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AR>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Duet: Harmonizing Compute and Memory Demands for LLM Decoding
+
+arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 비용·실행 효율·메모리·캐시 주제를 다룹니다.
+
+출처: [arXiv 컴퓨터구조 논문](<https://arxiv.org/list/cs.AR/recent>) · [원문](<https://arxiv.org/abs/2612.35933>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Cong Guo, Xuanzeng Song, Bowen Duan, Haoxuan Shan, Chiyue Wei, Yuzhe Fu, Adnan Aziz, Hai Li, Yiran Chen
+
+가져온 시각: 2026-12-23 19:44:37 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AR>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## WattVisor: Stop Paying for Your Neighbor's Watts on Shared GPUs
+
+arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 반도체·GPU·가속기·프로세서·컴퓨터구조 주제를 다룹니다.
+
+출처: [arXiv 컴퓨터구조 논문](<https://arxiv.org/list/cs.AR/recent>) · [원문](<https://arxiv.org/abs/2612.35900>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Jiayi Wang, Jingqun Zhang, Ang Li
+
+가져온 시각: 2026-12-23 19:44:37 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AR>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## We Can't Checkpoint the World: Stream-Aware Hyperdimensional Inference for Intermittent Computing
+
+arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·에너지·전력 주제를 다룹니다.
+
+출처: [arXiv 컴퓨터구조 논문](<https://arxiv.org/list/cs.AR/recent>) · [원문](<https://arxiv.org/abs/2612.35729>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Ali Shafiee Sarvestani, Sepehr Tabrizchi, Hong Ding, Arman Roohi
+
+가져온 시각: 2026-12-23 19:44:37 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AR>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## RateAD: Supporting Audio Description Quality Control through Structured Review
+
+arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 이미지·영상 처리·음성 처리 주제를 다룹니다.
+
+출처: [arXiv AI 조사·평가 논문](<https://arxiv.org/list/cs.AI/recent>) · [원문](<https://arxiv.org/abs/2612.35720>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자(일부): Lana Do \(Alan\), Shasta Ihorn \(Alan\), Charity M. Pitcher-Cooper \(Alan\), Gio Jung \(Alan\), Andrew Scott \(Alan\), Hao \(Alan\), Wang, Alexander Mario Blum, Mina…
+
+가져온 시각: 2026-12-23 19:44:35 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AI>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark
+
+arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·평가 주제를 다룹니다.
+
+출처: [arXiv AI 조사·평가 논문](<https://arxiv.org/list/cs.AI/recent>) · [원문](<https://arxiv.org/abs/2612.35713>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Josip Vrdoljak, Ivan Luksic, Domjan Baric
+
+가져온 시각: 2026-12-23 19:44:35 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AI>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices
+
+arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·에이전트·도구 사용·평가·비용·실행 효율 주제를 다룹니다.
+
+출처: [arXiv AI 조사·평가 논문](<https://arxiv.org/list/cs.AI/recent>) · [원문](<https://arxiv.org/abs/2612.35587>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Jiajun Wu, Yuanzhuo Xu, Jiayu Zhou, Xiaoguang Niu, Henry Leung, Steve Drew
+
+가져온 시각: 2026-12-23 19:44:35 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AI>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## RTA-SMA: Harnessing Ray Tracing Accelerators for Learned Speculative Memory Access in GPUs
+
+arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 GPU·가속기 주제를 다룹니다.
+
+출처: [arXiv 컴퓨터구조 논문](<https://arxiv.org/list/cs.AR/recent>) · [원문](<https://arxiv.org/abs/2612.35546>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Xinjin Gao, Wei Chen, Sen Yang, Xia Zhao
+
+가져온 시각: 2026-12-23 19:44:37 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/cs.AR>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v1
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Cram\\'er-Rao Bound-Aware Deformation Optimization for Flexible Intelligent Metasurfaces in Integrated Sensing and Communications
+
+arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.
+
+출처: [arXiv 신호처리·통신 논문](<https://arxiv.org/list/eess.SP/recent>) · [원문](<https://arxiv.org/abs/2612.22213>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Pedro H. C. de Souza, Pei Xiao, Luciano Mendes
+
+가져온 시각: 2026-12-23 19:44:40 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/eess.SP>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v2
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Empowering Cognitive Digital Twins with Decision-Centric Predictive Sensing for 6G Networks
+
+arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·통신·신호 처리 주제를 다룹니다.
+
+출처: [arXiv 신호처리·통신 논문](<https://arxiv.org/list/eess.SP/recent>) · [원문](<https://arxiv.org/abs/2608.16197>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Afan Ali, Daniel Benevides da Costa, Ali Arshad Nasir
+
+가져온 시각: 2026-12-23 19:44:40 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/eess.SP>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v2
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## A Closed-Form Noise-Sensitivity Asymmetry for Causal Branch Selection in Minimal-Array TDoA Localization
+
+arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다.
+
+출처: [arXiv 신호처리·통신 논문](<https://arxiv.org/list/eess.SP/recent>) · [원문](<https://arxiv.org/abs/2607.10129>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Abeer Nasir Chaudhry, Salman Liaquat, Hasan Saeed Mir
+
+가져온 시각: 2026-12-23 19:44:40 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/eess.SP>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v2
+
+개요: 제목·공개 정보에 따른 한국어 안내
+
+## Channel Estimation for MIMO Systems Aided by a Fluid Reconfigurable Intelligent Surface
+
+arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.
+
+출처: [arXiv 신호처리·통신 논문](<https://arxiv.org/list/eess.SP/recent>) · [원문](<https://arxiv.org/abs/2605.16609>) · arXiv 공지일: 2026-12-23 14:00 KST
+
+RSS·Atom 표기 작성자: Amarilton L. Magalh\\~aes, Andr\\'e L. F. de Almeida, George C. Alexandropoulos
+
+가져온 시각: 2026-12-23 19:44:40 KST
+
+수집 경로: [공식 목록·피드](<https://rss.arxiv.org/rss/eess.SP>) · 방법: arXiv 공식 분야별 RSS의 제목·초록·공지일
+
+자료 유형: 프리프린트 초록
+
+확인한 판본: v3
+
+개요: 제목·공개 정보에 따른 한국어 안내
 
 ## LUMEN: Learned Uncertainty-Aware Manifold Estimation for Satellite Positioning in Massive MIMO Multi-LEO Networks
 
