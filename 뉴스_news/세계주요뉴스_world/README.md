@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-23 06:58 KST
+갱신: 2026-12-23 11:21 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -15,6 +15,12 @@
 > 22일\(현지시간\) 미국 뉴욕증시가 지난 4거래일간의 상승세를 마감했다.
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223009800072>) · 2026-12-23 06:35 KST · 작성·제공: 김연숙
+
+## 대선후보 암살 연루 콜롬비아 반군지도자, 공습으로 사망
+
+> 콜롬비아의 주요 대선 예비후보 중 하나였던 미겔 우리베 투르바이\(1866-2025\)의 암살에 관여한 혐의를 받...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223064500009>) · 2026-12-23 10:49 KST · 작성·제공: 임화섭
 
 ## 대중 수출통제 강화에 美기술주 휘청…반도체지수 장중 6%대↓
 
@@ -38,15 +44,41 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223002000071>) · 2026-12-23 01:32 KST · 작성·제공: 박성민
 
+## \[속보\] 배우 겸 감독 클린트 이스트우드 별세…향년 96세 &lt; NYT&gt;
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223068400009>) · 2026-12-23 10:41 KST · 작성·제공: 고현실
+
+## 올해 북미 박스오피스 100억달러 돌파…팬데믹 이후 처음
+
+> 올해 북미 박스오피스 매출이 코로나19 팬데믹\(감염병 대유행\) 이후 처음으로 100억달러\(약 13조4천억원\)를...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223058700009>) · 2026-12-23 10:36 KST · 작성·제공: 황정우
+
 ## 미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향
 
 > 미국 의회가 중국과 북한 등 우려국에 대한 첨단 인공지능 반도체와 제조장비 수출 통제를 대폭 강화하는 법안을 통과시켰습니다.
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8238807.html>) · 2026-12-23 00:29 KST · 작성·제공: voadigital@voanews.com \(조상진\)
 
+## '스페이스X' 항공우주 새 역사 썼다…사상 첫 '더블 캐치' 성공
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008905866&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-23 11:13 KST · 작성·제공: whee0429@partner.sbs.co.kr\(배준휘 에디터\)
+
+## 트럼프, 플로리다 자택서 아이젠코트 신임 이스라엘 총리와 회동…이란 정권의 운명 논의
+
+> \(INTRO\) 도널드 트럼프 미국 대통령이 이스라엘 신임 총리와 첫 정상회담을 가졌습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8239156.html>) · 2026-12-23 09:54 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
 ## 뉴욕증시, 美반도체 수출규제-엔비디아 강등에 일제히 하락
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261223/135251724/1>) · 2026-12-23 06:47 KST
+
+## 아르헨티나 법원, 마라도나 의료진 6명에 징역형 선고
+
+> 아르헨티나 법원이 전설적인 축구 선수 디에고 마라도나 사망과 관련 의료진 6명에 징역형을 선고했습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/maradona-death-/8238975.html>) · 2026-12-23 07:07 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
 ## 미국, ‘중국 대리 활동’ 중남미 인사 9명 비자 취소
 
@@ -78,11 +110,23 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261223/135250928/2>) · 2026-12-23 04:30 KST
 
+## 집·차 사겠다는 미국인 줄었다…중간선거 후 살아난 소비심리 ‘급랭’
+
+> 지난달 중간선거 직후 반등했던 미국 소비심리가 한 달 만에 선거 전인 10월 수준으로 떨어졌다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261223/135253411/1>) · 2026-12-23 10:52 KST
+
 ## 북한의 ‘짝퉁 헬로키티’가 보여주는 것
 
 > 저출산과 온라인 쇼핑으로 문구점이 줄어들지만 서울 창신동 문구완구 거리는 성인 수집가와 해외 관광객을 끌어모은다.
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/22/changsin-dong-toy-market-economy/>) · 2026-12-22 17:58 KST · 작성·제공: 서울-이애리 nk@rfa.org
+
+## “내가 버스에 치인다면”…젠슨 황, 복귀후 밝힌 승계 구상
+
+> 젠슨 황 엔비디아 최고경영자\(CEO\)가 갑작스러운 경영 공백에 대비해 이사회와 비상경영체제를 마련했다고 밝혔다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261223/135253033/2>) · 2026-12-23 10:19 KST
 
 ## 다른 매체의 원문
 
@@ -92,6 +136,8 @@
 - [Nigeria: 2027 - We'll Back Candidates Committed to Protecting Lives - Northern Christians](<https://allafrica.com/stories/202612220523.html>) · AllAfrica · allAfrica.com
 - [Thousands cheer as sun rises over Stonehenge, marks return of longer daylight hours](<https://abcnews.com/International/wireStory/thousands-cheer-sun-rises-stonehenge-marks-return-longer-139119165>) · ABC News 미국
 - [Landslide kills at least 23 in Peru as El Niño brings heavy rains](<https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392>) · ABC News 미국
+- [Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands](<https://abcnews.com/International/wireStory/ecuadors-military-seizes-fishing-boat-2-tons-cocaine-139131278>) · ABC News 미국
+- [Sudan: Can Argentina's Sanctions Disrupt the Muslim Brotherhood's Operations in Sudan?](<https://allafrica.com/stories/202612220176.html>) · AllAfrica · allAfrica.com
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
