@@ -75,6 +75,7 @@
     "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update": "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update",
     "models:https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis": "models:https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis",
     "models:https://huggingface.co/Qwen/Qwen4-35B-A3B": "models:https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "models:https://huggingface.co/zai-org/GLM-5.4": "models:https://huggingface.co/zai-org/GLM-5.4",
     "models:https://openai.com/index/gpt-6-for-everyone": "models:https://openai.com/index/gpt-6-for-everyone",
     "models:https://openai.com/index/introducing-gpt-6-1-sol": "models:https://openai.com/index/introducing-gpt-6-1-sol",
     "models:https://openai.com/index/introducing-gpt-6-1-terra": "models:https://openai.com/index/introducing-gpt-6-1-terra",
@@ -961,6 +962,7 @@
     "papers:https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102": "papers:https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
     "papers:https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120": "papers:https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
     "papers:https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014": "papers:https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014",
+    "papers:https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223": "papers:https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
     "papers:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": "papers:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
     "papers:https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119": "papers:https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
     "papers:https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209": "papers:https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
@@ -971,6 +973,7 @@
     "products:https://blog.st.com/electronica-2026": "products:https://blog.st.com/electronica-2026",
     "products:https://blog.st.com/ganspin1102-ganspin1105": "products:https://blog.st.com/ganspin1102-ganspin1105",
     "products:https://blog.st.com/humanoid-robot-hand": "products:https://blog.st.com/humanoid-robot-hand",
+    "products:https://blog.st.com/humanoid-robot-joints": "products:https://blog.st.com/humanoid-robot-joints",
     "products:https://blog.st.com/neuromorphic-tactile-systems-artifical-skins": "products:https://blog.st.com/neuromorphic-tactile-systems-artifical-skins",
     "products:https://blog.st.com/openstlinux": "products:https://blog.st.com/openstlinux",
     "products:https://blog.st.com/physical-ai-electronica-2026": "products:https://blog.st.com/physical-ai-electronica-2026",
@@ -2549,6 +2552,27 @@
           "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
           "update": false,
           "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        }
+      ],
+      "2026-12-24": [
+        {
+          "acquired_at": "2026-12-23T18:06:34.104931+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-12-01",
+          "date_label": "",
+          "first_seen": "2026-12-23T18:06:31.137186+00:00",
+          "group": "models",
+          "homepage": "https://huggingface.co/",
+          "key": "models:https://huggingface.co/zai-org/GLM-5.4",
+          "kind": "weights",
+          "published_kind": "repository_created",
+          "source_name": "Z.ai 공식 배포",
+          "source_url": "https://huggingface.co/api/models?author=zai-org&sort=createdAt&direction=-1&limit=100&full=true",
+          "summary_ko": "Z.ai 공식 배포의 공식 모델 배포물 등록 소식입니다. 공개 제목·소개에서 코딩 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "zai-org/GLM-5.4 · Hugging Face",
+          "update": false,
+          "url": "https://huggingface.co/zai-org/GLM-5.4"
         }
       ]
     },
@@ -22790,6 +22814,28 @@
           "url": "https://arxiv.org/abs/2612.37699",
           "version": "1"
         }
+      ],
+      "2026-12-24": [
+        {
+          "acquired_at": "2026-12-23T18:07:37.809589+00:00",
+          "acquisition_method": "MIT News 공식 연구 소개 RSS",
+          "author": "School of Engineering | MIT Schwarzman College of Computing",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-23T14:40:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-23T18:06:31.137186+00:00",
+          "group": "papers",
+          "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+          "key": "papers:https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+          "kind": "대학 연구 소개",
+          "source_name": "MIT News AI 연구 소개",
+          "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+          "summary_ko": "MIT News AI 연구 소개에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에너지·전력 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+          "update": false,
+          "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223"
+        }
       ]
     },
     "products": {
@@ -26166,6 +26212,27 @@
           "title": "Humanoid robot hand: products and guidelines to grasp the challenges and seize the solutions that hold onto the future",
           "update": false,
           "url": "https://blog.st.com/humanoid-robot-hand/"
+        }
+      ],
+      "2026-12-24": [
+        {
+          "acquired_at": "2026-12-23T18:07:31.649079+00:00",
+          "acquisition_method": "공식 기술 블로그 RSS의 제목·소개",
+          "author": "David Civera",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-23T14:08:48+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-23T18:06:31.137186+00:00",
+          "group": "products",
+          "homepage": "https://blog.st.com/",
+          "key": "products:https://blog.st.com/humanoid-robot-joints",
+          "source_name": "STMicroelectronics 기술 블로그",
+          "source_url": "https://blog.st.com/feed/",
+          "summary_ko": "STMicroelectronics 기술 블로그에서 공개한 제품·기술 자료입니다. 공개 제목·소개에서 로봇·모빌리티 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Humanoid robot joints: What does it take to propel innovation and steady the march of physical AI?",
+          "update": false,
+          "url": "https://blog.st.com/humanoid-robot-joints/"
         }
       ]
     },
@@ -29545,6 +29612,11 @@
       "canonical_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "description": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.",
       "title": "Qwen/Qwen4-35B-A3B · Hugging Face"
+    },
+    "https://huggingface.co/zai-org/GLM-5.4": {
+      "canonical_url": "https://huggingface.co/zai-org/GLM-5.4",
+      "description": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "title": "zai-org/GLM-5.4 · Hugging Face"
     },
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129": {
       "canonical_url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129",
@@ -34488,6 +34560,10 @@
       "group": "products",
       "key": "products:https://blog.st.com/humanoid-robot-hand"
     },
+    "https://blog.st.com/humanoid-robot-joints": {
+      "group": "products",
+      "key": "products:https://blog.st.com/humanoid-robot-joints"
+    },
     "https://blog.st.com/neuromorphic-tactile-systems-artifical-skins": {
       "group": "products",
       "key": "products:https://blog.st.com/neuromorphic-tactile-systems-artifical-skins"
@@ -35188,6 +35264,10 @@
       "group": "models",
       "key": "models:https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
+    "https://huggingface.co/zai-org/GLM-5.4": {
+      "group": "models",
+      "key": "models:https://huggingface.co/zai-org/GLM-5.4"
+    },
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129": {
       "group": "reports",
       "key": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129"
@@ -35311,6 +35391,10 @@
     "https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014": {
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014"
+    },
+    "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223": {
+      "group": "papers",
+      "key": "papers:https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223"
     },
     "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": {
       "group": "papers",
@@ -36071,10 +36155,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"ffa9d6eef946e93ec162fdb1e12b5050a438f4af7469d71945474aa997617737\""
+      "ETag": "W/\"a0fa3f85b7816fcdafa9bb072c54d60db4d77d5185d20d112fbaf7da22f68cfe\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"bd2f20493c153dabcb02fba11a34b3444b81574a770f1a4618836c6711faf815\""
+      "ETag": "W/\"54115a0ba8193518cdaa3989b8054a425ccd73eba13c0bad91b01657ee4ad355\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -36096,7 +36180,7 @@
       "Last-Modified": "Tue, 15 Dec 2026 18:17:53 GMT"
     },
     "https://blog.st.com/feed": {
-      "Last-Modified": "Tue, 22 Dec 2026 14:00:00 GMT"
+      "Last-Modified": "Wed, 23 Dec 2026 14:08:48 GMT"
     },
     "https://blog.st.com/robots.txt": {},
     "https://blogs.nvidia.co.kr/blog/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout": {},
@@ -36136,14 +36220,17 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"3446e-wBpTfL5hH2h/kkXsbIldSFIFUFY\""
+      "ETag": "W/\"3446e-TPwxmu3kXOFCyJMmocbepLD6U/0\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"400f3-NJGiw1fiJ4D3rDG3FJ5B+QINHKE\""
+      "ETag": "W/\"462f1-gqrUev3V0KxMbBDtlsZ2b6umgrU\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
       "Last-Modified": "Thu, 29 Oct 2026 00:29:03 GMT"
+    },
+    "https://huggingface.co/zai-org/GLM-5.4": {
+      "ETag": "W/\"7a752-f6hXO6c6ax9OY+twg9UgrM2W6vw\""
     },
     "https://ifs.snu.ac.kr/publication/issue-brief": {},
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129": {},
@@ -36192,12 +36279,12 @@
       "Last-Modified": "Wed, 23 Dec 2026 02:41:01 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1798022209\"",
-      "Last-Modified": "Wed, 23 Dec 2026 10:36:49 GMT"
+      "ETag": "\"1798048666\"",
+      "Last-Modified": "Wed, 23 Dec 2026 17:57:46 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1798022681\"",
-      "Last-Modified": "Wed, 23 Dec 2026 10:44:41 GMT"
+      "ETag": "\"1798048851\"",
+      "Last-Modified": "Wed, 23 Dec 2026 18:00:51 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -36208,7 +36295,7 @@
       "ETag": "52696517f3db5f87f0059b609da09aa6bc77a6794f461f6722e5167d1265d9f3"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "8ece51ef764451987d271ef767a64f4552a1d3ee802ec08496dd6d35039c921a"
+      "ETag": "3b5cbb4639d94eede275bba2e74cf88ab1126b08e4f3aa5c96827c9ed54a360f"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
       "ETag": "8d8f4c34617d8be6175b874b5afb12ad13b2d40add0cbc48649f1f47fdadd71a"
@@ -36390,7 +36477,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0aa36afb1e2e354fde45ccd67b3190846\""
+      "ETag": "\"09d8c4b3d3b971a4707ffb2f5d766fe1d\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -36505,8 +36592,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"80d9a2be0a8fc967d4396f3119f27080\"",
-      "Last-Modified": "Wed, 23 Dec 2026 05:40:19 GMT"
+      "ETag": "\"cb21df75f1d233b7ce27d51a0905217b\"",
+      "Last-Modified": "Wed, 23 Dec 2026 17:43:16 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -48269,6 +48356,10 @@
       "list_fingerprint": "d5e7a8628a836559d6af65563f30f246ef13e3b1b7a8ce83011a14e618415099",
       "status": "posted"
     },
+    "mit-ai-research:https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223": {
+      "list_fingerprint": "c1c2c8fff66bb3d960ce745b54b05b696026c444da1cc3058748f36b7ffd920c",
+      "status": "posted"
+    },
     "mit-ai-research:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": {
       "list_fingerprint": "65b814a927fd3ed84f61a44d73bd45b0829ab92d60bafd5f1705b663802ae0f0",
       "status": "posted"
@@ -48392,6 +48483,12 @@
       "first_seen": "2026-12-04T08:40:31.565640+00:00",
       "language": "en",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    "models:https://huggingface.co/zai-org/GLM-5.4": {
+      "fingerprint": "59143e40a77bd820cdd1a2b9a745572550ef4ba88aaeecd0bab81cf7a3f65ad6",
+      "first_seen": "2026-12-23T18:06:31.137186+00:00",
+      "language": "en",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
     },
     "models:https://openai.com/index/gpt-6-for-everyone": {
       "fingerprint": "bb32bf3e50334ba2479b91316c7bfef4029d08bc850a53c062eff976e9c4e698",
@@ -55037,6 +55134,12 @@
       "language": "en",
       "url": "https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014"
     },
+    "papers:https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223": {
+      "fingerprint": "c1c2c8fff66bb3d960ce745b54b05b696026c444da1cc3058748f36b7ffd920c",
+      "first_seen": "2026-12-23T18:06:31.137186+00:00",
+      "language": "en",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223"
+    },
     "papers:https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": {
       "fingerprint": "65b814a927fd3ed84f61a44d73bd45b0829ab92d60bafd5f1705b663802ae0f0",
       "first_seen": "2026-12-04T08:40:31.565640+00:00",
@@ -55096,6 +55199,12 @@
       "first_seen": "2026-12-22T17:06:55.090851+00:00",
       "language": "en",
       "url": "https://blog.st.com/humanoid-robot-hand/"
+    },
+    "products:https://blog.st.com/humanoid-robot-joints": {
+      "fingerprint": "4dde1a7666ccdb5434373b28c24ad2ccc4ea697969bacf5678c461b9bc499ef7",
+      "first_seen": "2026-12-23T18:06:31.137186+00:00",
+      "language": "en",
+      "url": "https://blog.st.com/humanoid-robot-joints/"
     },
     "products:https://blog.st.com/neuromorphic-tactile-systems-artifical-skins": {
       "fingerprint": "d9716410881570c5a242f844ab4eece120b74cb2e47d743a20cedd530e56b181",
@@ -56527,6 +56636,10 @@
       "list_fingerprint": "6752309dc265099566d14c40828b8ec9c255af38f75d7b5a57ad0dbec746da8b",
       "status": "posted"
     },
+    "st-technical:https://blog.st.com/humanoid-robot-joints": {
+      "list_fingerprint": "4dde1a7666ccdb5434373b28c24ad2ccc4ea697969bacf5678c461b9bc499ef7",
+      "status": "posted"
+    },
     "st-technical:https://blog.st.com/humanoid-robots-building-a-workforce": {
       "list_fingerprint": "e51d535df79e1323376abadd170d1f1f31128694d372a6b76c0f08f320a465dc",
       "status": "older_material"
@@ -57574,6 +57687,10 @@
     "zai:https://huggingface.co/zai-org/GLM-5.3-Flash": {
       "list_fingerprint": "7009dcdae16c4a8d07f23524e766704f0ff28a1c2eadb026d8a780447c02f333",
       "status": "older_material"
+    },
+    "zai:https://huggingface.co/zai-org/GLM-5.4": {
+      "list_fingerprint": "eb6a0a25d0025693c39de5fed9f6910c028ae651697a78caa0050bbfe5ac42bf",
+      "status": "posted"
     },
     "zai:https://huggingface.co/zai-org/GLM-Z1-32B-0414": {
       "list_fingerprint": "8e78909f456933b24f5247061011731aafe32a67b2bb46892c5d1c9d91039beb",
