@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-23 11:21 KST
+갱신: 2026-12-23 19:00 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -32,6 +32,12 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223000300009>) · 2026-12-23 00:01 KST · 작성·제공: 국제뉴스공용1
 
+## 길어진 전쟁에 우크라 빚더미…IMF "부채 지속불가능 수준"
+
+> 러시아·우크라이나 전쟁이 5년 가까이 계속되면서 우크라이나의 공공 부채가 위험 수준에 이르렀다고 국제통화기금...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223169500109>) · 2026-12-23 18:52 KST · 작성·제공: 민경락
+
 ## 美 수출통제 불똥, AI 데이터센터 관련주 강타
 
 > 미국의 대중 수출통제 강화 충격이 22일\(현지시간\) 인공지능\(AI\) 클라우드와 광통신, 냉각장비 등 AI 데이...
@@ -48,11 +54,23 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223068400009>) · 2026-12-23 10:41 KST · 작성·제공: 고현실
 
+## 아프간 "파키스탄 공습으로 12명 사망…대부분 어린이·여성"
+
+> 최근 이웃국 파키스탄과 무력 충돌을 이어온 아프가니스탄이 파키스탄의 공습으로 어린이를 포함해 12명이 사...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223161400104>) · 2026-12-23 17:56 KST · 작성·제공: 손현규
+
 ## 올해 북미 박스오피스 100억달러 돌파…팬데믹 이후 처음
 
 > 올해 북미 박스오피스 매출이 코로나19 팬데믹\(감염병 대유행\) 이후 처음으로 100억달러\(약 13조4천억원\)를...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223058700009>) · 2026-12-23 10:36 KST · 작성·제공: 황정우
+
+## 中, 국내 희토류 단속 강화…日기업 밀반출·처벌 사례도 공개
+
+> 미국 의회에서 첨단 반도체 수출통제법안이 통과되자 '반격'을 예고한 중국 정부가 대\(對\)미국 압박 카드인 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223132600083>) · 2026-12-23 15:52 KST · 작성·제공: 정성조
 
 ## 미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향
 
@@ -86,6 +104,12 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-trump-visas/8238822.html>) · 2026-12-23 01:21 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 평양은 ‘전쟁 영웅’, 쿠르스크는 ‘전우애’…참전 기념물로 북러 혈맹 과시
+
+> 북한군의 러시아 파병을 기념하는 상징물이 북한 평양에 이어 러시아 쿠르스크에도 세워졌다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/23/north-korea-russia-war-ties-extend-to-commemorative-monuments/>) · 2026-12-23 16:54 KST · 작성·제공: 서울-김지수 kimjis@rfa.org
+
 ## 젤렌스키 "우크라 개발 탄도미사일로 러 군사 목표물 첫 타격 성공"
 
 > 우크라이나가 자체 개발한 탄도미사일로 러시아 군사 목표물을 처음 타격하는 데 성공했다고 볼로디미르 젤렌스키 대통령이 밝혔습니다.
@@ -98,6 +122,12 @@
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/22/nk-women-worker-russia-internship-sanctions-human-rights/>) · 2026-12-23 06:30 KST · 작성·제공: 워싱턴-노정민 nohj@rfa.org
 
+## 탈북청년, ‘중국 장기구금’ 어머니 구출 위해 유엔에 진정서
+
+> 중국의 탈북민 강제북송에 앞서 WGAD의 개입을 요청하는 사례는 이번이 처음인 것으로 알려졌다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/23/north-korea-un-wgad-defector/>) · 2026-12-23 17:24 KST · 작성·제공: 서울-목용재 moky@rfa.org
+
 ## 트럼프 제안에도 계속되는 침묵…미북 회담 ‘안갯속’
 
 > 도널드 트럼프 미국 대통령의 거듭된 대화 제안에도 북한의 무응답 기조가 계속되고 있다.
@@ -109,6 +139,12 @@
 > 22일\(한국 시간 23일\) 미국 플로리다주 팜비치 마러라고 리조트에서 열릴 도널드 트럼프 미 대통령과 가디 아이젠코트 이스라엘 신임 총리의 첫 정상회담을 앞두고 아이젠코트 총리와 베냐민 네타냐후…
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261223/135250928/2>) · 2026-12-23 04:30 KST
+
+## 크리스마스 빌리지에서 생긴 일
+
+> 크리스마스 트리 점등식이 서울 용산공원 옛 미군 장교숙소에서 열렸다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/23/yongsan-christmas-tree-lighting/>) · 2026-12-23 13:28 KST · 작성·제공: 서울-이예진 nk@rfa.org
 
 ## 집·차 사겠다는 미국인 줄었다…중간선거 후 살아난 소비심리 ‘급랭’
 
@@ -130,7 +166,11 @@
 
 ## 다른 매체의 원문
 
+- [Kenya: Ebola Outbreak Over, Says Health Ministry](<https://allafrica.com/stories/202612230139.html>) · AllAfrica · allAfrica.com
 - [Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile](<https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534>) · ABC News 미국
+- [Mozambique: Mozambique Puts Coastal Communities At the Helm of Fisheries Conservation](<https://allafrica.com/stories/202612230180.html>) · AllAfrica · allAfrica.com
+- [Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan](<https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934>) · ABC News 미국
+- [Commuter train derails during Tokyo's morning rush hour and injures at least 5](<https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129>) · ABC News 미국
 - [Gift for a US reporter: The inside scoop on Ukraine’s Christmas Eve special](<https://www.csmonitor.com/World/Europe/2026/1222/ukraine-carol-of-the-bells-christmas-shchedryk?icid=rss>) · The Christian Science Monitor
 - [As famine looms, the people of the world's youngest nation are losing hope](<https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan>) · NPR
 - [Nigeria: 2027 - We'll Back Candidates Committed to Protecting Lives - Northern Christians](<https://allafrica.com/stories/202612220523.html>) · AllAfrica · allAfrica.com
