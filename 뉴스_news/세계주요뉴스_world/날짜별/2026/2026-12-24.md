@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-24 07:56 KST
+갱신: 2026-12-24 12:15 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -32,9 +32,27 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223171400009>) · 2026-12-23 19:25 KST · 작성·제공: 오수진
 
+## 중국서 "美반도체법은 AI 신냉전" 비판…美동맹국 선택도 주목
+
+> 중국을 겨냥한 미 의회의 '반도체 수출통제 현대화법'과 관련, 중국에서는 '인공지능\(AI\) 신냉전'이라는 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224062400089>) · 2026-12-24 10:49 KST · 작성·제공: 차병섭
+
 ## \[속보\] 프랑스 대선일 일주일 앞당겨져…내년 4월11일·25일 실시
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224000500081>) · 2026-12-24 00:09 KST · 작성·제공: 김정은
+
+## 日언론, 韓대학생 대법원장 탄핵 반대 시위 주목
+
+> 한국 대학생들이 조희대 대법원장 탄핵소추를 규탄하는 행동에 나선 데 대해 일본 언론들도 23일 열린 대규모 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224025600073>) · 2026-12-24 08:46 KST · 작성·제공: 조성미
+
+## \[영상\] 우크라 자체 탄도미사일 FP-7로 러군 첫 타격…"100% 성공"
+
+> \(서울=연합뉴스\) 우크라이나와 러시아가 성탄 휴전을 몇 시간 앞두고도 탄도미사일을 주고받으며 난타전을 벌였습니다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224077900704>) · 2026-12-24 11:55 KST · 작성·제공: 김건태
 
 ## 우크라-러시아, 성탄 휴전 직전까지 난타전…우크라서 17명 숨져\(종합\)
 
@@ -53,6 +71,12 @@
 > 미국 정부가 4년여 전 아프가니스탄에서 실종된 아프간계 미국인 마흐무드 샤 하비비의 사망을 공식 확인했습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8239365.html>) · 2026-12-24 05:38 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 미국과 중국, 무역 휴전 6개월 추가 연장 합의
+
+> Intro: 미국과 중국이 양국 간 무역 휴전 조치를 내년 7월 10일까지 연장하기로 했습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8239402.html>) · 2026-12-24 08:26 KST · 작성·제공: voadigital@voanews.com \(김철한\)
 
 ## 트럼프 대통령 "이란 즉각 타격 계획 없어" 발언에 국제 유가 약 3% 하락
 
@@ -96,6 +120,12 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261224/135259662/1>) · 2026-12-24 02:07 KST
 
+## 자르기보다 덜 뽑았다…AI가 대체하기 쉬운 美 일자리 2% 줄어
+
+> 챗GPT가 등장한 뒤 미국에서 인공지능\(AI\)이 사람의 업무를 보조하기 쉬운 업종에선 일자리가 늘었지만 사람을 대체하기 쉬운 업종에선 신규 채용이 둔화하면서 일자리가 줄었다는 분석이 나왔다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261224/135261362/1>) · 2026-12-24 11:49 KST
+
 ## 트럼프, 이스라엘 신임 총리와 첫 회동…“이란에 즉각 행동 계획 없어”
 
 후속 내용이 반영된 기사입니다.
@@ -107,8 +137,13 @@
 ## 다른 매체의 원문
 
 - [Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel](<https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel>) · NPR
+- [Chemical plant explosion rips through northern China, leaving 5 missing](<https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746>) · ABC News 미국
 - [Mexico says it took back a tourist town from a cartel. Its residents tell a different story](<https://abcnews.com/International/wireStory/mexico-back-tourist-town-cartel-residents-story-139153704>) · ABC News 미국
 - [French government moves presidential election up 1 week after candidates complain](<https://abcnews.com/International/wireStory/french-government-moves-presidential-election-1-week-after-139150820>) · ABC News 미국
+- [Guinea-Bissau's transitional president pardons officers convicted of 2022 coup attempt](<https://abcnews.com/International/wireStory/guinea-bissaus-transitional-president-pardons-officers-convicted-2022-139156177>) · ABC News 미국
+- [What to know about the key Brazilian ministers shaping Lula’s next cabinet](<https://abcnews.com/International/wireStory/key-brazilian-ministers-shaping-lulas-cabinet-139156175>) · ABC News 미국
+- [Ethiopia: News - Exceptional El Ni&amp;\#xF1;o to Prolong Ethiopia's Drought, Flood Risks Into 2027, Wmo Warns](<https://allafrica.com/stories/202612230617.html>) · AllAfrica · allAfrica.com
+- [Ethiopia: A Shifting Constitutional Order, a Movement At a Crossroads - Rethinking the Oromo Struggle in a Multinational Ethiopia](<https://allafrica.com/stories/202612230616.html>) · AllAfrica · allAfrica.com
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
