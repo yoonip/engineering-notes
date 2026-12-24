@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-24 12:15 KST
+갱신: 2026-12-24 19:33 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -9,6 +9,12 @@
 > 중국 최대 전자상거래 기업 알리바바가 수출통제를 피해 엔비디아의 첨단 인공지능\(AI\) 반도체 칩을 사...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224017100075>) · 2026-12-24 07:51 KST · 작성·제공: 김경윤
+
+## 中외교부 "美반도체법안, 미중 무역합의 심각 위배…시행말아야"
+
+> 중국 외교부는 미국 의회의 반도체 수출 통제 강화 입법이 미중 양국의 무역 휴전 합의에 어긋나는 것이라며 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224144500083>) · 2026-12-24 16:59 KST · 작성·제공: 정성조
 
 ## 러시아, 성탄절 휴전 몇 시간 앞두고 우크라 대규모 공습…최소 19명 사망
 
@@ -48,6 +54,12 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224025600073>) · 2026-12-24 08:46 KST · 작성·제공: 조성미
 
+## 불안한 성탄 휴전…러 "우크라, 휴전 합의 위반" 주장
+
+> 러시아와 우크라이나가 성탄 휴전에 돌입한 24일\(현지시간\) 러시아 측이 우크라이나가 휴전 합...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224162400109>) · 2026-12-24 19:17 KST · 작성·제공: 민경락
+
 ## \[영상\] 우크라 자체 탄도미사일 FP-7로 러군 첫 타격…"100% 성공"
 
 > \(서울=연합뉴스\) 우크라이나와 러시아가 성탄 휴전을 몇 시간 앞두고도 탄도미사일을 주고받으며 난타전을 벌였습니다.
@@ -59,6 +71,12 @@
 > 우크라이나와 러시아가 성탄 휴전을 몇 시간 앞두고도 탄도미사일을 주고받으며 공세 수위를...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261223035751009>) · 2026-12-24 02:00 KST · 작성·제공: 류미나
+
+## 中관영매체 일제히 장진호 전투 부각…"오늘은 승리 76주년"
+
+> 중국 주요 관영 매체들이 크리스마스이브인 24일 6·25전쟁 당시 장진호 전투를 잇따라 조명하며 "76년 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224157100083>) · 2026-12-24 17:46 KST · 작성·제공: 한종구
 
 ## '미국 칩통제법'에 중국 보복 예고…'진퇴양난' 트럼프
 
@@ -120,6 +138,12 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261224/135259662/1>) · 2026-12-24 02:07 KST
 
+## 북, 13세 미성년자도 교화형… ‘형사책임 연령’ 14세에서 낮췄나
+
+> 최근 북한 당국이 형법상 형사책임을 묻지 않는 나이인 만 13세 미성년자에게도 교화형을 선고하고 있는 것으로 알려졌다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/24/north-korea-imposes-reform-on-13-year-olds/>) · 2026-12-24 13:37 KST · 작성·제공: 서울-김지은 nk@rfa.org
+
 ## 자르기보다 덜 뽑았다…AI가 대체하기 쉬운 美 일자리 2% 줄어
 
 > 챗GPT가 등장한 뒤 미국에서 인공지능\(AI\)이 사람의 업무를 보조하기 쉬운 업종에선 일자리가 늘었지만 사람을 대체하기 쉬운 업종에선 신규 채용이 둔화하면서 일자리가 줄었다는 분석이 나왔다.
@@ -136,7 +160,13 @@
 
 ## 다른 매체의 원문
 
+- [Kenya: Kenya Ends Ebola Outbreak As Africa CDC Commends Response](<https://allafrica.com/stories/202612240181.html>) · AllAfrica · allAfrica.com
+- [Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'](<https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban>) · NPR
+- [Legislation aimed at curbing chip sales to adversaries draws concerns](<https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns>) · NPR
 - [Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel](<https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel>) · NPR
+- [Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says](<https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482>) · ABC News 미국
+- [Thai court sentences 3 activists to 2 years each for defaming the monarchy](<https://abcnews.com/International/wireStory/thai-court-sentences-3-activists-2-years-defaming-139163561>) · ABC News 미국
+- [Nigeria: APC Taunts Atiku, Mark As Appeal Court Sacks Adc Exco](<https://allafrica.com/stories/202612240278.html>) · AllAfrica · allAfrica.com
 - [Chemical plant explosion rips through northern China, leaving 5 missing](<https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746>) · ABC News 미국
 - [Mexico says it took back a tourist town from a cartel. Its residents tell a different story](<https://abcnews.com/International/wireStory/mexico-back-tourist-town-cartel-residents-story-139153704>) · ABC News 미국
 - [French government moves presidential election up 1 week after candidates complain](<https://abcnews.com/International/wireStory/french-government-moves-presidential-election-1-week-after-139150820>) · ABC News 미국
