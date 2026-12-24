@@ -1,8 +1,32 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-25 02:44 KST
+갱신: 2026-12-25 07:55 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 트럼프 "칩통제법 서명" 中 "단호대응"…휴전연장 하루만에 갈등\(종합\)
+
+> 도널드 트럼프 미국 대통령이 24일\(현지시간\) 미 연방의회를 만장일치로 통과한 대\(對\)중국 반도체 수출통제...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225003651071>) · 2026-12-25 07:02 KST · 작성·제공: 박성민
+
+## 산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음
+
+> 성탄절 연휴를 앞둔 이번 주 뉴욕증시 주요 지수가 동반 상승했지만 반도체주는 미국의 대\(對\)중국 수출통제 강화...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225007600009>) · 2026-12-25 06:25 KST · 작성·제공: 정주호
+
+## 주미 中대사관, 트럼프 美칩통제법 서명 방침에 "단호 대응"
+
+> 주미 중국대사관은 24일\(현지시간\) 미국의 반도체 수출통제법안에 반대하며 단호한 대응을 예고하는 성명을 냈...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225006900071>) · 2026-12-25 05:58 KST · 작성·제공: 백나리
+
+## 우크라이나·러시아, 미국 중재 연휴 휴전 첫날 "대규모 공습 보고 없어"
+
+> 미국이 중재한 우크라이나와 러시아의 사흘간 성탄절 연휴 휴전이 24일 시작됐습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-russia-ukraine-ceasefire-/8239780.html>) · 2026-12-25 07:22 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
 ## 시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상
 
@@ -32,11 +56,23 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008909137&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-24 21:56 KST · 작성·제공: chyun@sbs.co.kr\(윤창현\)
 
+## 쿠웨이트군, 적대적 드론 요격…아랍권 “이란 공격 규탄”
+
+> 중동 지역의 긴장이 고조되는 가운데 쿠웨이트군이 자국 영공을 침범한 적대적 드론들을 요격했습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/iran-regional-attacks/8239779.html>) · 2026-12-25 07:19 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
 ## 함흥냉면 한 그릇, 70년의 그리움
 
 > 서울시청에 전시 중인 다섯 편의 웹툰에는 70년 넘게 북녘의 고향과 가족을 그리워해 온 이산가족의 사연이 담겼다.
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/24/separated-families-stories-through-webtoons/>) · 2026-12-25 02:17 KST · 작성·제공: 서울-이애리 nk@rfa.org
+
+## 러시아, 전 자유유럽방송 기자에 징역 13년 선고
+
+> 러시아 법원이 우크라이나 정보기관에 정보를 넘긴 혐의로 전 자유유럽방송 기자에게 징역 13년을 선고했습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/russia-rfe-rl-journalist-sentence/8239737.html>) · 2026-12-25 04:26 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
 ## 미·중 무역 휴전 6개월 연장…고율 관세·희토류 규제 완화 유지
 
@@ -46,10 +82,19 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8239402.html>) · 2026-12-24 08:26 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감
+
+> 뉴욕 증시 3대 지수는 미국과 중국 간의 무역 휴전이 연장되면서 동반 상승 마감했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261225/135265458/1>) · 2026-12-25 04:08 KST
+
 ## 다른 매체의 원문
 
 - [Russia and Ukraine accuse each other of violating Christmas ceasefire](<https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire>) · NPR
+- [Cubans find little to celebrate this holiday season as hardships mount](<https://abcnews.com/International/wireStory/cubans-find-celebrate-holiday-season-hardships-mount-sanctions-139173970>) · ABC News 미국
+- [Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel](<https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel>) · NPR
 - [Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia](<https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires>) · NPR
+- [At least 115 people killed in Congo during days of flooding in the capital Kinshasa](<https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823>) · ABC News 미국
 - [A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa](<https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133>) · ABC News 미국
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
