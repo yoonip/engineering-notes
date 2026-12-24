@@ -36781,10 +36781,10 @@
       "Last-Modified": "Thu, 17 Dec 2026 09:41:51 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"67670720d7608e0fdced42aeac34f4ed0f9d1ca9f16ed3ebd931b834e72ed4e5\""
+      "ETag": "W/\"bf58c139c8ab7fe7197c67fe71927a6502bb75eac7b3434be46957bb411381b0\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"e367ae524405307da0e7f1053a3e9773b30b10dfb8391ed587216d991c64c316\""
+      "ETag": "W/\"862934882d9ba9e744f28ad2d919dce19c76733fe5b52ad12c10816b91e2ee2d\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -36831,7 +36831,7 @@
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
     "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"Et7O-Q\""
+      "ETag": "\"wNfWaQ\""
     },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"LiHL_g\""
@@ -36849,10 +36849,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"34470-mSDOV4GDRtgaEPLEbHZ1l0mzAiM\""
+      "ETag": "W/\"34470-Hk9xekhrMV+jzygr10IBftSSxa8\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"47c32-gaBzpG60r0cWn74MfAn45lxYMu0\""
+      "ETag": "W/\"47c35-pkOQBpGl1UBzpXrZYBwCHhLgbIc\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -36909,12 +36909,12 @@
       "Last-Modified": "Thu, 24 Dec 2026 03:39:13 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1798112375\"",
-      "Last-Modified": "Thu, 24 Dec 2026 11:39:35 GMT"
+      "ETag": "\"1798139194\"",
+      "Last-Modified": "Thu, 24 Dec 2026 19:06:34 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1798112533\"",
-      "Last-Modified": "Thu, 24 Dec 2026 11:42:13 GMT"
+      "ETag": "\"1798138153\"",
+      "Last-Modified": "Thu, 24 Dec 2026 18:49:13 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -36922,7 +36922,7 @@
       "Last-Modified": "Wed, 28 Oct 2026 20:20:49 GMT"
     },
     "https://rss.arxiv.org/rss/cs.AI": {
-      "ETag": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      "ETag": "dafaccda95cd9e51ca3f2f52ecdc50588bb5112accb4e98f8f60a1e8e82c5e5d"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
       "ETag": "6a8013936d5e05e6e41bed5db6ea623897c8b8a57774d84763bffb1322462a5b"
@@ -37109,7 +37109,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"04a9b38626a85d2b9f21cc5129996e24e\""
+      "ETag": "\"02b247b8a8254198e5bd40c5ed1b47bb8\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -37218,13 +37218,18 @@
     },
     "https://www.lgbr.co.kr/business/list.do": {},
     "https://www.lgbr.co.kr/economy/list.do": {},
+    "https://www.mcee.go.kr/home/web/board/rss.do?boardMasterId=939&menuId=10598": {},
     "https://www.mcee.go.kr/robots.txt": {
       "Last-Modified": "Fri, 27 Nov 2026 00:21:43 GMT"
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"dcbfcc941ef5ac39e43d28c26efaa313\"",
-      "Last-Modified": "Thu, 24 Dec 2026 11:40:01 GMT"
+      "ETag": "\"d8510822171d96f2967ef2124f68e105\"",
+      "Last-Modified": "Thu, 24 Dec 2026 18:52:04 GMT"
+    },
+    "https://www.ocw-openmatters.org/feed": {
+      "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
+      "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
       "ETag": "\"065a733f5-0;;;\"",
