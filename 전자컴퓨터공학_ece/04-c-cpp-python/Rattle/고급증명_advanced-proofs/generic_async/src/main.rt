@@ -1,0 +1,40 @@
+// 35. Trait의 논리 값과 일반화된 조회
+use core::marker::Model;
+
+trait Reading {
+    ghost value: { Self → ℕ };
+    fn read(&self) -> u8
+        ensures { result ≡ value self.now };
+}
+
+#[derive(Drop)]
+#[total]
+struct Sample { value: u8 }
+
+impl Model for Sample {
+    ghost Value = { ℕ };
+    ghost Sample = { λ value. value };
+}
+
+impl Reading for Sample {
+    ghost value = { λ x. x };
+    #[total]
+    fn read(&self) -> u8 {
+        self.value
+    }
+}
+
+fn read_generic<T: Reading>(sample: &T) -> u8
+    ensures { result ≡ T-Reading.value sample.now }
+    total_if { T-Reading.read-total_if this-call sample }
+    panics_only_if { T-Reading.read-allows this-call sample panic }
+{
+    sample.read()
+}
+
+#[total]
+fn main() -> u8 {
+    if read_generic(&Sample { value: 7 }) == 7
+        && read_generic(&Sample { value: 255 }) == 255
+    { 0 } else { 1 }
+}

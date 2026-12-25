@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-25",
+  "environment": "GitHub-hosted Linux x86-64, Bazel 9.3.1",
+  "upstream_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "compiler_sha256": "f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0",
+  "compiler_provenance": "community prebuilt; not independently rebuilt",
+  "workflow_conclusion": "failure",
+  "published_successful_targets": {
+    "arithmetic": {
+      "topics": 8,
+      "runtime_comparisons": 23
+    },
+    "generic_async": {
+      "topics": 1,
+      "runtime_comparisons": 2
+    },
+    "ring_contract": {
+      "topics": 3,
+      "runtime_comparisons": 9
+    },
+    "dma_lifecycle": {
+      "topics": 1,
+      "runtime_comparisons": 5
+    }
+  },
+  "unpublished_failed_target": {
+    "async_value": "poll_value drop-future-allowed proof obligation remains"
+  },
+  "new_topics": 13,
+  "runtime_comparisons": 39,
+  "sha256": {
+    ".bazelversion": "ea5c03ac72d50565d704d4bb619237f8cdbd0f1f72f91c49762e66521e9a6126",
+    "MODULE.bazel": "70eb412845843f5e37e9da189af1f054a9d24110cd609d926dc642c05ad54b7c",
+    "arithmetic/BUILD.bazel": "66ab5f0495f0db0016795d25b7aef8edc1efccbaa7b13b70777dad0a4390fd0f",
+    "arithmetic/proofs/Lib.antt": "24e82b583806c68ea74ac941ecfc520565b0177c4fa8bf7edc2d8073eaa7659f",
+    "arithmetic/specs/Lib.antt": "3d7892e5ffbb0ad6596bd959bc3552f796da7415e48d693fcbc3477329dfa172",
+    "arithmetic/src/main.rt": "a6f7336901a14aea0ce4706d82f252376d77ec3aa3720265e4aba96dd737f2d3",
+    "dma_lifecycle/BUILD.bazel": "63ff8d2f8c3478712d48e16dd52a6f3184c50cba6ecf4efba1a1ec2dccd54c65",
+    "dma_lifecycle/proofs/Lib.antt": "24e82b583806c68ea74ac941ecfc520565b0177c4fa8bf7edc2d8073eaa7659f",
+    "dma_lifecycle/src/main.rt": "7c2573302c8d2ad3396966ee4eca711ae656ad6063d407684dccae87969d4d84",
+    "generic_async/BUILD.bazel": "790bbf1e1d943f49c31accd0f6900a39c18dfcff5d96dcb64dd4b09757ae941f",
+    "generic_async/proofs/Lib.antt": "2424b0c1ff7beb7598c10cd1ad5c12ba502e3e56764f34bdae0fcb9377bf81a4",
+    "generic_async/src/main.rt": "c6534e3cebb4741a1c6215f3aa6720d2dd82c37cf3310aa811d6a1a7bc3ada0a",
+    "ring_contract/BUILD.bazel": "a3db7919610b63eb7e579b297094fc229673d4c06bd47e9dfe87569ef04a4bfc",
+    "ring_contract/proofs/Lib.antt": "24e82b583806c68ea74ac941ecfc520565b0177c4fa8bf7edc2d8073eaa7659f",
+    "ring_contract/specs/Lib.antt": "f8bc701183a987e31223826497505760312e1e12e94461d60899340b03a6c07f",
+    "ring_contract/src/main.rt": "42ca8db7aff484001efa4e233dbc07ec36ef9adaaca1a852a6a59405ed23a9bc"
+  },
+  "scope": "Independent proof-enabled builds and execution; no physical hardware."
+}

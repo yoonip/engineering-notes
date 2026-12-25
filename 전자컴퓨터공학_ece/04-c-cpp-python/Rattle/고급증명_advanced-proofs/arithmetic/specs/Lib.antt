@@ -1,0 +1,12 @@
+from Prim.Native.Nat use ℕ, ◌+◌, ◌-◌
+from native.Bool use ltb
+from std.Bool use Bool, cond
+
+abbrev pub fits : ℕ → ℕ → ℕ → Bool
+fits offset size capacity = ltb (offset + size) (capacity + 1)
+
+abbrev pub distance : ℕ → ℕ → ℕ
+distance a b = cond (ltb a b) (b - a) (a - b)
+
+abbrev pub minimum : ℕ → ℕ → ℕ
+minimum a b = cond (ltb a b) a b

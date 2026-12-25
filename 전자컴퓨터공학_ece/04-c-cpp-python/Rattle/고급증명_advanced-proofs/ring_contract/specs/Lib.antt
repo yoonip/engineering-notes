@@ -1,0 +1,9 @@
+from Prim.Native.Nat use ℕ, ◌+◌, ◌-◌
+from native.Bool use ltb
+from std.Bool use cond
+
+abbrev pub next : ℕ → ℕ → ℕ
+next index capacity = cond (ltb (index + 1) capacity) (index + 1) 0
+
+abbrev pub distance : ℕ → ℕ → ℕ → ℕ
+distance head tail capacity = cond (ltb tail head) (capacity - head + tail) (tail - head)

@@ -1,0 +1,47 @@
+// Region partition: a compound DMA range, not a device address mapping.
+#[total]
+fn split_range(base: u32, first: u32, second: u32, capacity: u32) -> (u32, u32)
+    requires { base + first + second < capacity + 1 }
+    ensures { result.0 ≡ base + first }
+    ensures { result.1 ≡ base + first + second }
+    ensures { result.1 < capacity + 1 }
+{
+    let middle = base + first;
+    (middle, middle + second)
+}
+
+#[total]
+fn advance(index: u8, capacity: u8) -> u8
+    requires { 0 < capacity }
+    requires { index < capacity }
+    ensures { result ≡ specs.next index capacity }
+    ensures { result < capacity }
+{
+    let next = index + 1;
+    if next == capacity { 0 } else { next }
+}
+
+#[total]
+fn occupied(head: u8, tail: u8, capacity: u8) -> u8
+    requires { 0 < capacity }
+    requires { head < capacity }
+    requires { tail < capacity }
+    ensures { result ≡ specs.distance head tail capacity }
+    ensures { result < capacity }
+{
+    if tail >= head { tail - head } else { capacity - head + tail }
+}
+
+#[total]
+fn main() -> u8 {
+    if split_range(4, 8, 4, 16).0 == 12
+        && split_range(4, 8, 4, 16).1 == 16
+        && split_range(4294967294, 1, 0, 4294967295).1 == 4294967295
+        && advance(0, 1) == 0
+        && advance(253, 255) == 254
+        && advance(254, 255) == 0
+        && occupied(3, 3, 8) == 0
+        && occupied(3, 6, 8) == 3
+        && occupied(6, 2, 8) == 4
+    { 0 } else { 1 }
+}

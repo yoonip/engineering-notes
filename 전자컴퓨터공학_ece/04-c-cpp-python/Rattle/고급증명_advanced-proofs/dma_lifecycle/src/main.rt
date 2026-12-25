@@ -1,0 +1,84 @@
+use core::marker::Model;
+
+// 서로 다른 타입은 동일한 버퍼가 어떤 단계에 있는지 표현합니다.
+struct Free { id: u8 }
+struct InFlight { id: u8, requested: u16 }
+struct Complete { id: u8, transferred: u16 }
+
+impl Model for Free {
+    ghost Value = { ℕ };
+    ghost Free = { λ id. id };
+}
+impl Model for InFlight {
+    ghost Value = { ℕ × ℕ };
+    ghost InFlight = { λ id requested. (id, requested) };
+}
+impl Model for Complete {
+    ghost Value = { ℕ × ℕ };
+    ghost Complete = { λ id transferred. (id, transferred) };
+}
+
+#[total]
+fn acquire(id: u8) -> Free
+    ensures { result ≡ id }
+{
+    Free { id }
+}
+
+// 요청은 free 소유권을 소비합니다. 0바이트 요청은 이 계약에서 제외합니다.
+#[total]
+fn submit(free: Free, requested: u16) -> InFlight
+    requires { 0 < requested }
+    ensures { result ≡ (free, requested) }
+{
+    let Free { id } = free;
+    InFlight { id, requested }
+}
+
+// 완료된 길이는 요청 길이를 초과할 수 없습니다.
+#[total]
+fn complete(active: InFlight, transferred: u16) -> Complete
+    requires { transferred < active.1 + 1 }
+    ensures { result ≡ (active.0, transferred) }
+{
+    let InFlight { id, requested: _ } = active;
+    Complete { id, transferred }
+}
+
+#[total]
+fn reclaim(done: Complete) -> (Free, u16)
+    ensures { result ≡ done }
+{
+    let Complete { id, transferred } = done;
+    (Free { id }, transferred)
+}
+
+#[total]
+fn release(free: Free) -> u8
+    ensures { result ≡ free }
+{
+    let Free { id } = free;
+    id
+}
+
+#[total]
+fn roundtrip(id: u8, requested: u16, transferred: u16) -> (u8, u16)
+    requires { 0 < requested }
+    requires { transferred < requested + 1 }
+    ensures { result ≡ (id, transferred) }
+{
+    let active = submit(acquire(id), requested);
+    let done = complete(active, transferred);
+    let (free, received) = reclaim(done);
+    (release(free), received)
+}
+
+#[total]
+fn main() -> u8 {
+    if roundtrip(7, 64, 64).0 == 7
+        && roundtrip(7, 64, 64).1 == 64
+        && roundtrip(255, 65535, 17).0 == 255
+        && roundtrip(255, 65535, 17).1 == 17
+        && roundtrip(0, 1, 0).1 == 0
+    { 0 } else { 1 }
+}
