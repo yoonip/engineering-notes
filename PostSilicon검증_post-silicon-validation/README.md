@@ -73,6 +73,10 @@ flowchart LR
 | [하드웨어 실무](하드웨어실무_hardware-practice/README.md) | 회로도와 BOM, 보드 첫 전원, 레벨·ADC, 기판 제조 검사와 FPGA |
 | [검증 업무](검증업무_validation-workflow/README.md) | 요구서와 시험 설계, 치구, 최초 실패 분석과 팀 간 인계, 회귀와 부팅 장애 교차 진단 |
 
+## 실무 도구와 실행 환경
+
+[Post-Silicon Validation 실무 도구 총정리](검증도구와실행환경_validation-toolchain.md) — 컴파일러·링커, OpenOCD/GDB, 부트로더, Linux, PCIe/DMA, DDR, ILA/IBERT, SerDes·계측, GPU/NPU, 자동화, ATE/SLT까지 16개 분야 197개 도구 및 도구군의 역할과 증거, 실행 예제, 보드별 검증 범위를 정리합니다.
+
 ## 장비 실습과 더 읽을 자료
 
 [AX7015B와 Ubuntu 보드 실습](AX7015B실습_zynq-lab.md)은 공통 개념을 특정 장비에 적용한 예입니다. 실제 장비가 없어도 위 과정의 비트 연산과 판정 예제, 가상 측정표를 따라갈 수 있습니다.
