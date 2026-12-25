@@ -11,6 +11,7 @@
 | [부분곱 제거 · CNN](cnn-partial-product-reproduction/README.md) | Signed 부분곱 열 제거, CMOS MAC netlist, CIFAR ResNet 양자화 | 산술 전수 비교 548,864건, 회귀 23개, 정수 출력 비교 |
 | [MNIST 회로 추론](mnist-circuit-inference/README.md) | 학습 가중치의 저항 행렬 매핑, 2-layer 아날로그 추론 netlist | ngspice 두 표본 재실행, Python 기준 출력과 수치 비교 |
 | [Embedded validation lab](embedded-validation-lab/README.md) | RV32I CPU, Arm·STM32·ESP32 펌웨어, UART 자동화 | RTL 14회, QEMU 실행, STM32 빌드, UART 검사 10개 |
+| [STM32 · RPi4 실리콘 검증 벤치](stm32-linux-post-silicon-validation/README.md) | Cortex-M7 베어메탈·NVIC·DMA1, RPi4 커널 GPIO 드라이버, UART·MIPI-CSI 계측 | 실물 UART 200회·CSI 98프레임 기록, MMIO·벡터·DMA 오프라인 검산 8개 |
 | [FPGA validation harness](fpga-validation-harness/README.md) | FPGA 입력·출력 프레임, ADC 오류 시나리오, 검증 자동화 | RTL 64샘플, Python 오류·프레임 검사 |
 | [AX7015B DMA 검증](ax7015b-post-silicon-validation/README.md) | 실제 ILA 데이터, RAM 제어, Linux 스택 경고 | 첫 왕복 256바이트 비교, 변조 검출과 빌드 기록 대조 |
 | [XDMA의 4바이트 전송과 조기 종료](ax7015b-xdma-c2h-early-tlast/README.md) | PCIe 쓰기 요청의 주소와 데이터 경계에서 TLAST 추적 | 실물 수신값·동일 입력 재생·AMD 제보 원문과 첨부 자료 |
@@ -73,6 +74,7 @@ These projects connect circuits, firmware, integer reference models and machine-
 | [Partial-product removal/CNN](cnn-partial-product-reproduction/README.md) | Signed partial-product removal, CMOS MAC netlists and quantized CIFAR ResNets | 548,864 exhaustive arithmetic cases, 23 regressions and integer-output comparisons |
 | [MNIST circuit inference](mnist-circuit-inference/README.md) | Trained-weight resistor mapping and two-layer analog inference netlists | Two ngspice samples replayed against a Python reference |
 | [Embedded validation lab](embedded-validation-lab/README.md) | RV32I CPU, Arm/STM32/ESP32 firmware and UART automation | Fourteen RTL runs, QEMU execution, STM32 build and ten UART tests |
+| [STM32/RPi4 post-silicon testbench](stm32-linux-post-silicon-validation/README.md) | Cortex-M7 bare-metal/NVIC/DMA1 firmware, RPi4 kernel GPIO driver and UART/MIPI-CSI SLT | Recorded 200 UART cycles and 98 CSI frames, eight offline MMIO/vector/DMA checks |
 | [FPGA validation harness](fpga-validation-harness/README.md) | Input/output frames, ADC fault scenarios and automated validation | Sixty-four RTL samples and Python fault/frame checks |
 | [AX7015B DMA validation](ax7015b-post-silicon-validation/README.md) | Captured ILA transfers, RAM and kernel stack diagnostics | 256-byte round trip and a one-bit negative control |
 | [Early TLAST on a 4-byte XDMA write](ax7015b-xdma-c2h-early-tlast/README.md) | Trace the PCIe address and payload boundary on a 64-bit interface | Hardware captures, recorded-input replay and the AMD submission |
