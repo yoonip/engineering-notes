@@ -18,6 +18,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 프로젝트: Loom 동시성 모델과 결함 재현](동시성검증_loom/README.md) — Release/Acquire 공개 순서, CAS 소유권, Reset/Completion 경합 및 두 결함 모델의 반례를 검사합니다.
 
+[실무 프로젝트: Boot·DMA·AXI-Lite·Scoreboard 통합 검증](시스템검증_system-lab/README.md) — 바이너리 형식, 큐 소유권과 reset, 5채널 트레이스, 데이터 기대값 및 독립 Python fixture를 실제 CLI와 통합 테스트로 검증합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |

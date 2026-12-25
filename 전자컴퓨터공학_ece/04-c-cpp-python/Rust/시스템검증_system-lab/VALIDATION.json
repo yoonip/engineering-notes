@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-25",
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "host": "x86_64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1"
+  },
+  "unique_tests": 29,
+  "debug": {
+    "passed": 29,
+    "failed": 0
+  },
+  "release": {
+    "passed": 29,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "negative_cli_cases": [
+    {
+      "fixture": "axi_bad.csv",
+      "diagnostic": "PayloadChanged(\"AW\")",
+      "expected_failure_detected": true
+    },
+    {
+      "fixture": "axi_data_bad.csv",
+      "protocol": "pass",
+      "scoreboard": "expected failure",
+      "expected": 42,
+      "observed": 43
+    }
+  ],
+  "independent_python_boot_fixture": "pass",
+  "source_sha256": {
+    "Cargo.toml": "22a84bafd3e2ae226ec8317d965ca03906b7f2a102da8c46d07b10189e1d940d",
+    "src/axi.rs": "79b143d7d75a9c367f23be0a588c3c81d8a6af54d8ba3d6556394197e8fa3eca",
+    "src/boot.rs": "c5fb07d091558dda364afdf5dc7360a2b0e8a6ddf826d250dc4f20367409cbaf",
+    "src/dma.rs": "c22ca0e52e950abc0266673e15ce39645b4d4308d4afa688b196edbf4cb95b66",
+    "src/lib.rs": "da8c7925b14e7b7b603f4585b16339a6fc77bef02b84b9b597e03c7e07133ff2",
+    "src/main.rs": "c54f87c0503e68c94cdded86307a8b4de066d8f69664c935231c8155966d6380",
+    "src/scoreboard.rs": "ea2cd93316e6e283fc479693be17edd2f4beb256613bd14820629d215bb766fc",
+    "tests/axi.rs": "49aa8198a9cf0a671f53a12c6ae21d440d89ae4314bf6314655c80aec6c7e896",
+    "tests/boot.rs": "b8438d3b2038a3720023be26453e0b5d3ef728fa2da3ff942dc65ab9239447fd",
+    "tests/cli.rs": "67fe6c40bd4174627be5a7fc8f381290f4b0cf16806cd1d479c2cfb581a4056a",
+    "tests/dma.rs": "4d87b3557ac9ba27fef199e86b521d797f4d6e47ea02587bef5f6cc20f21b27e",
+    "tests/scoreboard.rs": "b8ca7c96eb72dc2811dcecd9b6116cf6870253a4d05948c5c7d055b7677ed709",
+    "fixtures/axi_bad.csv": "578819488b0a69c166e333b731e79eb285bc8ed6eaa136639cf2f55cfe4ca765",
+    "fixtures/axi_data_bad.csv": "9f6a73c2600b474bcc38501d5923b4d556e2fa6dd938223c45db4dde4f3e1027",
+    "fixtures/axi_good.csv": "887334f52ceadbe2fde49d96aac7a0a448a94054bda560b2e1be89d3c3697930",
+    "fixtures/register_map.csv": "92a8391c7e5b42beb988825114a1656ed591fec941aee953a97cedfe3853d4a5",
+    "tools/generate_boot_fixture.py": "4e87d8719962b3af64fb1f9092cc832d2ef1a3a3bc399ded2e4d09ca747550d4"
+  },
+  "scope": "host reference models and CLI only; no hardware"
+}
