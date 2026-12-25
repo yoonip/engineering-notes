@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-25",
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "arch": "x86_64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1"
+  },
+  "topics": 25,
+  "unique_host_tests": 50,
+  "debug": {
+    "passed": 50,
+    "failed": 0
+  },
+  "release": {
+    "passed": 50,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "cross_builds": [
+    {
+      "target": "thumbv7em-none-eabihf",
+      "machine": "ARM",
+      "status": "pass"
+    },
+    {
+      "target": "aarch64-unknown-none",
+      "machine": "AArch64",
+      "status": "pass"
+    },
+    {
+      "target": "riscv32imac-unknown-none-elf",
+      "machine": "RISC-V",
+      "status": "pass"
+    }
+  ],
+  "sha256": {
+    "Cargo.toml": "a5edd5f10a96837a6fda14ff56dc316afdbdc2d0215c53ab40156ea536eaca6e",
+    "src/ch01.rs": "1fe2b496d71c50259077f877c0b2cf8c0e16a8a4cd19f27cc0599fa45ce8ca34",
+    "src/ch02.rs": "0bcc70cb069f72f8307ebd72fac02084cd30360a699ec19a8f92f08a7e363c37",
+    "src/ch03.rs": "9881a3bca99840d70a283fce1f56ae99c1a7958e43aaca9807a53cb006e9e65d",
+    "src/ch04.rs": "6c332bc1e55c1a28d2f1bbe71a65dd4108a1071c5ad5ab99b992bfe7714eeb4a",
+    "src/lib.rs": "33175a13cfcfc5e29da170ffc3fca31ef0dd83a98ea393afecafe876925fdfb0"
+  },
+  "scope": "Host execution and target object generation; no physical device or target runtime execution."
+}

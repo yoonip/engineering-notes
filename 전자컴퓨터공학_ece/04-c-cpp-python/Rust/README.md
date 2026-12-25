@@ -10,6 +10,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 라이브러리: 141–155](실무라이브러리_ecosystem/README.md) — Serde, Clap, thiserror, anyhow, Tokio, Rayon, Proptest, tracing, embedded-hal, tempfile, Bytes, bitflags, CRC32를 고정된 의존성과 실제 실행 기록으로 학습합니다.
 
+[반도체·임베디드 검증 모델: 156–180](반도체검증_target-lab/README.md) — 레지스터, ECC, PRBS, AXI, UART/I2C/SPI, 계측 판정과 no_std 크로스 컴파일을 연결합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |
