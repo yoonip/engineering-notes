@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-25 07:55 KST
+갱신: 2026-12-25 12:07 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -28,6 +28,12 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-russia-ukraine-ceasefire-/8239780.html>) · 2026-12-25 07:22 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 트럼프 "칩통제법 세부사항 대통령에 달려"…행정부 재량 시사
+
+> 도널드 트럼프 미국 대통령은 의회를 통과한 대중 반도체 수출통제법안에 서명하겠다면서도 이행 과정에서 대통령...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225014900071>) · 2026-12-25 08:13 KST · 작성·제공: 백나리
+
 ## 시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상
 
 > 시리아 수도 다마스쿠스 도심에서 차량 폭발 사건이 발생해 3명이 숨지고 7명이 다쳤다고 AFP 통신이 24...
@@ -40,6 +46,12 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225003000099>) · 2026-12-25 02:34 KST · 작성·제공: 나확진
 
+## 美법무부, '블루 쓰나미' 휩쓴 텍사스에 유권자 명부 요청키로
+
+> 미국 연방정부가 중간선거에서 민주당이 압승을 거둔 이른바 '블루 쓰나미'의 대표 지역인 텍사스주\(州\)...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225029500075>) · 2026-12-25 11:48 KST · 작성·제공: 김경윤
+
 ## 트럼프 “반도체 통제법, 대규모 무역전쟁 부를것” 거부권 시사
 
 > 스콧 베선트 미국 재무장관과 제이미슨 그리어 미 무역대표부\(USTR\) 대표가 23일\(현지 시간\) 내년 1월 10일 만료되는 중국과의 무역 휴전을 같은 해 7월 10일까지 6개월 연장하기로 합의했다고…
@@ -49,6 +61,12 @@
 ## 뉴욕증시, 미-중 무역휴전 연장에 상승 출발
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261224176000009>) · 2026-12-24 23:44 KST · 작성·제공: 국제뉴스공용1
+
+## 中 성탄전야 교회 주변에 경찰…각지에서 트리·장식 철거도
+
+> 크리스마스 이브인 24일\(현지시간\) 중국 베이징의 교회 주변에 '질서 유지'를 위해 경찰이 배치됐고, 중국...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225025500089>) · 2026-12-25 11:21 KST · 작성·제공: 차병섭
 
 ## '성탄 휴전' 앞두고 난타전…수십 명 사상
 
@@ -74,6 +92,18 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/russia-rfe-rl-journalist-sentence/8239737.html>) · 2026-12-25 04:26 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 2500만 광년 멀리서도 성탄…별들이 만든 크리스마스 트리
+
+> 미국 항공우주국\(NASA\)이 24일\(현지 시간\) 크리스마스를 맞아 지구에서 약 2500광년 떨어진 곳에 있는 크리스마스트리 모양의 성단 사진을 공개했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261225/135265789/1>) · 2026-12-25 10:35 KST
+
+## 트럼프 “반도체 수출통제법 서명할 것”…中 “단호히 대응”
+
+> 도널드 트럼프 미국 대통령이 24일\(현지 시간\) 대중국 반도체 수출통제 법안에 서명하겠다고 밝혔다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261225/135265577/1>) · 2026-12-25 08:29 KST
+
 ## 미·중 무역 휴전 6개월 연장…고율 관세·희토류 규제 완화 유지
 
 후속 내용이 반영된 기사입니다.
@@ -93,6 +123,7 @@
 - [Russia and Ukraine accuse each other of violating Christmas ceasefire](<https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire>) · NPR
 - [Cubans find little to celebrate this holiday season as hardships mount](<https://abcnews.com/International/wireStory/cubans-find-celebrate-holiday-season-hardships-mount-sanctions-139173970>) · ABC News 미국
 - [Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel](<https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel>) · NPR
+- [The North Koreans risking all on the perilous journey to reach South Korea](<https://abcnews.com/International/wireStory/north-koreans-risking-perilous-journey-reach-south-korea-139176181>) · ABC News 미국
 - [Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia](<https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires>) · NPR
 - [At least 115 people killed in Congo during days of flooding in the capital Kinshasa](<https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823>) · ABC News 미국
 - [A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa](<https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133>) · ABC News 미국
