@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-25",
+  "environment": {
+    "os": "Ubuntu 24.04.5 LTS",
+    "architecture": "x86_64",
+    "rustc": "1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "1.100.1 (3acc79c0c 2026-11-05)",
+    "llvm": "23.1.5",
+    "edition": "2021"
+  },
+  "checks": {
+    "debug_unit": {
+      "passed": 11,
+      "failed": 0
+    },
+    "release_unit": {
+      "passed": 11,
+      "failed": 0
+    },
+    "debug_compile_fail": {
+      "passed": 2,
+      "failed": 0
+    },
+    "release_compile_fail": {
+      "passed": 2,
+      "failed": 0
+    },
+    "program_exit": "success"
+  },
+  "negative_diagnostics": [
+    "E0382",
+    "E0502"
+  ],
+  "input_case_counts": {
+    "lower_bound_model": 10240,
+    "gcd_model": 6561,
+    "bounds_small_exhaustive": 262144,
+    "bounds_large_edge_grid": 343,
+    "fifo_operation_sequences": 4096,
+    "fifo_operations_before_drain": 40960,
+    "field_bit_model": 26928
+  },
+  "sha256": {
+    "Cargo.toml": "cb2733492e594bd3b3fee3751687a365d7c7fbfbfcec1d0be5d43467a2be906a",
+    "src/lib.rs": "4ce6c37b2c9302a06cdea1426eaa74627940532acee4110ce09d32da4fbbfba4",
+    "src/main.rs": "6f23151da3b4962568ef0a6a733c5b2ae816d8915e0b5822ce98a1acb98eecdb"
+  },
+  "scope": "GitHub Actions executed in a separate private staging repository; actual output excerpts retained, infrastructure details omitted. No external judge, hardware validation, or formal proof."
+}

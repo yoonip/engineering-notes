@@ -1,0 +1,65 @@
+# Rust | 소유권, 알고리즘, 시스템 프로그래밍
+
+[상위 언어 학습](../README.md) · [전체 전자·컴퓨터공학](../../README.md)
+
+Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드의 메모리 안전성을 확보하는 시스템 프로그래밍 언어입니다. 알고리즘 정답 여부와 안전성은 서로 다른 문제이므로, 구현의 계약을 정하고 실행으로 확인합니다. 이 자료는 직접 구성한 연습 문제이며 프로그래머스의 제출이나 100/100 채점 기록이 아닙니다. 코드와 설명은 AI 지원으로 작성되었고, 실제 컴파일러에서 검사했습니다.
+
+## 문법과 핵심 개념
+
+| 개념 | 설명 |
+|---|---|
+| `let`, `mut` | 기본 불변 바인딩, 필요한 경우 명시적 가변 바인딩 |
+| `u32`, `i32`, `usize` | 부호 없는/있는 고정폭 정수, 주소 크기 정수 |
+| `&[T]`, `&mut T` | 소유권을 이동시키지 않는 공유/배타적 차용 |
+| `Option<T>`, `Result<T,E>` | 값의 부재 및 오류를 타입으로 표현 |
+| `?` | 실패 값을 호출자로 전달하는 연산자 |
+| `match`, `if`, `while` | 패턴과 제어 흐름 |
+| `Vec<T>`, `const N: usize` | 가변 길이 컬렉션과 상수 제네릭 |
+| Lifetime(수명) | 반환 참조가 원래 입력보다 오래 살아남지 않도록 제한 |
+
+## 연습 문제 | Practice problems
+
+| 번호 | 문제와 풀이 |
+|---|---|
+| 01 | [배열에서 값의 개수](연습문제_problems/01-배열의값개수_count-equal.md) |
+| 02 | [유니코드 문자열의 역순](연습문제_problems/02-유니코드역순_reverse-scalars.md) |
+| 03 | [이진 탐색으로 첫 번째 경계 찾기](연습문제_problems/03-이진탐색경계_lower-bound.md) |
+| 04 | [스택으로 괄호 중첩 검사](연습문제_problems/04-괄호중첩_balanced.md) |
+| 05 | [유클리드 호제법](연습문제_problems/05-유클리드호제법_gcd.md) |
+| 06 | [정수 오버플로 없는 버퍼 범위 검사](연습문제_problems/06-버퍼범위검사_checked-end.md) |
+| 07 | [길이 접두사 바이너리 프레임](연습문제_problems/07-바이너리프레임_parse-frame.md) |
+| 08 | [소유권을 유지하는 고정 용량 FIFO](연습문제_problems/08-고정용량FIFO_fixed-ring.md) |
+| 09 | [오버플로 없는 정수 평균](연습문제_problems/09-정수평균_integer-mean.md) |
+| 10 | [레지스터 비트 필드 수정 모델](연습문제_problems/10-레지스터비트필드_set-field.md) |
+
+[검증된 전체 소스](src/lib.rs) · [실행 예제](src/main.rs) · [Cargo 설정](Cargo.toml)
+
+## 실행 및 실제 검증 | Reproduction and observed results
+
+이 디렉터리에서 실행합니다. Rust 2021 edition, 외부 crate 없음.
+
+```bash
+rustc --version
+cargo --version
+cargo test --offline -- --nocapture
+cargo test --offline --release
+cargo run --offline --quiet
+```
+
+2026-12-25 GitHub-hosted Ubuntu 24.04 x86-64에서 rustc 1.100.1로 Debug 11/11 단위 검사, Release 11/11 단위 검사, 두 모드에서 각각 2/2 compile-fail doctest, 프로그램 실행을 확인했습니다. 두 doctest에서 이동 후 사용(E0382)과 공유 차용 중 가변 차용(E0502)을 거절했습니다. [검증 기록](VALIDATION.md)과 [기계 판독 결과](VALIDATION.json)에 조건 및 해시를 남겼습니다. 같은 테스트를 두 프로파일에서 실행한 것이므로 서로 다른 문제 26개를 푼 의미는 아닙니다.
+
+## 시스템 검증과의 연결
+
+버퍼 범위, 프레임 길이와 큐, 레지스터 값은 장치 검증에서 흔히 발생하는 소프트웨어 경계 문제입니다. 이 자료의 PASS는 호스트에서 실행한 순수 Rust 모델과 테스트에 한정됩니다. 실제 하드웨어, 커널 드라이버, DMA 캐시 일관성, MMIO, 멀티스레드 안전성, 형식 증명을 수행했다고 해석해서는 안 됩니다.
+
+## 참고 자료
+
+- [The Rust Programming Language: Ownership](https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html)
+- [Rust std::primitive::u32](https://doc.rust-lang.org/std/primitive.u32.html)
+- [Rust std::option::Option](https://doc.rust-lang.org/std/option/enum.Option.html)
+- [Rust std::collections::VecDeque](https://doc.rust-lang.org/std/collections/struct.VecDeque.html)
+- [Rust doctests](https://doc.rust-lang.org/rustdoc/write-documentation/documentation-tests.html)
+
+## English
+
+Ten original Rust exercises connect basic syntax, ownership, borrowing, algorithmic correctness and pure system-validation models. See the linked problem notes for the contracts, implementations, complexity and test scope. These are not external judge submissions. Both debug and optimized builds passed the documented checks on 2026-12-25. The examples use safe Rust, no external crates and no physical hardware.
