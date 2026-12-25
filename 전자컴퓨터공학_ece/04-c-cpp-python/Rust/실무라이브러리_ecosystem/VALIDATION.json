@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-25",
+  "environment": "Ubuntu 24.04 x86-64; rustc 1.100.1; cargo 1.100.1",
+  "topics": 15,
+  "unique_tests": 30,
+  "debug": {
+    "passed": 30,
+    "failed": 0
+  },
+  "release": {
+    "passed": 30,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "verified_sha256": {
+    "Cargo.toml": "971c43ed471229d6f7bd6b91fa13caa796a8ddf19f55172650b8117f9fce31ef",
+    "Cargo.lock": "24a31a47c9eeb594ebb62d669359d4be9fde8bc06280dde26f3fd0c9ee1ec8d9",
+    "src/lib.rs": "cdb906aa0bdd58afea7d375ae4325acc9e18ea50c12aae762e654b465338866f",
+    "src/topics.rs": "61bf7eedae636d0e5b4a55b9a2c9428b0689e16f0a2057c8c31a85f242b500d7"
+  },
+  "scope": "host execution; no physical hardware; pinned snapshot; not a security audit"
+}

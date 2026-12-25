@@ -1,0 +1,24 @@
+[package]
+name = "rust_ecosystem_practice"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dev-dependencies]
+serde = { version = "=1.0.219", features = ["derive"] }
+serde_json = "=1.0.140"
+clap = { version = "=4.5.35", features = ["derive"] }
+thiserror = "=2.0.12"
+anyhow = "=1.0.97"
+tokio = { version = "=1.44.2", features = ["rt", "macros", "time", "sync", "test-util"] }
+rayon = "=1.10.0"
+proptest = "=1.6.0"
+tracing = "=0.1.41"
+tracing-subscriber = { version = "=0.3.19", default-features = false, features = ["fmt", "std"] }
+embedded-hal = "=1.0.0"
+tempfile = "=3.19.1"
+bytes = "=1.10.1"
+bitflags = "=2.9.0"
+crc32fast = "=1.4.2"

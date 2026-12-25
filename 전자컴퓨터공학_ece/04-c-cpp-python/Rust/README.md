@@ -8,6 +8,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [기초에서 실무까지: Rust 심화 학습과 실행 검증](심화학습_curriculum/README.md)에서 기본 문법, 소유권, 추상화, 자료구조·알고리즘, 시스템 데이터, 동시성·네트워크, 저수준 메모리, FFI·no_std, 비동기와 검증 설계를 학습합니다. 각 주제의 복수 예제와 실제 컴파일러의 Debug·Release·feature·Clippy 결과를 제공합니다. 아래 초기 10개 실습은 별도로 보존합니다.
 
+[실무 라이브러리: 141–155](실무라이브러리_ecosystem/README.md) — Serde, Clap, thiserror, anyhow, Tokio, Rayon, Proptest, tracing, embedded-hal, tempfile, Bytes, bitflags, CRC32를 고정된 의존성과 실제 실행 기록으로 학습합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |
