@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-25",
+  "environment": {
+    "os": "GitHub-hosted Ubuntu 24.04",
+    "host": "x86_64-unknown-linux-gnu",
+    "rustc": "1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "1.100.1 (3acc79c0c 2026-11-05)",
+    "llvm": "23.1.5",
+    "edition": "2021"
+  },
+  "curriculum": {
+    "topics": 140,
+    "examples": 283,
+    "chapter_count": 14,
+    "source_document_code_blocks_matched": 423
+  },
+  "checks": {
+    "debug": {
+      "unit": 284,
+      "integration": 2,
+      "doctest_positive": 1,
+      "doctest_compile_fail": 6,
+      "failed": 0
+    },
+    "release": {
+      "unit": 284,
+      "integration": 2,
+      "doctest_positive": 1,
+      "doctest_compile_fail": 6,
+      "failed": 0
+    },
+    "diagnostics_feature": {
+      "unit": 284,
+      "integration": 2,
+      "doctest_positive": 1,
+      "doctest_compile_fail": 6,
+      "failed": 0
+    },
+    "independent_no_std_build": "pass",
+    "clippy_all_targets_all_features_deny_warnings": "pass"
+  },
+  "source_sha256": {
+    "Cargo.toml": "cf2d2407814f108cd75ad80d6460d3fc00a9efd7f8be67cf3563c3d3713527ff",
+    "src/ch01.rs": "884bb2ec75a80dbd925287ee52cf6e42bbde3c3a138e11df0fe6e2ff37e25f11",
+    "src/ch02.rs": "959f2ad7adacd09cbf1620e327f0b5b4b472759eb0dd994d7bce49998e2db732",
+    "src/ch03.rs": "526e79a934c87ce9468d6373d85015fedac0c1d04497b71356065ccca7db568f",
+    "src/ch04.rs": "9af7fb6e8108fe554a51f5f4210492cc7dd0e60305f646710dfc47c90aa3c600",
+    "src/ch05.rs": "0e5b81adde0824524ab8e15bb951cb9f48887fab30e54a9e63acf4ee27898791",
+    "src/ch06.rs": "51786722a9879beba796fe6cb98db2febf86a1fec70477b541dd319f93d9eb43",
+    "src/ch07.rs": "5b2eacf6e00a9916c8b02d2de92f4ccf6aaf281b3c8c2dae0884e0a449fb3948",
+    "src/ch08.rs": "27496c20153f25765035ee6d992a7e82bad86a975dfbe8e800c509c7e37b3ff1",
+    "src/ch09.rs": "2fde6ef62ae94fb46934c3b21830a270f2183500b4e68fe8ded3ca68c54e215e",
+    "src/ch10.rs": "d0a2ab50bb7b1cff7fc1c7ab09623ddcce3a47b4283c589da29e22be701bbc52",
+    "src/ch11.rs": "7311fdf5d65c3ac22b896bef837571280bdfe17523f2985b005bb8d960f066dc",
+    "src/ch12.rs": "a05107accc36f1d5a52ccb1b0d5872f39a876c7f91001e1e780bcd6d73f7f4b1",
+    "src/ch13.rs": "22c6154aa3412d1c0ddb9988350b482578b953f0fffa4697b9bafc733aa32a2b",
+    "src/ch14.rs": "6b8ad69be1f50c8d47bc865f604c54b2fab08e19269522c8eac3c3e2ff185c41",
+    "src/lib.rs": "ed9df2396cddfbd754771f9e616612950ac2def13508a4d4492b327dedf08b67",
+    "src/public_api.rs": "c16cec20887eb37c18ac09b390ce1abe2351a9a58ce2ce38495270d247b6b7c9",
+    "tests/public_api.rs": "8e1b92fbe35c119fc93ee771a843b88b03d1bd231331a4235839f297df3e8d81",
+    "core-model/Cargo.toml": "32ba2c8e6a3fa056d2b4ccb38d43cf961b7a869ef996699e1c72b58208096413",
+    "core-model/src/lib.rs": "38713374d28102c9f6eff6157d2d12a9c516f658509a65fa763a165e415b5ab0"
+  },
+  "scope": "Observed GitHub-hosted private staging run; source code preserved byte-for-byte. No external judge submission, cross-target or hardware execution, or mathematical proof. Same tests rerun in three configurations."
+}

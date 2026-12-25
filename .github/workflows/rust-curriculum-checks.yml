@@ -1,0 +1,41 @@
+name: Rust curriculum checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - '전자컴퓨터공학_ece/04-c-cpp-python/Rust/심화학습_curriculum/**'
+      - '.github/workflows/rust-curriculum-checks.yml'
+  pull_request:
+    paths:
+      - '전자컴퓨터공학_ece/04-c-cpp-python/Rust/심화학습_curriculum/**'
+      - '.github/workflows/rust-curriculum-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: '전자컴퓨터공학_ece/04-c-cpp-python/Rust/심화학습_curriculum'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: '전자컴퓨터공학_ece/04-c-cpp-python/Rust/심화학습_curriculum'
+      - name: Toolchain and source hashes
+        run: |
+          rustc --version --verbose
+          cargo --version
+          sha256sum Cargo.toml src/*.rs tests/*.rs core-model/Cargo.toml core-model/src/lib.rs
+      - name: Debug tests
+        run: cargo test --offline -- --nocapture
+      - name: Release tests
+        run: cargo test --offline --release
+      - name: Diagnostics feature
+        run: cargo test --offline --features diagnostics
+      - name: No-std library
+        run: cargo build --offline --manifest-path core-model/Cargo.toml --release
+      - name: Clippy
+        run: cargo clippy --offline --all-targets --all-features -- -D warnings

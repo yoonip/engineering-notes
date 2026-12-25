@@ -1,0 +1,12 @@
+[package]
+name = "rust_curriculum"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dev-dependencies]
+core_model = { path = "core-model" }
+
+[features]
+default = []
+diagnostics = []
