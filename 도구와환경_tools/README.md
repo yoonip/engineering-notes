@@ -12,6 +12,8 @@ A guide to development tools, languages and standards, with links to related stu
 
 [Post-Silicon Validation 실무 도구 총정리](../PostSilicon검증_post-silicon-validation/검증도구와실행환경_validation-toolchain.md) — 16개 분야 197개 도구·도구군, 공식 자료, 명령어 및 코드, 보드별 적용 범위, 증상별 실패 분석, 결과 판정과 증거 수집을 다룹니다.
 
+[Post-Silicon 실무 도구 심화 실습실](../PostSilicon검증_post-silicon-validation/실무도구실습_validation-tool-labs/README.md) — 추가 도구·실행 명령·코드와 실험 결과, 실제 보드 적용 범위.
+
 ## 계측 장비와 시험 자동화
 
 [계측기별 사용 절차](../현장계측과검증_measurement-validation/계측기_instruments/README.md)는 DSOX1204G, 34461A, 2450, Logic Pro 8, E36312A·DL3021, E4980AL, FPC1500, E5061B의 특성과 설정을 다룹니다. [SCPI·PyVISA와 결과 기록](../현장계측과검증_measurement-validation/계측자동화_instrument-automation/명령응답과시험결과기록_scpi-pyvisa-automation.md)은 기존 전송 코드와 모의 검사를 바탕으로 명령·상태·유효성·판정·정리를 설명합니다.
