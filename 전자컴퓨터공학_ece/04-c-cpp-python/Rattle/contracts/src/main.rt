@@ -1,0 +1,116 @@
+// 06-constant 상수와 결과 계약
+#[total]
+fn code() -> u8
+    ensures { result ≡ 7 }
+{
+    7
+}
+
+// 07-half 정수 나눗셈과 몫
+#[total]
+fn half(x: u8) -> u8
+    ensures { result ≡ x / 2 }
+{
+    x / 2
+}
+
+// 08-remainder 나머지와 정렬 검증
+#[total]
+fn remainder4(x: u32) -> u32
+    ensures { result ≡ x % 4 }
+{
+    x % 4
+}
+
+// 09-narrow 좁히는 정수 변환
+#[total]
+fn narrow(x: u16) -> u8
+    requires { x < 256 }
+    ensures { result ≡ x }
+{
+    x as u8
+}
+
+// 10-divisor 가변 제수와 0 나눗셈
+#[total]
+fn divide(x: u32, y: u32) -> u32
+    requires { 0 < y }
+    ensures { result ≡ x / y }
+{
+    x / y
+}
+
+// 11-shift 범위 제한과 두 배 연산
+#[total]
+fn two_times(x: u16) -> u16
+    requires { x < 32768 }
+    ensures { result ≡ x + x }
+{
+    x + x
+}
+
+// 12-branch 분기별 보장과 상한
+#[total]
+fn clamp100(x: u8) -> u8
+    ensures { result < 101 }
+{
+    if x < 101 { x } else { 100 }
+}
+
+// 13-borrow 공유 참조의 논리적 값
+#[total]
+fn read_word(x: &u32) -> u32
+    ensures { result ≡ x.now }
+{
+    *x
+}
+
+// 14-mutation 가변 참조의 old/new
+#[total]
+fn clear_word(x: &mut u32)
+    ensures { x.new ≡ 0 }
+{
+    *x = 0;
+}
+
+// 15-proof prove!로 중간 사실 명시
+#[total]
+fn add_small(x: u8, y: u8) -> u8
+    requires { x + y < 256 }
+    ensures { result ≡ x + y }
+{
+    prove! { x + y < 256 };
+    x + y
+}
+
+#[total]
+fn main() -> u8 {
+    let mut a: u32 = 7;
+    clear_word(&mut a);
+    let mut b: u32 = 4294967295;
+    clear_word(&mut b);
+    if code() == 7
+        && code() != 0
+        && half(9) == 4
+        && half(0) == 0
+        && half(255) == 127
+        && remainder4(8) == 0
+        && remainder4(7) == 3
+        && narrow(255) == 255
+        && narrow(0) == 0
+        && divide(7, 2) == 3
+        && divide(0, 1) == 0
+        && divide(4294967295, 1) == 4294967295
+        && two_times(32767) == 65534
+        && two_times(1) == 2
+        && clamp100(37) == 37
+        && clamp100(255) == 100
+        && clamp100(100) == 100
+        && read_word(&0) == 0
+        && read_word(&4294967295) == 4294967295
+        && add_small(100, 155) == 255
+        && add_small(0, 0) == 0
+        && a == 0
+        && b == 0
+    { 0 } else { 1 }
+}

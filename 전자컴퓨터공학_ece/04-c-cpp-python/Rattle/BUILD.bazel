@@ -1,0 +1,4 @@
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+# No std dependency: all examples use primitive arithmetic.
+rattle_binary(name = "practice")

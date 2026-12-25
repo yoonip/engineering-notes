@@ -13,6 +13,7 @@
 | Python·Jupyter | [학습 내용과 해설](03-python-jupyter/README.md) |
 | C·C++·Python | [학습 내용과 해설](04-c-cpp-python/README.md) |
 | Rust | [소유권·알고리즘·시스템 검증 연습](04-c-cpp-python/Rust/README.md) |
+| Rattle | [형식 명세·계약 및 증명 연습](04-c-cpp-python/Rattle/README.md) |
 | 컴파일러·언어·런타임 | [학습 내용과 해설](39-컴파일러언어런타임_compilers-languages/README.md) |
 
 ## 수학·물리·알고리즘 | Mathematics, physics and algorithms

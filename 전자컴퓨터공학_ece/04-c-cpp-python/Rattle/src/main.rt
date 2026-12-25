@@ -1,0 +1,59 @@
+// Exercise 01: widening conversion preserves the mathematical value.
+#[total]
+pub fn widen(x: u8) -> u16
+    ensures { result ≡ x }
+{
+    x as u16
+}
+
+// Exercise 02: no u8 overflow when the caller satisfies the precondition.
+#[total]
+pub fn increment(x: u8) -> u8
+    requires { x < 255 }
+    ensures { result ≡ x + 1 }
+{
+    x + 1
+}
+
+// Exercise 03: a bounded addition does not wrap around u32.
+#[total]
+pub fn bounded_end(offset: u32, size: u32, capacity: u32) -> u32
+    requires { offset + size < capacity + 1 }
+    ensures { result ≡ offset + size }
+    ensures { result < capacity + 1 }
+{
+    offset + size
+}
+
+// Exercise 04: subtraction cannot underflow under the precondition.
+#[total]
+pub fn subtract(a: u32, b: u32) -> u32
+    requires { b < a + 1 }
+    ensures { result + b ≡ a }
+{
+    a - b
+}
+
+// Exercise 05: a twofold sum with a bound on the input.
+#[total]
+pub fn double_small(x: u8) -> u8
+    requires { x < 128 }
+    ensures { result ≡ x + x }
+{
+    x + x
+}
+
+// Runtime smoke test, separate from the proofs above. Exit 1 on mismatch.
+#[total]
+fn main() -> u8 {
+    if widen(255) == 255
+        && increment(0) == 1
+        && increment(254) == 255
+        && bounded_end(4, 12, 16) == 16
+        && bounded_end(0, 0, 0) == 0
+        && bounded_end(4294967294, 1, 4294967295) == 4294967295
+        && subtract(5, 5) == 0
+        && subtract(4294967295, 1) == 4294967294
+        && double_small(127) == 254
+    { 0 } else { 1 }
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-25",
+  "environment": "Ubuntu 24.04 x86-64; Bazel 9.3.1",
+  "upstream_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "compiler_sha256": "f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0",
+  "compiler_provenance": "community prebuilt; not an independent source rebuild",
+  "topics": 15,
+  "proof_enabled_targets": 2,
+  "runtime_success": 2,
+  "negative_proof_rejection": 1,
+  "runtime_comparisons": 32,
+  "additional_unexecuted_example_inputs": 2,
+  "sha256": {
+    "src/main.rt": "f861ac80a0b0fb2042a1fd71e91b475a3b3115cdc8e73fda9f436afb5021e950",
+    "proofs/Lib.antt": "24e82b583806c68ea74ac941ecfc520565b0177c4fa8bf7edc2d8073eaa7659f",
+    "BUILD.bazel": "940681c4840e28c043e5be508868032e5cfe7b3f8a6808118d2f003db04868fc",
+    "MODULE.bazel": "05b070a1b3ce1a75cabf0eb912ebf3a6c7ce19b7c4691a45b6e92576a32fae8e",
+    ".bazelversion": "ea5c03ac72d50565d704d4bb619237f8cdbd0f1f72f91c49762e66521e9a6126",
+    "contracts/src/main.rt": "8f587d504555379191583e0136c6c1894fbb210b6efcc184256b71a50aa1badb",
+    "contracts/proofs/Lib.antt": "24e82b583806c68ea74ac941ecfc520565b0177c4fa8bf7edc2d8073eaa7659f",
+    "contracts/BUILD.bazel": "6de1faa8e41dd54c1296d0801b0a298d0a0fb1d3ecae93ceb4a612f0825a02d3"
+  },
+  "scope": "pure core exercises; no physical hardware"
+}
