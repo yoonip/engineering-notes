@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-25",
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "host": "x86_64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1",
+    "loom": "0.7.2"
+  },
+  "unique_tests": 5,
+  "positive_models": 3,
+  "expected_fault_models": 2,
+  "debug": {
+    "passed": 5,
+    "failed": 0
+  },
+  "release": {
+    "passed": 5,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "observed_expected_panics": [
+    "stale published payload",
+    "double claim"
+  ],
+  "sha256": {
+    "Cargo.toml": "c4211369a62b45a32f4c04c12038d31d72cc2706bd61f3af6913e1f932eb723e",
+    "Cargo.lock": "ea079ea93e9012a14ddae931e4014031e01ec424c4ef0d527aeacb28201c0081",
+    "src/lib.rs": "fd21f9c7ec775378c9e2f0d1d37dd75ab4c589741bb1787ab3275fb0908452de",
+    "tests/ordering.rs": "6a3ddf4a9bcb8ded34056f05140c56746b33565fbaca529a1b87ddd626641779"
+  },
+  "scope": "Small Loom CPU models; not all C11 executions, real DMA, or hardware."
+}

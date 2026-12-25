@@ -16,6 +16,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 프로젝트: Cortex-M QEMU 펌웨어 부팅 및 오류 주입](실행검증_qemu-firmware/README.md) — 실제 ARM ELF 링크, Reset 벡터와 CPU 에뮬레이션 실행, 정상/오류 종료를 확인합니다.
 
+[실무 프로젝트: Loom 동시성 모델과 결함 재현](동시성검증_loom/README.md) — Release/Acquire 공개 순서, CAS 소유권, Reset/Completion 경합 및 두 결함 모델의 반례를 검사합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |
