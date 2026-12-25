@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-25 12:07 KST
+갱신: 2026-12-25 19:34 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -9,6 +9,12 @@
 > 도널드 트럼프 미국 대통령이 24일\(현지시간\) 미 연방의회를 만장일치로 통과한 대\(對\)중국 반도체 수출통제...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225003651071>) · 2026-12-25 07:02 KST · 작성·제공: 박성민
+
+## 中 관영매체, 美반도체법에 "中 기술혁신의 디딤돌 될 것"\(종합\)
+
+> 중국 반도체·인공지능\(AI\) 산업을 겨냥한 미국의 '수출통제 현대화법'과 관련, 중국 관영매체가 "중국의 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225049351089>) · 2026-12-25 18:27 KST · 작성·제공: 차병섭
 
 ## 산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음
 
@@ -21,6 +27,18 @@
 > 주미 중국대사관은 24일\(현지시간\) 미국의 반도체 수출통제법안에 반대하며 단호한 대응을 예고하는 성명을 냈...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225006900071>) · 2026-12-25 05:58 KST · 작성·제공: 백나리
+
+## 러·우크라 이틀째 불안한 성탄 휴전…푸틴 '휴전 확대' 선그어
+
+> 러시아와 우크라이나가 성탄 휴전 이틀째에도 서로 합의를 위반했다고 주장하면서 불안한 휴전을 이어가고 있다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225057900109>) · 2026-12-25 19:27 KST · 작성·제공: 민경락
+
+## 교황, 성탄 미사서 AI 위험성 또 경고…전쟁도 비판
+
+> 레오 14세 교황이 25일\(현지시간\) 성탄절 미사에서 전쟁을 비판하고 인공지능\(AI\)의 위험성을 경고했다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261225057000109>) · 2026-12-25 19:17 KST · 작성·제공: 민경락
 
 ## 우크라이나·러시아, 미국 중재 연휴 휴전 첫날 "대규모 공습 보고 없어"
 
@@ -80,6 +98,10 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/iran-regional-attacks/8239779.html>) · 2026-12-25 07:19 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 밤사이 사라진 트리…"모이지 말라" 교회 주변 '삼엄'
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008909820&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-25 18:13 KST · 작성·제공: jwlee@sbs.co.kr\(이재원\)
+
 ## 함흥냉면 한 그릇, 70년의 그리움
 
 > 서울시청에 전시 중인 다섯 편의 웹툰에는 70년 넘게 북녘의 고향과 가족을 그리워해 온 이산가족의 사연이 담겼다.
@@ -118,15 +140,31 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261225/135265458/1>) · 2026-12-25 04:08 KST
 
+## 명절 만찬에 살 쪘다간 벌금도… NFL 선수들의 크리스마스 체중 전쟁
+
+> 명절 기간에 살 좀 쪘다고 벌금을 내야 한다면 어떤 기분일까.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261225/135266273/1>) · 2026-12-25 16:36 KST
+
+## 안성탕면에 죽순 넣는 조리법 유행…대만 마트서 죽순 ‘품절 사태’
+
+> 한국 라면 안성탕면에 어린 죽순 통조림을 넣어 끓이는 조리법이 대만 사회관계망서비스\(SNS\)에서 화제를 모으고 있다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261225/135267529/1>) · 2026-12-25 17:54 KST
+
 ## 다른 매체의 원문
 
 - [Russia and Ukraine accuse each other of violating Christmas ceasefire](<https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire>) · NPR
+- [Catherine Pollard to become first female UN secretary general, but only temporarily](<https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily>) · NPR
 - [Cubans find little to celebrate this holiday season as hardships mount](<https://abcnews.com/International/wireStory/cubans-find-celebrate-holiday-season-hardships-mount-sanctions-139173970>) · ABC News 미국
 - [Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel](<https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel>) · NPR
 - [The North Koreans risking all on the perilous journey to reach South Korea](<https://abcnews.com/International/wireStory/north-koreans-risking-perilous-journey-reach-south-korea-139176181>) · ABC News 미국
 - [Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia](<https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires>) · NPR
 - [At least 115 people killed in Congo during days of flooding in the capital Kinshasa](<https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823>) · ABC News 미국
 - [A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa](<https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133>) · ABC News 미국
+- [Tanzania: Tanzanians Set to Own Gold](<https://allafrica.com/stories/202612240507.html>) · AllAfrica · allAfrica.com
+- [Tanzania: TTB On Move to Identify and Promote Tourism Attractions in Kagera](<https://allafrica.com/stories/202612240506.html>) · AllAfrica · allAfrica.com
+- [Tanzania: Tanzania, China Advance Their Cultural Ties Through Arts, Music and Traditional Cuisine](<https://allafrica.com/stories/202612240502.html>) · AllAfrica · allAfrica.com
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
