@@ -77,6 +77,8 @@ flowchart LR
 
 [Post-Silicon Validation 실무 도구 총정리](검증도구와실행환경_validation-toolchain.md) — 컴파일러·링커, OpenOCD/GDB, 부트로더, Linux, PCIe/DMA, DDR, ILA/IBERT, SerDes·계측, GPU/NPU, 자동화, ATE/SLT까지 16개 분야 197개 도구 및 도구군의 역할과 증거, 실행 예제, 보드별 검증 범위를 정리합니다.
 
+[실무 도구 심화 실습실](실무도구실습_validation-tool-labs/README.md) — 추가 76개 도구·세부 기능, C/Python 실행 코드, 컴파일·JTAG·부팅·PCIe/DMA·SerDes·PVT·자동화 실습서와 호스트 테스트 기록.
+
 ## 장비 실습과 더 읽을 자료
 
 [AX7015B와 Ubuntu 보드 실습](AX7015B실습_zynq-lab.md)은 공통 개념을 특정 장비에 적용한 예입니다. 실제 장비가 없어도 위 과정의 비트 연산과 판정 예제, 가상 측정표를 따라갈 수 있습니다.
