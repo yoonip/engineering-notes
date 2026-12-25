@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-25",
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "arch": "x86_64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1"
+  },
+  "topics": 5,
+  "unique_rust_tests": 10,
+  "debug": {
+    "passed": 10,
+    "failed": 0
+  },
+  "release": {
+    "passed": 10,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "reference_comparisons_per_profile": 196608,
+  "c_caller": {
+    "status": "pass",
+    "marker": "C_CALLER_RUST_RANGE_AND_BUFFER_PASS"
+  },
+  "exported_symbols": [
+    "rust_bit_errors",
+    "rust_bound_end"
+  ],
+  "sha256": {
+    "Cargo.toml": "bc18ec1e66e3af20ba8810331eda674d34491fc9a37df6fee03409ebd625ca57",
+    "build.rs": "d2e8cc26cbd862997ddafaecbf2a38de52208d6c4f59cff0df03eb76ff1ee043",
+    "src/lib.rs": "3b1bc62aad5cac72557fced7a3a08732b3a380c0a77f89169a97332e1c4631cc",
+    "tests/abi.rs": "c2fc78c56cc5e79ee4c6e632c626bf8419c86e2a2e5b1111f789a23feef49b23",
+    "c/reference.c": "97c8817c83c06c829c29d7d9a2a6bc0840f246504ad8f65d0d0f26a97d6faf70",
+    "c/validation.h": "9212f62e785917348927c84fdc558f332d39652e0b8b5948fe8478d73ef8f33e",
+    "c/caller.c": "b9beeeccd5ac97fabad321f6999048207ec2dedddd67d329b060f9cae9b2d0a8"
+  },
+  "scope": "Native Linux execution, not physical hardware or target ABI"
+}
