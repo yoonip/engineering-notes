@@ -6,6 +6,10 @@
 
 [Post-Silicon 검증 기초와 실무](README.md) · [현장 계측과 검증](../현장계측과검증_measurement-validation/README.md) · [공통 도구 찾아보기](../도구와환경_tools/README.md) · [AX7015B 실습](AX7015B실습_zynq-lab.md)
 
+## 후속 심화 실습
+
+[실무 도구 심화 실습실](실무도구실습_validation-tool-labs/README.md) — 추가 76개 항목과 4개 분야별 실습서, C/Python 소스, 호스트 실행 기록. 기존 도구군의 세부 기능도 포함하므로 중복 없는 제품 수의 합계는 아닙니다.
+
 ## 전체 흐름: 소스에서 실제 실리콘 증거까지
 
 ```mermaid
