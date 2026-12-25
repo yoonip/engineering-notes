@@ -1,0 +1,19 @@
+[package]
+name = "rust_qemu_firmware"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+[features]
+default = []
+firmware = []
+inject_fault = []
+
+[[bin]]
+name = "firmware"
+path = "src/main.rs"
+required-features = ["firmware"]
+
+[profile.release]
+panic = "abort"

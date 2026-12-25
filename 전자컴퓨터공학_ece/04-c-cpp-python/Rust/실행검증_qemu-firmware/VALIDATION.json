@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-25",
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "host": "x86_64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1",
+    "qemu": "8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)"
+  },
+  "host_debug": {
+    "passed": 3,
+    "failed": 0
+  },
+  "host_release": {
+    "passed": 3,
+    "failed": 0
+  },
+  "host_clippy": "pass",
+  "target": "thumbv7m-none-eabi",
+  "machine": "ARM",
+  "elf_entry": "0x57",
+  "vector_words": [
+    "0x20010000",
+    "0x00000057"
+  ],
+  "qemu_model": "lm3s6965evb",
+  "normal": {
+    "exit": 0,
+    "pass": true
+  },
+  "fault_injected": {
+    "exit": 1,
+    "expected_failure_detected": true,
+    "marker": "QEMU_INTEGRITY_FAIL"
+  },
+  "sha256": {
+    "Cargo.toml": "43136aebe1b2e6ac9df5cd68fc0d2389cf0161c8f37109da5d5d076ee25919d3",
+    ".cargo/config.toml": "347f411ca15c3a6c7a77779be927569e71373ada554a2f9a8880ebcc1670f0be",
+    "link.x": "cee1bdf98e2d4e6665d139d39615afe7355c9eda795e3194e8317575557d5afa",
+    "src/lib.rs": "044b357722eb8dee0c089456f8d6fcc89b51d98adeef0b90ff36819481e10cea",
+    "src/main.rs": "f5e73039bdf61dd02c05b1642a6754adce0c9f8430f7e800b4427dbefc38bdd0"
+  },
+  "scope": "Emulator execution, not physical board testing"
+}

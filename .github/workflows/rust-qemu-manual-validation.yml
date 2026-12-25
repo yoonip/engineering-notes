@@ -1,0 +1,60 @@
+name: Rust Cortex-M QEMU firmware validation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: 전자컴퓨터공학_ece/04-c-cpp-python/Rust/실행검증_qemu-firmware
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: 전자컴퓨터공학_ece/04-c-cpp-python/Rust/실행검증_qemu-firmware
+      - name: Native tests and source hashes
+        run: |
+          rustc --version --verbose
+          cargo --version
+          sha256sum Cargo.toml .cargo/config.toml link.x src/*.rs
+          cargo test --offline
+          cargo test --offline --release
+          cargo clippy --offline --all-targets -- -D warnings
+      - name: Install emulator and target
+        run: |
+          rustup target add thumbv7m-none-eabi
+          if ! command -v qemu-system-arm >/dev/null; then
+            sudo apt-get update -q
+            sudo apt-get install -y --no-install-recommends qemu-system-arm
+          fi
+          qemu-system-arm --version
+      - name: Link and execute normal bare-metal ELF
+        run: |
+          set -euo pipefail
+          cargo build --offline --release --target thumbv7m-none-eabi --features firmware
+          image=target/thumbv7m-none-eabi/release/firmware
+          readelf -h "$image"
+          readelf -x .vector_table "$image"
+          timeout 20s qemu-system-arm -M lm3s6965evb -display none -serial none -monitor none -semihosting-config enable=on,target=native -kernel "$image" > /tmp/qemu-good.log 2>&1
+          cat /tmp/qemu-good.log
+          grep -Fx 'QEMU_RESET_ENTERED' /tmp/qemu-good.log
+          grep -Fx 'QEMU_CRC_AND_FRAME_PASS' /tmp/qemu-good.log
+          grep -Fx 'QEMU_FIRMWARE_PASS' /tmp/qemu-good.log
+      - name: Fault-injected target execution must return failure
+        run: |
+          set -euo pipefail
+          cargo build --offline --release --target thumbv7m-none-eabi --features firmware,inject_fault
+          image=target/thumbv7m-none-eabi/release/firmware
+          set +e
+          timeout 20s qemu-system-arm -M lm3s6965evb -display none -serial none -monitor none -semihosting-config enable=on,target=native -kernel "$image" > /tmp/qemu-bad.log 2>&1
+          status=$?
+          set -e
+          cat /tmp/qemu-bad.log
+          test "$status" = 1
+          grep -Fx 'QEMU_FAULT_INJECTED' /tmp/qemu-bad.log
+          grep -Fx 'QEMU_INTEGRITY_FAIL' /tmp/qemu-bad.log
+          if grep -q 'QEMU_FIRMWARE_PASS' /tmp/qemu-bad.log; then exit 1; fi
+          echo QEMU_NEGATIVE_CASE_REJECTED
