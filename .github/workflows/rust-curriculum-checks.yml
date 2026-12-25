@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-          sparse-checkout: '전자컴퓨터공학_ece/04-c-cpp-python/Rust/심화학습_curriculum'
+          sparse-checkout: '전자컴퓨터공학_ece/04-c-cpp-python/Rust'
       - name: Toolchain and source hashes
         run: |
           rustc --version --verbose
