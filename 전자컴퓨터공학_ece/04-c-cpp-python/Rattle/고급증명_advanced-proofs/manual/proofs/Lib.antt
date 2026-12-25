@@ -1,0 +1,13 @@
+from RattleGenerated.Prelude use ThisTarget
+mod proofs ⦃this_target : ThisTarget⦄ where
+
+pub from Rattle.core.specs.Lemmas.Auto use auto as default_tactic
+use Rattle.manual.crate.needs as needs
+from std.Logic use inl, inr
+from std.Path use refl
+
+pub maximum {𝓁} : needs.maximum-needs {𝓁}
+maximum = record { returns = λ known. elim known.if-a-b.branch [ inl way ↦ grind_qf | inr way ↦ grind_qf ] }
+
+pub identity {𝓁} : needs.identity-needs {𝓁}
+identity = record { returns = λ _. refl }

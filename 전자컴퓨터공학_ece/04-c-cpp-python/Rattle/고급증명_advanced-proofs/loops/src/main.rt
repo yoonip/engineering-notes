@@ -1,0 +1,52 @@
+// 32. 상향 카운터의 루프 불변식
+#[total]
+fn count_up(limit: u8) -> u8
+    ensures { result ≡ limit }
+{
+    let mut index: u8 = 0;
+    while index < limit {
+        index += 1;
+    }
+    index
+}
+
+// 33. 감소 카운터의 종료 증명
+#[total]
+fn consume_budget(budget: u8) -> u8
+    ensures { result ≡ 0 }
+{
+    let mut remaining = budget;
+    while remaining > 0 {
+        remaining -= 1;
+    }
+    remaining
+}
+
+// 34. 두 상태 변수의 보존 불변식
+#[total]
+fn transfer(total: u8) -> u8
+    ensures { result ≡ total }
+{
+    let mut remaining = total;
+    let mut done: u8 = 0;
+    while remaining > 0 {
+        remaining -= 1;
+        done += 1;
+    }
+    done
+}
+
+
+#[total]
+fn main() -> u8 {
+    if count_up(0) == 0
+        && count_up(9) == 9
+        && count_up(255) == 255
+        && consume_budget(0) == 0
+        && consume_budget(7) == 0
+        && consume_budget(255) == 0
+        && transfer(0) == 0
+        && transfer(16) == 16
+        && transfer(255) == 255
+    { 0 } else { 1 }
+}

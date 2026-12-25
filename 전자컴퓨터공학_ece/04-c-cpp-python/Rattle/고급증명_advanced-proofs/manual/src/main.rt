@@ -1,0 +1,26 @@
+// 30. 별도 명세 함수로 최댓값 정의
+#[total]
+fn maximum(a: u8, b: u8) -> u8
+    ensures { result ≡ specs.larger a b }
+{
+    if a < b { b } else { a }
+}
+
+// 31. 정확한 항등 함수와 수동 refl
+#[total]
+fn identity(value: u16) -> u16
+    ensures { result ≡ value }
+{
+    value
+}
+
+
+#[total]
+fn main() -> u8 {
+    if maximum(1, 7) == 7
+        && maximum(7, 1) == 7
+        && maximum(0, 0) == 0
+        && identity(0) == 0
+        && identity(65535) == 65535
+    { 0 } else { 1 }
+}

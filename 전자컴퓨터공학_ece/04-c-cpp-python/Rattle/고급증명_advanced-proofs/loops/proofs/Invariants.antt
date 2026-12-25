@@ -1,0 +1,24 @@
+from RattleGenerated.Prelude use ThisTarget
+mod invariants ⦃this_target : ThisTarget⦄ where
+
+from Prim.Native.Nat use ℕ, ◌+◌, ◌-◌, ◌≤◌
+from std.Path use ◌≡◌
+from Rattle.loops.crate.given use count_up-given, consume_budget-given, transfer-given
+
+abbrev pub count_up {𝓁} : count_up-given {𝓁, _}
+count_up = record {
+  loop-index = λ now. now.index ≤ now.limit;
+  loop-index-measure = λ now. now.limit - now.index;
+}
+
+abbrev pub consume_budget {𝓁} : consume_budget-given {𝓁, _}
+consume_budget = record {
+  loop-remaining = λ now. now.remaining ≤ now.args.budget;
+  loop-remaining-measure = λ now. now.remaining;
+}
+
+abbrev pub transfer {𝓁} : transfer-given {𝓁, _}
+transfer = record {
+  loop-remaining = λ now. now.done + now.remaining ≡ now.args.total;
+  loop-remaining-measure = λ now. now.remaining;
+}

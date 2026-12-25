@@ -1,0 +1,155 @@
+// 24. 선형 자원의 생성과 소비
+use core::marker::Model;
+
+struct Token { number: u8 }
+
+impl Model for Token {
+    ghost Value = { ℕ };
+    ghost Token = { λ number. number };
+}
+
+#[total]
+fn issue(number: u8) -> Token
+    ensures { result ≡ number }
+{
+    Token { number }
+}
+
+#[total]
+fn redeem(token: Token) -> u8
+    ensures { result ≡ token }
+{
+    let Token { number } = token;
+    number
+}
+
+// 25. Drop과 구조체 모델
+#[derive(Drop)]
+#[total]
+struct Count { value: u8 }
+
+impl Model for Count {
+    ghost Value = { ℕ };
+    ghost Count = { λ value. value };
+}
+
+impl Count {
+    #[total]
+    fn new(value: u8) -> Count
+        ensures { result ≡ value }
+    {
+        Count { value }
+    }
+
+    #[total]
+    fn get(&self) -> u8
+        ensures { result ≡ self.now }
+    {
+        self.value
+    }
+}
+
+// 26. old/new를 이용한 가변 메서드 계약
+impl Count {
+    #[total]
+    fn advance(&mut self)
+        requires { self.old < 255 }
+        ensures { self.new ≡ self.old + 1 }
+    {
+        self.value += 1;
+    }
+}
+
+// 27. Ghost 필드와 타입 불변식
+#[derive(Drop)]
+#[total]
+struct Even {
+    n: u8,
+    ghost even: { n % 2 ≡ 0 },
+}
+
+impl Model for Even {
+    ghost Value = { ℕ };
+    ghost Even = { λ n. n };
+}
+
+impl Even {
+    #[total]
+    fn from_half(x: u8) -> Even
+        requires { x < 128 }
+        ensures { result ≡ x + x }
+    {
+        Even { n: x + x }
+    }
+
+    #[total]
+    fn read(&self) -> u8
+        ensures { result ≡ self.now }
+    {
+        self.n
+    }
+}
+
+// 28. 열거형과 선형 패턴 매칭
+enum Outcome {
+    Pass(Token),
+    Fail(Token),
+}
+
+#[total]
+fn dispose(outcome: Outcome) -> u8
+    ensures { result < 2 }
+{
+    match outcome {
+        Outcome::Pass(t) => { redeem(t); 0 }
+        Outcome::Fail(t) => { redeem(t); 1 }
+    }
+}
+
+// 29. 제네릭 소유값의 교환
+#[total]
+fn exchange<T>(a: T, b: T) -> (T, T)
+    ensures { result ≡ (b, a) }
+{
+    (b, a)
+}
+
+#[total]
+fn advance_zero() -> u8 {
+    let mut c = Count::new(0);
+    c.advance();
+    c.get()
+}
+
+#[total]
+fn advance_edge() -> u8 {
+    let mut c = Count::new(254);
+    c.advance();
+    c.get()
+}
+
+#[total]
+fn exchange_tokens() -> u8 {
+    let (a, b) = exchange(issue(3), issue(7));
+    let first = redeem(a);
+    redeem(b);
+    first
+}
+
+#[total]
+fn main() -> u8 {
+    if redeem(issue(7)) == 7
+        && redeem(issue(255)) == 255
+        && Count::new(0).get() == 0
+        && Count::new(255).get() == 255
+        && advance_zero() == 1
+        && advance_edge() == 255
+        && Even::from_half(0).read() == 0
+        && Even::from_half(127).read() == 254
+        && dispose(Outcome::Pass(issue(3))) == 0
+        && dispose(Outcome::Fail(issue(4))) == 1
+        && exchange(1u8, 2u8).0 == 2
+        && exchange(1u8, 2u8).1 == 1
+        && exchange_tokens() == 7
+    { 0 } else { 1 }
+}
