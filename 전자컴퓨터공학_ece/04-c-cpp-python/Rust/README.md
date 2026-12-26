@@ -24,6 +24,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 프로젝트: 검증 증거 무결성·완결성 검사기](증거검증_evidence-verifier/README.md) — 시험 계획, 실행 ID, 증거 파일의 크기와 SHA-256을 검사하며 PASS·FAIL·INCOMPLETE·INVALID를 구분합니다.
 
+[실무 프로젝트: Cortex-M Assembly 시작 코드·RAM 초기화 검증](시작코드검증_startup-memory/README.md) — .data Flash→RAM 복사, .bss zeroing, ELF VMA/LMA, 패턴 검사와 세 독립 결함 빌드를 실제 QEMU에서 검증합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |

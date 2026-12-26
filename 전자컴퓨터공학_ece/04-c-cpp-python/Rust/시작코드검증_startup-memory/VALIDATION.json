@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-26",
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "host": "x86_64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1",
+    "qemu": "8.2.2"
+  },
+  "target": "thumbv7m-none-eabi",
+  "host_debug": {
+    "passed": 3,
+    "failed": 0
+  },
+  "host_release": {
+    "passed": 3,
+    "failed": 0
+  },
+  "host_clippy": "pass",
+  "host_single_bit_mutations": 1024,
+  "entry": "0x41",
+  "symbols": {
+    "data_load": "0x00000604",
+    "data_start": "0x20000000",
+    "data_end": "0x20000004",
+    "bss_start": "0x20000004",
+    "bss_end": "0x20000088"
+  },
+  "variants": {
+    "normal": {
+      "exit": 0,
+      "marker": "STARTUP_MEMORY_PASS"
+    },
+    "skip_data": {
+      "exit": 1,
+      "marker": "DATA_INIT_FAIL"
+    },
+    "skip_bss": {
+      "exit": 1,
+      "marker": "BSS_INIT_FAIL"
+    },
+    "inject_ram": {
+      "exit": 1,
+      "marker": "RAM_VERIFY_FAIL"
+    }
+  },
+  "binary_sha256": {
+    "normal": "f66e4ec7c635b28fd814f3cbf6b5247e73c3611d7cadb04c8515225bf96ee7a4",
+    "skip_data": "b1e854025c300d8ab787cc2549b89eb2ac9daaa4314536ac41eb9c943637f555",
+    "skip_bss": "df2a93c317cad180b4c820c2f470bd9042b87e63b9491bc218ee7b2900061041",
+    "inject_ram": "0c89b63ab4a68c89d58fae8c7ab1558ef1acf1aa0a609b5e3c55dff59334eb53"
+  },
+  "source_sha256": {
+    "Cargo.toml": "e8ae715ca1de1a9d77a834391771ce1c33ad552e230e929f95ac84947ecfc44f",
+    ".cargo/config.toml": "347f411ca15c3a6c7a77779be927569e71373ada554a2f9a8880ebcc1670f0be",
+    "link.x": "070766bc011111d9f95307a8e207e4ba282c82f9943d9184a2dc5787d1f1443b",
+    "src/lib.rs": "000dbe1af943ffaa8223c27be12222156f7fc30cab06667c6848cbc9429c6d2c",
+    "src/main.rs": "2134e2af55150f4953b4b452fe096363ac9a12d20482e3e1e7674afd1f286e32"
+  },
+  "scope": "Host tests and QEMU execution; no physical device or production MBIST"
+}

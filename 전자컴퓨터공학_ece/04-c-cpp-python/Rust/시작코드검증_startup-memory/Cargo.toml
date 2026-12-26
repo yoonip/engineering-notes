@@ -1,0 +1,21 @@
+[package]
+name = "rust_startup_memory_lab"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+[features]
+default = []
+firmware = []
+skip_data = []
+skip_bss = []
+inject_ram = []
+
+[[bin]]
+name = "firmware"
+path = "src/main.rs"
+required-features = ["firmware"]
+
+[profile.release]
+panic = "abort"
