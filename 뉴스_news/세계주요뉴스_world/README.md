@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-27 01:25 KST
+갱신: 2026-12-27 05:54 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -22,11 +22,29 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226052100109>) · 2026-12-26 23:55 KST · 작성·제공: 민경락
 
+## 美 기업들 가격 인상에 거리낌 없어져…연준 물가잡기 새 복병
+
+> 미국 기업들이 가격을 올려도 고객 이탈이 크지 않다는 경험을 쌓으면서 추가 가격 인상에 거리낌이 없어졌다는 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227002700072>) · 2026-12-27 04:04 KST · 작성·제공: 임수정
+
 ## 성탄 구호식량 받으려다 20명 압사…나이지리아서 연이틀 참사
 
 > 나이지리아에서 성탄절 구호식량을 받으려는 인파가 몰리면서 이틀 연속 압사 사고가 발생했다.
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226052000109>) · 2026-12-26 23:25 KST · 작성·제공: 민경락
+
+## 美플로리다서 여성·아동 4명 피살…용의자 "내 가족 살해"
+
+> 성탄절 연휴인 26일\(현지시간\) 미국 플로리다주에서 일가족으로 추정되는 여성 1명과 어린이 3명이 흉기에 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227003200071>) · 2026-12-27 05:21 KST · 작성·제공: 홍정규
+
+## 성탄절 참변…브라질 요양원 화재로 최소 14명 사망
+
+> 성탄절인 25일\(현지시간\) 브라질의 한 요양원에서 불이 나 최소 14명이 사망했다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227001400087>) · 2026-12-27 01:40 KST · 작성·제공: 송광호
 
 ## 콩고민주공화국 에볼라 사망자 7천 명 넘어…무력 충돌로 방역 차질
 
@@ -34,16 +52,28 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8240303.html>) · 2026-12-26 23:31 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
-## 이스라엘 가자지구 공격으로 4명 사망…예멘서도 공습으로 인명 피해
+## 이스라엘 가자지구 공격으로 최소 10명 사망…중동 곳곳 긴장 지속
 
-> 이스라엘군의 공격으로 가자지구에서 팔레스타인인 최소 4명이 숨지고 예멘에서도 공습으로 인명 피해가 발생하는 등 중동 지역에서 무력 충돌이 계속되고 있습니다.
+후속 내용이 반영된 기사입니다.
+
+> 이스라엘군의 공격으로 26일 팔레스타인 가자지구에서 어린이를 포함해 최소 10명이 숨졌습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8240301.html>) · 2026-12-26 23:27 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 이라크, 친이란 무장단체 위협에 군·경 최고 경계태세 돌입
+
+> 이라크 정부가 친이란 무장단체의 위협에 대응해 군과 치안 병력에 최고 수준의 경계태세를 발령했습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8240330.html>) · 2026-12-27 01:21 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
 ## 다른 매체의 원문
 
 - [Death toll in Congo's Ebola outbreak surpasses 7,000 people](<https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347>) · ABC News 미국
+- [Israeli fire kills at least 4 people in Gaza, and other Mideast news](<https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news>) · NPR
 - [UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list](<https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list>) · NPR
+- [Fire in a Brazilian retirement home kills 14 people](<https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393>) · ABC News 미국
+- [Fox hunts are a contentious post-Christmas tradition in Britain](<https://abcnews.com/International/wireStory/fox-hunts-contentious-post-christmas-tradition-britain-139187838>) · ABC News 미국
+- [20 women killed in second Nigeria stampede during Christmas food distribution](<https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059>) · ABC News 미국
 - [An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died](<https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059>) · ABC News 미국
 - [Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach](<https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061>) · ABC News 미국
 
