@@ -1,10 +1,10 @@
-# Post-Silicon Validation 핵심 개념 68 | Core Concepts
+# Post-Silicon Validation 핵심 개념 240 | Core Concepts
 
 보드 실습과 별도로 공부할 수 있는 독립 개념 학습 문서 모음입니다. 부팅부터 SoC 내부 구조, Linux, 고속 인터페이스, 신뢰성, 실리콘 특성 평가, 양산 시험 및 검증 방법론을 연결합니다.
 
 ## 사용 방법
 
-- 한 개념에 Markdown 문서 하나를 배정했습니다. 68개 문서는 모두 이 디렉터리 안에 있으며 개별 하위 디렉터리를 만들지 않았습니다.
+- 한 개념에 Markdown 문서 하나를 배정했습니다. 240개 문서는 모두 이 디렉터리 안에 있으며 개별 하위 디렉터리를 만들지 않았습니다.
 - 각 문서는 정의와 필요성, 구조 및 흐름도, 세 가지 가상 사례, 실무 검증 관점, 질문과 답, 관련 개념 및 참고 자료를 포함합니다.
 - 용어는 한국어 설명과 원문 기술 용어를 함께 표기합니다. 모든 수치·상황 예시는 개념 이해용이며 실제 장비 측정 또는 실험을 주장하지 않습니다.
 - 아래의 순번은 읽기 편의를 위한 것이며 중요도 순위가 아닙니다.
@@ -36,6 +36,10 @@ flowchart LR
 | 실패 분석·신뢰성 | [43](43-debug-jtag.md) → [44](44-fault-injection.md) → [45](45-race-conditions.md) → [46](46-silent-data-corruption.md) → [48](48-error-recovery.md) → [65](65-ras.md) |
 | 제조·양산 시험 이해 | [49](49-dft.md) → [50](50-ate-slt.md) → [66](66-osat-yield.md) |
 | 검증 업무와 포트폴리오 | [61](61-validation-framework.md) → [64](64-validation-automation.md) → [67](67-upstream-bug-investigation.md) |
+
+## 학습 범위
+
+기초 68개와 심화·확장 172개를 동일한 단일 디렉터리에 보관합니다. 아래 문서들은 240개의 독립 개념 단위이며, 개념 예시 720개와 면접형 질문·답변 240개를 제공합니다. 이전 문서 번호(01~68)는 유지합니다. 심화 학습에서는 CPU/ARM(69~88), 부팅/Linux(89~108), DMA/DDR/AXI(109~128), PCIe/SerDes(129~148), 계측·특성·신뢰성(149~168), 검증·양산(169~188), 가속기·고급 시스템(189~200), 시스템 C(201~220), 주변장치·보안·안전(221~240)을 연결해 읽을 수 있습니다. 참고 링크는 추가 학습의 출발점이며 일부는 포괄적 공식 문서 페이지입니다. 각 외부 링크의 최신 유효성이나 모든 세부 규격을 독립적으로 재검증했다는 뜻은 아닙니다.
 
 ## 전체 목차
 
@@ -124,6 +128,205 @@ flowchart LR
 - [66. OSAT & Yield — 후공정·수율·binning](66-osat-yield.md)
 - [67. Upstream Bug Investigation — 최소 재현·공식 보고](67-upstream-bug-investigation.md)
 - [68. RTL Simulation — testbench·waveform·scoreboard](68-rtl-simulation.md)
+
+### CPU·Arm 아키텍처 심화
+
+- [69. SoC·SiP·Chiplet — 시스템 집적 구조](69-soc-chiplet.md)
+- [70. CPU Pipeline — 명령 실행 중첩](70-cpu-pipeline.md)
+- [71. Branch Prediction — 분기 예측과 speculation](71-branch-prediction.md)
+- [72. Superscalar·OoO — 다중 발행과 비순차 실행](72-out-of-order.md)
+- [73. Instruction Encoding & Endianness — 명령과 바이트 순서](73-instruction-endianness.md)
+- [74. ABI·Calling Convention·Stack — 함수 호출 계약](74-abi-stack.md)
+- [75. Exception & Fault Syndrome — 예외 원인 분석](75-exception-syndrome.md)
+- [76. GIC — Arm 인터럽트 컨트롤러](76-arm-gic.md)
+- [77. NVIC — Cortex-M 인터럽트](77-arm-nvic.md)
+- [78. MPU — 메모리 접근 보호](78-mpu.md)
+- [79. Memory Attributes — Normal·Device·Shareability](79-memory-attributes.md)
+- [80. Page Table & TLB — 주소 변환 구조](80-page-tables-tlb.md)
+- [81. Cache Mapping — line·set·way](81-cache-mapping.md)
+- [82. MESI·MOESI — 일관성 상태](82-coherence-protocols.md)
+- [83. Memory Consistency & Litmus Tests — 관측 순서](83-memory-consistency-litmus.md)
+- [84. Cache Maintenance — Clean·Invalidate](84-cache-maintenance.md)
+- [85. Atomics — Exclusive access·LSE](85-atomics-exclusive.md)
+- [86. Timer & Timebase — 시간 기준과 wrap](86-timers-timebase.md)
+- [87. PMU — 성능 이벤트 카운터](87-pmu.md)
+- [88. Arm CoreSight — 디버그와 trace](88-coresight-trace.md)
+
+### 부트로더·펌웨어·Linux 심화
+
+- [89. BootROM & Boot Straps — 최초 부팅 소스](89-bootrom-straps.md)
+- [90. UEFI & ACPI — 펌웨어 계약](90-uefi-acpi.md)
+- [91. U-Boot Environment & FIT — 설정과 이미지](91-uboot-fit-environment.md)
+- [92. PSCI & SMCCC — firmware 호출](92-psci-smccc.md)
+- [93. Firmware Update & A/B — 안전한 업데이트](93-firmware-update.md)
+- [94. Reproducible Build — 산출물 재현성](94-reproducible-images.md)
+- [95. Linux Boot Stages — 커널과 PID 1](95-linux-boot-stages.md)
+- [96. Driver Model & Probe Deferral — 장치 의존성](96-driver-probe-defer.md)
+- [97. Kernel Modules — 모듈 수명주기](97-kernel-modules.md)
+- [98. IRQ Top Half & Deferred Work — 처리 문맥](98-irq-bottom-half.md)
+- [99. Kernel Locking — spinlock·mutex·RCU](99-kernel-locking.md)
+- [100. Linux Scheduler — 실행 큐와 우선순위](100-linux-scheduler.md)
+- [101. Linux Memory Allocation — page·slab·kmalloc](101-page-allocator-slab.md)
+- [102. mmap — 사용자 공간 매핑](102-mmap-userspace.md)
+- [103. System Call & ioctl ABI — 커널 경계](103-ioctl-syscall-abi.md)
+- [104. Kernel Crash & Logs — Oops·panic·kdump](104-kernel-crash-logs.md)
+- [105. Kernel Tracing — ftrace·kprobe·eBPF](105-kernel-tracing.md)
+- [106. Kernel Sanitizers — KASAN·KCSAN·UBSAN](106-kernel-sanitizers.md)
+- [107. Runtime PM & Suspend/Resume — 장치 저전력](107-runtime-pm.md)
+- [108. Devicetree Bindings & Overlays — 하드웨어 기술 계약](108-dt-bindings-overlays.md)
+
+### DMA·DDR·AXI·NoC 심화
+
+- [109. DMA Descriptor Ring — 디스크립터·큐·소유권](109-dma-descriptor-ring.md)
+- [110. Linux DMA API — coherent·streaming](110-linux-dma-api.md)
+- [111. DMA Mask & Bounce Buffer — 주소 폭 제한](111-dma-mask-bounce.md)
+- [112. Arm SMMU — DMA translation fault](112-smmu-faults.md)
+- [113. Scatter-Gather — 비연속 버퍼 전송](113-scatter-gather.md)
+- [114. Memory Test Algorithms — Walking bit·March](114-memory-test-algorithms.md)
+- [115. DRAM Bank Scheduling — row hit·refresh](115-dram-bank-scheduling.md)
+- [116. DDR PHY Training — DQS·샘플링·레벨링](116-ddr-phy-training.md)
+- [117. LPDDR·HBM·DDR — 메모리 비교](117-lpddr-hbm.md)
+- [118. SRAM·TCM·Scratchpad — local memory](118-sram-tcm.md)
+- [119. SECDED & Syndrome — 오류 정정](119-secded.md)
+- [120. AXI VALID/READY — handshake와 backpressure](120-axi-handshake.md)
+- [121. AXI Burst — LEN·SIZE·4 KiB](121-axi-bursts.md)
+- [122. AXI ID & Outstanding — 응답 순서](122-axi-ordering.md)
+- [123. AXI4-Lite — 레지스터 접근](123-axi-lite.md)
+- [124. AXI4-Stream — 데이터 스트림](124-axi-stream.md)
+- [125. AXI Response & Timeout — 응답 코드](125-axi-responses.md)
+- [126. ACE·ACP — I/O coherency](126-ace-acp.md)
+- [127. NoC & QoS — 혼잡과 공유 자원](127-noc-qos.md)
+- [128. FIFO & Flow Control — full/empty·역압](128-fifo-flow-control.md)
+
+### PCIe·SerDes 심화
+
+- [129. PCI Configuration Space & ECAM — 구성 공간](129-pci-config-ecam.md)
+- [130. PCI BAR & Aperture — 자원 주소와 크기](130-pci-bar.md)
+- [131. PCIe Enumeration — 장치 탐색과 배정](131-pci-enumeration.md)
+- [132. PCIe TLP·DLLP — 패킷 계층](132-pcie-tlp-dllp.md)
+- [133. Posted·Non-Posted·Completion — 요청 완료](133-pcie-completions.md)
+- [134. LTSSM — 링크 훈련 상태 머신](134-pcie-ltssm.md)
+- [135. PCIe Flow Control & Replay — credit와 재전송](135-pcie-flow-replay.md)
+- [136. MSI & MSI-X — 메시지 인터럽트](136-msi-msix.md)
+- [137. PCIe AER & DPC — 오류 보고·격리](137-pcie-aer-dpc.md)
+- [138. PCIe Reset — Fundamental·Hot·FLR](138-pcie-reset.md)
+- [139. PCIe ASPM — 링크 저전력 상태](139-pcie-aspm.md)
+- [140. PCIe Bandwidth — GT/s·lane·encoding](140-pcie-bandwidth.md)
+- [141. PCIe Link Equalization — preset·채널 적응](141-pcie-link-equalization.md)
+- [142. PRBS — 의사 난수 패턴](142-prbs.md)
+- [143. BER & Confidence Bound — zero-error 해석](143-ber-confidence.md)
+- [144. Eye Diagram & Bathtub Curve — 마진](144-eye-bathtub.md)
+- [145. Jitter & Phase Noise — 시간 변동](145-jitter-phase-noise.md)
+- [146. S-Parameters & Channel Loss — S11·S21](146-sparameters.md)
+- [147. CDR — clock/data recovery](147-cdr.md)
+- [148. FFE·CTLE·DFE — 송수신 등화기](148-serdes-equalizers.md)
+
+### 계측·전력·열·특성 분석·신뢰성
+
+- [149. Oscilloscope & Probing — 계측 조건](149-oscilloscope-probing.md)
+- [150. Logic Analyzer & Protocol Analyzer — 논리·패킷](150-protocol-analyzers.md)
+- [151. DMM·SMU·Power Meter — 전기량 계측](151-electrical-instruments.md)
+- [152. PMIC & Voltage Regulators — rail sequencing](152-pmic-power-sequence.md)
+- [153. Power States & Retention — 저전력 상태](153-power-states.md)
+- [154. PLL & Clock Tree — 클록 생성·분배](154-pll-clock-jitter.md)
+- [155. Reset Synchronizer & RDC — reset release](155-reset-synchronization.md)
+- [156. Metastability & MTBF — 확률적 위험](156-metastability.md)
+- [157. Thermal Characterization — 열 저항·센서](157-thermal-characterization.md)
+- [158. Power Characterization & Telemetry — 효율](158-power-telemetry.md)
+- [159. UPF & Low-Power Design — power intent](159-upf-low-power.md)
+- [160. First-Silicon Bring-up — 초기 구동 분석](160-first-silicon-bringup.md)
+- [161. Margin & Corner Testing — 동작 여유](161-margin-corner.md)
+- [162. Shmoo Methodology — sweep·dwell](162-shmoo-methods.md)
+- [163. Statistical Sampling & Confidence — 표본과 분포](163-statistical-sampling.md)
+- [164. DOE — 실험 설계와 교호작용](164-doe.md)
+- [165. Yield & Test Correlation — 수율·일치율](165-yield-correlation.md)
+- [166. Reliability & Qualification — HTOL·가속 시험](166-reliability-qualification.md)
+- [167. Semiconductor Aging — EM·BTI·TDDB](167-aging-mechanisms.md)
+- [168. ESD·Latch-up — 전기적 스트레스](168-esd-latchup.md)
+
+### 검증 방법론·실패 분석·생산 시험 심화
+
+- [169. Requirement Traceability — 요구와 시험 연결](169-requirement-traceability.md)
+- [170. Coverage — 요구·기능·상태·코드](170-coverage.md)
+- [171. Test Oracle & Golden Reference — 판정 근거](171-test-oracle.md)
+- [172. Regression & Bisection — 변경 분석](172-regression-bisection.md)
+- [173. Root Cause Analysis — 가설·인과](173-root-cause-analysis.md)
+- [174. First-Failure Capture & Triage — 최초 실패](174-first-failure.md)
+- [175. Fault Models — 결함 추상화](175-fault-models.md)
+- [176. Evidence Logging — 증거와 재현성](176-evidence-logging.md)
+- [177. Concurrent Workload — 동시 부하](177-concurrent-workloads.md)
+- [178. Fuzzing — 비정상·경계 입력](178-fuzzing.md)
+- [179. Differential & Metamorphic Testing — 비교 검증](179-differential-metamorphic.md)
+- [180. SystemVerilog Assertions — 시간 속성](180-sva-assertions.md)
+- [181. UVM — 검증 환경 구조](181-uvm.md)
+- [182. CDC Verification — 구조·동적 분석](182-cdc-verification.md)
+- [183. STA Constraints — clock·timing exceptions](183-sta-constraints.md)
+- [184. Scan & ATPG — 패턴과 fault coverage](184-scan-atpg.md)
+- [185. MBIST & March Tests — 내장 메모리 시험](185-mbist-march.md)
+- [186. ATE Test Limits & Guardband — 판정 오차](186-ate-guardband.md)
+- [187. SLT & ATE Correlation — 양산 상관 분석](187-slt-correlation.md)
+- [188. Silicon Errata & Bug Lifecycle — 결함 관리](188-errata-lifecycle.md)
+
+### AI 가속기·가상화·고급 인터커넥트
+
+- [189. GPU Execution & Memory — 병렬 실행](189-gpu-execution-memory.md)
+- [190. NPU & Systolic Array — MAC·데이터 재사용](190-npu-systolic.md)
+- [191. Quantization — INT8·scale·zero point](191-quantization.md)
+- [192. Floating Point — IEEE 754·rounding](192-floating-point.md)
+- [193. Tensor Layout & Tiling — shape·stride](193-tensor-layout.md)
+- [194. Roofline Model — 계산·메모리 상한](194-roofline.md)
+- [195. AI Accelerator Validation — operator reference](195-accelerator-reference.md)
+- [196. SR-IOV — PF·VF와 isolation](196-sriov.md)
+- [197. CXL.io·cache·mem — 메모리 확장](197-cxl-memory.md)
+- [198. RDMA — MR·QP·CQ](198-rdma-queues.md)
+- [199. Ethernet DMA & NAPI — 네트워크 큐](199-ethernet-dma-napi.md)
+- [200. Storage Persistence — flush·FUA·journal](200-storage-persistence.md)
+
+### 시스템 C·컴파일러·ARM 저수준 프로그래밍
+
+- [201. C Integer Types — 정수 폭·부호·promotion](201-c-integer-types.md)
+- [202. Bit Manipulation — mask·shift·field](202-c-bit-operations.md)
+- [203. C Pointer & Array — 주소와 인덱스](203-c-pointers.md)
+- [204. C Struct Layout — alignment·padding](204-c-struct-layout.md)
+- [205. C Object Lifetime — stack·heap·ownership](205-c-object-lifetime.md)
+- [206. Undefined Behavior — 최적화와 언어 계약](206-c-undefined-behavior.md)
+- [207. volatile·atomic·Compiler Barrier — 접근 순서](207-volatile-atomic-barrier.md)
+- [208. Bounds & Integer Overflow — 범위 검증](208-c-bounds-overflow.md)
+- [209. Defensive C — 오류 반환과 정리](209-c-error-cleanup.md)
+- [210. CRC·Checksum·Hash — 무결성 비교](210-crc-hash.md)
+- [211. Userspace Sanitizers — ASan·UBSan·TSan](211-c-sanitizers.md)
+- [212. C Preprocessor — 매크로·조건부 컴파일](212-c-preprocessor.md)
+- [213. Binary Inspection — readelf·objdump·DWARF](213-binary-inspection.md)
+- [214. Startup & Linker Script — LMA·VMA·스택](214-startup-linker.md)
+- [215. Arm Assembly & Inline ASM — 제약](215-arm-assembly.md)
+- [216. Arm Privilege & System Registers — EL과 제어](216-arm-privilege-registers.md)
+- [217. AMBA AHB & APB — 주변장치 버스](217-ahb-apb.md)
+- [218. Arm·RISC-V·x86 — ISA 비교](218-isa-comparison.md)
+- [219. Register Access Patterns — W1C·W1S·RMW](219-register-access-patterns.md)
+- [220. SPSC Ring Buffer — lock-free 큐](220-spsc-queue.md)
+
+### 주변장치·고급 시스템·보안·안전
+
+- [221. GPIO & Pin Multiplexing — 핀 제어](221-gpio-pinmux.md)
+- [222. Timer·PWM·Input Capture — 시간 생성](222-timer-pwm-capture.md)
+- [223. ADC & DAC — 아날로그 변환](223-adc-dac.md)
+- [224. Sensor Calibration & Telemetry — 오차·단위](224-sensor-calibration.md)
+- [225. Ethernet PHY & MDIO — 링크 관리](225-mdio-phy.md)
+- [226. TCP & UDP — 전송 계층](226-tcp-udp.md)
+- [227. Network Measurement — throughput·loss·jitter](227-network-measurement.md)
+- [228. USB Host Controller & xHCI — 전송 큐](228-usb-xhci.md)
+- [229. JTAG TAP & Boundary Scan — 스캔 상태](229-jtag-tap.md)
+- [230. OpenOCD & GDB — 디버그 계층](230-openocd-gdb.md)
+- [231. UCIe & Die-to-Die — chiplet 연결](231-ucie-die-to-die.md)
+- [232. Functional Safety — FMEA·FTA](232-functional-safety.md)
+- [233. Hardware Security Lifecycle — debug·OTP](233-hardware-security-lifecycle.md)
+- [234. Measured Boot & TPM — PCR·attestation](234-measured-boot-tpm.md)
+- [235. TEE & OP-TEE — 격리 실행](235-tee-optee.md)
+- [236. I/O Isolation & Bus Firewall — DMA 보호](236-io-isolation.md)
+- [237. NAND Flash & FTL — wear·write amplification](237-flash-ftl-wear.md)
+- [238. Memory RAS & Scrubbing — CE·UE·poison](238-ecc-scrubbing.md)
+- [239. QEMU Device Model — 가상 MMIO·IRQ](239-qemu-device-model.md)
+- [240. Accelerator Firmware & Runtime — queue·fence](240-accelerator-runtime-queues.md)
 
 ## 다른 자료와 구분
 
