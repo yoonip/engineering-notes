@@ -1,0 +1,20 @@
+{
+  "pre_fault_boot_count": 6,
+  "post_fault_boot_count": 7,
+  "boot_count_incremented": true,
+  "blackbox_magic_hex": "0x50535642",
+  "blackbox_crc16_valid": true,
+  "wdt_stage1_trap_count": 1,
+  "injected_fault_tag_hex": "0x5A",
+  "last_cmd_opcode_hex": "0x0D",
+  "post_reset_mcusr_raw_hex": "0x00",
+  "post_reset_optiboot_r2_hex": "0x33",
+  "merged_reset_flags_hex": "0x33",
+  "wdrf_watchdog_reset_confirmed": false,
+  "interrupted_pc_word_hex": "0x05BA",
+  "interrupted_pc_byte_hex": "0x0B74",
+  "interrupted_sp_hex": "0x08C2",
+  "interrupted_sreg_hex": "0x02",
+  "avr_addr2line_symbolication": "psv_fault_deadlock_target at watchdog_blackbox.c:151 (discriminator 1)",
+  "symbol_matches_deadlock_target": true
+}

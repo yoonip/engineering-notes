@@ -1,0 +1,27 @@
+{
+  "protocol": "GNU_GDB_RSP_OVER_TCP",
+  "rsp_endpoint": "127.0.0.1:50156",
+  "qSupported": "PacketSize=256;swbreak-",
+  "halt_signal": "S05",
+  "cpu_registers": {
+    "r1_zero_reg": 0,
+    "sreg": "0xB5",
+    "sp": "0x08C6",
+    "g_packet_bytes": 39
+  },
+  "live_mmio_snapshot": {
+    "UCSR0A": "0x62",
+    "UCSR0B": "0x18",
+    "UBRR0": 16,
+    "TCCR1B": "0x01"
+  },
+  "gpior1_rsp_poke_verify": {
+    "M_reply": "OK",
+    "wrote": "0xa7",
+    "readback": "0xa7",
+    "pass": true
+  },
+  "flash_vector_table_68B_match_elf": true,
+  "optiboot_7e00_first_16B": "000102030405060708090a0b0c0d0e0f",
+  "noinit_blackbox_32B": "2e0042565350020000000000000000000000002e000000000e96ffffffffffff"
+}

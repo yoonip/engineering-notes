@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: GPL-2.0
+# Linux Kernel Kbuild rules for uno_psv_kmod.ko
+obj-$(CONFIG_UNO_PSV) += uno_psv_kmod.o
+ccflags-y := -I$(src)/../../firmware/include -I$(src)/../include
+
+KDIR ?= /lib/modules/$(shell uname -r)/build
+
+modules:
+	$(MAKE) -C $(KDIR) M=$(PWD)/drivers/misc CONFIG_UNO_PSV=m \
+		EXTRA_CFLAGS="-I$(PWD)/../firmware/include -I$(PWD)/include" modules
+
+clean:
+	$(MAKE) -C $(KDIR) M=$(PWD)/drivers/misc clean

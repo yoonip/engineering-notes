@@ -1,0 +1,13 @@
+{
+  "driver": "uno_psv_kmod.c (Linux 6.x serdev + miscdevice)",
+  "offline_fuzz_tests": "PASS (7/7)",
+  "live_port": "COM4",
+  "ioctl_silicon_sig": "1E 95 0F",
+  "ioctl_bist_march_pass": 1,
+  "ioctl_bist_fault_inject_pass": 1,
+  "ioctl_alu_golden_sig": "0x45041788",
+  "ioctl_vcc_mv": 5006,
+  "sysfs_vcc_mv": "5006",
+  "chardev_read": "sig=1e950f vcc_mv=5006 temp_raw=360 tx=5 rx_ok=5 crc_drops=0",
+  "driver_stats": {"tx": 6, "rx_ok": 6, "crc_drops": 0, "timeouts": 0}
+}

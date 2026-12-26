@@ -1,0 +1,405 @@
+{
+  "clock_period_ns": 62.5,
+  "gpio_2ff_synchronizer_pipeline_pb0": {
+    "t0_cycles": 0,
+    "t1_cycles": 1,
+    "t2_cycles": 1,
+    "t3_cycles": 1
+  },
+  "modes": {
+    "quiet_deterministic": {
+      "total_captures": 1000,
+      "hw_icp1_edge_min_cycles": 5,
+      "hw_icp1_edge_max_cycles": 5,
+      "hw_icp1_edge_span_cycles": 0,
+      "sw_isr_entry_min_cycles": 26,
+      "sw_isr_entry_max_cycles": 26,
+      "sw_isr_entry_span_cycles": 0,
+      "sw_isr_entry_mean_cycles": 26.0,
+      "sw_isr_entry_stddev_cycles": 0.0,
+      "sw_isr_entry_min_ns": 1625.0,
+      "sw_isr_entry_max_ns": 1625.0,
+      "sw_isr_entry_mean_ns": 1625.0,
+      "sw_isr_entry_stddev_ns": 0.0,
+      "batches": [
+        {
+          "batch": 0,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 1,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 2,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 3,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 4,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 5,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 6,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 7,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 8,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 9,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 10,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 11,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 12,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 13,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 14,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 15,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 16,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 17,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 18,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        },
+        {
+          "batch": 19,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 5,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 26,
+          "isr_mean_cyc": 26.0
+        }
+      ]
+    },
+    "timer0_irq_contention": {
+      "total_captures": 1000,
+      "hw_icp1_edge_min_cycles": 5,
+      "hw_icp1_edge_max_cycles": 151,
+      "hw_icp1_edge_span_cycles": 146,
+      "sw_isr_entry_min_cycles": 26,
+      "sw_isr_entry_max_cycles": 172,
+      "sw_isr_entry_span_cycles": 146,
+      "sw_isr_entry_mean_cycles": 35.531,
+      "sw_isr_entry_stddev_cycles": 35.856,
+      "sw_isr_entry_min_ns": 1625.0,
+      "sw_isr_entry_max_ns": 10750.0,
+      "sw_isr_entry_mean_ns": 2220.7,
+      "sw_isr_entry_stddev_ns": 2241.0,
+      "batches": [
+        {
+          "batch": 0,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 169,
+          "isr_mean_cyc": 31.72
+        },
+        {
+          "batch": 1,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 31.78
+        },
+        {
+          "batch": 2,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 34.7
+        },
+        {
+          "batch": 3,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 170,
+          "isr_mean_cyc": 37.5
+        },
+        {
+          "batch": 4,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 169,
+          "isr_mean_cyc": 31.72
+        },
+        {
+          "batch": 5,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 31.78
+        },
+        {
+          "batch": 6,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 31.78
+        },
+        {
+          "batch": 7,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 170,
+          "isr_mean_cyc": 31.76
+        },
+        {
+          "batch": 8,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 40.38
+        },
+        {
+          "batch": 9,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 40.46
+        },
+        {
+          "batch": 10,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 170,
+          "isr_mean_cyc": 31.76
+        },
+        {
+          "batch": 11,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 34.76
+        },
+        {
+          "batch": 12,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 34.66
+        },
+        {
+          "batch": 13,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 34.76
+        },
+        {
+          "batch": 14,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 43.34
+        },
+        {
+          "batch": 15,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 40.46
+        },
+        {
+          "batch": 16,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 43.34
+        },
+        {
+          "batch": 17,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 40.46
+        },
+        {
+          "batch": 18,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 172,
+          "isr_mean_cyc": 34.64
+        },
+        {
+          "batch": 19,
+          "samples": 50,
+          "icp_edge_min_cyc": 5,
+          "icp_edge_max_cyc": 151,
+          "isr_min_cyc": 26,
+          "isr_max_cyc": 169,
+          "isr_mean_cyc": 28.86
+        }
+      ]
+    }
+  }
+}

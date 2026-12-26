@@ -1,0 +1,58 @@
+{
+  "windows_captured": 240,
+  "wdt_cycles_per_window": 2048,
+  "nominal_wdt_freq_hz": 128000.0,
+  "measured_wdt_freq_mean_hz": 110832.8,
+  "measured_wdt_freq_stddev_hz": 9.84,
+  "nominal_deviation_percent": -13.412,
+  "cpu_cycles_per_window_mean": 295652.55,
+  "cpu_cycles_per_window_min": 295594,
+  "cpu_cycles_per_window_max": 295708,
+  "cpu_cycles_per_window_pk2pk": 114,
+  "period_jitter_rms_us": 1.641,
+  "period_jitter_rms_ppm": 88.8,
+  "allan_deviation": [
+    {
+      "m_windows": 1,
+      "tau_sec": 0.01848,
+      "allan_dev_frac": 3.492909296669734e-05,
+      "allan_dev_ppm": 34.929
+    },
+    {
+      "m_windows": 2,
+      "tau_sec": 0.03696,
+      "allan_dev_frac": 2.7768465676028926e-05,
+      "allan_dev_ppm": 27.768
+    },
+    {
+      "m_windows": 4,
+      "tau_sec": 0.07391,
+      "allan_dev_frac": 2.557838826539034e-05,
+      "allan_dev_ppm": 25.578
+    },
+    {
+      "m_windows": 8,
+      "tau_sec": 0.14783,
+      "allan_dev_frac": 2.403729977616632e-05,
+      "allan_dev_ppm": 24.037
+    },
+    {
+      "m_windows": 16,
+      "tau_sec": 0.29565,
+      "allan_dev_frac": 2.1664900849628043e-05,
+      "allan_dev_ppm": 21.665
+    },
+    {
+      "m_windows": 32,
+      "tau_sec": 0.59131,
+      "allan_dev_frac": 2.8981264600351198e-05,
+      "allan_dev_ppm": 28.981
+    },
+    {
+      "m_windows": 64,
+      "tau_sec": 1.18261,
+      "allan_dev_frac": 5.770678073001254e-05,
+      "allan_dev_ppm": 57.707
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "campaign_utc": "2026-12-26T04:49:24Z",
+  "target_board": "Arduino Uno Rev3 (VID_2341&PID_0043, ATmega328P + ATmega16U2)",
+  "port": "COM4",
+  "f_cpu_hz": 16000000,
+  "stage01_silicon_identity": {
+    "device_signature_hex": "0x1E950F",
+    "device_name": "ATmega328P",
+    "protocol_version": "0x0102",
+    "initial_mcusr_raw": "0x00",
+    "initial_optiboot_r2": "0x6A",
+    "fuses": {
+      "low_hex": "0xFF",
+      "high_hex": "0xDE",
+      "ext_hex": "0xFD",
+      "lock_hex": "0xCF",
+      "ckdiv8_unprogrammed": true,
+      "cksel_sut": "CKSEL=0xF, SUT=0x3",
+      "spien_enabled": true,
+      "bootrst_enabled": true,
+      "bootsz_words": 256,
+      "bootsz_bytes": 512,
+      "bod_threshold": "2.7V"
+    },
+    "osccal_factory_hex": "0xB4",
+    "osccal_factory_dec": 180,
+    "optiboot": {
+      "base_byte_addr": "0x7E00",
+      "size_bytes": 512,
+      "blb1_bits": "0b00",
+      "blb1_app_lpm_firewall_verified": true,
+      "app_vec_512b_crc16_mcu": "0xA708",
+      "app_vec_512b_crc16_host": "0xA708",
+      "crc16_match": true,
+      "sha256": "788431b25105b682f4f5633fd213234d5287798d6bc16a2da856c4e15b85448e"
+    },
+    "signature_row_32B_hex": "1eb495ff0fc00026ff09ff17ffff573738333932ff030605170212091309ffff",
+    "lot_wafer_serial_bytes_0e_17_hex": "573738333932ff030605"
+  },
+  "stage02_bist": {
+    "iterations": 10,
+    "sram_arena_bytes": 512,
+    "sram_arena_bits": 4096,
+    "all_march_c_minus_passed": true,
+    "all_fault_injections_caught": true,
+    "alu_golden_expected_hex": "0x45041788",
+    "alu_golden_observed_hex": "0x45041788",
+    "all_alu_signatures_matched": true,
+    "flash_4k_crc16_consistent": true,
+    "eeprom_256b_crc16_consistent": true,
+    "mean_bist_duration_us": 82409.6,
+    "min_stack_headroom_bytes": 744
+  },
+  "stage03_sync_and_icp1": {
+    "gpio_2ff_synchronizer_pb0": {
+      "t0_cycles": 0,
+      "t1_cycles": 1,
+      "t2_cycles": 1,
+      "t3_cycles": 1
+    },
+    "quiet": {
+      "total_captures": 1000,
+      "hw_icp1_edge_min_cycles": 5,
+      "hw_icp1_edge_max_cycles": 5,
+      "hw_icp1_edge_span_cycles": 0,
+      "sw_isr_entry_min_cycles": 26,
+      "sw_isr_entry_max_cycles": 26,
+      "sw_isr_entry_span_cycles": 0,
+      "sw_isr_entry_mean_cycles": 26.0,
+      "sw_isr_entry_stddev_cycles": 0.0,
+      "sw_isr_entry_min_ns": 1625.0,
+      "sw_isr_entry_max_ns": 1625.0,
+      "sw_isr_entry_mean_ns": 1625.0,
+      "sw_isr_entry_stddev_ns": 0.0
+    },
+    "contention": {
+      "total_captures": 1000,
+      "hw_icp1_edge_min_cycles": 5,
+      "hw_icp1_edge_max_cycles": 151,
+      "hw_icp1_edge_span_cycles": 146,
+      "sw_isr_entry_min_cycles": 26,
+      "sw_isr_entry_max_cycles": 172,
+      "sw_isr_entry_span_cycles": 146,
+      "sw_isr_entry_mean_cycles": 35.531,
+      "sw_isr_entry_stddev_cycles": 35.856,
+      "sw_isr_entry_min_ns": 1625.0,
+      "sw_isr_entry_max_ns": 10750.0,
+      "sw_isr_entry_mean_ns": 2220.7,
+      "sw_isr_entry_stddev_ns": 2241.0
+    }
+  },
+  "stage04_pin_scan": {
+    "pins_scanned": 18,
+    "trials_per_pin": 16,
+    "healthy_unloaded_pins": 18
+  },
+  "stage05_dual_clock": {
+    "windows_captured": 240,
+    "wdt_cycles_per_window": 2048,
+    "nominal_wdt_freq_hz": 128000.0,
+    "measured_wdt_freq_mean_hz": 110832.8,
+    "measured_wdt_freq_stddev_hz": 9.84,
+    "nominal_deviation_percent": -13.412,
+    "cpu_cycles_per_window_mean": 295652.55,
+    "cpu_cycles_per_window_min": 295594,
+    "cpu_cycles_per_window_max": 295708,
+    "cpu_cycles_per_window_pk2pk": 114,
+    "period_jitter_rms_us": 1.641,
+    "period_jitter_rms_ppm": 88.8,
+    "allan_deviation": [
+      {
+        "m_windows": 1,
+        "tau_sec": 0.01848,
+        "allan_dev_frac": 3.492909296669734e-05,
+        "allan_dev_ppm": 34.929
+      },
+      {
+        "m_windows": 2,
+        "tau_sec": 0.03696,
+        "allan_dev_frac": 2.7768465676028926e-05,
+        "allan_dev_ppm": 27.768
+      },
+      {
+        "m_windows": 4,
+        "tau_sec": 0.07391,
+        "allan_dev_frac": 2.557838826539034e-05,
+        "allan_dev_ppm": 25.578
+      },
+      {
+        "m_windows": 8,
+        "tau_sec": 0.14783,
+        "allan_dev_frac": 2.403729977616632e-05,
+        "allan_dev_ppm": 24.037
+      },
+      {
+        "m_windows": 16,
+        "tau_sec": 0.29565,
+        "allan_dev_frac": 2.1664900849628043e-05,
+        "allan_dev_ppm": 21.665
+      },
+      {
+        "m_windows": 32,
+        "tau_sec": 0.59131,
+        "allan_dev_frac": 2.8981264600351198e-05,
+        "allan_dev_ppm": 28.981
+      },
+      {
+        "m_windows": 64,
+        "tau_sec": 1.18261,
+        "allan_dev_frac": 5.770678073001254e-05,
+        "allan_dev_ppm": 57.707
+      }
+    ]
+  },
+  "stage06_adc_shmoo": {
+    "golden_reference_125khz_240us_lsb": 225.016,
+    "golden_implied_vcc_mv": 5005.9,
+    "grid_points": 63,
+    "total_conversions": 2080,
+    "pass_points": 17,
+    "marginal_points": 8,
+    "fail_points": 38
+  },
+  "stage07_uart_bathtub": {
+    "host_baud_hz": 115200,
+    "points_tested": 26,
+    "clean_100pct_bidirectional_configs": [
+      "U2X0=1,UBRR0=16 (+2.12%)"
+    ]
+  },
+  "stage08_workload_telemetry": {
+    "steps": 24,
+    "idle_vcc_mean_mv": 5017.0,
+    "torture_vcc_mean_mv": 5018.6,
+    "vcc_delta_mv": 1.6,
+    "idle_temp_adc8_mean_lsb": 360.1,
+    "torture_temp_adc8_mean_lsb": 360.43,
+    "torture_ops_per_200ms_mean": 12575.4
+  },
+  "stage09_watchdog_postmortem": {
+    "pre_fault_boot_count": 6,
+    "post_fault_boot_count": 7,
+    "boot_count_incremented": true,
+    "blackbox_magic_hex": "0x50535642",
+    "blackbox_crc16_valid": true,
+    "wdt_stage1_trap_count": 1,
+    "injected_fault_tag_hex": "0x5A",
+    "last_cmd_opcode_hex": "0x0D",
+    "post_reset_mcusr_raw_hex": "0x00",
+    "post_reset_optiboot_r2_hex": "0x33",
+    "merged_reset_flags_hex": "0x33",
+    "wdrf_watchdog_reset_confirmed": false,
+    "interrupted_pc_word_hex": "0x05BA",
+    "interrupted_pc_byte_hex": "0x0B74",
+    "interrupted_sp_hex": "0x08C2",
+    "interrupted_sreg_hex": "0x02",
+    "avr_addr2line_symbolication": "psv_fault_deadlock_target at watchdog_blackbox.c:151 (discriminator 1)",
+    "symbol_matches_deadlock_target": true
+  },
+  "stage10_cpp_slt_1000tx": {
+    "engine": "uno_slt_engine_cpp17",
+    "port": "COM4",
+    "baud": 115200,
+    "transactions_total": 1000,
+    "transactions_passed": 1000,
+    "yield_percent": 100.0,
+    "crc_errors": 0,
+    "timeouts": 0,
+    "invariant_errors": 0,
+    "elapsed_sec": 30.3,
+    "throughput_tx_per_sec": 33.0,
+    "rtt_us": {
+      "min": 15033.6,
+      "mean": 30297.81,
+      "stddev": 7431.93,
+      "p50": 29917.75,
+      "p95": 32564.24,
+      "p99": 59930.87,
+      "p99_9": 60480.27,
+      "max": 60650.6
+    }
+  }
+}

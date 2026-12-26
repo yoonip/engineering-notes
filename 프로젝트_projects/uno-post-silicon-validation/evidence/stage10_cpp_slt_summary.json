@@ -1,0 +1,23 @@
+{
+  "engine": "uno_slt_engine_cpp17",
+  "port": "COM4",
+  "baud": 115200,
+  "transactions_total": 1000,
+  "transactions_passed": 1000,
+  "yield_percent": 100.00,
+  "crc_errors": 0,
+  "timeouts": 0,
+  "invariant_errors": 0,
+  "elapsed_sec": 30.300,
+  "throughput_tx_per_sec": 33.00,
+  "rtt_us": {
+    "min": 15033.60,
+    "mean": 30297.81,
+    "stddev": 7431.93,
+    "p50": 29917.75,
+    "p95": 32564.24,
+    "p99": 59930.87,
+    "p99_9": 60480.27,
+    "max": 60650.60
+  }
+}
