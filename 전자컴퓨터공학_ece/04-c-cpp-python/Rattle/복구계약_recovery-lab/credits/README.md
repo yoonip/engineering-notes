@@ -32,7 +32,7 @@ Rattle의 사전 조건은 검증된 호출자가 입증해야 하는 계약입�
 
 ## 오류 주입
 
-정상 release에서 self.used -= count 대신 self.used = 0으로 바꾼 경우, 0보다 작은 일부 반환량을 처리했을 때 나머지 사용 크레딧까지 사라집니다. 실제 변이 빌드는 impl-Credits-release의 returns 목표를 증명하지 못해 거절됐습니다. 이 반례는 단순 상한 불변식만으로는 부분 반환의 정확성을 보장하지 못하며, old/new 관계를 함께 명세해야 하는 이유를 보여 줍니다.
+정상 release에서 self.used -= count 대신 self.used = 0으로 바꾼 경우, 현재 사용량보다 작은 반환량을 처리했을 때 나머지 사용 크레딧까지 사라집니다. 실제 변이 빌드는 impl-Credits-release의 returns 목표를 증명하지 못해 거절됐습니다. 이 반례는 단순 상한 불변식만으로는 부분 반환의 정확성을 보장하지 못하며, old/new 관계를 함께 명세해야 하는 이유를 보여 줍니다.
 
 ```rust
 use core::marker::Model;
