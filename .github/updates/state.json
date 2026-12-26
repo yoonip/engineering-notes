@@ -37393,6 +37393,12 @@
       "ETag": "\"3776494b03d2ab0ff76718ae9d79c69d\"",
       "Last-Modified": "Fri, 25 Dec 2026 13:15:49 GMT"
     },
+    "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
+      "ETag": "W/\"429b404e94c741076e4bc686e6b8e8e2f7c96621ef710bb084c3ce45fa290191\""
+    },
+    "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
+      "ETag": "W/\"87140138f0a6da1abb817d052663f378382a8695cc29e7b94dbd5e14b04849d5\""
+    },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
     "https://blog.google/robots.txt": {},
@@ -37438,7 +37444,7 @@
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
     "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"aXpupQ\""
+      "ETag": "\"QwLpog\""
     },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"aXpupQ\""
@@ -37456,10 +37462,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"34470-yI5GdWtUDvMVHqLGMgooycwHqB0\""
+      "ETag": "W/\"34470-rCQWXxz3wM28lwYwZaHOnDGXogI\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"47c36-C5TiB8go2U6sPjyG1ad8H9SFgE8\""
+      "ETag": "W/\"47c36-XRlK+HNQwyDx6thU4Vhr4fIMXw8\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -37516,12 +37522,12 @@
       "Last-Modified": "Sat, 26 Dec 2026 01:08:04 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1798248248\"",
-      "Last-Modified": "Sat, 26 Dec 2026 01:24:08 GMT"
+      "ETag": "\"1798269875\"",
+      "Last-Modified": "Sat, 26 Dec 2026 07:24:35 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1798248827\"",
-      "Last-Modified": "Sat, 26 Dec 2026 01:33:47 GMT"
+      "ETag": "\"1798271056\"",
+      "Last-Modified": "Sat, 26 Dec 2026 07:44:16 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -37529,13 +37535,13 @@
       "Last-Modified": "Wed, 28 Oct 2026 20:20:49 GMT"
     },
     "https://rss.arxiv.org/rss/cs.AI": {
-      "ETag": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
+      "ETag": "a83e43d7026fa3c89c8424e95524de56619933ed5a91c859953bd5a56aaf31bb"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "82f2213e65df0305bde15883dce8e7937b5b2ffe53bdbd4e35ff1f453e5c3085"
+      "ETag": "7086e28e6993f5e8c7e0af11b11c107da98d3f6d39282f388cd4f7f2eb689b02"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
-      "ETag": "ff60c10ef1e9244b77fe8b74c6cfe1d673d7dac12e036e65c048e905ef5b289a"
+      "ETag": "b69bc91e0be0975cee3fd7771448d00f5632493cc562294737e2821b914cedc7"
     },
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": {},
     "https://www.anthropic.com/claude-haiku-5-5": {},
@@ -37716,7 +37722,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0a720340954a014d655e4d26806277b13\""
+      "ETag": "\"07e3e2c4b1770a96c7ab2ed495106b583\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -37830,8 +37836,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"b8d1065040be4bd7f4cfd4c3f5e0e290\"",
-      "Last-Modified": "Fri, 25 Dec 2026 05:40:33 GMT"
+      "ETag": "\"08c66d9ec469c555c7cc29ac756064a1\"",
+      "Last-Modified": "Sat, 26 Dec 2026 05:40:14 GMT"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
       "ETag": "\"065a733f5-0;;;\"",
@@ -37860,7 +37866,7 @@
       "rules": "User-agent: *\nAllow: /\n\nSitemap: https://api-docs.deepseek.com/sitemap.xml\nSitemap: https://api-docs.deepseek.com/zh-cn/sitemap.xml\n"
     },
     "https://api.github.com/robots.txt": {
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "rules": ""
     },
     "https://blog.google/robots.txt": {
