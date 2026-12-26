@@ -1,8 +1,14 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-26 12:01 KST
+갱신: 2026-12-26 18:59 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 세르비아 유력 대선 주자 "폭발 참사 배후로 러 단정은 잘못"
+
+> 세르비아 대선의 유력 주자인 라도미르 사이치치\(65\) 후보가 수도 베오그라드 인근의 폭발물 공장에서 일어난...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226046100098>) · 2026-12-26 18:31 KST · 작성·제공: 현윤경
 
 ## 이란, 전쟁 중에도 내부단속 고삐…시위대 처형·대규모 감시망
 
@@ -33,6 +39,12 @@
 > 일본 육상자위대의 초급 장교가 '사적 훈련'을 받다 사망한 사건과 관련해 방위성이 내부 감찰 보고서를 통해 ...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226029100073>) · 2026-12-26 11:46 KST · 작성·제공: 이도연
+
+## 차드서 보코하람 공격에 차드군 56명 사망·145명 부상
+
+> 중앙아프리카 차드에서 이슬람 극단주의 무장세력 보코하람이 정부군을 공격해 군인 56명이 숨지고 145명이 다...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226044600109>) · 2026-12-26 17:53 KST · 작성·제공: 민경락
 
 ## 미군, 對中 사이버戰 역량 집중…"핵심 동맹과 제1도련선 방어"
 
@@ -82,6 +94,12 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261226/135268349/2>) · 2026-12-26 01:40 KST
 
+## 日 백화점 11월 면세 매출 17.8% 급감…"면세방식 변경 영향"
+
+> 방일 외국인 관광객의 소비세 면세 방식이 지난달부터 바뀐 가운데 11월 일본 백화점의 면세 매출이 감소했다고...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226040800073>) · 2026-12-26 16:23 KST · 작성·제공: 이도연
+
 ## 48시간 성탄절 휴전 끝나자마자 '쾅'…키이우 덮친 미사일
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910234&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-26 10:14 KST · 작성·제공: ms@sbs.co.kr\(장민성\)
@@ -97,6 +115,10 @@
 > 바티칸 성탄 미사에서 교황 레소 14세는 온 인류가 형제애로 연대해 전쟁과 폭력을 끝내자고 호소했습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008909937&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-25 23:32 KST · 작성·제공: youngah@sbs.co.kr\(김영아\)
+
+## 한반도 서해 '별 모양' 미확인 이상현상…기밀 깜짝 공개
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910507&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-26 17:59 KST · 작성·제공: europa@sbs.co.kr\(김정인\)
 
 ## 평화 기대 속 베들레헴에서 수천 명 성탄절 기념
 
@@ -118,6 +140,8 @@
 
 ## 다른 매체의 원문
 
+- [Russia hits Kyiv with missiles after Christmas truce ends](<https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends>) · NPR
+- [Ukrainian soldiers use ground robot to evacuate 4 civilians from front-line village](<https://abcnews.com/International/wireStory/ukrainian-soldiers-ground-robot-evacuate-4-civilians-front-139183756>) · ABC News 미국
 - [Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues](<https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776>) · ABC News 미국
 - [Stampede at Christmas charity event in Nigeria leaves at least 19 dead](<https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452>) · ABC News 미국
 - [Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention](<https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507>) · ABC News 미국
