@@ -28,6 +28,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 프로젝트: Linux 공유 메모리·완료 이벤트 검증](리눅스IO_linux-io-lab/README.md) — 실제 memfd/mmap, eventfd/epoll, FD·매핑 수명, 스레드 안전성 제한, 완료 큐·timeout을 검증합니다.
 
+[실무 프로젝트: Non-coherent DMA 캐시 소유권](DMA캐시검증_dma-coherency/README.md) — clean/invalidate 누락, cache-line 공유와 write-back 손실을 재현하고 방향·범위·소유권 관리 모형을 검증합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |

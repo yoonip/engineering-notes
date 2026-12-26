@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "environment": "Ubuntu 24.04 x86-64; rustc/Cargo 1.100.1",
+  "debug": {
+    "passed": 10,
+    "failed": 0
+  },
+  "release": {
+    "passed": 10,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "independent_reference_cases_per_profile": 4096,
+  "observed_cli": [
+    "MISSING_CLEAN_STALE_DETECTED",
+    "MISSING_INVALIDATE_STALE_DETECTED",
+    "MANAGED_DMA_MODEL_PASS"
+  ],
+  "source_sha256": {
+    "Cargo.toml": "ac50fc5317f1f542ce160c1032b2eabe97c754e228655b0dab01be05ee14791a",
+    "src/lib.rs": "22540040d244debd0f0a9f2dec1ca6483f18fad00ddcbf126886b5488b0cba00",
+    "src/main.rs": "6f29410a46d88cf28b557c928e8642ae3b015dbe3f79529008238c57b93ac709",
+    "tests/coherency.rs": "0a366903a391fd3b11c6618c8bd7fec67a4985b7f72d675c055d7b4404373828"
+  },
+  "scope": "Sequential software reference model only; no physical device or cache maintenance."
+}
