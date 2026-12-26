@@ -1,5 +1,9 @@
 # 도구 찾아보기
 
+## 종합 실무 검증 실습 (Master Lab)
+
+[Post-Silicon Validation Master Lab](../PostSilicon검증_post-silicon-validation/실무도구실습_validation-tool-labs/master-lab/README.md) — 9개 심화 장, 110개 추가 전문 도구·시험 항목, 보드별 시험 설계, 실행 가능한 C/Python 모델, CSV 분석, 한 번에 실행하는 배치 및 실제 호스트 검증 기록. 실물 시험과 호스트 모델을 구분합니다.
+
 [새 자료](새자료_inbox/README.md)에서 공식 출처의 새 소개와 원문을 날짜별로 확인하실 수 있습니다.
 
 개발 도구·언어·규격의 역할과 관련 학습 문서를 정리했습니다.

@@ -1,5 +1,9 @@
 # Post-Silicon 검증 기초와 실무 | Post-Silicon Validation Foundations and Practice
 
+## 종합 실무 검증 실습 (Master Lab)
+
+[Post-Silicon Validation Master Lab](실무도구실습_validation-tool-labs/master-lab/README.md) — 9개 심화 장, 110개 추가 전문 도구·시험 항목, 보드별 시험 설계, 실행 가능한 C/Python 모델, CSV 분석, 한 번에 실행하는 배치 및 실제 호스트 검증 기록. 실물 시험과 호스트 모델을 구분합니다.
+
 컴퓨터는 입력을 받아 저장한 프로그램의 명령을 실행하고, 메모리나 입출력 장치에 결과를 남기는 시스템입니다. 이 학습 과정은 비트와 논리 회로에서 출발해 CPU·메모리·운영체제가 프로그램을 실행하는 원리를 설명하고, 제작된 칩이 사양대로 동작하는지 확인하는 실무로 이어집니다.
 
 Post-Silicon Validation에서는 출시 전에 칩과 보드의 기능, 호환성, 성능, 전력과 동작 여유를 시험합니다. 같은 실패도 회로, 펌웨어, 커널, 시험 프로그램, 계측 조건 중 어디에서 시작했는지에 따라 재현과 해결이 달라집니다. [검증 계획과 실패 분석](기초와실무_core/08-시험설계와실패분석_test-design-and-debug.md) · [특성 평가와 양산 검증](기초와실무_core/09-PVT와제품검증_characterization-and-qualification.md)

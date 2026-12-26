@@ -1,5 +1,9 @@
 # Post-Silicon Validation 실무 도구 실습실 | Tool Labs and Recipes
 
+## 종합 실무 검증 실습 (Master Lab)
+
+[Post-Silicon Validation Master Lab](master-lab/README.md) — 9개 심화 장, 110개 추가 전문 도구·시험 항목, 보드별 시험 설계, 실행 가능한 C/Python 모델, CSV 분석, 한 번에 실행하는 배치 및 실제 호스트 검증 기록. 실물 시험과 호스트 모델을 구분합니다.
+
 [기존 197개 도구 총정리](../검증도구와실행환경_validation-toolchain.md)에서 이어지는 실무 심화 과정. 도구가 해결하는 문제, 사용할 명령, 관찰할 결과, 실패의 원인 후보, 증거의 범위까지 다룬다. 제품/칩/조직별 내부 도구는 공개 자료로 확정할 수 없다.
 
 ## 읽는 순서

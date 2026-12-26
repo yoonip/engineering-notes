@@ -1,0 +1,6 @@
+volts,mhz,temp_c,status
+1.0,100,25,PASS
+1.0,100,25,FAIL
+1.0,110,25,PASS
+1.0,110,25,BLOCKED
+1.0,120,25,PASS
