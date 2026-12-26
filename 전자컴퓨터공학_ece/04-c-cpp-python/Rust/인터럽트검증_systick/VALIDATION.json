@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-26",
+  "environment": {
+    "host": "Ubuntu 24.04 x86-64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1",
+    "qemu": "8.2.2",
+    "target": "thumbv7m-none-eabi",
+    "board": "lm3s6965evb"
+  },
+  "host_debug": {
+    "passed": 2,
+    "failed": 0
+  },
+  "host_release": {
+    "passed": 2,
+    "failed": 0
+  },
+  "host_clippy": "pass",
+  "vector_normal": {
+    "msp": "0x20010000",
+    "reset": "0x41",
+    "systick": "0x77"
+  },
+  "variants": {
+    "normal": {
+      "exit": 0,
+      "marker": "SYSTICK_IRQ_COUNT_3_PASS"
+    },
+    "no_tickint": {
+      "exit": 1,
+      "marker": "SYSTICK_IRQ_TIMEOUT"
+    },
+    "wrong_vector": {
+      "exit": 2,
+      "marker": "SYSTICK_UNEXPECTED_HANDLER"
+    }
+  },
+  "source_sha256": {
+    "Cargo.toml": "2f0a6916c2d14df7e8b1b0b4ae57bf8ee64032258152232bf70d2ee69803eb7d",
+    ".cargo/config.toml": "347f411ca15c3a6c7a77779be927569e71373ada554a2f9a8880ebcc1670f0be",
+    "link.x": "b5329860e3d393b4ce4451df9e7201c9e57c54113ea5b4a7523bd1914553f483",
+    "src/lib.rs": "0d66e532dbf58aa89ea2ee7574f234bd6f3a9861672fed58f970c0912eb17f85",
+    "src/main.rs": "88e41173e95e260ca38287677af04b5ed28f1864068dbf9573167a1c98f589e3"
+  },
+  "binary_sha256": {
+    "normal": "cff5363043eee07c8d2f48cd03fd179c8caa59a588cc81334bdc53904b74fb7a",
+    "no_tickint": "dc2ac17112d5e9e573150ad10a148a74d622cc677a21b31c0ba41d33dcc1ffcc",
+    "wrong_vector": "06edd28dd40f80d7378638a84406e2087feeec1dc773b8c40f08906de7a86383"
+  },
+  "scope": "Actual QEMU Cortex-M core exception execution; no physical board, external IRQ, or interrupt latency measurement."
+}

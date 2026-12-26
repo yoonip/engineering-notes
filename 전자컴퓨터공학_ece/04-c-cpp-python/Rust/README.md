@@ -30,6 +30,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 프로젝트: Non-coherent DMA 캐시 소유권](DMA캐시검증_dma-coherency/README.md) — clean/invalidate 누락, cache-line 공유와 write-back 손실을 재현하고 방향·범위·소유권 관리 모형을 검증합니다.
 
+[실무 프로젝트: Cortex-M SysTick 예외 및 벡터 검증](인터럽트검증_systick/README.md) — 실제 ARM ELF의 exception vector, atomic ISR counter, TICKINT 누락과 잘못된 vector 연결을 QEMU에서 검증합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |
