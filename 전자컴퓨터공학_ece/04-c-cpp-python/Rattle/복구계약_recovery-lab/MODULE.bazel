@@ -1,0 +1,2 @@
+module(name = "rattle_recovery_lab")
+bazel_dep(name = "rattle")

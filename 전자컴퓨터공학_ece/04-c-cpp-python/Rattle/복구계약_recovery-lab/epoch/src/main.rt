@@ -1,0 +1,84 @@
+use core::marker::Model;
+
+// This is one linear session, not a global allocator.
+struct Idle { generation: u16 }
+struct Pending { generation: u16, length: u16 }
+
+impl Model for Idle {
+    ghost Value = { ℕ };
+    ghost Idle = { λ generation. generation };
+}
+impl Model for Pending {
+    ghost Value = { ℕ × ℕ };
+    ghost Pending = { λ generation length. (generation, length) };
+}
+
+#[total]
+fn new(generation: u16) -> Idle
+    ensures { result ≡ generation }
+{
+    Idle { generation }
+}
+
+#[total]
+fn submit(idle: Idle, length: u16) -> Pending
+    requires { 0 < length }
+    ensures { result ≡ (idle, length) }
+{
+    let Idle { generation } = idle;
+    Pending { generation, length }
+}
+
+// Normal completion is allowed only for a matching epoch and bounded byte count.
+#[total]
+fn complete(pending: Pending, report_epoch: u16, bytes: u16) -> (Idle, u16)
+    requires { report_epoch ≡ pending.0 }
+    requires { bytes < pending.1 + 1 }
+    ensures { result ≡ (pending.0, bytes) }
+{
+    let Pending { generation, length: _ } = pending;
+    (Idle { generation }, bytes)
+}
+
+// Logical cancellation only: a real device must be quiesced first.
+#[total]
+fn cancel(pending: Pending) -> Idle
+    requires { pending.0 < 65535 }
+    ensures { result ≡ pending.0 + 1 }
+{
+    let Pending { generation, length: _ } = pending;
+    Idle { generation: generation + 1 }
+}
+
+#[total]
+fn finish(idle: Idle) -> u16
+    ensures { result ≡ idle }
+{
+    let Idle { generation } = idle;
+    generation
+}
+
+#[total]
+fn recovery(epoch: u16, first: u16, second: u16, bytes: u16) -> (u16, u16)
+    requires { epoch < 65535 }
+    requires { 0 < first }
+    requires { 0 < second }
+    requires { bytes < second + 1 }
+    ensures { result ≡ (epoch + 1, bytes) }
+{
+    let old = submit(new(epoch), first);
+    let idle = cancel(old);
+    let active = submit(idle, second);
+    let (idle, transferred) = complete(active, epoch + 1, bytes);
+    (finish(idle), transferred)
+}
+
+#[total]
+fn main() -> u8 {
+    if recovery(0, 64, 32, 32).0 == 1
+        && recovery(0, 64, 32, 32).1 == 32
+        && recovery(65534, 1, 65535, 0).0 == 65535
+        && recovery(65534, 1, 65535, 0).1 == 0
+        && recovery(42, 7, 9, 5).1 == 5
+    { 0 } else { 1 }
+}

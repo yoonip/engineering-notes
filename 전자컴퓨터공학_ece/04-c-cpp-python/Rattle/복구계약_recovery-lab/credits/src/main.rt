@@ -1,0 +1,88 @@
+use core::marker::Model;
+
+// A bounded count of descriptors, independent of physical DMA.
+#[derive(Drop)]
+#[total]
+struct Credits {
+    capacity: u16,
+    used: u16,
+    ghost bounded: { used < capacity + 1 },
+}
+
+impl Model for Credits {
+    ghost Value = { ℕ × ℕ };
+    ghost Credits = { λ capacity used. (capacity, used) };
+}
+
+impl Credits {
+    #[total]
+    fn new(capacity: u16) -> Credits
+        ensures { result ≡ (capacity, 0) }
+    {
+        Credits { capacity, used: 0 }
+    }
+
+    #[total]
+    fn reserve(&mut self, count: u16)
+        requires { self.old.1 + count < self.old.0 + 1 }
+        ensures { self.new ≡ (self.old.0, self.old.1 + count) }
+    {
+        self.used += count;
+    }
+
+    #[total]
+    fn release(&mut self, count: u16)
+        requires { count < self.old.1 + 1 }
+        ensures { self.new ≡ (self.old.0, self.old.1 - count) }
+    {
+        self.used -= count;
+    }
+
+    #[total]
+    fn remaining(&self) -> u16
+        ensures { result ≡ self.now.0 - self.now.1 }
+    {
+        self.capacity - self.used
+    }
+
+    #[total]
+    fn reset(&mut self)
+        ensures { self.new ≡ (self.old.0, 0) }
+    {
+        self.used = 0;
+    }
+}
+
+#[total]
+fn exercise(cap: u16, a: u16, b: u16, released: u16) -> u16
+    requires { a + b < cap + 1 }
+    requires { released < a + b + 1 }
+    ensures { result ≡ cap - (a + b - released) }
+{
+    let mut credits = Credits::new(cap);
+    credits.reserve(a);
+    credits.reserve(b);
+    credits.release(released);
+    credits.remaining()
+}
+
+#[total]
+fn recovered(cap: u16, used: u16) -> u16
+    requires { used < cap + 1 }
+    ensures { result ≡ cap }
+{
+    let mut credits = Credits::new(cap);
+    credits.reserve(used);
+    credits.reset();
+    credits.remaining()
+}
+
+#[total]
+fn main() -> u8 {
+    if exercise(8, 3, 4, 2) == 3
+        && exercise(0, 0, 0, 0) == 0
+        && exercise(65535, 65534, 1, 1) == 1
+        && recovered(8, 8) == 8
+        && recovered(65535, 65535) == 65535
+    { 0 } else { 1 }
+}

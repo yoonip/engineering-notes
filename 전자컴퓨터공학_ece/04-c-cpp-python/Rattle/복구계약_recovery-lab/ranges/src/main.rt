@@ -1,0 +1,49 @@
+// Splitting one bounded buffer into adjacent intervals.
+// Offsets are abstract natural numbers, not physical addresses.
+#[total]
+fn partition(base: u32, header: u32, body: u32, tail: u32, capacity: u32) -> (u32, u32, u32)
+    requires { base + header + body + tail < capacity + 1 }
+    ensures { result.0 ≡ base + header }
+    ensures { result.1 ≡ base + header + body }
+    ensures { result.2 ≡ base + header + body + tail }
+    ensures { result.2 < capacity + 1 }
+{
+    let payload = base + header;
+    let trailer = payload + body;
+    let end = trailer + tail;
+    (payload, trailer, end)
+}
+
+#[total]
+fn advance_window(start: u32, remaining: u32, chunk: u32, capacity: u32) -> (u32, u32)
+    requires { start + remaining < capacity + 1 }
+    requires { chunk < remaining + 1 }
+    ensures { result ≡ (start + chunk, remaining - chunk) }
+    ensures { result.0 + result.1 ≡ start + remaining }
+{
+    (start + chunk, remaining - chunk)
+}
+
+#[total]
+fn drain_two(start: u32, remaining: u32, a: u32, b: u32, capacity: u32) -> (u32, u32)
+    requires { start + remaining < capacity + 1 }
+    requires { a + b < remaining + 1 }
+    ensures { result ≡ (start + a + b, remaining - (a + b)) }
+    ensures { result.0 + result.1 ≡ start + remaining }
+{
+    let (next, left) = advance_window(start, remaining, a, capacity);
+    advance_window(next, left, b, capacity)
+}
+
+#[total]
+fn main() -> u8 {
+    if partition(0, 32, 64, 4, 100).0 == 32
+        && partition(0, 32, 64, 4, 100).1 == 96
+        && partition(0, 32, 64, 4, 100).2 == 100
+        && partition(4294967294, 1, 0, 0, 4294967295).2 == 4294967295
+        && drain_two(10, 20, 4, 16, 30).0 == 30
+        && drain_two(10, 20, 4, 16, 30).1 == 0
+        && drain_two(4294967294, 1, 0, 1, 4294967295).0 == 4294967295
+        && drain_two(0, 0, 0, 0, 0).1 == 0
+    { 0 } else { 1 }
+}
