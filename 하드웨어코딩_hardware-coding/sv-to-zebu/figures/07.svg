@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-labelledby="t07 d07" xml:lang="ko" font-family="Noto Sans KR, Malgun Gothic, sans-serif">
+<title id="t07">요청을 보내는 경로와 결과를 관찰하는 경로</title><desc id="d07">시퀀스가 시퀀서와 드라이버를 거쳐 f.bus로 요청을 보냅니다. f.dut는 인터페이스를 통해 응답합니다. 모니터는 완료된 전송을 별도의 관찰 객체로 만들어 스코어보드에 보냅니다.</desc>
+<rect x="1" y="1" width="918" height="398" rx="13" fill="#ffffff" stroke="#c9dce4" stroke-width="1.5"/>
+<rect x="24" y="25" width="6" height="25" rx="3" fill="#007970" stroke="none" stroke-width="1.5"/>
+<text x="43" y="46" text-anchor="start" fill="#132d44" font-size="24" font-weight="700">요청을 보내는 경로와 결과를 관찰하는 경로</text>
+<text x="892" y="45" text-anchor="end" fill="#405c70" font-size="17" font-weight="600">uvm_top.sv  /  reg_env</text>
+<path d="M24,65 L896,65" fill="none" stroke="#c9dce4" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="25" y="98" text-anchor="start" fill="#007970" font-size="18" font-weight="700">요청 경로</text>
+<text x="893" y="98" text-anchor="end" fill="#007970" font-size="18" font-weight="700">HDL 신호</text>
+<rect x="24" y="115" width="165" height="76" rx="8" fill="#ffffff" stroke="#c9dce4" stroke-width="1.5"/>
+<text x="106.5" y="145" text-anchor="middle" fill="#132d44" font-size="19" font-weight="700">reg_sequence</text>
+<text x="106.5" y="171" text-anchor="middle" fill="#405c70" font-size="17" font-weight="500">요청 생성</text>
+<rect x="219" y="115" width="140" height="76" rx="8" fill="#ffffff" stroke="#c9dce4" stroke-width="1.5"/>
+<text x="289.0" y="145" text-anchor="middle" fill="#132d44" font-size="19" font-weight="700">agent.sqr</text>
+<text x="289.0" y="171" text-anchor="middle" fill="#405c70" font-size="17" font-weight="500">순서 조정</text>
+<rect x="389" y="115" width="142" height="76" rx="8" fill="#ffffff" stroke="#c9dce4" stroke-width="1.5"/>
+<text x="460.0" y="145" text-anchor="middle" fill="#132d44" font-size="19" font-weight="700">agent.drv</text>
+<text x="460.0" y="171" text-anchor="middle" fill="#405c70" font-size="17" font-weight="500">신호 구동</text>
+<rect x="566" y="115" width="154" height="76" rx="8" fill="#132d44" stroke="#132d44" stroke-width="1.5"/>
+<text x="643.0" y="145" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">f.bus</text>
+<text x="643.0" y="171" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="500">APB 인터페이스</text>
+<rect x="751" y="115" width="145" height="76" rx="8" fill="#e9f1f6" stroke="#c9dce4" stroke-width="1.5"/>
+<text x="823.5" y="145" text-anchor="middle" fill="#132d44" font-size="19" font-weight="700">f.dut</text>
+<text x="823.5" y="171" text-anchor="middle" fill="#132d44" font-size="17" font-weight="500">설계</text>
+<path d="M191,153 L216,153" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M207,158 L216,153 L207,148" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M361,153 L386,153" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M377,158 L386,153 L377,148" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M533,153 L563,153" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M554,158 L563,153 L554,148" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M722,153 L748,153" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M739,158 L748,153 L739,148" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M748,168 L722,168" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M731,163 L722,168 L731,173" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="25" y="229" text-anchor="start" fill="#007970" font-size="18" font-weight="700">관찰 경로</text>
+<text x="668" y="223" text-anchor="start" fill="#007970" font-size="17" font-weight="600">전송 완료 시</text>
+<path d="M643,194 L643,245" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M648,236 L643,245 L638,236" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="566" y="248" width="154" height="76" rx="8" fill="#d6f2ec" stroke="#9fcec6" stroke-width="1.5"/>
+<text x="643.0" y="278" text-anchor="middle" fill="#132d44" font-size="19" font-weight="700">agent.mon</text>
+<text x="643.0" y="304" text-anchor="middle" fill="#132d44" font-size="17" font-weight="500">결과 수집</text>
+<rect x="313" y="248" width="205" height="76" rx="8" fill="#ffffff" stroke="#c9dce4" stroke-width="1.5"/>
+<text x="415.5" y="278" text-anchor="middle" fill="#132d44" font-size="19" font-weight="700">completed.write</text>
+<text x="415.5" y="304" text-anchor="middle" fill="#405c70" font-size="17" font-weight="500">관찰 객체 전달</text>
+<rect x="24" y="248" width="240" height="76" rx="8" fill="#ffffff" stroke="#c9dce4" stroke-width="1.5"/>
+<text x="144.0" y="278" text-anchor="middle" fill="#132d44" font-size="19" font-weight="700">sb.sink → model.check</text>
+<text x="144.0" y="304" text-anchor="middle" fill="#405c70" font-size="17" font-weight="500">기대값과 응답 비교</text>
+<path d="M562,286 L522,286" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M531,281 L522,286 L531,291" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M308,286 L268,286" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M277,281 L268,286 L277,291" fill="none" stroke="#007970" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="751" y="248" width="145" height="76" rx="8" fill="#e9f1f6" stroke="#c9dce4" stroke-width="1.5"/>
+<text x="823.5" y="278" text-anchor="middle" fill="#132d44" font-size="19" font-weight="700">SVA</text>
+<text x="823.5" y="304" text-anchor="middle" fill="#132d44" font-size="17" font-weight="500">클록별 검사</text>
+<path d="M699,191 L699,202" fill="none" stroke="#405c70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M699,202 L824,202 L824,244" fill="none" stroke="#405c70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="24" y="343" width="872" height="42" rx="7" fill="#edf7f5" stroke="none" stroke-width="1.5"/>
+<text x="460" y="371" text-anchor="middle" fill="#007970" font-size="18" font-weight="700">드라이버와 모니터는 같은 f.bus를 참조합니다.  모니터가 관찰한 실제 응답으로 결과를 판정합니다.</text>
+</svg>
