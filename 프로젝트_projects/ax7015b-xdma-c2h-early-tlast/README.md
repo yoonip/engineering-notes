@@ -6,15 +6,21 @@ Ubuntu에서 `read()`는 4를 반환했습니다. 그런데 보드에서 읽으�
 
 FPGA 안에서 송신 신호를 따라가 보니, 목적지 주소가 끝나는 순간에 패킷 종료 신호 `TLAST`가 올라왔습니다. 내부 송신 경로에서 헤더 16바이트는 모두 전달됐지만 그 뒤에 올 데이터 4바이트는 빠졌습니다. 송신 회로에서 종료 신호와 다음 상태를 결정하는 두 조건을 함께 바꾼 뒤에는 수신 버퍼의 값까지 일치했습니다.
 
-## AMD에 제출한 기술 문의
+## AMD 엔지니어의 시뮬레이션 재현
 
-[AMD Adaptive Support 게시글 열기](https://adaptivesupport.amd.com/s/question/0D5Pd00002EMRtWKAX/7-series-xdma-42-c2h-early-tlast-on-a-1dw-mwr64-in-the-64bit-tx-path?language=en_US) · PCI-Express (PCIe) · 2026-12-21
+[AMD Adaptive Support 원글과 rcousteau (AMD)의 답변](https://adaptivesupport.amd.com/s/question/0D5Pd00002EMRtWKAX/7-series-xdma-42-c2h-early-tlast-on-a-1dw-mwr64-in-the-64bit-tx-path?language=en_US) · PCI-Express (PCIe)
 
-![AMD 문의 화면 상단. 작성자 Yoon Il Pyung, Pending Review, 제목과 첫 문단](images/amd-post-top.png)
+AMD 엔지니어는 시뮬레이션에서 헤더만 담긴 두 번째 전송에 `TLAST`가 올라가는 현상을 재현했습니다. 데이터가 실리는 세 번째 전송에서 종료해야 한다고 설명했습니다. 답변에서 제시한 조건은 다음과 같습니다.
 
-제출 직후 저장한 화면에는 `Pending Review`가 표시됩니다. 이 기록으로 확인되는 범위는 문의를 제출한 시점까지입니다. 아래 분석과 변경은 작성자의 실험 결과이며, AMD의 공식 판정이나 배포용 패치로 해석할 수 없습니다.
+- XDMA의 AXI 데이터 폭이 64 bit
+- 목적지 주소의 상위 32 bit가 0이 아닌 4 DW 헤더
+- 데이터 길이가 1 DW인 쓰기 요청. 한 DW 안의 일부 byte만 쓰는 경우도 포함
 
-[첨부파일이 보이는 제출 화면](images/amd-post-end.png) · [재현 자료를 파일별로 보기](evidence/README.txt) · [제출 파일의 SHA-256](submission/SHA256SUMS)
+담당자는 `tx_64`의 `TX_DATA`에서 다음 상태와 `s_axis_tx_tlast`를 결정할 때 모두 `req_4dw`를 반영하자 시뮬레이션에서 증상이 사라졌다고 밝혔습니다. 이 수정 후보를 IP 개발팀에 티켓으로 전달했습니다. 답변 시점에 정식 패치 채택 여부와 배포 버전은 확정되지 않았습니다.
+
+실물 FPGA 파형과 아래의 수정 전후 측정은 이 프로젝트에서 얻은 결과입니다. AMD가 별도로 확인한 범위는 시뮬레이션입니다.
+
+[최초 제출 화면](images/amd-post-top.png) · [첨부파일이 보이는 제출 화면](images/amd-post-end.png) · [재현 자료를 파일별로 보기](evidence/README.txt) · [제출 파일의 SHA-256](submission/SHA256SUMS)
 
 ## 보드에서 호스트까지
 
@@ -63,10 +69,12 @@ A4와 B4는 호스트가 할당한 DMA 주소가 서로 달랐습니다. 그래�
 
 ## English summary
 
+[An AMD engineer reproduced the failure in simulation](https://adaptivesupport.amd.com/s/question/0D5Pd00002EMRtWKAX/7-series-xdma-42-c2h-early-tlast-on-a-1dw-mwr64-in-the-64bit-tx-path?language=en_US). For a write of one DWORD or less with a four-DWORD header on the 64-bit path, the second beat ended the packet before the payload. The engineer reported that accounting for `req_4dw` in both the next-state decision and the `TLAST` logic resolved the simulation failure. They filed a ticket with the XDMA IP developers for review. The reply did not confirm a released patch or a fixed IP version.
+
 On an AX7015B with a 64-bit XDMA 4.2 rev 2 transmit path, a four-byte card-to-host read returned 4 while the host buffer retained its fill pattern. The internal trace showed the write ending on the address beat. The four-DWORD header occupied both accepted beats, leaving no room for the payload.
 
 I changed the end-of-packet and state-transition conditions in a local copy. The modified board delivered the expected bytes. Since the two board runs used different DMA addresses, I also replayed a later captured request against a freshly generated stock formatter. XSim and Icarus both showed an early end at 16 of 20 bytes. The 12-byte control produced all 28 bytes.
 
-The [report](submission/02_XDMA_C2H_report.pdf) describes the measurements and their limits. The [reproducer](evidence/README.txt) includes testbenches, vectors and captured records. Generate the vendor module locally with Vivado. The traces are internal to the FPGA. The submission screenshot records the review state at capture time.
+The [report](submission/02_XDMA_C2H_report.pdf) describes the measurements and their limits. The [reproducer](evidence/README.txt) includes testbenches, vectors and captured records. Generate the vendor module locally with Vivado. The traces are internal to the FPGA.
 
 Yoon Il Pyung · [GitHub](https://github.com/yoonip) · [dlfvud777@naver.com](mailto:dlfvud777@naver.com) · [구현 프로젝트 목록](../README.md)
