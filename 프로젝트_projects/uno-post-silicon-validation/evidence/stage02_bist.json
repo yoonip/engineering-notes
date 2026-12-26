@@ -9,8 +9,8 @@
   "all_alu_signatures_matched": true,
   "flash_4k_crc16_consistent": true,
   "eeprom_256b_crc16_consistent": true,
-  "mean_bist_duration_us": 82409.6,
-  "min_stack_headroom_bytes": 744,
+  "mean_bist_duration_us": 82364.0,
+  "min_stack_headroom_bytes": 713,
   "runs": [
     {
       "iter": 0,
@@ -19,10 +19,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82408,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     },
     {
       "iter": 1,
@@ -31,10 +31,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82412,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     },
     {
       "iter": 2,
@@ -43,10 +43,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82412,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     },
     {
       "iter": 3,
@@ -55,10 +55,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82412,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     },
     {
       "iter": 4,
@@ -67,10 +67,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82412,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     },
     {
       "iter": 5,
@@ -79,10 +79,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82408,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     },
     {
       "iter": 6,
@@ -91,10 +91,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82408,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     },
     {
       "iter": 7,
@@ -103,10 +103,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82408,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     },
     {
       "iter": 8,
@@ -115,10 +115,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82408,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     },
     {
       "iter": 9,
@@ -127,10 +127,10 @@
       "fault_inject_pass": 1,
       "alu_sig_hex": "0x45041788",
       "alu_match": true,
-      "flash_4k_crc16": "0xAAA7",
+      "flash_4k_crc16": "0xC638",
       "eeprom_256b_crc16": "0x5B2F",
-      "duration_us": 82408,
-      "stack_headroom_bytes": 744
+      "duration_us": 82364,
+      "stack_headroom_bytes": 713
     }
   ]
 }

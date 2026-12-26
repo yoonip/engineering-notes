@@ -101,6 +101,28 @@ struct uno_psv_ioc_drv_stats {
     __u32 timeouts;
 };
 
+struct uno_psv_ioc_bus_loop {
+    __u16 spi_shift_cycles[7];
+    __u16 twi_100k_sla_cycles;
+    __u16 twi_400k_sla_cycles;
+    __u8  spi_wcol_fault_caught;
+    __u8  twi_100k_start_twsr;
+    __u8  twi_100k_rep_twsr;
+    __u8  twi_100k_nack_twsr;
+    __u8  twi_400k_nack_twsr;
+    __u8  twi_bus_idle_ok;
+    __u8  twi_sda_stuck_caught;
+    __u8  pad;
+};
+
+struct uno_psv_ioc_pwm_capture {
+    __u16 total_samples_per_pt;
+    __u16 high_samples[5];
+    __u8  int0_edge_matrix_mask;
+    __u8  sram_pattern_bist_ok;
+    __u16 pad;
+};
+
 #define UNO_PSV_IOC_PING           _IOR(UNO_PSV_IOC_MAGIC,  0x01, struct uno_psv_ioc_ping)
 #define UNO_PSV_IOC_GET_SILICON_ID _IOR(UNO_PSV_IOC_MAGIC,  0x02, struct uno_psv_ioc_silicon_id)
 #define UNO_PSV_IOC_RUN_BIST       _IOR(UNO_PSV_IOC_MAGIC,  0x03, struct uno_psv_ioc_bist)
@@ -108,5 +130,7 @@ struct uno_psv_ioc_drv_stats {
 #define UNO_PSV_IOC_ADC_SHMOO_PT   _IOWR(UNO_PSV_IOC_MAGIC, 0x05, struct uno_psv_ioc_adc_shmoo)
 #define UNO_PSV_IOC_GET_CRASH_DUMP _IOWR(UNO_PSV_IOC_MAGIC, 0x06, struct uno_psv_ioc_crash_dump)
 #define UNO_PSV_IOC_DRIVER_STATS   _IOR(UNO_PSV_IOC_MAGIC,  0x07, struct uno_psv_ioc_drv_stats)
+#define UNO_PSV_IOC_BUS_LOOP       _IOR(UNO_PSV_IOC_MAGIC,  0x08, struct uno_psv_ioc_bus_loop)
+#define UNO_PSV_IOC_PWM_CAPTURE    _IOR(UNO_PSV_IOC_MAGIC,  0x09, struct uno_psv_ioc_pwm_capture)
 
 #endif /* _UAPI_LINUX_UNO_PSV_H */

@@ -1,0 +1,22 @@
+{
+  "idle": {
+    "sleep_win_t1_cycles": 294836,
+    "post_wake_win_t1_cycles": 295253,
+    "clk_io_active": true
+  },
+  "standby": {
+    "sleep_win_t1_cycles": 180,
+    "post_wake_win_t1_cycles": 295253,
+    "clk_io_gated": true
+  },
+  "power_down": {
+    "sleep_win_t1_cycles": 180,
+    "post_wake_win_t1_cycles": 295163,
+    "resonator_stopped": true
+  },
+  "inferred_powerdown_sut_startup_cycles": 90,
+  "inferred_powerdown_sut_startup_us": 5.62,
+  "datasheet_lfuse_0xff_sut_cycles": 16384,
+  "canary_sram_bytes": 64,
+  "canary_sram_errors": 0
+}

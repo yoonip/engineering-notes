@@ -16,9 +16,20 @@ extern struct psv_crash_blackbox g_blackbox;
 extern volatile uint32_t g_t1_overflows;
 extern volatile uint8_t  g_current_cmd;
 extern volatile uint8_t  g_wdt_metrology_active;
+extern volatile uint8_t  g_wdt_sleep_probe_active;
+extern volatile uint8_t  g_wdt_sleep_edge_seen;
 
 uint32_t psv_uptime_ticks(void);
+uint32_t psv_atomic_t1_cycles32(void);
 void     psv_delay_us_t1(uint16_t us);
+
+/* full_die_peripherals.c (Stages 11..16) */
+void     psv_run_dfs_sweep(struct psv_rsp_dfs_sweep *rsp);
+void     psv_run_sleep_Characterization(struct psv_rsp_sleep_prof *rsp);
+void     psv_run_nvm_characterization(struct psv_rsp_nvm_char *rsp);
+void     psv_run_acomp_crossbar(struct psv_rsp_acomp_cross *rsp);
+void     psv_run_bus_loopback(struct psv_rsp_bus_loop *rsp);
+void     psv_run_pwm_and_patterns(struct psv_rsp_pwm_capture *rsp);
 
 /* watchdog_blackbox.c */
 void     psv_blackbox_boot_init(void);

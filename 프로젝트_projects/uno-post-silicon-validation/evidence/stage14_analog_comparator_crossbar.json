@@ -1,0 +1,20 @@
+{
+  "channels_tested": 6,
+  "aco_0v_high_mask_hex": "0x3F",
+  "aco_5v_low_mask_hex": "0x3F",
+  "all_6_mux_channels_valid": true,
+  "step_0to5v_plus3v9_overdrive_trace_bin": "0000000000000111",
+  "step_5to0v_minus1v1_overdrive_trace_bin": "1111111111100000",
+  "tpd_0to5v_cycles": 3,
+  "tpd_0to5v_ns": 187.5,
+  "tpd_5to0v_cycles": 5,
+  "tpd_5to0v_ns": 312.5,
+  "pullup_to_1v1_bandgap_cycles_pc0_pc5": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

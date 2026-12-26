@@ -44,7 +44,13 @@ enum psv_cmd_opcode {
     PSV_CMD_MEM_WRITE         = 0x0B, /* GDB-RSP / debug poke: Data/MMIO write (protected bounds) */
     PSV_CMD_CRASH_DUMP_READ   = 0x0C, /* Read .noinit Post-Mortem Blackbox record + optionally clear */
     PSV_CMD_INJECT_FAULT      = 0x0D, /* Armed fault injection: 1=WDT CPU deadlock hang, 2=SRAM bit-flip test */
-    PSV_CMD_WORKLOAD_STRESS   = 0x0E  /* Run N ms active ALU+SRAM+Flash torture or Idle sleep & return telemetry */
+    PSV_CMD_WORKLOAD_STRESS   = 0x0E, /* Run N ms active ALU+SRAM+Flash torture or Idle sleep & return telemetry */
+    PSV_CMD_DFS_SWEEP         = 0x0F, /* Stage 11: CLKPR /1../64 Dynamic Frequency Scaling + 512-switch glitch torture */
+    PSV_CMD_SLEEP_PROF        = 0x10, /* Stage 12: Idle vs Standby vs Power-Down resonator shutoff/SUT wakeup & canary */
+    PSV_CMD_NVM_CHAR          = 0x11, /* Stage 13: Split EEPROM Erase/Write/Bit-AND physics + OSCCAL 8MHz RC trim */
+    PSV_CMD_ACOMP_CROSS       = 0x12, /* Stage 14: Internal ACME mux -> Analog Comparator vs 1.1V BG 62.5ns step t_pd */
+    PSV_CMD_BUS_LOOP          = 0x13, /* Stage 15: Hardware SPI (8MHz..125kHz + WCOL) & TWI/I2C (100/400kHz + stuck SDA) */
+    PSV_CMD_PWM_CAPTURE       = 0x14  /* Stage 16: Timer2 OC2A Fast-PWM x On-Chip Logic Analyzer + INT0 + Checkerboard */
 };
 
 /* Error Codes returned when CMD == PSV_CMD_ERROR (0xFF) */
@@ -189,6 +195,76 @@ struct psv_crash_blackbox {
     uint8_t  last_mcusr;        /* MCUSR + Optiboot r2 merged reset cause on subsequent boot */
     uint32_t trap_tcnt1_ticks;  /* Uptime tick at moment of WDT Stage-1 trap */
     uint16_t crc16;             /* CRC-16-CCITT over preceding 22 bytes */
+};
+
+/* 0x0F: PSV_CMD_DFS_SWEEP response (34 bytes) */
+struct psv_rsp_dfs_sweep {
+    uint32_t wdt_win_t1_cycles[7]; /* Timer1 cycles per 2,048 WDT RC cycles at CLKPR /1, /2, /4, /8, /16, /32, /64 */
+    uint32_t glitch_torture_sig;   /* 32-bit MUL+LPM+SRAM signature after 512 live random CLKPR gear shifts */
+    uint8_t  sram_mismatch_cnt;    /* Must be 0 across 512 dynamic clock-mux transitions */
+    uint8_t  gears_tested;         /* 7 */
+};
+
+/* 0x10: PSV_CMD_SLEEP_PROF response (26 bytes) */
+struct psv_rsp_sleep_prof {
+    uint32_t idle_win1_cycles;      /* clk_I/O active during Idle (~295,650 cycles) */
+    uint32_t idle_win2_cycles;      /* Post-wakeup reference window (~295,650 cycles) */
+    uint32_t standby_win1_cycles;   /* clk_I/O gated during Standby (~20-40 active entry/exit cycles) */
+    uint32_t standby_win2_cycles;   /* Fast 6-CK wakeup -> full reference window (~295,645 cycles) */
+    uint32_t powerdown_win1_cycles; /* clk_I/O + resonator OFF (~20-40 active entry/exit cycles) */
+    uint32_t powerdown_win2_cycles; /* Shortened by 16,384-CK SUT resonator cold-start freeze! */
+    uint8_t  canary_bytes_checked;  /* 64 */
+    uint8_t  canary_errors;         /* 0 */
+};
+
+/* 0x11: PSV_CMD_NVM_CHAR response (26 bytes) */
+struct psv_rsp_nvm_char {
+    uint32_t erase_only_cycles;       /* EEPM=01 (1.8 ms nominal = 14,336 cycles of 8 MHz NVM RC) */
+    uint32_t write_only_cycles;       /* EEPM=10 (1.8 ms nominal) */
+    uint32_t atomic_ew_cycles;        /* EEPM=00 (3.4 ms nominal) */
+    uint32_t erase_osccal_minus_cyc;  /* EEPM=01 at OSCCAL = factory - 24 */
+    uint32_t erase_osccal_plus_cyc;   /* EEPM=01 at OSCCAL = factory + 24 */
+    uint8_t  factory_osccal;          /* Restored factory OSCCAL */
+    uint8_t  erased_readback;         /* 0xFF */
+    uint8_t  write_a5_readback;       /* 0xA5 */
+    uint8_t  unerased_5a_and_result;  /* 0xA5 & 0x5A == 0x00 (proves unidirectional floating-gate tunneling!) */
+    uint8_t  restored_orig_ok;        /* 1 = original byte at 0x03FF restored & verified */
+    uint8_t  reserved;
+};
+
+/* 0x12: PSV_CMD_ACOMP_CROSS response (14 bytes) */
+struct psv_rsp_acomp_cross {
+    uint8_t  aco_0v_high_mask;     /* Bits 0..5 for PC0..PC5: V+(1.1V BG) > V-(0V) -> ACO=1 (expected 0x3F) */
+    uint8_t  aco_5v_low_mask;      /* Bits 0..5 for PC0..PC5: V+(1.1V BG) < V-(5V) -> ACO=0 (expected 0x3F) */
+    uint16_t trace_0to5v_16cyc;    /* 16-bit 62.5ns/bit waveform of ACO after 0V->5V step (+3.9V overdrive) */
+    uint16_t trace_5to0v_16cyc;    /* 16-bit 62.5ns/bit waveform of ACO after 5V->0V step (-1.1V overdrive) */
+    uint8_t  tpd_0to5v_cycles;     /* First cycle index [0..16] where ACO cleared to 0 */
+    uint8_t  tpd_5to0v_cycles;     /* First cycle index [0..16] where ACO asserted to 1 */
+    uint8_t  pullup_1v1_cycles[6]; /* Cycles for internal ~35k pull-up on PC0..PC5 to cross 1.10V Bandgap */
+};
+
+/* 0x13: PSV_CMD_BUS_LOOP response (26 bytes) */
+struct psv_rsp_bus_loop {
+    uint16_t spi_shift_cycles[7];  /* 8-bit shift Timer1 cycles for /2(8MHz), /4, /8, /16, /32, /64, /128(125kHz) */
+    uint8_t  spi_wcol_fault_caught;/* 1 = mid-shift write asserted SPSR.WCOL and cleared cleanly */
+    uint8_t  twi_100k_start_twsr;  /* 0x08 (TW_START) */
+    uint8_t  twi_100k_rep_twsr;    /* 0x10 (TW_REP_START) */
+    uint8_t  twi_100k_nack_twsr;   /* 0x20 (TW_MT_SLA_NACK) */
+    uint8_t  twi_400k_nack_twsr;   /* 0x20 (TW_MT_SLA_NACK) */
+    uint8_t  twi_bus_idle_ok;      /* 1 = SDA & SCL returned HIGH after STOP */
+    uint8_t  twi_sda_stuck_caught; /* 1 = injected SDA-stuck-low fault detected pre-flight */
+    uint8_t  reserved;
+    uint16_t twi_100k_sla_cycles;  /* 9-bit SLA+W+NACK Timer1 cycles at 100 kHz */
+    uint16_t twi_400k_sla_cycles;  /* 9-bit SLA+W+NACK Timer1 cycles at 400 kHz */
+};
+
+/* 0x14: PSV_CMD_PWM_CAPTURE response (16 bytes) */
+struct psv_rsp_pwm_capture {
+    uint16_t total_samples_per_pt; /* 2,048 samples across 8 PWM periods */
+    uint16_t high_samples[5];      /* Measured HIGH count at OCR2A = {31, 63, 127, 191, 223} */
+    uint8_t  int0_edge_matrix_mask;/* bit0=rise_ok, bit1=rise_rej_fall, bit2=fall_ok, bit3=fall_rej_rise, bit4=any_ok (0x1F) */
+    uint8_t  sram_pattern_bist_ok; /* bit0=checker_55aa, bit1=walk1, bit2=walk0, bit3=adj_read_disturb (0x0F) */
+    uint16_t reserved;
 };
 
 #pragma pack(pop)

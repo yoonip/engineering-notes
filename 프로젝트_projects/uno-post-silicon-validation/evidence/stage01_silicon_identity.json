@@ -3,7 +3,7 @@
   "device_name": "ATmega328P",
   "protocol_version": "0x0102",
   "initial_mcusr_raw": "0x00",
-  "initial_optiboot_r2": "0x6A",
+  "initial_optiboot_r2": "0xB0",
   "fuses": {
     "low_hex": "0xFF",
     "high_hex": "0xDE",
@@ -24,10 +24,10 @@
     "size_bytes": 512,
     "blb1_bits": "0b00",
     "blb1_app_lpm_firewall_verified": true,
-    "app_vec_512b_crc16_mcu": "0xA708",
-    "app_vec_512b_crc16_host": "0xA708",
+    "app_vec_512b_crc16_mcu": "0xF691",
+    "app_vec_512b_crc16_host": "0xF691",
     "crc16_match": true,
-    "sha256": "788431b25105b682f4f5633fd213234d5287798d6bc16a2da856c4e15b85448e"
+    "sha256": "fed3cf82bc3f7bde3855af91dee78bf553f1657b682674d4341a346a9f76b193"
   },
   "signature_row_32B_hex": "1eb495ff0fc00026ff09ff17ffff573738333932ff030605170212091309ffff",
   "lot_wafer_serial_bytes_0e_17_hex": "573738333932ff030605"

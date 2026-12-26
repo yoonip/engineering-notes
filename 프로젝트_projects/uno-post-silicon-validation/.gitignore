@@ -1,0 +1,6 @@
+# Build outputs & local caches (keep evidence/, docs/figures/, and PDF report tracked!)
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+docs/*.html

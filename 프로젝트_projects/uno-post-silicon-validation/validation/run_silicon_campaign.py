@@ -47,6 +47,12 @@ PSV_CMD_MEM_WRITE       = 0x0B
 PSV_CMD_CRASH_DUMP_READ = 0x0C
 PSV_CMD_INJECT_FAULT    = 0x0D
 PSV_CMD_WORKLOAD_STRESS = 0x0E
+PSV_CMD_DFS_SWEEP       = 0x0F
+PSV_CMD_SLEEP_PROF      = 0x10
+PSV_CMD_NVM_CHAR        = 0x11
+PSV_CMD_ACOMP_CROSS     = 0x12
+PSV_CMD_BUS_LOOP        = 0x13
+PSV_CMD_PWM_CAPTURE     = 0x14
 
 
 def crc16_ccitt(data: bytes) -> int:
@@ -66,6 +72,15 @@ def host_reference_alu_signature() -> int:
         rot = ((x << sh) | (x >> (32 - sh))) & 0xFFFFFFFF
         acc = (acc ^ rot) & 0xFFFFFFFF
         acc = (acc * 1664525 + 1013904223) & 0xFFFFFFFF
+    return acc
+
+
+def host_reference_dfs_glitch_sig(flash_first_512b: bytes) -> int:
+    acc = 0x243F6A88
+    for i in range(1, 513):
+        fb = flash_first_512b[i & 0x01FF]
+        x = (((i * 0x9E37) & 0xFFFFFFFF) ^ fb) & 0xFFFFFFFF
+        acc = (((acc ^ x) * 1664525) + 1013904223) & 0xFFFFFFFF
     return acc
 
 
@@ -643,6 +658,188 @@ def run_campaign(port: str, proj_root: Path, addr2line_bin: str, slt_exe: Path) 
         (ev_dir / "stage08_workload_telemetry.json").write_text(json.dumps(stage08, indent=2) + "\n", encoding="utf-8")
         summary["stage08_workload_telemetry"] = stage08
 
+        # --- STAGE 11: Dynamic Frequency Scaling (CLKPR /1../64) & 512-Switch Glitch Torture ---
+        print("[Stage 11/16] Dynamic Frequency Scaling (CLKPR /1../64) & 512-Switch Clock-Mux Glitch Torture...")
+        dfs_raw = cli.transact(PSV_CMD_DFS_SWEEP, timeout_s=6.0)
+        dfs_vals = struct.unpack("<7IIBB", dfs_raw)
+        dfs_t1 = list(dfs_vals[:7])
+        dfs_sig, dfs_sram_err, dfs_gears_n = dfs_vals[7], dfs_vals[8], dfs_vals[9]
+        exp_dfs_sig = host_reference_dfs_glitch_sig(bytes(app_vec_img))
+
+        gear_rows = []
+        for g_idx, cyc in enumerate(dfs_t1):
+            div = 1 << g_idx
+            f_mhz = 16.0 / div
+            ratio_vs_g0 = dfs_t1[0] / cyc if cyc > 0 else 0.0
+            gear_rows.append({
+                "clkps_code": g_idx,
+                "divider": div,
+                "f_cpu_mhz": f_mhz,
+                "measured_t1_cycles": cyc,
+                "expected_t1_cycles": round(dfs_t1[0] / div, 1),
+                "measured_divider_ratio": round(ratio_vs_g0, 4),
+            })
+        stage11 = {
+            "gears_tested": dfs_gears_n,
+            "clock_switches_in_torture": 512,
+            "sram_mismatches": dfs_sram_err,
+            "glitch_torture_sig_observed_hex": f"0x{dfs_sig:08X}",
+            "glitch_torture_sig_expected_hex": f"0x{exp_dfs_sig:08X}",
+            "glitch_sig_matches_golden": (dfs_sig == exp_dfs_sig),
+            "gears": gear_rows,
+        }
+        (ev_dir / "stage11_dfs_clkpr.json").write_text(json.dumps(stage11, indent=2) + "\n", encoding="utf-8")
+        summary["stage11_dfs_clkpr"] = stage11
+
+        # --- STAGE 12: C-State Sleep Power Domains & Resonator Cold-Start SUT Freeze ---
+        print("[Stage 12/16] Silicon Sleep Power Domains (Idle vs Standby vs Power-Down 16K-CK SUT Wakeup)...")
+        slp_raw = cli.transact(PSV_CMD_SLEEP_PROF, timeout_s=5.0)
+        iw1, iw2, sw1, sw2, pw1, pw2, cbytes, cerrs = struct.unpack("<6IBB", slp_raw)
+        inferred_sut = int(sw2) - int(pw2)
+        stage12 = {
+            "idle": {"sleep_win_t1_cycles": iw1, "post_wake_win_t1_cycles": iw2, "clk_io_active": (iw1 > 200000)},
+            "standby": {"sleep_win_t1_cycles": sw1, "post_wake_win_t1_cycles": sw2, "clk_io_gated": (sw1 < 200)},
+            "power_down": {"sleep_win_t1_cycles": pw1, "post_wake_win_t1_cycles": pw2, "resonator_stopped": (pw1 < 200)},
+            "inferred_powerdown_sut_startup_cycles": inferred_sut,
+            "inferred_powerdown_sut_startup_us": round(inferred_sut * 0.0625, 2),
+            "datasheet_lfuse_0xff_sut_cycles": 16384,
+            "canary_sram_bytes": cbytes,
+            "canary_sram_errors": cerrs,
+        }
+        (ev_dir / "stage12_sleep_power_domains.json").write_text(json.dumps(stage12, indent=2) + "\n", encoding="utf-8")
+        summary["stage12_sleep_power_domains"] = stage12
+
+        # --- STAGE 13: Split Floating-Gate NVM Charge-Pump Physics & OSCCAL 8 MHz RC Trim ---
+        print("[Stage 13/16] Split Floating-Gate EEPROM Charge-Pump & OSCCAL 8 MHz RC Triangulation...")
+        nvm_raw = cli.transact(PSV_CMD_NVM_CHAR, timeout_s=5.0)
+        (
+            er_cyc, wr_cyc, at_cyc, er_lo_cyc, er_hi_cyc,
+            f_osc, er_rb, wr_a5_rb, and_5a_rb, rest_ok, _
+        ) = struct.unpack("<5I6B", nvm_raw)
+        stage13 = {
+            "scratch_eeprom_addr": "0x03FF",
+            "original_byte_restored": bool(rest_ok),
+            "factory_osccal_hex": f"0x{f_osc:02X}",
+            "erase_only_cpu_cycles": er_cyc,
+            "erase_only_ms": round(er_cyc / 16000.0, 4),
+            "write_only_cpu_cycles": wr_cyc,
+            "write_only_ms": round(wr_cyc / 16000.0, 4),
+            "atomic_erase_write_cpu_cycles": at_cyc,
+            "atomic_erase_write_ms": round(at_cyc / 16000.0, 4),
+            "erase_plus_write_sum_ms": round((er_cyc + wr_cyc) / 16000.0, 4),
+            "erase_osccal_minus24_cycles": er_lo_cyc,
+            "erase_osccal_minus24_ms": round(er_lo_cyc / 16000.0, 4),
+            "erase_osccal_plus24_cycles": er_hi_cyc,
+            "erase_osccal_plus24_ms": round(er_hi_cyc / 16000.0, 4),
+            "inferred_nvm_rc_freq_hz": round((14336.0 * 16_000_000.0) / er_cyc, 1),
+            "floating_gate_physics": {
+                "after_erase_hex": f"0x{er_rb:02X}",
+                "after_write_only_a5_hex": f"0x{wr_a5_rb:02X}",
+                "after_unerased_write_only_5a_hex": f"0x{and_5a_rb:02X}",
+                "unidirectional_bit_and_proven": (er_rb == 0xFF and wr_a5_rb == 0xA5 and and_5a_rb == 0x00),
+            },
+        }
+        (ev_dir / "stage13_nvm_eeprom_physics.json").write_text(json.dumps(stage13, indent=2) + "\n", encoding="utf-8")
+        summary["stage13_nvm_eeprom_physics"] = stage13
+
+        # --- STAGE 14: Internal ACME Analog-Mux -> Analog Comparator vs 1.1V Bandgap ---
+        print("[Stage 14/16] Internal Analog Comparator Crossbar (ACME) 62.5 ns Step Propagation...")
+        ac_raw = cli.transact(PSV_CMD_ACOMP_CROSS)
+        ac_vals = struct.unpack("<BBHHBB6B", ac_raw)
+        m0v, m5v, tr_0to5, tr_5to0, tpd_05, tpd_50 = ac_vals[:6]
+        pu_1v1 = list(ac_vals[6:12])
+        stage14 = {
+            "channels_tested": 6,
+            "aco_0v_high_mask_hex": f"0x{m0v:02X}",
+            "aco_5v_low_mask_hex": f"0x{m5v:02X}",
+            "all_6_mux_channels_valid": (m0v == 0x3F and m5v == 0x3F),
+            "step_0to5v_plus3v9_overdrive_trace_bin": f"{tr_0to5:016b}",
+            "step_5to0v_minus1v1_overdrive_trace_bin": f"{tr_5to0:016b}",
+            "tpd_0to5v_cycles": tpd_05,
+            "tpd_0to5v_ns": round(tpd_05 * 62.5, 1),
+            "tpd_5to0v_cycles": tpd_50,
+            "tpd_5to0v_ns": round(tpd_50 * 62.5, 1),
+            "pullup_to_1v1_bandgap_cycles_pc0_pc5": pu_1v1,
+        }
+        (ev_dir / "stage14_analog_comparator_crossbar.json").write_text(json.dumps(stage14, indent=2) + "\n", encoding="utf-8")
+        summary["stage14_analog_comparator_crossbar"] = stage14
+
+        # --- STAGE 15: Hardware SPI (8 MHz..125 kHz + WCOL) & TWI/I2C (100/400 kHz + Stuck SDA) ---
+        print("[Stage 15/16] Hardware SPI (8 MHz..125 kHz + WCOL) & TWI/I2C (100/400 kHz FSM + Stuck SDA)...")
+        bus_raw = cli.transact(PSV_CMD_BUS_LOOP)
+        bus_vals = struct.unpack("<7H8B2H", bus_raw)
+        spi_cycs = list(bus_vals[:7])
+        (
+            wcol_ok, twi_st, twi_rep, twi_n100, twi_n400,
+            twi_idle, twi_stuck, _, twi_c100, twi_c400
+        ) = bus_vals[7:]
+        spi_divs = [2, 4, 8, 16, 32, 64, 128]
+        spi_rows = [
+            {
+                "divider": d,
+                "sck_khz": 16000.0 / d,
+                "measured_cpu_cycles": c,
+                "measured_us": round(c * 0.0625, 3),
+                "theoretical_8bit_shift_cycles": 8 * d,
+            }
+            for d, c in zip(spi_divs, spi_cycs)
+        ]
+        stage15 = {
+            "spi_gears": spi_rows,
+            "spi_wcol_write_collision_fault_caught": bool(wcol_ok),
+            "twi_i2c": {
+                "start_100k_twsr_hex": f"0x{twi_st:02X}",
+                "rep_start_100k_twsr_hex": f"0x{twi_rep:02X}",
+                "sla_nack_100k_twsr_hex": f"0x{twi_n100:02X}",
+                "sla_nack_400k_twsr_hex": f"0x{twi_n400:02X}",
+                "sla_9clk_100k_cycles": twi_c100,
+                "sla_9clk_100k_us": round(twi_c100 * 0.0625, 2),
+                "sla_9clk_400k_cycles": twi_c400,
+                "sla_9clk_400k_us": round(twi_c400 * 0.0625, 2),
+                "speedup_400k_vs_100k": round(twi_c100 / max(1, twi_c400), 2),
+                "bus_idle_high_after_stop": bool(twi_idle),
+                "sda_stuck_low_fault_caught": bool(twi_stuck),
+                "fsm_all_states_valid": (
+                    twi_st == 0x08 and twi_rep == 0x10 and twi_n100 == 0x20 and twi_n400 == 0x20 and bool(twi_idle)
+                ),
+            },
+        }
+        (ev_dir / "stage15_spi_twi_bus_engines.json").write_text(json.dumps(stage15, indent=2) + "\n", encoding="utf-8")
+        summary["stage15_spi_twi_bus_engines"] = stage15
+
+        # --- STAGE 16: Timer2 OC2A Fast-PWM ET-DSO + INT0 Edge Matrix + Extended SRAM BIST ---
+        print("[Stage 16/16] Coherent ET-DSO PWM Waveform Reconstruction, INT0 Edge Matrix & Checkerboard BIST...")
+        pwm_raw = cli.transact(PSV_CMD_PWM_CAPTURE)
+        pwm_vals = struct.unpack("<H5HBBH", pwm_raw)
+        tot_s = pwm_vals[0]
+        hi_s = list(pwm_vals[1:6])
+        int0_mask, sram_ext_mask = pwm_vals[6], pwm_vals[7]
+        ocr_setpoints = [31, 63, 127, 191, 223]
+        pwm_pts = []
+        for ocr_v, hc in zip(ocr_setpoints, hi_s):
+            exp_duty = ((ocr_v + 1) / 256.0) * 100.0
+            meas_duty = (hc / tot_s) * 100.0
+            pwm_pts.append({
+                "ocr2a": ocr_v,
+                "expected_high_samples": (ocr_v + 1) * 8,
+                "measured_high_samples": hc,
+                "expected_duty_pct": round(exp_duty, 3),
+                "measured_duty_pct": round(meas_duty, 3),
+                "duty_error_pct": round(meas_duty - exp_duty, 3),
+            })
+        stage16 = {
+            "etdso_total_samples": tot_s,
+            "etdso_strobe_cycles": 37,
+            "pwm_period_cycles": 2048,
+            "pwm_etdso_points": pwm_pts,
+            "int0_edge_matrix_mask_hex": f"0x{int0_mask:02X}",
+            "int0_all_5_edge_checks_pass": (int0_mask == 0x1F),
+            "sram_extended_bist_mask_hex": f"0x{sram_ext_mask:02X}",
+            "sram_checkerboard_walk_disturb_pass": (sram_ext_mask == 0x0F),
+        }
+        (ev_dir / "stage16_pwm_etdso_int0_sram.json").write_text(json.dumps(stage16, indent=2) + "\n", encoding="utf-8")
+        summary["stage16_pwm_etdso_int0_sram"] = stage16
+
         # --- STAGE 09: Hardware Watchdog Deadlock Fault-Injection & Post-Mortem Forensics ---
         print("[Stage 09/10] Live Hardware Watchdog Deadlock Fault-Injection & .noinit Post-Mortem Recovery...")
         # 1. Clear blackbox trap fields and snapshot pre-fault boot_count
@@ -721,8 +918,13 @@ def run_campaign(port: str, proj_root: Path, addr2line_bin: str, slt_exe: Path) 
     stage10 = json.loads(slt_json.read_text(encoding="utf-8"))
     summary["stage10_cpp_slt_1000tx"] = stage10
 
+    # --- Pre-Silicon Behavioral Digital Twin <-> Live Silicon Correlation ---
+    from silicon_digital_twin import compute_digital_twin_correlation
+    twin = compute_digital_twin_correlation(ev_dir)
+    summary["digital_twin_correlation"] = twin
+
     (ev_dir / "campaign_master_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
-    print("[DONE] All 10 live silicon validation stages completed cleanly!")
+    print("[DONE] All 16 live silicon validation stages + Digital Twin correlation completed cleanly!")
     return summary
 
 

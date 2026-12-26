@@ -379,6 +379,48 @@ static void dispatch_command(uint8_t seq, uint8_t cmd, const uint8_t *pl, uint8_
         break;
     }
 
+    case PSV_CMD_DFS_SWEEP: {
+        struct psv_rsp_dfs_sweep rsp;
+        psv_run_dfs_sweep(&rsp);
+        send_frame(seq, (uint8_t)(cmd | PSV_RSP_FLAG), (const uint8_t *)&rsp, (uint8_t)sizeof(rsp));
+        break;
+    }
+
+    case PSV_CMD_SLEEP_PROF: {
+        struct psv_rsp_sleep_prof rsp;
+        psv_run_sleep_Characterization(&rsp);
+        send_frame(seq, (uint8_t)(cmd | PSV_RSP_FLAG), (const uint8_t *)&rsp, (uint8_t)sizeof(rsp));
+        break;
+    }
+
+    case PSV_CMD_NVM_CHAR: {
+        struct psv_rsp_nvm_char rsp;
+        psv_run_nvm_characterization(&rsp);
+        send_frame(seq, (uint8_t)(cmd | PSV_RSP_FLAG), (const uint8_t *)&rsp, (uint8_t)sizeof(rsp));
+        break;
+    }
+
+    case PSV_CMD_ACOMP_CROSS: {
+        struct psv_rsp_acomp_cross rsp;
+        psv_run_acomp_crossbar(&rsp);
+        send_frame(seq, (uint8_t)(cmd | PSV_RSP_FLAG), (const uint8_t *)&rsp, (uint8_t)sizeof(rsp));
+        break;
+    }
+
+    case PSV_CMD_BUS_LOOP: {
+        struct psv_rsp_bus_loop rsp;
+        psv_run_bus_loopback(&rsp);
+        send_frame(seq, (uint8_t)(cmd | PSV_RSP_FLAG), (const uint8_t *)&rsp, (uint8_t)sizeof(rsp));
+        break;
+    }
+
+    case PSV_CMD_PWM_CAPTURE: {
+        struct psv_rsp_pwm_capture rsp;
+        psv_run_pwm_and_patterns(&rsp);
+        send_frame(seq, (uint8_t)(cmd | PSV_RSP_FLAG), (const uint8_t *)&rsp, (uint8_t)sizeof(rsp));
+        break;
+    }
+
     default:
         send_error(seq, cmd, PSV_ERR_UNKNOWN_CMD);
         break;

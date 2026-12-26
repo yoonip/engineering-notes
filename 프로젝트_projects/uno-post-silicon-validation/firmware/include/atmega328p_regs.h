@@ -69,6 +69,24 @@
 #define REG_GPIOR1        PSV_MMIO8(0x4AU)
 #define REG_GPIOR2        PSV_MMIO8(0x4BU)
 
+/* --- Hardware SPI Engine (Section 19.5) --- */
+#define REG_SPCR          PSV_MMIO8(0x4CU)
+#define REG_SPSR          PSV_MMIO8(0x4DU)
+#define REG_SPDR          PSV_MMIO8(0x4EU)
+
+#define BIT_SPIE          7U
+#define BIT_SPE           6U
+#define BIT_DORD          5U
+#define BIT_MSTR          4U
+#define BIT_CPOL          3U
+#define BIT_CPHA          2U
+#define BIT_SPR1          1U
+#define BIT_SPR0          0U
+
+#define BIT_SPIF          7U
+#define BIT_WCOL          6U
+#define BIT_SPI2X         0U
+
 /* --- Analog Comparator (Section 23.3) --- */
 #define REG_ACSR          PSV_MMIO8(0x50U)
 #define BIT_ACD           7U
@@ -158,6 +176,30 @@
 #define REG_ICR1          PSV_MMIO16(0x86U)
 #define REG_OCR1A         PSV_MMIO16(0x88U)
 #define REG_OCR1B         PSV_MMIO16(0x8AU)
+
+/* --- 8-bit Timer/Counter2 with PWM & Async Operation (Section 18.11) --- */
+#define REG_TCCR2A        PSV_MMIO8(0xB0U)
+#define REG_TCCR2B        PSV_MMIO8(0xB1U)
+#define REG_TCNT2         PSV_MMIO8(0xB2U)
+#define REG_OCR2A         PSV_MMIO8(0xB3U)
+#define REG_OCR2B         PSV_MMIO8(0xB4U)
+#define REG_ASSR          PSV_MMIO8(0xB6U)
+
+/* --- 2-Wire Serial Interface / I2C (TWI, Section 22.9) --- */
+#define REG_TWBR          PSV_MMIO8(0xB8U)
+#define REG_TWSR          PSV_MMIO8(0xB9U)
+#define REG_TWAR          PSV_MMIO8(0xBAU)
+#define REG_TWDR          PSV_MMIO8(0xBBU)
+#define REG_TWCR          PSV_MMIO8(0xBCU)
+#define REG_TWAMR         PSV_MMIO8(0xBDU)
+
+#define BIT_TWINT         7U
+#define BIT_TWEA          6U
+#define BIT_TWSTA         5U
+#define BIT_TWSTO         4U
+#define BIT_TWWC          3U
+#define BIT_TWEN          2U
+#define BIT_TWIE          0U
 
 #define BIT_ICNC1         7U
 #define BIT_ICES1         6U

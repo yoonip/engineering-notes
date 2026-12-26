@@ -6,7 +6,9 @@
  * Preserved across warm, external, and Watchdog System Resets.
  */
 struct psv_crash_blackbox g_blackbox __attribute__((section(".noinit_blackbox")));
-volatile uint8_t g_wdt_metrology_active = 0U;
+volatile uint8_t g_wdt_metrology_active   = 0U;
+volatile uint8_t g_wdt_sleep_probe_active = 0U;
+volatile uint8_t g_wdt_sleep_edge_seen    = 0U;
 
 static uint16_t blackbox_compute_crc(const struct psv_crash_blackbox *bb)
 {
@@ -59,6 +61,11 @@ void psv_blackbox_read(struct psv_crash_blackbox *out, uint8_t clear_after)
  */
 void __attribute__((used)) psv_wdt_isr_c_handler(uint16_t sp_at_entry, uint8_t sreg_at_entry)
 {
+    if (g_wdt_sleep_probe_active) {
+        REG_WDTCSR |= (uint8_t)(1U << BIT_WDIE);
+        g_wdt_sleep_edge_seen = 1U;
+        return;
+    }
     if (g_wdt_metrology_active) {
         /* Re-arm WDIE immediately (hardware auto-clears WDIE on vector entry) */
         REG_WDTCSR |= (uint8_t)(1U << BIT_WDIE);

@@ -45,6 +45,9 @@ EXPECTED_ATMEGA328P_MMIO: dict[str, int] = {
     "REG_OCR0B":  0x48,
     "REG_GPIOR1": 0x4A,
     "REG_GPIOR2": 0x4B,
+    "REG_SPCR":   0x4C,
+    "REG_SPSR":   0x4D,
+    "REG_SPDR":   0x4E,
     "REG_ACSR":   0x50,
     "REG_SMCR":   0x53,
     "REG_MCUSR":  0x54,
@@ -85,6 +88,18 @@ EXPECTED_ATMEGA328P_MMIO: dict[str, int] = {
     "REG_ICR1":   0x86,
     "REG_OCR1A":  0x88,
     "REG_OCR1B":  0x8A,
+    "REG_TCCR2A": 0xB0,
+    "REG_TCCR2B": 0xB1,
+    "REG_TCNT2":  0xB2,
+    "REG_OCR2A":  0xB3,
+    "REG_OCR2B":  0xB4,
+    "REG_ASSR":   0xB6,
+    "REG_TWBR":   0xB8,
+    "REG_TWSR":   0xB9,
+    "REG_TWAR":   0xBA,
+    "REG_TWDR":   0xBB,
+    "REG_TWCR":   0xBC,
+    "REG_TWAMR":  0xBD,
     "REG_UCSR0A": 0xC0,
     "REG_UCSR0B": 0xC1,
     "REG_UCSR0C": 0xC2,
@@ -192,7 +207,7 @@ def check_05_linux_kernel_driver_safety() -> dict[str, object]:
 
     ioctls = re.findall(r"#define\s+(UNO_PSV_IOC_[A-Z0-9_]+)\s+_IO(?:R|W|WR)\(UNO_PSV_IOC_MAGIC,\s*(0x[0-9A-Fa-f]+)", uapi)
     nrs = [int(nr, 16) for _, nr in ioctls]
-    assert len(ioctls) == 7 and len(set(nrs)) == 7, "Duplicate or missing Linux UAPI ioctl numbers"
+    assert len(ioctls) == 9 and len(set(nrs)) == 9, "Duplicate or missing Linux UAPI ioctl numbers"
     assert "if (b > PSV_MAX_PAYLOAD)" in kmod, "Missing K_RX_LEN payload bounds check in kernel parser"
     assert "memset(&k_out, 0, sizeof(k_out));" in kmod, "Kernel ioctl structs must zero padding before copy_to_user"
     assert 'compatible = "uno-psv,atmega328p-dut"' in (ROOT / "linux_kernel" / "dts" / "uno-psv-serdev-overlay.dts").read_text(encoding="utf-8")
@@ -228,6 +243,27 @@ def check_06_recorded_hardware_evidence() -> dict[str, object]:
     assert s9["symbol_matches_deadlock_target"] is True
     assert s10["transactions_total"] == 1000 and s10["yield_percent"] == 100.0
 
+    # Full-Die v2.0 Stages 11..16 + Pre-Silicon Digital Twin Correlation
+    s11 = m["stage11_dfs_clkpr"]
+    s12 = m["stage12_sleep_power_domains"]
+    s13 = m["stage13_nvm_eeprom_physics"]
+    s14 = m["stage14_analog_comparator_crossbar"]
+    s15 = m["stage15_spi_twi_bus_engines"]
+    s16 = m["stage16_pwm_etdso_int0_sram"]
+    twin = m["digital_twin_correlation"]
+
+    assert s11["gears_tested"] == 7 and s11["sram_mismatches"] == 0 and s11["glitch_sig_matches_golden"] is True
+    assert s12["idle"]["clk_io_active"] is True and s12["standby"]["clk_io_gated"] is True
+    assert s12["power_down"]["resonator_stopped"] is True and s12["canary_sram_errors"] == 0
+    assert s13["original_byte_restored"] is True
+    assert s13["floating_gate_physics"]["unidirectional_bit_and_proven"] is True
+    assert s13["erase_osccal_minus24_cycles"] > s13["erase_osccal_plus24_cycles"]
+    assert s14["all_6_mux_channels_valid"] is True and 1 <= s14["tpd_0to5v_cycles"] <= 15
+    assert s15["spi_wcol_write_collision_fault_caught"] is True
+    assert s15["twi_i2c"]["fsm_all_states_valid"] is True and s15["twi_i2c"]["sda_stuck_low_fault_caught"] is True
+    assert s16["int0_all_5_edge_checks_pass"] is True and s16["sram_checkerboard_walk_disturb_pass"] is True
+    assert twin["rtl_vs_silicon_correlation"]["etdso_pwm_5pt_max_abs_duty_error_pct"] < 1.0
+
     kmod_ev = json.loads((ROOT / "evidence" / "linux_kmod_verification.json").read_text(encoding="utf-8"))
     assert kmod_ev["ioctl_silicon_sig"] == "1E 95 0F"
     assert kmod_ev["ioctl_bist_march_pass"] == 1
@@ -257,10 +293,12 @@ def check_07_source_sha256_prefixes() -> dict[str, str]:
         "firmware/src/silicon_id_bist.c",
         "firmware/src/metrology_timing.c",
         "firmware/src/shmoo_characterization.c",
+        "firmware/src/full_die_peripherals.c",
         "host_cpp_slt/uno_slt_engine.cpp",
         "linux_kernel/include/uapi/linux/uno_psv.h",
         "linux_kernel/drivers/misc/uno_psv_kmod.c",
         "debug_openocd_gdb/avr_gdb_rsp_bridge.py",
+        "validation/silicon_digital_twin.py",
     ]
     hashes: dict[str, str] = {}
     for rel in tracked:

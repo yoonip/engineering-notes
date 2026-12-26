@@ -410,6 +410,48 @@ static long uno_psv_ioctl(struct file *filp, unsigned int cmd, unsigned long arg
         return 0;
     }
 
+    case UNO_PSV_IOC_BUS_LOOP: {
+        struct psv_rsp_bus_loop fw_rsp;
+        struct uno_psv_ioc_bus_loop k_out;
+        int i;
+        ret = uno_psv_transact(udev, PSV_CMD_BUS_LOOP, NULL, 0, &fw_rsp, sizeof(fw_rsp));
+        if (ret)
+            return ret;
+        memset(&k_out, 0, sizeof(k_out));
+        for (i = 0; i < 7; ++i)
+            k_out.spi_shift_cycles[i] = fw_rsp.spi_shift_cycles[i];
+        k_out.twi_100k_sla_cycles   = fw_rsp.twi_100k_sla_cycles;
+        k_out.twi_400k_sla_cycles   = fw_rsp.twi_400k_sla_cycles;
+        k_out.spi_wcol_fault_caught = fw_rsp.spi_wcol_fault_caught;
+        k_out.twi_100k_start_twsr   = fw_rsp.twi_100k_start_twsr;
+        k_out.twi_100k_rep_twsr     = fw_rsp.twi_100k_rep_twsr;
+        k_out.twi_100k_nack_twsr    = fw_rsp.twi_100k_nack_twsr;
+        k_out.twi_400k_nack_twsr    = fw_rsp.twi_400k_nack_twsr;
+        k_out.twi_bus_idle_ok       = fw_rsp.twi_bus_idle_ok;
+        k_out.twi_sda_stuck_caught  = fw_rsp.twi_sda_stuck_caught;
+        if (copy_to_user(uarg, &k_out, sizeof(k_out)))
+            return -EFAULT;
+        return 0;
+    }
+
+    case UNO_PSV_IOC_PWM_CAPTURE: {
+        struct psv_rsp_pwm_capture fw_rsp;
+        struct uno_psv_ioc_pwm_capture k_out;
+        int i;
+        ret = uno_psv_transact(udev, PSV_CMD_PWM_CAPTURE, NULL, 0, &fw_rsp, sizeof(fw_rsp));
+        if (ret)
+            return ret;
+        memset(&k_out, 0, sizeof(k_out));
+        k_out.total_samples_per_pt  = fw_rsp.total_samples_per_pt;
+        for (i = 0; i < 5; ++i)
+            k_out.high_samples[i]   = fw_rsp.high_samples[i];
+        k_out.int0_edge_matrix_mask = fw_rsp.int0_edge_matrix_mask;
+        k_out.sram_pattern_bist_ok  = fw_rsp.sram_pattern_bist_ok;
+        if (copy_to_user(uarg, &k_out, sizeof(k_out)))
+            return -EFAULT;
+        return 0;
+    }
+
     default:
         return -ENOTTY;
     }

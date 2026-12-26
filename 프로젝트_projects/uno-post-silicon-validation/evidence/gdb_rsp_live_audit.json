@@ -1,12 +1,12 @@
 {
   "protocol": "GNU_GDB_RSP_OVER_TCP",
-  "rsp_endpoint": "127.0.0.1:50156",
+  "rsp_endpoint": "127.0.0.1:51547",
   "qSupported": "PacketSize=256;swbreak-",
   "halt_signal": "S05",
   "cpu_registers": {
     "r1_zero_reg": 0,
     "sreg": "0xB5",
-    "sp": "0x08C6",
+    "sp": "0x08BD",
     "g_packet_bytes": 39
   },
   "live_mmio_snapshot": {
@@ -23,5 +23,5 @@
   },
   "flash_vector_table_68B_match_elf": true,
   "optiboot_7e00_first_16B": "000102030405060708090a0b0c0d0e0f",
-  "noinit_blackbox_32B": "2e0042565350020000000000000000000000002e000000000e96ffffffffffff"
+  "noinit_blackbox_32B": "b0004256535003000000000000000000000000b0000000001d8f010202030100"
 }

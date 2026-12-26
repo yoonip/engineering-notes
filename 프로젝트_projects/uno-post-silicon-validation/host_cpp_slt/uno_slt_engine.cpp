@@ -381,9 +381,9 @@ int main(int argc, char** argv) {
             uint8_t req_pl[8]{};
             uint8_t req_len = 0;
 
-            /* Deterministic mixed SLT profile across 4 hardware validation opcodes */
+            /* Deterministic mixed SLT profile across 6 hardware validation opcodes */
             int slot = r % 20;
-            if (slot == 5 || slot == 15) {
+            if (slot == 5) {
                 cmd = PSV_CMD_MEM_READ;
                 cname = "MEM_READ_BLACKBOX";
                 req_pl[0] = PSV_MEM_DATA_MMIO;
@@ -394,6 +394,14 @@ int main(int argc, char** argv) {
             } else if (slot == 10) {
                 cmd = PSV_CMD_TELEMETRY;
                 cname = "TELEMETRY";
+                req_len = 0;
+            } else if (slot == 14) {
+                cmd = PSV_CMD_BUS_LOOP;
+                cname = "SPI_I2C_BUS_LOOP";
+                req_len = 0;
+            } else if (slot == 17) {
+                cmd = PSV_CMD_ACOMP_CROSS;
+                cname = "ACOMP_CROSSBAR";
                 req_len = 0;
             } else if (slot == 19) {
                 cmd = PSV_CMD_SILICON_ID;
@@ -458,6 +466,21 @@ int main(int argc, char** argv) {
                     uint32_t magic = 0;
                     std::memcpy(&magic, rsp.payload.data() + 2, sizeof(magic));
                     if (magic != PSV_BLACKBOX_MAGIC) { ok = false; invariant_err_cnt++; }
+                } else if (cmd == PSV_CMD_BUS_LOOP && rsp.payload.size() == sizeof(psv_rsp_bus_loop)) {
+                    psv_rsp_bus_loop b{};
+                    std::memcpy(&b, rsp.payload.data(), sizeof(b));
+                    if (b.spi_wcol_fault_caught != 1 || b.twi_100k_start_twsr != 0x08 ||
+                        b.twi_400k_nack_twsr != 0x20 || b.twi_sda_stuck_caught != 1) {
+                        ok = false;
+                        invariant_err_cnt++;
+                    }
+                } else if (cmd == PSV_CMD_ACOMP_CROSS && rsp.payload.size() == sizeof(psv_rsp_acomp_cross)) {
+                    psv_rsp_acomp_cross ac{};
+                    std::memcpy(&ac, rsp.payload.data(), sizeof(ac));
+                    if (ac.aco_0v_high_mask != 0x3F || ac.aco_5v_low_mask != 0x3F) {
+                        ok = false;
+                        invariant_err_cnt++;
+                    }
                 } else {
                     ok = false;
                     invariant_err_cnt++;

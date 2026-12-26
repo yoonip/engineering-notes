@@ -35,7 +35,8 @@ FW_SRCS_C   := firmware/src/main.c \
                firmware/src/watchdog_blackbox.c \
                firmware/src/silicon_id_bist.c \
                firmware/src/metrology_timing.c \
-               firmware/src/shmoo_characterization.c
+               firmware/src/shmoo_characterization.c \
+               firmware/src/full_die_peripherals.c
 FW_SRCS_S   := firmware/src/startup_capture.S
 
 SLT_BIN     := $(BUILD_DIR)/uno_slt_engine.exe

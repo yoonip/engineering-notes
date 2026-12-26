@@ -1,11 +1,11 @@
 {
-  "golden_reference_125khz_240us_lsb": 225.016,
-  "golden_implied_vcc_mv": 5005.9,
+  "golden_reference_125khz_240us_lsb": 225.0,
+  "golden_implied_vcc_mv": 5006.2,
   "grid_points": 63,
   "total_conversions": 2080,
   "pass_points": 17,
-  "marginal_points": 8,
-  "fail_points": 38,
+  "marginal_points": 7,
+  "fail_points": 39,
   "grid": [
     {
       "adps_code": 7,
@@ -13,12 +13,12 @@
       "f_adc_khz": 125.0,
       "settle_us": 0,
       "samples": 32,
-      "mean_code": 169.312,
-      "stddev_lsb": 0.464,
+      "mean_code": 169.375,
+      "stddev_lsb": 0.484,
       "min_code": 169,
       "max_code": 170,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -55.703,
+      "error_vs_golden_lsb": -55.625,
       "verdict": "FAIL"
     },
     {
@@ -27,12 +27,12 @@
       "f_adc_khz": 125.0,
       "settle_us": 5,
       "samples": 32,
-      "mean_code": 189.625,
-      "stddev_lsb": 0.484,
+      "mean_code": 189.688,
+      "stddev_lsb": 0.464,
       "min_code": 189,
       "max_code": 190,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -35.391,
+      "error_vs_golden_lsb": -35.312,
       "verdict": "FAIL"
     },
     {
@@ -41,12 +41,12 @@
       "f_adc_khz": 125.0,
       "settle_us": 10,
       "samples": 32,
-      "mean_code": 195.688,
-      "stddev_lsb": 5.223,
+      "mean_code": 195.781,
+      "stddev_lsb": 5.11,
       "min_code": 189,
       "max_code": 200,
       "span_lsb": 11,
-      "error_vs_golden_lsb": -29.328,
+      "error_vs_golden_lsb": -29.219,
       "verdict": "FAIL"
     },
     {
@@ -55,12 +55,12 @@
       "f_adc_khz": 125.0,
       "settle_us": 20,
       "samples": 32,
-      "mean_code": 207.375,
-      "stddev_lsb": 0.484,
+      "mean_code": 207.188,
+      "stddev_lsb": 0.39,
       "min_code": 207,
       "max_code": 208,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -17.641,
+      "error_vs_golden_lsb": -17.812,
       "verdict": "FAIL"
     },
     {
@@ -69,12 +69,12 @@
       "f_adc_khz": 125.0,
       "settle_us": 35,
       "samples": 32,
-      "mean_code": 215.312,
-      "stddev_lsb": 0.464,
+      "mean_code": 215.062,
+      "stddev_lsb": 0.242,
       "min_code": 215,
       "max_code": 216,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -9.703,
+      "error_vs_golden_lsb": -9.938,
       "verdict": "FAIL"
     },
     {
@@ -83,12 +83,12 @@
       "f_adc_khz": 125.0,
       "settle_us": 55,
       "samples": 32,
-      "mean_code": 220.0,
-      "stddev_lsb": 0.0,
-      "min_code": 220,
+      "mean_code": 219.969,
+      "stddev_lsb": 0.174,
+      "min_code": 219,
       "max_code": 220,
-      "span_lsb": 0,
-      "error_vs_golden_lsb": -5.016,
+      "span_lsb": 1,
+      "error_vs_golden_lsb": -5.031,
       "verdict": "MARGINAL"
     },
     {
@@ -97,12 +97,12 @@
       "f_adc_khz": 125.0,
       "settle_us": 80,
       "samples": 32,
-      "mean_code": 222.938,
-      "stddev_lsb": 0.242,
+      "mean_code": 222.781,
+      "stddev_lsb": 0.413,
       "min_code": 222,
       "max_code": 223,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -2.078,
+      "error_vs_golden_lsb": -2.219,
       "verdict": "MARGINAL"
     },
     {
@@ -111,12 +111,12 @@
       "f_adc_khz": 125.0,
       "settle_us": 130,
       "samples": 32,
-      "mean_code": 225.0,
-      "stddev_lsb": 0.0,
-      "min_code": 225,
+      "mean_code": 224.906,
+      "stddev_lsb": 0.291,
+      "min_code": 224,
       "max_code": 225,
-      "span_lsb": 0,
-      "error_vs_golden_lsb": -0.016,
+      "span_lsb": 1,
+      "error_vs_golden_lsb": -0.094,
       "verdict": "PASS"
     },
     {
@@ -125,12 +125,12 @@
       "f_adc_khz": 125.0,
       "settle_us": 240,
       "samples": 32,
-      "mean_code": 225.062,
-      "stddev_lsb": 0.242,
+      "mean_code": 225.0,
+      "stddev_lsb": 0.0,
       "min_code": 225,
-      "max_code": 226,
-      "span_lsb": 1,
-      "error_vs_golden_lsb": 0.047,
+      "max_code": 225,
+      "span_lsb": 0,
+      "error_vs_golden_lsb": 0.0,
       "verdict": "PASS"
     },
     {
@@ -139,12 +139,12 @@
       "f_adc_khz": 250.0,
       "settle_us": 0,
       "samples": 32,
-      "mean_code": 106.5,
-      "stddev_lsb": 0.612,
+      "mean_code": 106.562,
+      "stddev_lsb": 0.556,
       "min_code": 105,
-      "max_code": 108,
-      "span_lsb": 3,
-      "error_vs_golden_lsb": -118.516,
+      "max_code": 107,
+      "span_lsb": 2,
+      "error_vs_golden_lsb": -118.438,
       "verdict": "FAIL"
     },
     {
@@ -153,12 +153,12 @@
       "f_adc_khz": 250.0,
       "settle_us": 5,
       "samples": 32,
-      "mean_code": 169.469,
-      "stddev_lsb": 0.499,
+      "mean_code": 169.375,
+      "stddev_lsb": 0.484,
       "min_code": 169,
       "max_code": 170,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -55.547,
+      "error_vs_golden_lsb": -55.625,
       "verdict": "FAIL"
     },
     {
@@ -167,12 +167,12 @@
       "f_adc_khz": 250.0,
       "settle_us": 10,
       "samples": 32,
-      "mean_code": 181.656,
-      "stddev_lsb": 0.475,
+      "mean_code": 181.219,
+      "stddev_lsb": 0.413,
       "min_code": 181,
       "max_code": 182,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -43.359,
+      "error_vs_golden_lsb": -43.781,
       "verdict": "FAIL"
     },
     {
@@ -181,12 +181,12 @@
       "f_adc_khz": 250.0,
       "settle_us": 20,
       "samples": 32,
-      "mean_code": 197.375,
-      "stddev_lsb": 2.058,
+      "mean_code": 197.125,
+      "stddev_lsb": 2.118,
       "min_code": 195,
       "max_code": 200,
       "span_lsb": 5,
-      "error_vs_golden_lsb": -27.641,
+      "error_vs_golden_lsb": -27.875,
       "verdict": "FAIL"
     },
     {
@@ -200,7 +200,7 @@
       "min_code": 210,
       "max_code": 210,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -15.016,
+      "error_vs_golden_lsb": -15.0,
       "verdict": "FAIL"
     },
     {
@@ -209,12 +209,12 @@
       "f_adc_khz": 250.0,
       "settle_us": 55,
       "samples": 32,
-      "mean_code": 218.0,
-      "stddev_lsb": 0.0,
-      "min_code": 218,
+      "mean_code": 217.938,
+      "stddev_lsb": 0.242,
+      "min_code": 217,
       "max_code": 218,
-      "span_lsb": 0,
-      "error_vs_golden_lsb": -7.016,
+      "span_lsb": 1,
+      "error_vs_golden_lsb": -7.062,
       "verdict": "MARGINAL"
     },
     {
@@ -223,12 +223,12 @@
       "f_adc_khz": 250.0,
       "settle_us": 80,
       "samples": 32,
-      "mean_code": 222.406,
-      "stddev_lsb": 0.491,
+      "mean_code": 222.156,
+      "stddev_lsb": 0.363,
       "min_code": 222,
       "max_code": 223,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -2.609,
+      "error_vs_golden_lsb": -2.844,
       "verdict": "MARGINAL"
     },
     {
@@ -237,12 +237,12 @@
       "f_adc_khz": 250.0,
       "settle_us": 130,
       "samples": 32,
-      "mean_code": 224.875,
-      "stddev_lsb": 0.331,
+      "mean_code": 224.5,
+      "stddev_lsb": 0.5,
       "min_code": 224,
       "max_code": 225,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -0.141,
+      "error_vs_golden_lsb": -0.5,
       "verdict": "PASS"
     },
     {
@@ -251,12 +251,12 @@
       "f_adc_khz": 250.0,
       "settle_us": 240,
       "samples": 32,
-      "mean_code": 225.156,
-      "stddev_lsb": 0.363,
+      "mean_code": 225.031,
+      "stddev_lsb": 0.174,
       "min_code": 225,
       "max_code": 226,
       "span_lsb": 1,
-      "error_vs_golden_lsb": 0.141,
+      "error_vs_golden_lsb": 0.031,
       "verdict": "PASS"
     },
     {
@@ -265,12 +265,12 @@
       "f_adc_khz": 500.0,
       "settle_us": 0,
       "samples": 32,
-      "mean_code": 36.656,
-      "stddev_lsb": 1.135,
+      "mean_code": 36.406,
+      "stddev_lsb": 1.114,
       "min_code": 35,
       "max_code": 38,
       "span_lsb": 3,
-      "error_vs_golden_lsb": -188.359,
+      "error_vs_golden_lsb": -188.594,
       "verdict": "FAIL"
     },
     {
@@ -279,12 +279,12 @@
       "f_adc_khz": 500.0,
       "settle_us": 5,
       "samples": 32,
-      "mean_code": 131.594,
-      "stddev_lsb": 4.137,
-      "min_code": 130,
+      "mean_code": 131.406,
+      "stddev_lsb": 3.019,
+      "min_code": 129,
       "max_code": 148,
-      "span_lsb": 18,
-      "error_vs_golden_lsb": -93.422,
+      "span_lsb": 19,
+      "error_vs_golden_lsb": -93.594,
       "verdict": "FAIL"
     },
     {
@@ -293,12 +293,12 @@
       "f_adc_khz": 500.0,
       "settle_us": 10,
       "samples": 32,
-      "mean_code": 169.375,
-      "stddev_lsb": 0.484,
+      "mean_code": 169.219,
+      "stddev_lsb": 0.413,
       "min_code": 169,
       "max_code": 170,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -55.641,
+      "error_vs_golden_lsb": -55.781,
       "verdict": "FAIL"
     },
     {
@@ -307,12 +307,12 @@
       "f_adc_khz": 500.0,
       "settle_us": 20,
       "samples": 32,
-      "mean_code": 193.0,
-      "stddev_lsb": 0.0,
-      "min_code": 193,
-      "max_code": 193,
-      "span_lsb": 0,
-      "error_vs_golden_lsb": -32.016,
+      "mean_code": 193.094,
+      "stddev_lsb": 1.1,
+      "min_code": 192,
+      "max_code": 199,
+      "span_lsb": 7,
+      "error_vs_golden_lsb": -31.906,
       "verdict": "FAIL"
     },
     {
@@ -321,12 +321,12 @@
       "f_adc_khz": 500.0,
       "settle_us": 35,
       "samples": 32,
-      "mean_code": 207.594,
-      "stddev_lsb": 0.824,
+      "mean_code": 207.469,
+      "stddev_lsb": 0.612,
       "min_code": 207,
       "max_code": 209,
       "span_lsb": 2,
-      "error_vs_golden_lsb": -17.422,
+      "error_vs_golden_lsb": -17.531,
       "verdict": "FAIL"
     },
     {
@@ -335,13 +335,13 @@
       "f_adc_khz": 500.0,
       "settle_us": 55,
       "samples": 32,
-      "mean_code": 217.031,
+      "mean_code": 216.969,
       "stddev_lsb": 0.174,
-      "min_code": 217,
-      "max_code": 218,
+      "min_code": 216,
+      "max_code": 217,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -7.984,
-      "verdict": "MARGINAL"
+      "error_vs_golden_lsb": -8.031,
+      "verdict": "FAIL"
     },
     {
       "adps_code": 5,
@@ -349,12 +349,12 @@
       "f_adc_khz": 500.0,
       "settle_us": 80,
       "samples": 32,
-      "mean_code": 222.0,
-      "stddev_lsb": 0.0,
-      "min_code": 222,
+      "mean_code": 221.906,
+      "stddev_lsb": 0.291,
+      "min_code": 221,
       "max_code": 222,
-      "span_lsb": 0,
-      "error_vs_golden_lsb": -3.016,
+      "span_lsb": 1,
+      "error_vs_golden_lsb": -3.094,
       "verdict": "MARGINAL"
     },
     {
@@ -363,12 +363,12 @@
       "f_adc_khz": 500.0,
       "settle_us": 130,
       "samples": 32,
-      "mean_code": 225.0,
-      "stddev_lsb": 0.0,
-      "min_code": 225,
+      "mean_code": 224.75,
+      "stddev_lsb": 0.433,
+      "min_code": 224,
       "max_code": 225,
-      "span_lsb": 0,
-      "error_vs_golden_lsb": -0.016,
+      "span_lsb": 1,
+      "error_vs_golden_lsb": -0.25,
       "verdict": "PASS"
     },
     {
@@ -382,7 +382,7 @@
       "min_code": 225,
       "max_code": 225,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -0.016,
+      "error_vs_golden_lsb": 0.0,
       "verdict": "PASS"
     },
     {
@@ -391,12 +391,12 @@
       "f_adc_khz": 1000.0,
       "settle_us": 0,
       "samples": 32,
-      "mean_code": 13.25,
-      "stddev_lsb": 0.559,
+      "mean_code": 14.031,
+      "stddev_lsb": 0.529,
       "min_code": 12,
-      "max_code": 14,
-      "span_lsb": 2,
-      "error_vs_golden_lsb": -211.766,
+      "max_code": 15,
+      "span_lsb": 3,
+      "error_vs_golden_lsb": -210.969,
       "verdict": "FAIL"
     },
     {
@@ -405,12 +405,12 @@
       "f_adc_khz": 1000.0,
       "settle_us": 5,
       "samples": 32,
-      "mean_code": 118.781,
-      "stddev_lsb": 1.082,
+      "mean_code": 118.688,
+      "stddev_lsb": 1.184,
       "min_code": 117,
       "max_code": 120,
       "span_lsb": 3,
-      "error_vs_golden_lsb": -106.234,
+      "error_vs_golden_lsb": -106.312,
       "verdict": "FAIL"
     },
     {
@@ -419,12 +419,12 @@
       "f_adc_khz": 1000.0,
       "settle_us": 10,
       "samples": 32,
-      "mean_code": 160.469,
-      "stddev_lsb": 0.499,
-      "min_code": 160,
+      "mean_code": 160.312,
+      "stddev_lsb": 0.527,
+      "min_code": 159,
       "max_code": 161,
-      "span_lsb": 1,
-      "error_vs_golden_lsb": -64.547,
+      "span_lsb": 2,
+      "error_vs_golden_lsb": -64.688,
       "verdict": "FAIL"
     },
     {
@@ -438,7 +438,7 @@
       "min_code": 189,
       "max_code": 190,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -35.172,
+      "error_vs_golden_lsb": -35.156,
       "verdict": "FAIL"
     },
     {
@@ -452,7 +452,7 @@
       "min_code": 207,
       "max_code": 207,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -18.016,
+      "error_vs_golden_lsb": -18.0,
       "verdict": "FAIL"
     },
     {
@@ -466,7 +466,7 @@
       "min_code": 216,
       "max_code": 216,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -9.016,
+      "error_vs_golden_lsb": -9.0,
       "verdict": "FAIL"
     },
     {
@@ -475,12 +475,12 @@
       "f_adc_khz": 1000.0,
       "settle_us": 80,
       "samples": 32,
-      "mean_code": 222.0,
-      "stddev_lsb": 0.0,
-      "min_code": 222,
+      "mean_code": 221.969,
+      "stddev_lsb": 0.174,
+      "min_code": 221,
       "max_code": 222,
-      "span_lsb": 0,
-      "error_vs_golden_lsb": -3.016,
+      "span_lsb": 1,
+      "error_vs_golden_lsb": -3.031,
       "verdict": "MARGINAL"
     },
     {
@@ -489,12 +489,12 @@
       "f_adc_khz": 1000.0,
       "settle_us": 130,
       "samples": 32,
-      "mean_code": 224.562,
-      "stddev_lsb": 0.496,
+      "mean_code": 224.031,
+      "stddev_lsb": 0.174,
       "min_code": 224,
       "max_code": 225,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -0.453,
+      "error_vs_golden_lsb": -0.969,
       "verdict": "PASS"
     },
     {
@@ -508,7 +508,7 @@
       "min_code": 225,
       "max_code": 225,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -0.016,
+      "error_vs_golden_lsb": 0.0,
       "verdict": "PASS"
     },
     {
@@ -517,12 +517,12 @@
       "f_adc_khz": 2000.0,
       "settle_us": 0,
       "samples": 32,
-      "mean_code": 1.062,
-      "stddev_lsb": 1.638,
+      "mean_code": 0.812,
+      "stddev_lsb": 1.424,
       "min_code": 0,
-      "max_code": 5,
-      "span_lsb": 5,
-      "error_vs_golden_lsb": -223.953,
+      "max_code": 4,
+      "span_lsb": 4,
+      "error_vs_golden_lsb": -224.188,
       "verdict": "FAIL"
     },
     {
@@ -531,12 +531,12 @@
       "f_adc_khz": 2000.0,
       "settle_us": 5,
       "samples": 32,
-      "mean_code": 107.031,
-      "stddev_lsb": 1.447,
+      "mean_code": 106.531,
+      "stddev_lsb": 1.82,
       "min_code": 103,
-      "max_code": 109,
-      "span_lsb": 6,
-      "error_vs_golden_lsb": -117.984,
+      "max_code": 108,
+      "span_lsb": 5,
+      "error_vs_golden_lsb": -118.469,
       "verdict": "FAIL"
     },
     {
@@ -545,12 +545,12 @@
       "f_adc_khz": 2000.0,
       "settle_us": 10,
       "samples": 32,
-      "mean_code": 155.406,
-      "stddev_lsb": 1.086,
+      "mean_code": 155.312,
+      "stddev_lsb": 1.073,
       "min_code": 153,
       "max_code": 156,
       "span_lsb": 3,
-      "error_vs_golden_lsb": -69.609,
+      "error_vs_golden_lsb": -69.688,
       "verdict": "FAIL"
     },
     {
@@ -564,7 +564,7 @@
       "min_code": 188,
       "max_code": 188,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -37.016,
+      "error_vs_golden_lsb": -37.0,
       "verdict": "FAIL"
     },
     {
@@ -578,7 +578,7 @@
       "min_code": 206,
       "max_code": 206,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -19.016,
+      "error_vs_golden_lsb": -19.0,
       "verdict": "FAIL"
     },
     {
@@ -592,7 +592,7 @@
       "min_code": 216,
       "max_code": 216,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -9.016,
+      "error_vs_golden_lsb": -9.0,
       "verdict": "FAIL"
     },
     {
@@ -606,7 +606,7 @@
       "min_code": 222,
       "max_code": 222,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -3.016,
+      "error_vs_golden_lsb": -3.0,
       "verdict": "MARGINAL"
     },
     {
@@ -620,7 +620,7 @@
       "min_code": 224,
       "max_code": 224,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -1.016,
+      "error_vs_golden_lsb": -1.0,
       "verdict": "PASS"
     },
     {
@@ -629,12 +629,12 @@
       "f_adc_khz": 2000.0,
       "settle_us": 240,
       "samples": 32,
-      "mean_code": 224.875,
-      "stddev_lsb": 0.331,
+      "mean_code": 224.75,
+      "stddev_lsb": 0.433,
       "min_code": 224,
       "max_code": 225,
       "span_lsb": 1,
-      "error_vs_golden_lsb": -0.141,
+      "error_vs_golden_lsb": -0.25,
       "verdict": "PASS"
     },
     {
@@ -648,7 +648,7 @@
       "min_code": 0,
       "max_code": 0,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -225.016,
+      "error_vs_golden_lsb": -225.0,
       "verdict": "FAIL"
     },
     {
@@ -657,12 +657,12 @@
       "f_adc_khz": 4000.0,
       "settle_us": 5,
       "samples": 32,
-      "mean_code": 99.75,
-      "stddev_lsb": 1.561,
+      "mean_code": 99.125,
+      "stddev_lsb": 0.696,
       "min_code": 99,
       "max_code": 103,
       "span_lsb": 4,
-      "error_vs_golden_lsb": -125.266,
+      "error_vs_golden_lsb": -125.875,
       "verdict": "FAIL"
     },
     {
@@ -676,7 +676,7 @@
       "min_code": 152,
       "max_code": 152,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -73.016,
+      "error_vs_golden_lsb": -73.0,
       "verdict": "FAIL"
     },
     {
@@ -685,12 +685,12 @@
       "f_adc_khz": 4000.0,
       "settle_us": 20,
       "samples": 32,
-      "mean_code": 188.25,
-      "stddev_lsb": 0.968,
+      "mean_code": 188.125,
+      "stddev_lsb": 0.696,
       "min_code": 188,
       "max_code": 192,
       "span_lsb": 4,
-      "error_vs_golden_lsb": -36.766,
+      "error_vs_golden_lsb": -36.875,
       "verdict": "FAIL"
     },
     {
@@ -704,7 +704,7 @@
       "min_code": 206,
       "max_code": 206,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -19.016,
+      "error_vs_golden_lsb": -19.0,
       "verdict": "FAIL"
     },
     {
@@ -718,7 +718,7 @@
       "min_code": 216,
       "max_code": 216,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -9.016,
+      "error_vs_golden_lsb": -9.0,
       "verdict": "FAIL"
     },
     {
@@ -732,7 +732,7 @@
       "min_code": 224,
       "max_code": 224,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -1.016,
+      "error_vs_golden_lsb": -1.0,
       "verdict": "PASS"
     },
     {
@@ -746,7 +746,7 @@
       "min_code": 224,
       "max_code": 224,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -1.016,
+      "error_vs_golden_lsb": -1.0,
       "verdict": "PASS"
     },
     {
@@ -755,12 +755,12 @@
       "f_adc_khz": 4000.0,
       "settle_us": 240,
       "samples": 32,
-      "mean_code": 224.062,
-      "stddev_lsb": 0.242,
+      "mean_code": 224.0,
+      "stddev_lsb": 0.0,
       "min_code": 224,
-      "max_code": 225,
-      "span_lsb": 1,
-      "error_vs_golden_lsb": -0.953,
+      "max_code": 224,
+      "span_lsb": 0,
+      "error_vs_golden_lsb": -1.0,
       "verdict": "PASS"
     },
     {
@@ -774,7 +774,7 @@
       "min_code": 0,
       "max_code": 0,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -225.016,
+      "error_vs_golden_lsb": -225.0,
       "verdict": "FAIL"
     },
     {
@@ -783,12 +783,12 @@
       "f_adc_khz": 8000.0,
       "settle_us": 5,
       "samples": 32,
-      "mean_code": 96.344,
-      "stddev_lsb": 0.475,
+      "mean_code": 96.0,
+      "stddev_lsb": 0.0,
       "min_code": 96,
-      "max_code": 97,
-      "span_lsb": 1,
-      "error_vs_golden_lsb": -128.672,
+      "max_code": 96,
+      "span_lsb": 0,
+      "error_vs_golden_lsb": -129.0,
       "verdict": "FAIL"
     },
     {
@@ -797,12 +797,12 @@
       "f_adc_khz": 8000.0,
       "settle_us": 10,
       "samples": 32,
-      "mean_code": 152.0,
-      "stddev_lsb": 0.0,
-      "min_code": 152,
+      "mean_code": 151.719,
+      "stddev_lsb": 1.566,
+      "min_code": 143,
       "max_code": 152,
-      "span_lsb": 0,
-      "error_vs_golden_lsb": -73.016,
+      "span_lsb": 9,
+      "error_vs_golden_lsb": -73.281,
       "verdict": "FAIL"
     },
     {
@@ -816,7 +816,7 @@
       "min_code": 192,
       "max_code": 192,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -33.016,
+      "error_vs_golden_lsb": -33.0,
       "verdict": "FAIL"
     },
     {
@@ -830,7 +830,7 @@
       "min_code": 199,
       "max_code": 199,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -26.016,
+      "error_vs_golden_lsb": -26.0,
       "verdict": "FAIL"
     },
     {
@@ -844,7 +844,7 @@
       "min_code": 224,
       "max_code": 224,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -1.016,
+      "error_vs_golden_lsb": -1.0,
       "verdict": "PASS"
     },
     {
@@ -858,7 +858,7 @@
       "min_code": 224,
       "max_code": 224,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -1.016,
+      "error_vs_golden_lsb": -1.0,
       "verdict": "PASS"
     },
     {
@@ -872,7 +872,7 @@
       "min_code": 224,
       "max_code": 224,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -1.016,
+      "error_vs_golden_lsb": -1.0,
       "verdict": "PASS"
     },
     {
@@ -886,7 +886,7 @@
       "min_code": 224,
       "max_code": 224,
       "span_lsb": 0,
-      "error_vs_golden_lsb": -1.016,
+      "error_vs_golden_lsb": -1.0,
       "verdict": "PASS"
     }
   ]

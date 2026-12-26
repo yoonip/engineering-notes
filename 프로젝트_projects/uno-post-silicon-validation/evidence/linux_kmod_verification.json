@@ -7,7 +7,12 @@
   "ioctl_bist_fault_inject_pass": 1,
   "ioctl_alu_golden_sig": "0x45041788",
   "ioctl_vcc_mv": 5006,
-  "sysfs_vcc_mv": "5006",
-  "chardev_read": "sig=1e950f vcc_mv=5006 temp_raw=360 tx=5 rx_ok=5 crc_drops=0",
-  "driver_stats": {"tx": 6, "rx_ok": 6, "crc_drops": 0, "timeouts": 0}
+  "ioctl_spi_8mhz_cycles": 34,
+  "ioctl_spi_wcol_caught": 1,
+  "ioctl_twi_400k_nack_twsr": "0x20",
+  "ioctl_int0_edge_mask": "0x1F",
+  "ioctl_sram_pattern_mask": "0x0F",
+  "sysfs_vcc_mv": "5028",
+  "chardev_read": "sig=1e950f vcc_mv=5006 temp_raw=358 tx=7 rx_ok=7 crc_drops=0",
+  "driver_stats": {"tx": 8, "rx_ok": 8, "crc_drops": 0, "timeouts": 0}
 }

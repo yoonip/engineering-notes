@@ -16,7 +16,7 @@
       "mcu_to_host_tx_yield_pct": 0.0,
       "host_to_mcu_rx_valid": 0,
       "host_to_mcu_rx_yield_pct": 0.0,
-      "mcu_hw_fe0_framing_errors": 63,
+      "mcu_hw_fe0_framing_errors": 68,
       "mcu_hw_dor0_overruns": 0,
       "mcu_rx_bytes_sampled": 129
     },
@@ -31,7 +31,7 @@
       "mcu_to_host_tx_yield_pct": 0.0,
       "host_to_mcu_rx_valid": 0,
       "host_to_mcu_rx_yield_pct": 0.0,
-      "mcu_hw_fe0_framing_errors": 74,
+      "mcu_hw_fe0_framing_errors": 72,
       "mcu_hw_dor0_overruns": 0,
       "mcu_rx_bytes_sampled": 128
     },
@@ -76,7 +76,7 @@
       "mcu_to_host_tx_yield_pct": 0.0,
       "host_to_mcu_rx_valid": 10,
       "host_to_mcu_rx_yield_pct": 62.5,
-      "mcu_hw_fe0_framing_errors": 45,
+      "mcu_hw_fe0_framing_errors": 47,
       "mcu_hw_dor0_overruns": 0,
       "mcu_rx_bytes_sampled": 128
     },
@@ -89,9 +89,9 @@
       "burst_frames": 16,
       "mcu_to_host_tx_valid": 0,
       "mcu_to_host_tx_yield_pct": 0.0,
-      "host_to_mcu_rx_valid": 12,
-      "host_to_mcu_rx_yield_pct": 75.0,
-      "mcu_hw_fe0_framing_errors": 40,
+      "host_to_mcu_rx_valid": 11,
+      "host_to_mcu_rx_yield_pct": 68.8,
+      "mcu_hw_fe0_framing_errors": 45,
       "mcu_hw_dor0_overruns": 0,
       "mcu_rx_bytes_sampled": 128
     },
@@ -226,7 +226,7 @@
       "mcu_to_host_tx_yield_pct": 0.0,
       "host_to_mcu_rx_valid": 0,
       "host_to_mcu_rx_yield_pct": 0.0,
-      "mcu_hw_fe0_framing_errors": 44,
+      "mcu_hw_fe0_framing_errors": 48,
       "mcu_hw_dor0_overruns": 0,
       "mcu_rx_bytes_sampled": 97
     },
@@ -241,9 +241,9 @@
       "mcu_to_host_tx_yield_pct": 0.0,
       "host_to_mcu_rx_valid": 0,
       "host_to_mcu_rx_yield_pct": 0.0,
-      "mcu_hw_fe0_framing_errors": 45,
+      "mcu_hw_fe0_framing_errors": 43,
       "mcu_hw_dor0_overruns": 0,
-      "mcu_rx_bytes_sampled": 93
+      "mcu_rx_bytes_sampled": 94
     },
     {
       "u2x0": 0,

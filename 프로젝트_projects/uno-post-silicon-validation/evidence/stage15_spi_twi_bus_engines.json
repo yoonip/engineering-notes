@@ -1,0 +1,68 @@
+{
+  "spi_gears": [
+    {
+      "divider": 2,
+      "sck_khz": 8000.0,
+      "measured_cpu_cycles": 34,
+      "measured_us": 2.125,
+      "theoretical_8bit_shift_cycles": 16
+    },
+    {
+      "divider": 4,
+      "sck_khz": 4000.0,
+      "measured_cpu_cycles": 48,
+      "measured_us": 3.0,
+      "theoretical_8bit_shift_cycles": 32
+    },
+    {
+      "divider": 8,
+      "sck_khz": 2000.0,
+      "measured_cpu_cycles": 76,
+      "measured_us": 4.75,
+      "theoretical_8bit_shift_cycles": 64
+    },
+    {
+      "divider": 16,
+      "sck_khz": 1000.0,
+      "measured_cpu_cycles": 146,
+      "measured_us": 9.125,
+      "theoretical_8bit_shift_cycles": 128
+    },
+    {
+      "divider": 32,
+      "sck_khz": 500.0,
+      "measured_cpu_cycles": 272,
+      "measured_us": 17.0,
+      "theoretical_8bit_shift_cycles": 256
+    },
+    {
+      "divider": 64,
+      "sck_khz": 250.0,
+      "measured_cpu_cycles": 524,
+      "measured_us": 32.75,
+      "theoretical_8bit_shift_cycles": 512
+    },
+    {
+      "divider": 128,
+      "sck_khz": 125.0,
+      "measured_cpu_cycles": 1042,
+      "measured_us": 65.125,
+      "theoretical_8bit_shift_cycles": 1024
+    }
+  ],
+  "spi_wcol_write_collision_fault_caught": true,
+  "twi_i2c": {
+    "start_100k_twsr_hex": "0x08",
+    "rep_start_100k_twsr_hex": "0x10",
+    "sla_nack_100k_twsr_hex": "0x20",
+    "sla_nack_400k_twsr_hex": "0x20",
+    "sla_9clk_100k_cycles": 1456,
+    "sla_9clk_100k_us": 91.0,
+    "sla_9clk_400k_cycles": 395,
+    "sla_9clk_400k_us": 24.69,
+    "speedup_400k_vs_100k": 3.69,
+    "bus_idle_high_after_stop": true,
+    "sda_stuck_low_fault_caught": true,
+    "fsm_all_states_valid": true
+  }
+}

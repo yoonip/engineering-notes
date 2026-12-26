@@ -219,6 +219,8 @@ static int run_live_hardware_kmod_test(const char *port_name, const char *json_o
     struct uno_psv_ioc_silicon_id sid_out;
     struct uno_psv_ioc_bist bist_out;
     struct uno_psv_ioc_telemetry tel_out;
+    struct uno_psv_ioc_bus_loop bus_out;
+    struct uno_psv_ioc_pwm_capture pwm_out;
     struct uno_psv_ioc_drv_stats st_out;
     char chardev_buf[160];
     char sysfs_vcc[64];
@@ -262,7 +264,9 @@ static int run_live_hardware_kmod_test(const char *port_name, const char *json_o
     if (g_kshim_registered_misc->fops->unlocked_ioctl(&filp, UNO_PSV_IOC_PING, (uintptr_t)&ping_out) != 0 ||
         g_kshim_registered_misc->fops->unlocked_ioctl(&filp, UNO_PSV_IOC_GET_SILICON_ID, (uintptr_t)&sid_out) != 0 ||
         g_kshim_registered_misc->fops->unlocked_ioctl(&filp, UNO_PSV_IOC_RUN_BIST, (uintptr_t)&bist_out) != 0 ||
-        g_kshim_registered_misc->fops->unlocked_ioctl(&filp, UNO_PSV_IOC_GET_TELEMETRY, (uintptr_t)&tel_out) != 0) {
+        g_kshim_registered_misc->fops->unlocked_ioctl(&filp, UNO_PSV_IOC_GET_TELEMETRY, (uintptr_t)&tel_out) != 0 ||
+        g_kshim_registered_misc->fops->unlocked_ioctl(&filp, UNO_PSV_IOC_BUS_LOOP, (uintptr_t)&bus_out) != 0 ||
+        g_kshim_registered_misc->fops->unlocked_ioctl(&filp, UNO_PSV_IOC_PWM_CAPTURE, (uintptr_t)&pwm_out) != 0) {
         fprintf(stderr, "[FAIL] Live kernel driver ioctl transaction failed\n");
         CloseHandle(g_live_com);
         return 2;
@@ -297,6 +301,11 @@ static int run_live_hardware_kmod_test(const char *port_name, const char *json_o
                 "  \"ioctl_bist_fault_inject_pass\": %u,\n"
                 "  \"ioctl_alu_golden_sig\": \"0x%08X\",\n"
                 "  \"ioctl_vcc_mv\": %u,\n"
+                "  \"ioctl_spi_8mhz_cycles\": %u,\n"
+                "  \"ioctl_spi_wcol_caught\": %u,\n"
+                "  \"ioctl_twi_400k_nack_twsr\": \"0x%02X\",\n"
+                "  \"ioctl_int0_edge_mask\": \"0x%02X\",\n"
+                "  \"ioctl_sram_pattern_mask\": \"0x%02X\",\n"
                 "  \"sysfs_vcc_mv\": \"%s\",\n"
                 "  \"chardev_read\": \"%s\",\n"
                 "  \"driver_stats\": {\"tx\": %u, \"rx_ok\": %u, \"crc_drops\": %u, \"timeouts\": %u}\n"
@@ -304,7 +313,10 @@ static int run_live_hardware_kmod_test(const char *port_name, const char *json_o
                 port_name,
                 sid_out.dev_sig[0], sid_out.dev_sig[1], sid_out.dev_sig[2],
                 bist_out.march_pass, bist_out.fault_inject_pass, bist_out.alu_golden_sig,
-                tel_out.vcc_mv, sysfs_vcc, chardev_buf,
+                tel_out.vcc_mv,
+                bus_out.spi_shift_cycles[0], bus_out.spi_wcol_fault_caught,
+                bus_out.twi_400k_nack_twsr, pwm_out.int0_edge_matrix_mask, pwm_out.sram_pattern_bist_ok,
+                sysfs_vcc, chardev_buf,
                 st_out.tx_frames, st_out.rx_frames_ok, st_out.rx_crc_drops, st_out.timeouts);
             fclose(fp);
         }

@@ -1,0 +1,23 @@
+{
+  "scratch_eeprom_addr": "0x03FF",
+  "original_byte_restored": true,
+  "factory_osccal_hex": "0xB4",
+  "erase_only_cpu_cycles": 28378,
+  "erase_only_ms": 1.7736,
+  "write_only_cpu_cycles": 28389,
+  "write_only_ms": 1.7743,
+  "atomic_erase_write_cpu_cycles": 54586,
+  "atomic_erase_write_ms": 3.4116,
+  "erase_plus_write_sum_ms": 3.5479,
+  "erase_osccal_minus24_cycles": 32134,
+  "erase_osccal_minus24_ms": 2.0084,
+  "erase_osccal_plus24_cycles": 24762,
+  "erase_osccal_plus24_ms": 1.5476,
+  "inferred_nvm_rc_freq_hz": 8082881.1,
+  "floating_gate_physics": {
+    "after_erase_hex": "0xFF",
+    "after_write_only_a5_hex": "0xA5",
+    "after_unerased_write_only_5a_hex": "0x00",
+    "unidirectional_bit_and_proven": true
+  }
+}

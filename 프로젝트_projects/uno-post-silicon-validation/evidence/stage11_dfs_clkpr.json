@@ -1,0 +1,66 @@
+{
+  "gears_tested": 7,
+  "clock_switches_in_torture": 512,
+  "sram_mismatches": 0,
+  "glitch_torture_sig_observed_hex": "0x05008025",
+  "glitch_torture_sig_expected_hex": "0x05008025",
+  "glitch_sig_matches_golden": true,
+  "gears": [
+    {
+      "clkps_code": 0,
+      "divider": 1,
+      "f_cpu_mhz": 16.0,
+      "measured_t1_cycles": 295274,
+      "expected_t1_cycles": 295274.0,
+      "measured_divider_ratio": 1.0
+    },
+    {
+      "clkps_code": 1,
+      "divider": 2,
+      "f_cpu_mhz": 8.0,
+      "measured_t1_cycles": 147601,
+      "expected_t1_cycles": 147637.0,
+      "measured_divider_ratio": 2.0005
+    },
+    {
+      "clkps_code": 2,
+      "divider": 4,
+      "f_cpu_mhz": 4.0,
+      "measured_t1_cycles": 73840,
+      "expected_t1_cycles": 73818.5,
+      "measured_divider_ratio": 3.9988
+    },
+    {
+      "clkps_code": 3,
+      "divider": 8,
+      "f_cpu_mhz": 2.0,
+      "measured_t1_cycles": 36919,
+      "expected_t1_cycles": 36909.2,
+      "measured_divider_ratio": 7.9979
+    },
+    {
+      "clkps_code": 4,
+      "divider": 16,
+      "f_cpu_mhz": 1.0,
+      "measured_t1_cycles": 18419,
+      "expected_t1_cycles": 18454.6,
+      "measured_divider_ratio": 16.0309
+    },
+    {
+      "clkps_code": 5,
+      "divider": 32,
+      "f_cpu_mhz": 0.5,
+      "measured_t1_cycles": 9209,
+      "expected_t1_cycles": 9227.3,
+      "measured_divider_ratio": 32.0636
+    },
+    {
+      "clkps_code": 6,
+      "divider": 64,
+      "f_cpu_mhz": 0.25,
+      "measured_t1_cycles": 4599,
+      "expected_t1_cycles": 4613.7,
+      "measured_divider_ratio": 64.204
+    }
+  ]
+}

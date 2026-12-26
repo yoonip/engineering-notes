@@ -1,0 +1,91 @@
+{
+  "die_lot_wafer_id": "W78392 (ATmega328P Sig 0x1E950F)",
+  "die_coverage": "16/16 physical silicon blocks (100.0%)",
+  "extracted_analog_parameters": {
+    "c_sh_datasheet_pf": 14.0,
+    "fitted_tau_bg_sh_us": 18.759,
+    "extracted_r_bg_mux_eff_kohm": 1339.9,
+    "exponential_rc_fit_r2": 0.94235,
+    "acomp_tpd_0to5v_plus3v9_overdrive_ns": 187.5,
+    "acomp_tpd_5to0v_minus1v1_overdrive_ns": 312.5,
+    "acomp_overdrive_dispersion_ns": 125.0
+  },
+  "triple_oscillator_triangulation": {
+    "osc1_ext_ceramic_resonator_hz": 16000000.0,
+    "osc2_internal_8mhz_nvm_rc_hz": 8082881.1,
+    "osc2_deviation_vs_8mhz_pct": 1.04,
+    "osc2_osccal_pm24_freq_span_pct": 26.29,
+    "osc3_internal_128khz_wdt_rc_hz": 110938.51,
+    "osc3_deviation_vs_128khz_pct": -13.329
+  },
+  "rtl_vs_silicon_correlation": {
+    "clkpr_dfs_7gear_max_abs_error_pct": 0.318,
+    "clkpr_dfs_residuals_pct": [
+      0.0,
+      -0.0244,
+      0.0291,
+      0.0264,
+      -0.193,
+      -0.1985,
+      -0.3177
+    ],
+    "clkpr_512_switch_glitch_torture_zero_errors": true,
+    "sleep_clk_io_gating_efficiency_pct": 99.939,
+    "sleep_idle_vs_powerdown_t1_cycles": [
+      294836,
+      180
+    ],
+    "spi_7gear_correlation": [
+      {
+        "divider": 2,
+        "sck_khz": 8000.0,
+        "rtl_8bit_shift_cycles": 16,
+        "measured_total_cycles": 34,
+        "pipeline_poll_overhead_cycles": 18
+      },
+      {
+        "divider": 4,
+        "sck_khz": 4000.0,
+        "rtl_8bit_shift_cycles": 32,
+        "measured_total_cycles": 48,
+        "pipeline_poll_overhead_cycles": 16
+      },
+      {
+        "divider": 8,
+        "sck_khz": 2000.0,
+        "rtl_8bit_shift_cycles": 64,
+        "measured_total_cycles": 76,
+        "pipeline_poll_overhead_cycles": 12
+      },
+      {
+        "divider": 16,
+        "sck_khz": 1000.0,
+        "rtl_8bit_shift_cycles": 128,
+        "measured_total_cycles": 146,
+        "pipeline_poll_overhead_cycles": 18
+      },
+      {
+        "divider": 32,
+        "sck_khz": 500.0,
+        "rtl_8bit_shift_cycles": 256,
+        "measured_total_cycles": 272,
+        "pipeline_poll_overhead_cycles": 16
+      },
+      {
+        "divider": 64,
+        "sck_khz": 250.0,
+        "rtl_8bit_shift_cycles": 512,
+        "measured_total_cycles": 524,
+        "pipeline_poll_overhead_cycles": 12
+      },
+      {
+        "divider": 128,
+        "sck_khz": 125.0,
+        "rtl_8bit_shift_cycles": 1024,
+        "measured_total_cycles": 1042,
+        "pipeline_poll_overhead_cycles": 18
+      }
+    ],
+    "etdso_pwm_5pt_max_abs_duty_error_pct": 0.195
+  }
+}

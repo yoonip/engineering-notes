@@ -1,0 +1,14 @@
+﻿openocd.exe : xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:44)
+At line:22 char:11
++ $ocdOut = & $openocd -f "$proj\debug_openocd_gdb\openocd_tap_audit.tc ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (xPack Open On-C...25-10-04-22:44):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+=== (OpenOCD 0.12.0 TCL Post-Silicon Audit) ===
+xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:44)
+TAP_FSM_AUDIT=PASS reset_5x1=Test-Logic-Reset ir_walk=Shift-IR target_sig=0x1E950F blackbox_vma=0x800100
+shutdown command invoked
