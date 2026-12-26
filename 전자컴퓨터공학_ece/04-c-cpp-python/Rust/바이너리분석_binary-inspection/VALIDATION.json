@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-26",
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "host": "x86_64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1",
+    "readelf": "2.42"
+  },
+  "unique_tests": 16,
+  "debug": {
+    "passed": 16,
+    "failed": 0
+  },
+  "release": {
+    "passed": 16,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "elf": {
+    "elf64_load_rows": 4,
+    "elf32_load_rows": 3,
+    "independent_readelf_match": true
+  },
+  "pcie": {
+    "synthetic_snapshots": true,
+    "pass_exit": 0,
+    "fail_exit": 1,
+    "incomplete_exit": 2,
+    "new_correctable": "0x00000040"
+  },
+  "sha256": {
+    "Cargo.toml": "0f8ab5f9096383c94de09988b388b33d61c870f842a80ac35febd2e660e508b3",
+    "src/elf.rs": "b1108946c1387f7cd6162217e9d7f82234b7edee408b7e4c00c33302749feee3",
+    "src/lib.rs": "a437c69dd8c6f9fddaac048d2339745551560ac5e631a7868520cd1a90df732b",
+    "src/main.rs": "3046209100076721a3656ea9cc08f7af29bafe38e8b495b36dfd75965daaf599",
+    "src/pcie.rs": "db16db2c90f7953bf73b55ac596b9dd04a73e304d2aabbda644da8629f4537e1",
+    "tests/elf.rs": "2e68ba3cb6ffae32e876cd6fd9d91c63af5189ca59c97f4740d6c634b598f693",
+    "tests/pcie.rs": "009dacc68e5dfe28b48535548cbd9d76b78dced27acc97b1103acaa0bbb2ba52",
+    "tools/compare_readelf.py": "f7b8396cdddf28449ba8d250e4c8a1315cca369aa55a2eed388f5dfd05aaf39a",
+    "tools/generate_fixtures.py": "2a0c8adbf691b04a5a418246ccc7e053b4e04b3516549f30bc83aa4349150e6d",
+    "fixtures/sample.c": "e0599342a64cb492b2c5e6a6bd3aec45a6a284777ed8eb23a79dd28eaf970c3f",
+    "fixtures/sample32.s": "ca4ca8318137f725e6f3653919e68ac80e6b7efc6c9922922f2510b749492b6c"
+  },
+  "scope": "Actual linked ELF inspection; synthetic PCIe snapshots; no hardware access."
+}

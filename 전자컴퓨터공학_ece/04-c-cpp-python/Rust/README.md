@@ -20,6 +20,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 프로젝트: Boot·DMA·AXI-Lite·Scoreboard 통합 검증](시스템검증_system-lab/README.md) — 바이너리 형식, 큐 소유권과 reset, 5채널 트레이스, 데이터 기대값 및 독립 Python fixture를 실제 CLI와 통합 테스트로 검증합니다.
 
+[실무 프로젝트: ELF·PCIe 바이너리 분석](바이너리분석_binary-inspection/README.md) — 실제 ELF 프로그램 헤더의 readelf 대조, 저장된 PCIe BAR·Capability·Link·AER 해석과 전후 회귀 판정을 구현합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |
