@@ -1,0 +1,16 @@
+cpu/boot_rom.sv
+cpu/rv_core.sv
+../ip/arbiter.sv
+../advanced/axi/axi_read_engine.sv
+../advanced/cdc/async_fifo.sv
+../advanced/core/burst_plan.sv
+../advanced/core/read_path.sv
+../advanced/ras/ecc64.sv
+../advanced/ras/ecc_bank.sv
+../advanced/power/power_ctrl.sv
+../stream/window_filter.sv
+rtl/pattern_rom.sv
+rtl/filter_sink.sv
+rtl/ecc_port.sv
+rtl/dma_unit.sv
+rtl/study_soc.sv

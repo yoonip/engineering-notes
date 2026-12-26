@@ -1,0 +1,118 @@
+{
+  "v1.sv": [
+    "../labs/intro/tick.sv",
+    "1e65530a0651774aef1bec33a53a3a3dbbdf27274cd608422e3cecc9223c5084"
+  ],
+  "v2.sv": [
+    "../labs/apb/apb_regs.sv",
+    "a1d2f6ce614812b4867ea67b80c3dc948455cb1375bc429bd67724dead2b7d86"
+  ],
+  "v3.sv": [
+    "../labs/axi/axi_lite_regs.sv",
+    "4cc3fcdf59d450c14ca5b3aef096ab03277f1c3ec0256f37dab3fcc6cfba8829"
+  ],
+  "v4.sv": [
+    "../ip/ram.sv",
+    "cfdce7a4a9659d5a2731763a8b59aa84c6761b13c7bb3bce84dfda7aed5579ec"
+  ],
+  "v5.sv": [
+    "../ip/satadd.sv",
+    "e082678be01ee79fc4f3693736febd727e8494729f30316169dd799ba6dc3be8"
+  ],
+  "v6.sv": [
+    "../ip/fifo.sv",
+    "ab4a616a28290497f517a0e96dbc2c2aabd29bb2b302b02a136f5add0002bb9a"
+  ],
+  "v7.sv": [
+    "../ip/pwm.sv",
+    "9e6bcb993145899d8709fde3bd1ba69eb556c0cf9e614fa99d3366c6528d9059"
+  ],
+  "v8.sv": [
+    "../ip/uart.sv",
+    "e2187d6189dcecc75ee376d4bea9eb36691743e1d1123d9d5ac873ed1a1801d8"
+  ],
+  "v9.sv": [
+    "../ip/spi.sv",
+    "16f13e0dedfd488dd1733106b323942b37cdff12e90d55f12fb5eff7103ce45e"
+  ],
+  "v10.sv": [
+    "build/io_patterns.sv",
+    "ceebb6e3ee927d1ad9e8b209813c86e0d727b1ba8c0e58c5590649b21bf30b4d"
+  ],
+  "v11.sv": [
+    "periph/io_devices.sv",
+    "edec79092d380e460270863d7243930fbbd4b65a4ecc3186fe855c1352452ed3"
+  ],
+  "v12.sv": [
+    "periph/io_hub.sv",
+    "ce50e080a961536ff086bdaabf5ee9a900204a0c97a337fa5862790a4d47126d"
+  ],
+  "v13.sv": [
+    "cpu/boot_rom.sv",
+    "390a5ff7544a33126620b965bb2a862e0a4809a385cd5fff036f8999d121fd43"
+  ],
+  "v14.sv": [
+    "cpu/rv_core.sv",
+    "df184fe5ed271a8aed4c86f1a79c2934c5b49de00e031441e27cc073c5923e5f"
+  ],
+  "v15.sv": [
+    "../ip/arbiter.sv",
+    "66c24f7e3853714dcb34ed721c5c42d4b5e256c02c9f146cebd4d8336613644f"
+  ],
+  "v16.sv": [
+    "../advanced/axi/axi_read_engine.sv",
+    "6c80709747e7103bb270cf58ae8ee5458aeffabdd616b52c21af7455a62e7253"
+  ],
+  "v17.sv": [
+    "../advanced/cdc/async_fifo.sv",
+    "fbc90f12ffbd8593a46475cff63b91bf8b00733eb36d06960af64671d2014d79"
+  ],
+  "v18.sv": [
+    "../advanced/core/burst_plan.sv",
+    "fd4a3028d5943fb262bd5dbc8c2f833038d2854ccf0b4164e1e9d34bcf2bf36d"
+  ],
+  "v19.sv": [
+    "../advanced/core/read_path.sv",
+    "90e0dc9257da0c181f95c20c156bfbafb062bf77281c00ee1e9fa4b7ad956174"
+  ],
+  "v20.sv": [
+    "../advanced/ras/ecc64.sv",
+    "b1d4e6d96fcf96fe9aa7ad544ab699787a365f3bb1f36be916477a8e00779e28"
+  ],
+  "v21.sv": [
+    "../advanced/ras/ecc_bank.sv",
+    "f97868b17ec6fea156a0ac426085a585265b3938da3a8718aed445b6f8b68076"
+  ],
+  "v22.sv": [
+    "../advanced/power/power_ctrl.sv",
+    "e2eb7dbd941ad34412e7f5232fb71f3e3da6783c401281caba991fc985abb769"
+  ],
+  "v23.sv": [
+    "../stream/window_filter.sv",
+    "37c11ae97746b84117602b73c7e9ad481673b309c88ecb53e3b0f8b6f9509466"
+  ],
+  "v24.sv": [
+    "rtl/pattern_rom.sv",
+    "ec5a54fd213980173cd7b05147709aea89c777b26affc31cef63a610e36f7b62"
+  ],
+  "v25.sv": [
+    "rtl/filter_sink.sv",
+    "b92ea7948766dfc1a9468a3c42094f43a2b89d8b09c23daf5c40b99362365fad"
+  ],
+  "v26.sv": [
+    "rtl/ecc_port.sv",
+    "008f1e58d0770ca5eab1b946a21973a20fc4007acc7960766c239dd1d840435a"
+  ],
+  "v27.sv": [
+    "rtl/dma_unit.sv",
+    "1d7b4b24bc61bcd90b90bc48d946f9e0220d59d6e8dd5657a77a943732d99ff2"
+  ],
+  "v28.sv": [
+    "rtl/study_soc.sv",
+    "10b735b2ae1719582acc36d51af09a8b23c330c04cc62749ab5d074455290e3a"
+  ],
+  "soc_uvm.sv": [
+    "dv/soc_uvm.sv",
+    "645323c4738f32dc3e2287ff691242eac499a8c77620eb2767bfc7bc55c5e899"
+  ]
+}

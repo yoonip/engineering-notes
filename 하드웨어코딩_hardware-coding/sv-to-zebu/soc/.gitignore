@@ -1,0 +1,14 @@
+/build/
+/obj_dir/
+__pycache__/
+*.vvp
+*.vcd
+*.fsdb
+*.log
+*.vdb/
+simv*
+csrc/
+*.utf
+zcui.work/
+*.key
+*.lic

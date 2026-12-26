@@ -6,6 +6,8 @@
 
 [심화편 21~36장 · 고성능 읽기 경로 설계와 검증](advanced/README.md) · [심화 PDF](advanced/설계검증_advanced.pdf) · [60개 실험 조건 비교](advanced/performance.html)
 
+[SoC 통합편 37~48장 · CPU 부팅부터 UVM과 ZeBu 실행 경계까지](soc/README.md) · [통합 PDF](soc/SoC_통합설계와_UVM_검증.pdf) · [브라우저 실행판](soc/board.html) · [줄별 해설](soc/source.html)
+
 ![대기와 완료 에지를 나란히 보는 APB 쓰기](figures/04.svg)
 
 ## 먼저 한 번 실행하기

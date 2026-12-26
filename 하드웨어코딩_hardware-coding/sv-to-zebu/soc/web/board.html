@@ -1,0 +1,62 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SoC 부팅 실험실</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.66 "Noto Sans KR","Malgun Gothic",sans-serif;color:#163649;background:#f1f5f5;word-break:keep-all}main{max-width:1000px;margin:auto;padding:32px 24px}header{border-top:4px solid #136a69;padding-top:20px}small,.sub{color:#54707b}header small{color:#096d6a;font-weight:bold;letter-spacing:2px}h1{font-size:clamp(26px,4vw,40px);letter-spacing:-1px;margin:5px 0}h2{font-size:20px;margin:0 0 12px}p{margin:4px 0 14px}section{padding:20px 24px;background:white;border:1px solid #cedfe2;border-radius:14px;margin:16px 0}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}button,select{border-radius:6px;background:white;color:#143c50;font:inherit;padding:8px 13px;border:1px solid #93abb6;cursor:pointer}button:disabled{opacity:.5;cursor:default}#run{background:#08756e;color:white;border-color:#08756e;font-weight:bold}progress{width:100%;accent-color:#08756e;height:12px;margin:17px 0 4px}output{display:block;color:#14655f;font-weight:bold;min-height:1.7em}.bad{color:#ae4c29}#meters{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}.metric{padding:14px 18px;color:white;background:#153d51;border-radius:10px}.metric span{color:#badcd9;font-size:14px;display:block}.metric b{font:700 clamp(21px,3vw,29px)/1.5 Consolas,monospace}.bits{display:flex;gap:9px;flex-wrap:wrap}.bits span{font:15px/1.5 Consolas,monospace;background:#f0f4f6;padding:5px 11px;border-radius:6px}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:7px;border-bottom:1px solid #d9e4e6}th{color:#11615f}td:nth-child(-n+2){font:16px Consolas,monospace}summary{cursor:pointer;color:#126761}code{overflow-wrap:anywhere}#id{font-size:13px;overflow-wrap:anywhere}.note{border-left:3px solid #b6542d;padding-left:13px}.alt{font-size:14px;color:#54707b} @media(max-width:650px){main{padding:18px 12px}section{padding:16px}#meters{grid-template-columns:1fr 1fr}.metric{padding:10px}body{font-size:15px}}
+</style>
+<main><header><small>SOC　 /　 GATE SIMULATION</small><h1>CPU가 직접 부팅하는 SoC</h1>
+<p>소비기 속도를 바꾼 뒤 실행하세요. 주소와 누적값은 이 파일에 포함된 논리 회로를 계산해 얻습니다. 인터넷 연결과 별도 프로그램은 필요하지 않습니다.</p></header>
+<section><div class="row"><label for="period">소비 클록</label><select id="period"><option value="5">200 MHz · 5 ns</option><option value="4">250 MHz · 4 ns</option><option value="8">125 MHz · 8 ns</option><option value="10">100 MHz · 10 ns</option></select>
+<button id="run" disabled>부팅 실행</button><button id="step" disabled>1클록</button><button id="next" disabled>50클록</button><button id="reset" disabled>초기화</button></div>
+<progress id="progress" max="1" value="0"></progress><output id="msg" aria-live="polite">회로 데이터를 읽는 중입니다.</output>
+<div id="meters"><div class="metric"><span>제어 클록 수</span><b id="cycle">0</b></div><div class="metric"><span>프로그램 카운터</span><b id="pc">0x000</b></div><div class="metric"><span>표본 수</span><b id="count">0</b></div><div class="metric"><span>필터 누적값</span><b id="sum">0</b></div></div>
+<div class="bits" id="flags"></div><p class="alt">제어 클록은 250 MHz입니다. 8주기의 공통 리셋을 마친 시점부터 셉니다. 표본 수와 누적값은 마지막 응답이 도착하면 함께 갱신됩니다.</p></section>
+<section><h2>최근 실행 위치</h2><table><thead><tr><th>클록</th><th>PC</th><th>프로그램 구간</th></tr></thead><tbody id="events"></tbody></table></section>
+<section><h2>같은 결과가 다른 시각에 나오는 이유</h2><p>CPU는 메모리와 직렬 포트를 확인한 뒤 512바이트짜리 작업을 시작합니다. 소비기가 느려지면 CPU가 완료 레지스터를 더 많이 읽습니다. 전송할 데이터와 필터 식은 같습니다.</p>
+<p class="note">성공 기준은 종료 PC 0x244, 표본 512개, 합계 11,443, 완료 IRQ 1, 트랩과 전력 오류 0입니다. 두 상태 0과 1로 계산하며 X·Z, 실제 배선 지연과 전압은 모델링하지 않습니다. UVM과 장비 구동은 별도의 실험입니다.</p>
+<details><summary>어떤 회로를 계산하나요?</summary><p id="info"></p><div id="id"></div><p>입력 세 개는 두 클록과 공통 리셋입니다. UART와 SPI는 하드웨어 내부 루프백이며 디버그 요청은 0으로 고정됩니다. 소스를 고쳤다면 교재 폴더에서 <code>make browser</code>로 다시 생성합니다.</p></details></section></main>
+<script>
+const model=/*MODEL*/;
+const compressed="/*PAYLOAD*/";
+/*LOGIC*/
+const $=id=>document.getElementById(id),hex=n=>"0x"+n.toString(16).toUpperCase().padStart(3,'0');
+let board,busy=false,current;
+const group=pc=>pc>=0x248?'오류 경로':pc>=0x244?'정상 종료':pc>=0x200?'절전과 복귀':pc>=0x1b8?'DMA 요청·완료·결과 확인':pc>=0x1a0?'기동 대기':pc>=0x170?'ECC 메모리':pc>=0xdc?'비트 연산과 파이프라인':pc>=0xb4?'UART·SPI':pc>=0x64?'산술·FIFO·PWM·분주기':pc>=0x50?'동기 RAM':pc>=0x2c?'AXI4-Lite':'부트와 APB';
+function lock(){
+ for(const key of ['run','step','next'])$(key).disabled=busy||!!current.halted;
+ $('period').disabled=busy||current.cycle>0;$('reset').disabled=busy;
+}
+function paint(){
+ for(const k of ['cycle','count','sum'])$(k).textContent=current[k];
+ $('pc').textContent=hex(current.pc);
+ $('flags').innerHTML=['halted','trap','irq','fault','tick','pwm'].map(k=>'<span>'+k+' = '+current[k]+'</span>').join('');
+ $('events').innerHTML=board.changes.slice(-7).reverse().map(([n,pc])=>'<tr><td>'+n+'</td><td>'+hex(pc)+'</td><td>'+group(pc)+'</td></tr>').join('');
+ $('progress').value=current.halted?1:Math.min(.98,current.cycle/(400+115*+$('period').value));
+}
+function reset(){
+ board.resetModel();for(let i=0;i<8;i++) current=board.step(+$('period').value);
+ paint();lock();$('msg').className='';$('msg').textContent='리셋을 마쳤습니다. 실행하거나 한 클록씩 전진하세요.';
+}
+async function advance(n){
+ busy=true;lock();const end=Math.min(3000,current.cycle+n),period=+$('period').value;
+ while(!current.halted && current.cycle<end){
+   for(let i=0;i<25&&!current.halted&&current.cycle<end;i++)current=board.step(period);
+   paint();$('msg').textContent=group(current.pc)+' 진행 중';
+   await new Promise(resolve=>setTimeout(resolve,0));
+ }
+ busy=false;lock();
+ if(current.halted){
+   const pass=current.pc===580&&!current.trap&&current.irq===1&&!current.fault&&current.count===512&&current.sum===11443;
+   $('msg').textContent=pass?'통과 · 리셋 해제 후 '+current.cycle+'클록, '+(current.cycle*4/1000).toFixed(3)+' µs':'실패 · 종료 값이 일치하지 않습니다.';
+   $('msg').className=pass?'':'bad';
+ }else $('msg').textContent=current.cycle>=3000?'시간 초과 · 초기화하세요.':'일시 정지 · '+group(current.pc);
+}
+$('step').onclick=()=>advance(1);$('next').onclick=()=>advance(50);$('run').onclick=()=>advance(3000);
+$('period').onchange=reset;$('reset').onclick=reset;
+(async()=>{
+ const bytes=Uint8Array.from(atob(compressed),x=>x.charCodeAt(0));
+ const unpacked=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ board=new Board(model,new Uint32Array(unpacked));
+ $('info').textContent='Yosys가 만든 AIG 회로에서 AND 노드 '+model.A.toLocaleString()+'개와 상태 변수 '+model.L.toLocaleString()+'개를 클록 전이마다 계산합니다. 초기 미지정 상태는 0을 사용합니다.';
+ $('id').textContent='AIGER SHA-256　'+model.sha;
+ reset();
+})().catch(e=>{$('msg').textContent='회로를 읽을 수 없습니다. 최신 Chrome 또는 Edge에서 여세요. '+e.message;});
+</script></html>

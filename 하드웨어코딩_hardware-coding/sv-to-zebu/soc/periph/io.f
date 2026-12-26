@@ -1,0 +1,12 @@
+../labs/intro/tick.sv
+../labs/apb/apb_regs.sv
+../labs/axi/axi_lite_regs.sv
+../ip/ram.sv
+../ip/satadd.sv
+../ip/fifo.sv
+../ip/pwm.sv
+../ip/uart.sv
+../ip/spi.sv
+build/io_patterns.sv
+periph/io_devices.sv
+periph/io_hub.sv
