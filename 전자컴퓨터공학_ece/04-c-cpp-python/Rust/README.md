@@ -26,6 +26,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 프로젝트: Cortex-M Assembly 시작 코드·RAM 초기화 검증](시작코드검증_startup-memory/README.md) — .data Flash→RAM 복사, .bss zeroing, ELF VMA/LMA, 패턴 검사와 세 독립 결함 빌드를 실제 QEMU에서 검증합니다.
 
+[실무 프로젝트: Linux 공유 메모리·완료 이벤트 검증](리눅스IO_linux-io-lab/README.md) — 실제 memfd/mmap, eventfd/epoll, FD·매핑 수명, 스레드 안전성 제한, 완료 큐·timeout을 검증합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |

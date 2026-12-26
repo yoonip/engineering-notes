@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-26",
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "kernel": "7.0.0-1020-azure",
+    "host": "x86_64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1",
+    "libc": "0.2.171"
+  },
+  "unique_integration_tests": 7,
+  "compile_fail_doctests": 2,
+  "debug": {
+    "passed": 7,
+    "failed": 0,
+    "compile_fail_passed": 2
+  },
+  "release": {
+    "passed": 7,
+    "failed": 0,
+    "compile_fail_passed": 2
+  },
+  "clippy": "pass",
+  "actual_cli": [
+    "MEMFD_SHARED_MAPPING_PASS bytes=11",
+    "EVENTFD_EPOLL_BATCH_PASS completions=3"
+  ],
+  "two_producer_completions": 128,
+  "source_sha256": {
+    "Cargo.toml": "32cf4e4b6a583120580ea868e63336bf391da6fb5855159dad0c8a6b4a59cbb1",
+    "Cargo.lock": "9f2b91bc3c4257dcc57225ed32074dff2648117507fd28521b814bcd143b8a2f",
+    "src/lib.rs": "9cfc70c47c8c2834186300257cc1d51efe7e94a117b22228830c6b6883c2436a",
+    "src/main.rs": "bc10114ace74456d25d4e5c40a3612c2062e646e5fab72102a33fad0a922a6d3",
+    "src/notification.rs": "3552ac8744f9fd76a5cdc5074a36a9a12907460d4913b39bb1fcd8c59c111de4",
+    "src/shared.rs": "7a310f9b9a7b57bc5a5998142f6b49377aed2f390fe50052fd9eebce26d9aec8",
+    "tests/linux_io.rs": "d6d346577be23902c414bfc664fb941fc1c44e444a4ddbd1d817e72d9b1c1962"
+  },
+  "scope": "Real Linux native syscalls; sequential mapped memory and simulated notifications, not physical device DMA or IRQ."
+}
