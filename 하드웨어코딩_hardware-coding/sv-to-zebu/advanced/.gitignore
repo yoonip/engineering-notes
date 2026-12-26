@@ -1,0 +1,13 @@
+/build/
+__pycache__/
+*.vcd
+*.vvp
+*.log
+*.vdb/
+simv*
+csrc/
+*.fsdb
+*.utf
+*.bit
+*.xsa
+*.dcp

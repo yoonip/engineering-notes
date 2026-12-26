@@ -1,0 +1,18 @@
+read_verilog -sv core/burst_plan.sv axi/axi_read_engine.sv cdc/async_fifo.sv core/read_path.sv
+hierarchy -check -top read_path
+proc
+flatten
+opt
+memory -nomap
+opt_clean
+check -assert
+stat
+write_json build/generic.json
+# Pure logic implementation for comparison, not an SRAM characterization.
+memory_map
+opt
+techmap
+opt
+check -assert
+stat
+write_json build/logic.json

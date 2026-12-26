@@ -4,6 +4,8 @@
 
 [처음부터 읽기](chapters/00-start.md) · [주제별 학습 순서](STUDY.md) · [인쇄용 PDF](실습교재_lab-manual.pdf) · [기초 용어](GLOSSARY.md) · [실행한 범위와 결과](VALIDATION.md)
 
+[심화편 21~36장 · 고성능 읽기 경로 설계와 검증](advanced/README.md) · [심화 PDF](advanced/설계검증_advanced.pdf) · [60개 실험 조건 비교](advanced/performance.html)
+
 ![대기와 완료 에지를 나란히 보는 APB 쓰기](figures/04.svg)
 
 ## 먼저 한 번 실행하기

@@ -1,0 +1,97 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>16 KiB 읽기 경로 실험실</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;color:#16384a;font:16px/1.62 "Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all}main{max-width:1030px;margin:auto;padding:42px 24px}h1{font-size:clamp(26px,4vw,39px);letter-spacing:-.04em;margin:5px 0}h2{font-size:19px}p{margin:6px 0 16px}small,.sub{color:#506975}header small{font-weight:bold;color:#0a7068;letter-spacing:.15em}.ctrl,section{border:1px solid #d2e0e4;border-radius:13px;background:white;padding:20px 24px;margin:18px 0}.ctrl{display:flex;gap:18px;align-items:end;flex-wrap:wrap}label{flex:1;min-width:220px;font-weight:600}select,button{font:inherit;padding:10px;border-radius:7px;background:white;color:inherit;border:1px solid #9bb4bb}select{display:block;margin-top:8px;width:100%}button{background:#0b6765;color:white;cursor:pointer}.line{display:grid;grid-template-columns:48px 1fr 86px;gap:8px;align-items:center;margin:14px 0;font-variant-numeric:tabular-nums}.line b{text-align:right}.track{position:relative;background:#f1f5f6;height:24px;border-radius:5px}.track:after{content:'';position:absolute;left:50%;height:38px;top:-7px;border-left:2px dashed #203a4c}.bar{border-radius:5px;height:100%;background:#0a7970}.hot{background:#bc5427}.scale{display:flex;justify-content:space-between;padding:0 94px 0 56px}.wide{overflow:auto}table{text-align:right;width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{padding:9px;border-bottom:1px solid #deeaeb}th{font-size:14px}tr:nth-child(2) td{background:#eef8f6}output{display:block;border-left:4px solid #bd622b;padding:10px 15px;background:#fcf5eb}a{color:#116860}summary{cursor:pointer;font-weight:bold}details{margin-top:20px}footer{padding:6px 0}#legend{font-size:14px} @media(max-width:560px){main{padding:23px 12px}.ctrl,section{padding:14px}.line{font-size:14px}.ctrl{gap:12px}}
+</style>
+<main>
+<header><small>READ PATH　 /　 60 RUNS</small><h1>어느 구간이 전송을 늦출까요?</h1>
+<p>한 번에 16 KiB를 옮겼습니다. 응답 순서와 소비 조건을 고르면 같은 조건으로 실행한 네 가지 FIFO 깊이를 비교할 수 있습니다.</p></header>
+<div class="ctrl"><label>메모리 대기 · 소비 조건<select id="case"><option value="8,5,0">8주기 · 5 ns마다 수락</option><option value="36,5,0">36주기 · 5 ns마다 수락</option><option value="96,5,0">96주기 · 5 ns마다 수락</option><option value="8,5,1">8주기 · 5 ns 두 번 중 한 번 수락</option><option value="8,4,0">8주기 · 4 ns마다 수락</option></select></label>
+<label>응답 선택<select id="mode"><option value="round_robin">ID 순환 선택</option><option value="oldest">먼저 발행한 요청 우선</option><option value="youngest">나중에 발행한 요청 우선</option></select></label>
+<button id="reset">기준 조건</button></div>
+<section><h2>요청 수락부터 마지막 출력까지</h2><div class="scale sub"><span>0</span><span>6</span><span>12 µs</span></div><div id="bars"></div>
+<p id="legend" class="sub">점선은 6 µs입니다. 기준 조건의 8칸 구성에만 적용한 설계 목표입니다.</p>
+<output id="delta" aria-live="polite"></output></section>
+<section><h2>계측값을 함께 읽기</h2><div class="wide"><table><thead><tr><th>FIFO</th><th>첫 출력 ns</th><th>총 GB/s</th><th>정상 GB/s</th><th>FIFO 정지</th><th>선두 대기</th><th>추월 합</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="sub">정지와 대기는 250 MHz 주기 수입니다. 추월 합은 각 R 수락 시 더 오래된 미완료 요청 수를 더한 값입니다. 정상 전송률은 오류 2건의 32바이트를 뺍니다.</p>
+<details><summary>먼저 예측한 뒤 답 확인하기</summary><p id="why"></p><p>대기를 96주기로 바꾼 뒤 FIFO 정지를 0으로 만들면 6 µs도 충족될까요? 대기 시간이 길 때 요청 네 개가 확보할 수 있는 최대 전송 수와 출력을 유지하는 데 필요한 수를 비교해 보세요.</p></details>
+</section><footer>독립 실행 RTL 시뮬레이션으로 만든 고정 표본입니다. 실제 메모리나 에뮬레이터의 성능과 구별하세요. <a href="https://github.com/yoonip/engineering-notes/blob/main/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4%EC%BD%94%EB%94%A9_hardware-coding/sv-to-zebu/advanced/results/measurements.csv">CSV</a> · <a href="https://github.com/yoonip/engineering-notes/blob/main/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4%EC%BD%94%EB%94%A9_hardware-coding/sv-to-zebu/advanced/chapters/30-performance.md">측정 정의</a></footer></main>
+<script>
+const csv=`depth,latency,period_ns,gap,mode,first_ns,elapsed_ns,fifo_stall,no_head,peak,inversions,gross_GBs,ok_beats_GBs
+4,8,5,0,oldest,60.870,8245.870,1023,0,4,0,1.9869,1.9831
+4,8,5,0,round_robin,60.870,8345.870,1006,42,4,81,1.9631,1.9593
+4,8,5,0,youngest,60.870,8425.870,1020,48,4,96,1.9445,1.9407
+4,36,5,0,oldest,175.870,8355.870,1023,0,4,0,1.9608,1.9569
+4,36,5,0,round_robin,175.870,8425.870,1007,33,4,54,1.9445,1.9407
+4,36,5,0,youngest,175.870,8520.870,1019,44,4,64,1.9228,1.9191
+4,96,5,0,oldest,415.870,8655.870,951,0,4,0,1.8928,1.8891
+4,96,5,0,round_robin,415.870,8715.870,943,30,4,45,1.8798,1.8761
+4,96,5,0,youngest,415.870,8775.870,953,32,4,48,1.8669,1.8633
+4,8,5,1,oldest,60.870,10290.870,1532,0,4,0,1.5921,1.5890
+4,8,5,1,round_robin,60.870,10370.870,1510,42,4,81,1.5798,1.5767
+4,8,5,1,youngest,60.870,10470.870,1529,48,4,96,1.5647,1.5617
+4,8,4,0,oldest,56.370,7208.370,765,0,4,0,2.2729,2.2685
+4,8,4,0,round_robin,56.370,7328.370,753,42,4,81,2.2357,2.2313
+4,8,4,0,youngest,56.370,7400.370,765,48,4,96,2.2139,2.2096
+8,8,5,0,oldest,60.870,5175.870,253,0,4,0,3.1655,3.1593
+8,8,5,0,round_robin,60.870,5330.870,250,42,4,81,3.0734,3.0674
+8,8,5,0,youngest,60.870,5365.870,253,48,4,96,3.0534,3.0474
+8,36,5,0,oldest,175.870,5290.870,254,0,4,0,3.0967,3.0906
+8,36,5,0,round_robin,175.870,5405.870,250,33,4,54,3.0308,3.0249
+8,36,5,0,youngest,175.870,5475.870,252,48,4,64,2.9920,2.9862
+8,96,5,0,oldest,415.870,7800.870,99,0,4,0,2.1003,2.0962
+8,96,5,0,round_robin,415.870,7800.870,96,30,4,45,2.1003,2.0962
+8,96,5,0,youngest,415.870,7810.870,105,32,4,48,2.0976,2.0935
+8,8,5,1,oldest,60.870,10290.870,1522,0,4,0,1.5921,1.5890
+8,8,5,1,round_robin,60.870,10370.870,1500,42,4,81,1.5798,1.5767
+8,8,5,1,youngest,60.870,10470.870,1519,48,4,96,1.5647,1.5617
+8,8,4,0,oldest,56.370,4148.370,0,0,4,0,3.9495,3.9418
+8,8,4,0,round_robin,56.370,4316.370,0,42,4,132,3.7958,3.7884
+8,8,4,0,youngest,56.370,4560.370,0,103,4,336,3.5927,3.5857
+16,8,5,0,oldest,60.870,5175.870,243,0,4,0,3.1655,3.1593
+16,8,5,0,round_robin,60.870,5330.870,240,42,4,81,3.0734,3.0674
+16,8,5,0,youngest,60.870,5365.870,243,48,4,96,3.0534,3.0474
+16,36,5,0,oldest,175.870,5290.870,244,0,4,0,3.0967,3.0906
+16,36,5,0,round_robin,175.870,5405.870,240,33,4,54,3.0308,3.0249
+16,36,5,0,youngest,175.870,5475.870,242,48,4,64,2.9920,2.9862
+16,96,5,0,oldest,415.870,7725.870,4,0,4,0,2.1207,2.1165
+16,96,5,0,round_robin,415.870,7725.870,0,31,4,46,2.1207,2.1165
+16,96,5,0,youngest,415.870,7725.870,0,32,4,48,2.1207,2.1165
+16,8,5,1,oldest,60.870,10290.870,1502,0,4,0,1.5921,1.5890
+16,8,5,1,round_robin,60.870,10370.870,1480,42,4,81,1.5798,1.5767
+16,8,5,1,youngest,60.870,10470.870,1499,48,4,96,1.5647,1.5617
+16,8,4,0,oldest,56.370,4148.370,0,0,4,0,3.9495,3.9418
+16,8,4,0,round_robin,56.370,4316.370,0,42,4,132,3.7958,3.7884
+16,8,4,0,youngest,56.370,4560.370,0,103,4,336,3.5927,3.5857
+32,8,5,0,oldest,60.870,5175.870,223,0,4,0,3.1655,3.1593
+32,8,5,0,round_robin,60.870,5330.870,220,42,4,86,3.0734,3.0674
+32,8,5,0,youngest,60.870,5365.870,215,56,4,144,3.0534,3.0474
+32,36,5,0,oldest,175.870,5290.870,224,0,4,0,3.0967,3.0906
+32,36,5,0,round_robin,175.870,5405.870,220,33,4,54,3.0308,3.0249
+32,36,5,0,youngest,175.870,5475.870,205,65,4,96,2.9920,2.9862
+32,96,5,0,oldest,415.870,7725.870,0,0,4,0,2.1207,2.1165
+32,96,5,0,round_robin,415.870,7725.870,0,31,4,46,2.1207,2.1165
+32,96,5,0,youngest,415.870,7725.870,0,32,4,48,2.1207,2.1165
+32,8,5,1,oldest,60.870,10290.870,1462,0,4,0,1.5921,1.5890
+32,8,5,1,round_robin,60.870,10370.870,1440,42,4,81,1.5798,1.5767
+32,8,5,1,youngest,60.870,10470.870,1459,48,4,96,1.5647,1.5617
+32,8,4,0,oldest,56.370,4148.370,0,0,4,0,3.9495,3.9418
+32,8,4,0,round_robin,56.370,4316.370,0,42,4,132,3.7958,3.7884
+32,8,4,0,youngest,56.370,4560.370,0,103,4,336,3.5927,3.5857
+`;
+const [keys,...data]=csv.trim().split('\n').map(s=>s.split(','));
+const points=data.map(row=>Object.fromEntries(keys.map((k,i)=>[k,k==='mode'?row[i]:+row[i]])));
+const $=id=>document.getElementById(id);
+function update(){
+ const group=$('case').value, mode=$('mode').value;
+ const rows=points.filter(x=>[x.latency,x.period_ns,x.gap].join(',')===group&&x.mode===mode);
+ $('bars').innerHTML=rows.map(x=>'<div class="line"><span>'+x.depth+'칸</span><div class="track"><div class="bar '+(x.elapsed_ns>6000?'hot':'')+'" style="width:'+x.elapsed_ns/120+'%"></div></div><b>'+(x.elapsed_ns/1000).toFixed(3)+' µs</b></div>').join('');
+ $('rows').innerHTML=rows.map(x=>'<tr>'+[x.depth,x.first_ns.toFixed(3),x.gross_GBs.toFixed(4),x.ok_beats_GBs.toFixed(4),x.fifo_stall,x.no_head,x.inversions].map(n=>'<td>'+n+'</td>').join('')+'</tr>').join('');
+ const [a,b,c,d]=rows,delta=(m,n)=>{
+    const change=(m.elapsed_ns-n.elapsed_ns)/1000;
+    return Math.abs(change)<.0005?'완료 시간은 같습니다.':Math.abs(change).toFixed(3)+' µs '+(change>0?'빨라집니다.':'느려집니다.');
+ };
+ $('delta').textContent='4칸에서 8칸으로 늘리면 '+delta(a,b)+' 8칸에서 32칸으로 늘리면 '+delta(b,d)+' 32칸은 8칸보다 저장 공간이 3,120비트 더 필요합니다.';
+ $('why').textContent=b.latency>64?'응답이 늦으면 더 큰 출력 FIFO로 요청 슬롯의 한계를 해소하기 어렵습니다.':b.gap?'소비기가 10 ns마다 16바이트를 받으므로 지속 수신 상한은 1.6 GB/s입니다.':b.period_ns===4?'포트 속도가 같습니다. 정지가 줄었을 때 응답 순서만 바꿔 선두 대기를 비교하세요.':'동기화된 포인터가 돌아올 때까지 빈자리를 보수적으로 판단합니다. 깊이가 충분해지면 소비 속도와 응답 순서를 살펴보세요.';
+}
+$('case').onchange=$('mode').onchange=update;$('reset').onclick=()=>{$('case').selectedIndex=$('mode').selectedIndex=0;update()};update();
+</script></html>
