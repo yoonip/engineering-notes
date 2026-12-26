@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-26 07:55 KST
+갱신: 2026-12-26 12:01 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -16,17 +16,35 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226003800071>) · 2026-12-26 05:41 KST · 작성·제공: 박성민
 
+## 브라질 노인요양시설서 화재…사망 13명·부상 7명
+
+> 브라질 남부의 한 노인요양시설에서 25일\(현지시간\) 저녁 불이 나 최소 13명이 숨졌다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226029800009>) · 2026-12-26 11:51 KST · 작성·제공: 임화섭
+
 ## 美 성탄연휴 덮친 폭풍…항공 대란에 폭설·홍수·정전 피해
 
 > 성탄 연휴를 맞은 미국 전역에 겨울 폭풍과 폭우, 한파가 이어지면서 항공편 취소·지연과 홍수, 정전 등 피해...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226001800072>) · 2026-12-26 02:34 KST · 작성·제공: 김연숙
 
+## 日자위관 사망 관련 내부감찰서 고이즈미 방위상 대응 질타
+
+> 일본 육상자위대의 초급 장교가 '사적 훈련'을 받다 사망한 사건과 관련해 방위성이 내부 감찰 보고서를 통해 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226029100073>) · 2026-12-26 11:46 KST · 작성·제공: 이도연
+
 ## 미군, 對中 사이버戰 역량 집중…"핵심 동맹과 제1도련선 방어"
 
 > 미국이 대중\(對中\) 사이버 전쟁에 역량을 집중하면서 핵심 동맹국들과 함께 중국의 진출을 저지하는 데 주력하...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226001100071>) · 2026-12-26 01:40 KST · 작성·제공: 홍정규
+
+## 사냥꾼들 우크라 전쟁에 투입되자…러시아서 곰 습격 급증
+
+> 러시아 사냥꾼들이 우크라이나 전쟁터로 떠난 사이 러시아에서 불곰의 습격으로 인한 인명 피해가 급증하고 있다고 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261226022300009>) · 2026-12-26 10:18 KST · 작성·제공: 곽민서
 
 ## 中, 美반도체법에 "단호히 반격" 거듭 경고\(종합2보\)
 
@@ -64,6 +82,10 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261226/135268349/2>) · 2026-12-26 01:40 KST
 
+## 48시간 성탄절 휴전 끝나자마자 '쾅'…키이우 덮친 미사일
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910234&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-26 10:14 KST · 작성·제공: ms@sbs.co.kr\(장민성\)
+
 ## 교황, 성탄 메시지서 “인류애를 발휘하자” 촉구
 
 > 교황 레오 14세는 25일 성탄 메시지에서 전쟁의 영향을 받는 사람들이 마주한 '어둠'을 언급하며, 인류애를 발휘하자고 촉구했습니다.
@@ -99,6 +121,7 @@
 - [Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues](<https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776>) · ABC News 미국
 - [Stampede at Christmas charity event in Nigeria leaves at least 19 dead](<https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452>) · ABC News 미국
 - [Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention](<https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507>) · ABC News 미국
+- [Nigeria: Kebbi Government Condemns Killing Of APC Supporter In Gulma, Accuses ADC Supporters Of Political Murder, Demands Immediate Justice](<https://allafrica.com/stories/202612250285.html>) · AllAfrica · allAfrica.com
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
