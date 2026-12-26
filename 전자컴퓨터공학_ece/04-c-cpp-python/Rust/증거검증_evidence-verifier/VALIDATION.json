@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "environment": "Ubuntu 24.04 x86-64; rustc/Cargo 1.100.1",
+  "unique_tests": 14,
+  "debug": {
+    "passed": 14,
+    "failed": 0
+  },
+  "release": {
+    "passed": 14,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "cli": {
+    "pass": 0,
+    "fail": 1,
+    "incomplete": 2,
+    "invalid": 3,
+    "mutation": "DigestMismatch"
+  },
+  "source_sha256": {
+    "Cargo.toml": "680e14a6a2991e58cf06cbd1ade51538f44784f78471bbf754ab98c079e6ada5",
+    "Cargo.lock": "7c2cca3059e6aaa7fe60dcd6b0073983410383a1ba8a84274e53b84fb6a0f0fd",
+    "src/lib.rs": "46dcf4ca0294f8efffbbf78e8c33e1634da1f94be73f31e4062a1489f41f60bd",
+    "src/main.rs": "3fb647f680f4129cd5b49428dd2f397ffbd622fa1ec80b6bd1c72075b65902fb",
+    "tests/audit.rs": "3a8b794f4c5b48f9ab5a32d602c0eb31880ac9d726f495a318c8f3d6b6733e5e",
+    "tools/generate_demo.py": "f704a05910fdfaccaf2a93741716ec75294129e1fb1622b8bd0fb7a906814d61"
+  },
+  "scope": "synthetic offline evidence; integrity not authentication or physical hardware"
+}

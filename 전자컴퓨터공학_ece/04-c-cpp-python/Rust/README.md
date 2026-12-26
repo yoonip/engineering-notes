@@ -22,6 +22,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 프로젝트: ELF·PCIe 바이너리 분석](바이너리분석_binary-inspection/README.md) — 실제 ELF 프로그램 헤더의 readelf 대조, 저장된 PCIe BAR·Capability·Link·AER 해석과 전후 회귀 판정을 구현합니다.
 
+[실무 프로젝트: 검증 증거 무결성·완결성 검사기](증거검증_evidence-verifier/README.md) — 시험 계획, 실행 ID, 증거 파일의 크기와 SHA-256을 검사하며 PASS·FAIL·INCOMPLETE·INVALID를 구분합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |
