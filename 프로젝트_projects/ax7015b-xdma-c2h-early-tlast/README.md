@@ -20,6 +20,10 @@ AMD 엔지니어는 시뮬레이션에서 헤더만 담긴 두 번째 전송에 
 
 실물 FPGA 파형과 아래의 수정 전후 측정은 이 프로젝트에서 얻은 결과입니다. AMD가 별도로 확인한 범위는 시뮬레이션입니다.
 
+![AMD 담당자 rcousteau가 시뮬레이션 재현과 IP 개발팀 티켓 접수를 설명한 원문](images/amd-rcousteau-answer.png)
+
+*2026년 12월 23일 AMD 답변. 12월 26일에 공개 게시물에서 답변 전체를 펼쳐 캡처했습니다. 화면의 ‘3 days ago’는 캡처 시점 기준입니다.*
+
 [최초 제출 화면](images/amd-post-top.png) · [첨부파일이 보이는 제출 화면](images/amd-post-end.png) · [재현 자료를 파일별로 보기](evidence/README.txt) · [제출 파일의 SHA-256](submission/SHA256SUMS)
 
 ## 보드에서 호스트까지
@@ -69,7 +73,7 @@ A4와 B4는 호스트가 할당한 DMA 주소가 서로 달랐습니다. 그래�
 
 ## English summary
 
-[An AMD engineer reproduced the failure in simulation](https://adaptivesupport.amd.com/s/question/0D5Pd00002EMRtWKAX/7-series-xdma-42-c2h-early-tlast-on-a-1dw-mwr64-in-the-64bit-tx-path?language=en_US). For a write of one DWORD or less with a four-DWORD header on the 64-bit path, the second beat ended the packet before the payload. The engineer reported that accounting for `req_4dw` in both the next-state decision and the `TLAST` logic resolved the simulation failure. They filed a ticket with the XDMA IP developers for review. The reply did not confirm a released patch or a fixed IP version.
+[An AMD engineer reproduced the failure in simulation](https://adaptivesupport.amd.com/s/question/0D5Pd00002EMRtWKAX/7-series-xdma-42-c2h-early-tlast-on-a-1dw-mwr64-in-the-64bit-tx-path?language=en_US). For a write of one DWORD or less with a four-DWORD header on the 64-bit path, the second beat ended the packet before the payload. The engineer reported that accounting for `req_4dw` in both the next-state decision and the `TLAST` logic resolved the simulation failure. They filed a ticket with the XDMA IP developers for review. The reply did not confirm a released patch or a fixed IP version. [Screenshot of the AMD response](images/amd-rcousteau-answer.png).
 
 On an AX7015B with a 64-bit XDMA 4.2 rev 2 transmit path, a four-byte card-to-host read returned 4 while the host buffer retained its fill pattern. The internal trace showed the write ending on the address beat. The four-DWORD header occupied both accepted beats, leaving no room for the payload.
 
