@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-26",
+  "environment": "Ubuntu 24.04 x86-64; rustc/Cargo 1.100.1",
+  "debug": {
+    "passed": 11,
+    "failed": 0
+  },
+  "release": {
+    "passed": 11,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "sg_combinations": 16384,
+  "byte_pairs": 65536,
+  "fixture": {
+    "bytes": 4194304,
+    "expected_sha256": "2b07811057df887086f06a67edc6ebf911de8b6741156e7a2eb1416a4b8b1b2e",
+    "mismatched_bytes": 3,
+    "differing_bits": 11,
+    "offsets": [
+      65535,
+      65536,
+      4194303
+    ],
+    "short_bytes": 4194303
+  },
+  "source_sha256": {
+    "Cargo.toml": "8fabe6274b08d4a70d19b953613d4d0116bd10e6edfd6495dd512213a5fcf3d2",
+    "src/compare.rs": "b6a8eb40bae3a6a3d17c8894736f837a32ea4ee580ed5e1aace3755c85798eef",
+    "src/lib.rs": "749e799f378fed6b29f31c72c015c3247cd3003bbce801d8248148a63891db03",
+    "src/main.rs": "a87642e6bd2c7375809065a46f8660aa7c84117aa352102b0899a1418cf72593",
+    "src/sg.rs": "501818737a0cbdfdbbf25a7b13ddf9a5780ebae814ecdf7a807c3d9630612ff0",
+    "tests/compare.rs": "c06e4c330322d3b078bde6094f156a76c4d269f6dd288ffe8f690749747957bb",
+    "tests/sg.rs": "e7bc3a5c500e59f2670066e98da6c5bd61966021c43868d7cbd19c67c1503dc0",
+    "tools/fixtures.py": "2e442541eb6be3ea57846b398e5bc581052c81b5e7c437c673dfea2e090e3c91"
+  },
+  "scope": "Host reference planning and binary files; no device access"
+}
