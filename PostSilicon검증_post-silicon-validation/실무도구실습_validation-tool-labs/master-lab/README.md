@@ -1,5 +1,9 @@
 # Post-Silicon Validation Master Lab | 실무 검증 도구 종합 실습
 
+## Toolchain Workbench — 실제 빌드·링커·동시성·커버리지 실습
+
+[컴파일러·링커·실행 검증 도구 실습실](toolchain-workbench/README.md) — GCC/Clang, CMake/Ninja/Make/CTest, gcov/LLVM coverage, C11 atomic FIFO, 5개 CPU/ISA 대상 교차 빌드, synthetic Cortex-M7 ELF와 linker ASSERT, 바이너리 검사, 79단계 실제 실행 및 결과 파일 235개 해시 검증. 실제 CPU 실행 및 실물 보드 시험과 구분합니다.
+
 [기존 실습실](../README.md) · [197개 도구 카탈로그](../../검증도구와실행환경_validation-toolchain.md) · [추가 76개 도구](../04-additional-tools-automation.md)
 
 기존 카탈로그에서 한 단계 더 나아가 **무엇을 검증할지 정하고, 코드를 작성하고, 실제 증거를 수집하고, 실패를 분류하고, 다음 엔지니어가 재현할 수 있도록 기록하는** 흐름을 한 번에 학습한다. 특정 기업의 내부 도구나 실제 제품의 합격 기준을 추정하지 않는다.
