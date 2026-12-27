@@ -34,6 +34,8 @@ Rust는 컴파일 시점의 소유권 및 차용 검사로 안전한 Rust 코드
 
 [실무 프로젝트: Scatter-Gather와 대용량 데이터 비교](산재전송검증_sg-integrity/README.md) — DMA 주소·boundary·정렬 제약의 디스크립터 계획, 독립 coverage 검사와 4 MiB 파일 오류 위치 분석을 실행합니다.
 
+[실무 프로젝트: SerDes BER 신뢰상한·Shmoo 마진 분석](링크마진검증_ber-shmoo/README.md) — 이항분포의 단측 신뢰상한, Python Decimal 독립 비교, 미측정점과 PASS island를 구별하는 2차원 격자 분석을 검증합니다.
+
 ## 문법과 핵심 개념
 
 | 개념 | 설명 |

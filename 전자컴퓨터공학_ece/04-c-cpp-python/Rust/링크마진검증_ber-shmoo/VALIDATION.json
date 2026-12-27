@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "arch": "x86_64",
+    "rustc": "1.100.1",
+    "cargo": "1.100.1",
+    "python": "3.12.3"
+  },
+  "debug": {
+    "passed": 10,
+    "failed": 0
+  },
+  "release": {
+    "passed": 10,
+    "failed": 0
+  },
+  "clippy": "pass",
+  "reference": {
+    "method": "Python Decimal 65-digit context, exact integer binomial coefficients, numerical bisection",
+    "cases": 11,
+    "relative_tolerance": 3e-12
+  },
+  "grid": {
+    "planned": 49,
+    "observed": 48,
+    "pass": 10,
+    "fail": 36,
+    "insufficient": 1,
+    "unlock": 1,
+    "missing": 1,
+    "connected_pass": 9,
+    "phase_mui": [
+      -100,
+      100
+    ],
+    "phase_stops": [
+      "UNLOCK",
+      "MISSING"
+    ],
+    "threshold_mv": [
+      -20,
+      20
+    ],
+    "threshold_stops": [
+      "FAIL",
+      "INSUFFICIENT"
+    ]
+  },
+  "source_sha256": {
+    "Cargo.toml": "c27addb105f6efe37a85740bb1b72c29a917276b236421cb7c19f44f09a7d014",
+    "src/ber.rs": "da6020bc995d6969ea14cc425aca229685a3a5d8cdf9e7ef4b5baa29e2b6f441",
+    "src/grid.rs": "a33ac64bfd3c930ec151d1f1cedf1b0c6c26ff50ec145e392ab3535aac020bf4",
+    "src/lib.rs": "dc2d91dc48fba59aca3cbbc7cb5af4619ea591049e4dad158d96fda80aa3cfaf",
+    "src/main.rs": "5aa335b1ed638909b89a56a1cd82de9e3a97039750bd18ba95c72410b063d7c5",
+    "tests/ber.rs": "334ecd96982734d6da564eac92eb6db2a73afe8c85654ee29cf0d05c3334a5e4",
+    "tests/grid.rs": "2f33a364f37993118b830b9466493de095526d83e0ef6645b4badc13213d43a1",
+    "tools/reference.py": "867c573de75e10f685c76dc86510970e16f1aa7669f02317a19cad42410f9b31"
+  },
+  "scope": "Synthetic link counts and grid; numerical verification only; no physical BERT or link sweep"
+}
