@@ -1,6 +1,6 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-27 05:54 KST
+갱신: 2026-12-27 09:49 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
 
@@ -9,6 +9,12 @@
 > 대학생들의 대법원장 탄핵 규탄 행렬에, 국민의힘은 이재명 대통령을 향해 "입장을 밝히라"고 압박하고 나섰습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910583&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 00:34 KST · 작성·제공: cbcb@sbs.co.kr\(박찬범 기자\)
+
+## 동국대도 '탄핵 규탄' 결의…오늘 중고생 '교복행진'
+
+> 전국적인 강추위 속 밤사이 동국대에서는 학생총회가 소집돼 조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택했습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910763&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 07:11 KST · 작성·제공: yeah@sbs.co.kr\(박예린\)
 
 ## 디지스트 학생총회서 대법원장 탄핵소추 규탄 결의안 가결
 
@@ -22,11 +28,23 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910584&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-26 23:01 KST · 작성·제공: yeah@sbs.co.kr\(박예린 기자\)
 
+## 경찰, ‘曺 탄핵 반대’ 중고생 교복행진에 기동대 200여 명 배치
+
+> 경찰이 27일 서울 여의도에서 열리는 중고생들의 조희대 대법원장 탄핵 반대 집회에 기동대 200여 명을 배치한다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261227/135269841/1>) · 2026-12-27 09:29 KST
+
 ## 활주로 내리려다 '휘청'…"밤새 기다렸는데" 200편 결항
 
 > 한파에 강한 바람까지 몰아친 제주는 그야말로 꽁꽁 얼어붙었습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910578&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 00:34 KST · 작성·제공: newsservice@sbs.co.kr\(SBS\)
+
+## 집에 오면 알몸으로 폰 검사…동거녀 옥죈 기괴 수칙 37개
+
+> 왜 또 비슷한 아픔이 반복되는가어제 방송된 SBS '그것이 알고 싶다'에서는 '나체 폭군과 죽음의 폰 체크 - 영도 동거녀 학대치사 사건'이라는 부제로 또다시 발생한 관계성 범죄를…
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910864&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 09:03 KST · 작성·제공: newsservice@sbs.co.kr\(SBS\)
 
 ## 동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택
 
@@ -34,17 +52,33 @@
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261226052300004>) · 2026-12-27 00:03 KST · 작성·제공: 전재훈
 
+## 이 대통령 "약속드린 일, 해야할 일은 꼭 해내야"
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910899&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 08:21 KST · 작성·제공: chef@sbs.co.kr\(한성희\)
+
 ## 동국대, 한파 속 10년 만에 학생총회…조희대 탄핵 규탄안 97.5% 결의
 
 > 동국대학교 전체학생총회가 26일 오후 조희대 대법원장 탄핵소추안에 대한 규탄 결의안을 채택했다.
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261226/135269400/1>) · 2026-12-26 23:57 KST
 
+## '탄핵규탄' 결의 대학 22곳으로 늘어…오후 국회앞 중고생 집회
+
+> 밤사이 전국 대학 곳곳에서 조희대 대법원장 탄핵소추를 규탄하는 결의안이 채택됐다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261227012200004>) · 2026-12-27 08:37 KST · 작성·제공: 이민영
+
 ## 동국대 10년 만에 학생총회…한파 속 1301명 모여 ‘曺탄핵 규탄’ 논의
 
 > 조희대 대법원장 탄핵소추 규탄 여부를 논의하기 위해 소집된 동국대 학생총회가 영하권 한파 속에서 2시간20분 만에 개회 정족수를 충족해 정식으로 개회됐다.
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261226/135269388/1>) · 2026-12-26 23:14 KST
+
+## 체감온도 영하 20도 한파 속…동국대, 탄핵 규탄안 97.5% 결의
+
+> 동국대 학생들이 영하권 최강 한파 속에서 10년 만에 학생총회를 열어 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261227/135269674/2>) · 2026-12-27 08:24 KST
 
 ## \[2027 경제전망\] ③ 반도체 호황에도 청년 고용 한파…고금리 부담
 
@@ -93,6 +127,30 @@
 > 전국 각급 법원이 겨울 휴가철을 맞아 2주간 휴정하지만 윤석열 전 대통령 등의 12·3 비상계엄 관련 재판은 ...
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261226048300004>) · 2026-12-27 05:00 KST · 작성·제공: 이밝음
+
+## 대법 “독성물질 들었으면 분무 안 돼도 가습기살균제 분담금 면제 안 돼”
+
+> 가습기살균제에 독성 화학물질이 가습기를 사용할 때 공기 중에 분무되지 않더라도 제조·판매 업체의 피해구제 분담금 납부 의무는 면제할 수 없다는 취지의 대법원 판결이 나왔다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261227/135269811/1>) · 2026-12-27 09:16 KST
+
+## '조석래 사망의혹' 의료진 추가 입건…29일 영장심의위 분수령
+
+> 고\(故\) 조석래 효성그룹 명예회장의 사망과 관련해 서울대병원 의사 A씨를 살인 혐의 피의...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261227011600004>) · 2026-12-27 09:17 KST · 작성·제공: 이동환
+
+## 연고대 반도체 계약학과 최초합격 60% 등록포기…"의대 선호"
+
+> 연세대와 고려대의 반도체 계약학과 수시 전형에 최초로 합격한 5명 중 3명이 등록을 포기한 것으로 나타났다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261227013000530>) · 2026-12-27 08:54 KST · 작성·제공: 노재현
+
+## 엄지성, 시즌 5호 도움·3경기 연속 공격포인트…스완지 무승부
+
+> 축구 국가대표 윙어 엄지성\(스완지 시티\)이 시즌 5호 도움과 함께 3경기 연속 공격포인트를 기록하며 팀의 무승...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261227007500007>) · 2026-12-27 07:44 KST · 작성·제공: 배진남
 
 ## 시흥 아파트 6층서 화재, 여고생 1명 사망…주민 50여 명 대피 끝 완진
 

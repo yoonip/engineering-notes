@@ -1,8 +1,14 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-27 05:54 KST
+갱신: 2026-12-27 09:49 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## 日폭설에 신치토세공항 결항 등 피해…눈놀이하던 3세 사망
+
+> 일본 열도의 서쪽 해안을 중심으로 강한 한기가 유입되며 26일부터 이틀에 걸쳐 홋카이도에서 규슈에 이르는 광...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227016800073>) · 2026-12-27 09:38 KST · 작성·제공: 조성미
 
 ## 엘니뇨 폭우 강타한 에콰도르…산사태로 최소 17명 사망
 
@@ -40,6 +46,16 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227003200071>) · 2026-12-27 05:21 KST · 작성·제공: 홍정규
 
+## 드라마 '해리 포터' 英서 270만명 시청…7년만에 HBO 최고 기록
+
+> 인기 소설을 원작으로 한 HBO 시리즈 '해리 포터와 마법사의 돌'이 영국에서 공개 첫날 큰 인기를 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227014700075>) · 2026-12-27 09:10 KST · 작성·제공: 김경윤
+
+## 세계의 날씨\(12월27일\)
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227013900009>) · 2026-12-27 09:00 KST · 작성·제공: 국제뉴스공용1
+
 ## 성탄절 참변…브라질 요양원 화재로 최소 14명 사망
 
 > 성탄절인 25일\(현지시간\) 브라질의 한 요양원에서 불이 나 최소 14명이 사망했다.
@@ -51,6 +67,12 @@
 > 아프리카 콩고민주공화국에서 에볼라 바이러스 확산으로 숨진 사람이 7천 명을 넘어선 가운데 현지 무력 충돌로 방역 활동에도 어려움이 가중되고 있습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8240303.html>) · 2026-12-26 23:31 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”
+
+> 미 해군 함정 허셜 ‘우디’ 윌리엄스함이 쿠바 해안 인근에서 목격되면서 역내 긴장감이 높아지고 있습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8240345.html>) · 2026-12-27 06:15 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
 ## 이스라엘 가자지구 공격으로 최소 10명 사망…중동 곳곳 긴장 지속
 
@@ -69,6 +91,8 @@
 ## 다른 매체의 원문
 
 - [Death toll in Congo's Ebola outbreak surpasses 7,000 people](<https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347>) · ABC News 미국
+- [Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba](<https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524>) · ABC News 미국
+- [A temporary Secretary-General to lead the U.N. at the start of 2027](<https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027>) · NPR
 - [Israeli fire kills at least 4 people in Gaza, and other Mideast news](<https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news>) · NPR
 - [UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list](<https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list>) · NPR
 - [Fire in a Brazilian retirement home kills 14 people](<https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393>) · ABC News 미국
