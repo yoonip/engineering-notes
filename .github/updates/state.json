@@ -1226,6 +1226,7 @@
     "reports:https://www.kdi.re.kr/research/monTrends?pub_no=19271": "reports:https://www.kdi.re.kr/research/monTrends?pub_no=19271",
     "reports:https://www.kdi.re.kr/research/monTrends?pub_no=19322": "reports:https://www.kdi.re.kr/research/monTrends?pub_no=19322",
     "reports:https://www.kdi.re.kr/research/monTrends?pub_no=19348": "reports:https://www.kdi.re.kr/research/monTrends?pub_no=19348",
+    "reports:https://www.lgbr.co.kr/report/view.do?idx=19748": "reports:https://www.lgbr.co.kr/report/view.do?idx=19748",
     "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94905&mid=a10306040000",
     "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94918&mid=a10306040000": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94918&mid=a10306040000",
     "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94944&mid=a10306040000": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94944&mid=a10306040000",
@@ -27549,6 +27550,26 @@
           "update": false,
           "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141"
         }
+      ],
+      "2026-12-28": [
+        {
+          "acquired_at": "2026-12-27T19:02:00.688913+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-12-28",
+          "date_label": "",
+          "first_seen": "2026-12-27T19:01:54.402667+00:00",
+          "group": "reports",
+          "homepage": "https://www.lgbr.co.kr/",
+          "key": "reports:https://www.lgbr.co.kr/report/view.do?idx=19748",
+          "pdf_url": "https://www.lgbr.co.kr/uploadFiles/ko/pdf/econ/LGBR_Report_261224_20261125181133324.pdf",
+          "source_name": "LG경영연구원 경제",
+          "source_url": "https://www.lgbr.co.kr/economy/list.do",
+          "summary_ko": "2027년 세계경제는 2026년 3.1%보다 소폭 높은 3.3% 성장할 전망이다. 주요국의 성장세는 전반적으로 둔화되지만, 중동 산유국의 생산이 점차 회복되고 유가가 하락하면서 세계 전체의…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "2027년 국내외 경제전망",
+          "update": false,
+          "url": "https://www.lgbr.co.kr/report/view.do?idx=19748"
+        }
       ]
     },
     "technology": {
@@ -32052,6 +32073,13 @@
       "description": "",
       "kind": "강좌 안내",
       "title": "세계로 통하는 한국어 : 초급Ⅱ"
+    },
+    "https://www.lgbr.co.kr/report/view.do?idx=19748": {
+      "date": "2026-12-28",
+      "description": "2027년 세계경제는 2026년 3.1%보다 소폭 높은 3.3% 성장할 전망이다. 주요국의 성장세는 전반적으로 둔화되지만, 중동 산유국의 생산이 점차 회복되고 유가가 하락하면서 세계 전체의 성장률은 소폭 높아질 것으로 보인다. 성장의 주된 동력은 여전히 AI 투자와 각국 정부의 재정지출이다. 두 지출이 만드는 수요가 첨단산업과 방위산업 등 일부에 집중되고, 자금과 원자재가 이들 분야로 몰리면서 금리와 생산비의 상승 압력이 지속될 것으로 예상된다. 그 결과, 비용 부담이 커진 기존 산업에서는 경기 회복을 체감하기 어려울 것이다. 한국경제는 반도체 수출과 설비투자에 힘입어 2026년 3.8%에 이어 내년에도 3.6% 성장이 기대된다. 수출과 설비투자의 증가 폭은 줄겠지만, 민간소비가 개선되고 건설투자도 증가세로 돌아설 것으로 보인다. 성장의 과실은 여전히 반도체·전력기기·조선 등 일부 업종에 집중될 것으로 예상되며, 늘어난 소득이 내수로 파급되는 효과도 제한적이어서 성장률과 체감경기의 괴리는 당분간 이어질 전망이다. 미국과 한국의 정책금리 인상은 2027년 상반기에 마무리될 것으로 전망된다. 금리 인상이 끝나더라도 저금리 시기에 빌린 자금의 만기가 돌아오고 기업",
+      "pdf_url": "https://www.lgbr.co.kr/uploadFiles/ko/pdf/econ/LGBR_Report_261224_20261125181133324.pdf",
+      "title": "2027년 국내외 경제전망",
+      "url": "https://www.lgbr.co.kr/report/view.do?idx=19748"
     },
     "https://www.spri.kr/posts/view/23959?code=AI-Brief": {
       "date": "2026-03-24",
@@ -37283,6 +37311,10 @@
       "group": "learning",
       "key": "learning:https://www.kmooc.kr/view/course/detail/21517"
     },
+    "https://www.lgbr.co.kr/report/view.do?idx=19748": {
+      "group": "reports",
+      "key": "reports:https://www.lgbr.co.kr/report/view.do?idx=19748"
+    },
     "https://www.mcee.go.kr/home/web/board/read.do?boardId=1902850&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue=": {
       "group": "industry",
       "key": "industry:https://www.mcee.go.kr/home/web/board/read.do?boardId=1902850&boardMasterId=939&maxIndexPages=10&maxPageItems=10&menuId=10598&orgCd=&pagerOffset=0&searchKey=&searchValue="
@@ -37394,10 +37426,10 @@
       "Last-Modified": "Fri, 25 Dec 2026 13:15:49 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"f01063e17b8799310ad7e06e8bc43e46bf0cd6789a3599a14ae5d4558b14267d\""
+      "ETag": "W/\"32558c5fcbba5493087a2d69fc77bd3026a9e806eb2e8cfefc66d718235c8760\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"28518a5e56b5e5738a40b7cf7a1eacc2518e7c36a78a930a28bdd2ad4bfbeed2\""
+      "ETag": "W/\"2ed28194206f04dd846835492d9d55928d1b247f2b65dbbe5098a547d3f33a74\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -37415,8 +37447,8 @@
       "Last-Modified": "Tue, 08 Dec 2026 16:11:28 GMT"
     },
     "https://blog.python.org/feeds/posts/default?alt=rss": {
-      "ETag": "\"6b31082e-5ef3\"",
-      "Last-Modified": "Sun, 27 Dec 2026 12:44:30 GMT"
+      "ETag": "\"6b3127dd-5e50\"",
+      "Last-Modified": "Sun, 27 Dec 2026 14:59:41 GMT"
     },
     "https://blog.st.com/feed": {
       "Last-Modified": "Wed, 23 Dec 2026 14:08:48 GMT"
@@ -37443,6 +37475,9 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
+    "https://deepmind.google/blog/rss.xml": {
+      "ETag": "\"Q68w1Q\""
+    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"XN2nIw\""
     },
@@ -37459,10 +37494,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"3446f-iJQZ31sPQFBge+SOQ6ElN0g5jnE\""
+      "ETag": "W/\"3446f-FkMF4YI712Iap7YuLBxNRtQzOjE\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"47c3a-O9+7Fmhjl7Wes+d2WU7bFRGLPKo\""
+      "ETag": "W/\"47c3a-E8AbAfHhzqAKQrH8wwYYaeix89w\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -37471,14 +37506,12 @@
     "https://huggingface.co/zai-org/GLM-5.4": {
       "ETag": "W/\"7a752-f6hXO6c6ax9OY+twg9UgrM2W6vw\""
     },
-    "https://ifs.snu.ac.kr/publication/issue-brief": {},
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=129": {},
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=132": {},
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=133": {},
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=137": {},
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139": {},
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141": {},
-    "https://ifs.snu.ac.kr/publication/report": {},
     "https://ifs.snu.ac.kr/robots.txt": {
       "ETag": "\"2a-63f74ed09bdba\"",
       "Last-Modified": "Tue, 23 Sep 2025 09:54:45 GMT"
@@ -37519,12 +37552,12 @@
       "Last-Modified": "Sun, 27 Dec 2026 06:10:40 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1798379511\"",
-      "Last-Modified": "Sun, 27 Dec 2026 13:51:51 GMT"
+      "ETag": "\"1798397536\"",
+      "Last-Modified": "Sun, 27 Dec 2026 18:52:16 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1798379521\"",
-      "Last-Modified": "Sun, 27 Dec 2026 13:52:01 GMT"
+      "ETag": "\"1798396528\"",
+      "Last-Modified": "Sun, 27 Dec 2026 18:35:28 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -37719,7 +37752,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"05381eede000ab0d3869120a7d14261a5\""
+      "ETag": "\"0fecbd7f6bedcc7ce2338ddf7a17f79f8\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -37828,18 +37861,15 @@
     },
     "https://www.lgbr.co.kr/business/list.do": {},
     "https://www.lgbr.co.kr/economy/list.do": {},
+    "https://www.lgbr.co.kr/report/view.do?idx=19748": {},
     "https://www.mcee.go.kr/home/web/board/rss.do?boardMasterId=939&menuId=10598": {},
     "https://www.mcee.go.kr/robots.txt": {
       "Last-Modified": "Fri, 27 Nov 2026 00:21:43 GMT"
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"88be67c251ecad720e0f28b6becbda49\"",
-      "Last-Modified": "Sun, 27 Dec 2026 12:21:44 GMT"
-    },
-    "https://www.ocw-openmatters.org/feed": {
-      "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
-      "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
+      "ETag": "\"47e9cc41283090499f8ead5dfac73d9f\"",
+      "Last-Modified": "Sun, 27 Dec 2026 18:59:23 GMT"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
       "ETag": "\"065a733f5-0;;;\"",
@@ -49706,6 +49736,10 @@
       "list_fingerprint": "222b0dfe1f30761cc1fe04426ad98fc51717059d867df060f3f76eb4e63df609",
       "status": "older_material"
     },
+    "lg-economy:https://www.lgbr.co.kr/report/view.do?idx=19748": {
+      "list_fingerprint": "27f1ea8babbb68760ed063db760a8c484c77e19b4da151e6d642eeefd2e8c935",
+      "status": "posted"
+    },
     "llvm-releases:https://github.com/llvm/llvm-project/releases/tag/llvmorg-21.1.8": {
       "list_fingerprint": "f5a7f13d795d5dc255ed105479ceab9a758cbc79d0a12650409338bb7725961e",
       "status": "older_material"
@@ -58227,6 +58261,12 @@
       "first_seen": "2026-12-08T08:29:47.843781+00:00",
       "language": "ko",
       "url": "https://www.kdi.re.kr/research/monTrends?pub_no=19348"
+    },
+    "reports:https://www.lgbr.co.kr/report/view.do?idx=19748": {
+      "fingerprint": "f2df114afdb56a1e4f8458f62115317998e88add3410195e9d28a376b54e5702",
+      "first_seen": "2026-12-27T19:01:54.402667+00:00",
+      "language": "ko",
+      "url": "https://www.lgbr.co.kr/report/view.do?idx=19748"
     },
     "snu-briefs:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=107": {
       "list_fingerprint": "04b2dede3558dade63cd8a50a0831e61cfc243f690205be686eb3b42051f3b5c",
