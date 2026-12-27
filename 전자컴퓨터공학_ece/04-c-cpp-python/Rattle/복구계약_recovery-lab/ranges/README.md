@@ -30,9 +30,9 @@ advance_window는 start + remaining ≤ capacity 및 chunk ≤ remaining을 요�
 
 main의 여덟 비교식이 모두 성립하여 정상 실행이 종료 코드 0으로 끝났습니다. 정상 함수의 사전·사후 조건은 증명 활성 빌드에서도 통과했습니다.
 
-## 미완료 부정 검사
+## 부정 검사와 재검증
 
-advance_window의 실제 반환값을 (start,remaining)으로 바꾸려는 mutation 스크립트는 원문 문자열이 함수 본문 및 ensures 안에 각각 있어 변경 대상의 개수 assertion에서 중단됐습니다. 따라서 이 결함에 대한 컴파일러의 거절 여부는 확인하지 못했습니다. 정상 증명과 실행 결과는 유효하지만 고의 오류 거절에 대한 성공 주장은 하지 않습니다.
+advance_window의 실제 반환값을 (start,remaining)으로 바꾸려는 mutation 스크립트는 원문 문자열이 함수 본문 및 ensures 안에 각각 있어 변경 대상의 개수 assertion에서 중단됐습니다. 최초 실행에서는 거절 여부를 확인하지 못했습니다. 후속 실행에서는 본문 한 줄과 닫는 괄호까지 포함해 변경 위치를 유일하게 선택했습니다. 실제 advance_window의 returns 목표에서 증명 거절을 관측했고 정상 코드도 재증명·실행에 성공했습니다. [후속 검증 기록](../VALIDATION-guarded.md)을 참고합니다.
 
 이 모형은 버퍼의 수학적 오프셋과 길이만 다룹니다. 실제 포인터의 provenance, alias, 메모리 할당, 주소 매핑, 보안 권한 및 동시성은 추가 조건이 필요합니다.
 

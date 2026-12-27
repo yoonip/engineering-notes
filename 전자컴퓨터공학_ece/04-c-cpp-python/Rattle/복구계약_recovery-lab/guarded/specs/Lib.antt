@@ -1,0 +1,14 @@
+from Prim.Native.Nat use ℕ, ◌-◌
+from native.Bool use ltb
+from std.Bool use cond
+
+abbrev pub code : ℕ → ℕ → ℕ → ℕ → ℕ
+code active report requested bytes =
+    cond (ltb report active) 1
+    (cond (ltb active report) 1 (cond (ltb requested bytes) 2 0))
+
+abbrev pub remaining : ℕ → ℕ → ℕ → ℕ → ℕ
+remaining active report requested bytes =
+    cond (ltb report active) requested
+    (cond (ltb active report) requested
+    (cond (ltb requested bytes) requested (requested - bytes)))

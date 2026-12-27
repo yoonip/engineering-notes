@@ -1,0 +1,63 @@
+// Unlike the prior precondition-only completion example, these functions
+// accept arbitrary u16 values from a report. They return a status, not panic.
+// 0 = accepted; 1 = stale generation; 2 = length exceeds request.
+
+#[total]
+fn completion_code(active_epoch: u16, report_epoch: u16, requested: u16, bytes: u16) -> u8
+    ensures { result ≡ specs.code active_epoch report_epoch requested bytes }
+    ensures { result < 3 }
+{
+    if report_epoch < active_epoch {
+        1
+    } else if active_epoch < report_epoch {
+        1
+    } else if requested < bytes {
+        2
+    } else {
+        0
+    }
+}
+
+// A rejected report preserves all remaining bytes. Accepted reports subtract
+// only after both generation and length have been checked.
+#[total]
+fn remaining_after(active_epoch: u16, report_epoch: u16, requested: u16, bytes: u16) -> u16
+    ensures { result ≡ specs.remaining active_epoch report_epoch requested bytes }
+    ensures { result < requested + 1 }
+{
+    if report_epoch < active_epoch {
+        requested
+    } else if active_epoch < report_epoch {
+        requested
+    } else if requested < bytes {
+        requested
+    } else {
+        requested - bytes
+    }
+}
+
+#[total]
+fn apply_report(active_epoch: u16, report_epoch: u16, requested: u16, bytes: u16) -> (u8, u16)
+    ensures { result.0 ≡ specs.code active_epoch report_epoch requested bytes }
+    ensures { result.1 ≡ specs.remaining active_epoch report_epoch requested bytes }
+    ensures { result.1 < requested + 1 }
+{
+    (completion_code(active_epoch, report_epoch, requested, bytes),
+     remaining_after(active_epoch, report_epoch, requested, bytes))
+}
+
+#[total]
+fn main() -> u8 {
+    if apply_report(7, 7, 64, 32).0 == 0
+        && apply_report(7, 7, 64, 32).1 == 32
+        && apply_report(7, 6, 64, 32).0 == 1
+        && apply_report(7, 6, 64, 32).1 == 64
+        && apply_report(7, 8, 64, 32).0 == 1
+        && apply_report(7, 8, 64, 32).1 == 64
+        && apply_report(7, 7, 64, 65).0 == 2
+        && apply_report(7, 7, 64, 65).1 == 64
+        && apply_report(65535, 65535, 65535, 65535).1 == 0
+        && apply_report(0, 0, 0, 0).0 == 0
+        && apply_report(0, 1, 0, 1).0 == 1
+    { 0 } else { 1 }
+}

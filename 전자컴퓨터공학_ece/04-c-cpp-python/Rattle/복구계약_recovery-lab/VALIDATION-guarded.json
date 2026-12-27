@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-26",
+  "workflow_conclusion": "success",
+  "upstream_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "compiler_sha256": "f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0",
+  "compiler_provenance": "community prebuilt; not independently rebuilt",
+  "bazel": "9.3.1",
+  "targets": {
+    "ranges": {
+      "proof": "pass",
+      "runtime": "pass",
+      "comparisons": 8,
+      "mutant": "rejected at advance_window returns"
+    },
+    "guarded": {
+      "proof": "pass",
+      "runtime": "pass",
+      "comparisons": 11,
+      "mutant": "rejected at remaining_after returns"
+    }
+  },
+  "sha256": {
+    ".bazelversion": "ea5c03ac72d50565d704d4bb619237f8cdbd0f1f72f91c49762e66521e9a6126",
+    "MODULE.bazel": "a50599d900bc7916c1a69ff54392763eb6450ec0364e47f2992af108878fce2a",
+    "guarded/BUILD.bazel": "0639ba0c3d8776a37d48a678cc4d4b7380ef551f6fda05bad9c99a2cecf2cf9f",
+    "guarded/proofs/Lib.antt": "24e82b583806c68ea74ac941ecfc520565b0177c4fa8bf7edc2d8073eaa7659f",
+    "guarded/specs/Lib.antt": "4f9ff3e1b4fbe75d0ace8c9eee89b0f997b4d179e215ffee3eddedb85eb4b39c",
+    "guarded/src/main.rt": "a2e9dbf6754297729956612f7bf160688a3e547c324ec9d5ddab422597a90f74",
+    "ranges/BUILD.bazel": "ebef13845f6377c83028f38d102df7cb587ce169d30bdd042233984619a44fac",
+    "ranges/proofs/Lib.antt": "24e82b583806c68ea74ac941ecfc520565b0177c4fa8bf7edc2d8073eaa7659f",
+    "ranges/src/main.rt": "88129d80acfc7768907d2043a6dc7f7194dccf72a0ce03dc0049d467f7c6a431"
+  },
+  "scope": "pure reference models"
+}
