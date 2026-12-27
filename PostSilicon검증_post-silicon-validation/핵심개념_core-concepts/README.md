@@ -1,10 +1,10 @@
-# Post-Silicon Validation 핵심 개념 240 | Core Concepts
+# Post-Silicon Validation 핵심 개념 360 | Core Concepts
 
 보드 실습과 별도로 공부할 수 있는 독립 개념 학습 문서 모음입니다. 부팅부터 SoC 내부 구조, Linux, 고속 인터페이스, 신뢰성, 실리콘 특성 평가, 양산 시험 및 검증 방법론을 연결합니다.
 
 ## 사용 방법
 
-- 한 개념에 Markdown 문서 하나를 배정했습니다. 240개 문서는 모두 이 디렉터리 안에 있으며 개별 하위 디렉터리를 만들지 않았습니다.
+- 한 개념에 Markdown 문서 하나를 배정했습니다. 360개 문서는 모두 이 디렉터리 안에 있으며 개별 하위 디렉터리를 만들지 않았습니다.
 - 각 문서는 정의와 필요성, 구조 및 흐름도, 세 가지 가상 사례, 실무 검증 관점, 질문과 답, 관련 개념 및 참고 자료를 포함합니다.
 - 용어는 한국어 설명과 원문 기술 용어를 함께 표기합니다. 모든 수치·상황 예시는 개념 이해용이며 실제 장비 측정 또는 실험을 주장하지 않습니다.
 - 아래의 순번은 읽기 편의를 위한 것이며 중요도 순위가 아닙니다.
@@ -39,7 +39,21 @@ flowchart LR
 
 ## 학습 범위
 
-기초 68개와 심화·확장 172개를 동일한 단일 디렉터리에 보관합니다. 아래 문서들은 240개의 독립 개념 단위이며, 개념 예시 720개와 면접형 질문·답변 240개를 제공합니다. 이전 문서 번호(01~68)는 유지합니다. 심화 학습에서는 CPU/ARM(69~88), 부팅/Linux(89~108), DMA/DDR/AXI(109~128), PCIe/SerDes(129~148), 계측·특성·신뢰성(149~168), 검증·양산(169~188), 가속기·고급 시스템(189~200), 시스템 C(201~220), 주변장치·보안·안전(221~240)을 연결해 읽을 수 있습니다. 참고 링크는 추가 학습의 출발점이며 일부는 포괄적 공식 문서 페이지입니다. 각 외부 링크의 최신 유효성이나 모든 세부 규격을 독립적으로 재검증했다는 뜻은 아닙니다.
+기초 68개, 첫 심화·확장 172개, 추가 심화 120개를 동일한 단일 디렉터리에 보관합니다. 총 360개 독립 개념 단위, 개념 예시 1,080개와 면접형 질문·답변 360개입니다. 기존 01~240의 문서 번호와 본문은 유지합니다.
+
+241~360에서는 메모리·IOMMU·PCIe 자원 관리, 고속 신호와 계측, DDR·CPU·SoC 자원, 성능과 검증 설계, ASIC·제조·패키징, Linux 장치 접근과 펌웨어, 신뢰성·안전·현장 실패, 고급 인터커넥트와 AI 실행 구조를 확장합니다. 공식 규격·문서 일부를 대조했으며 참고 링크는 추가 학습의 출발점입니다. 모든 외부 링크나 규격의 전체 조항을 독립 검증했다는 뜻은 아닙니다.
+
+## 심화 연결 학습 경로
+
+| 문제 영역 | 읽기 경로 |
+| --- | --- |
+| 사용자 버퍼에서 장치까지 | [243](243-page-pinning.md) → [245](245-iommu-sva-ats-pri.md) → [246](246-dma-buf.md) → [247](247-pcie-p2p-dma.md) → [284](284-mmio-posted-ordering.md) |
+| 고속 링크 오류의 계층 구분 | [256](256-pcs-pma-phy.md) → [258](258-serdes-alignment.md) → [259](259-pam4-flit-fec.md) → [265](265-lane-margining.md) → [266](266-ber-burst-errors.md) |
+| 데이터 손상과 메모리 RAS | [271](271-ddr-timing-parameters.md) → [274](274-ddr5-ondie-ecc.md) → [275](275-chipkill-sparing-ppr.md) → [325](325-linux-memory-failure.md) → [340](340-end-to-end-protection.md) |
+| 성능과 로그의 정확한 해석 | [253](253-little-law.md) → [286](286-performance-counters-wrap.md) → [287](287-latency-distribution.md) → [288](288-coordinated-omission.md) → [291](291-clock-domain-timestamps.md) |
+| 설계에서 제조·현장 실패까지 | [301](301-asic-lifecycle.md) → [305](305-mmmc-ocv.md) → [312](312-semiconductor-defects.md) → [315](315-physical-failure-analysis.md) → [336](336-rma-field-returns.md) |
+| 제품 검증 설계와 판정 | [269](269-measurement-uncertainty.md) → [270](270-grr-measurement-system.md) → [296](296-combinatorial-testing.md) → [298](298-model-checking-vacuity.md) → [300](300-regression-result-statistics.md) |
+| 복합 SoC 및 가속기 분석 | [345](345-systems-concept-integration.md) → [346](346-axi-interconnect-bridges.md) → [350](350-hardware-firmware-abi.md) → [359](359-accelerator-double-buffering.md) → [360](360-ai-compiler-runtime.md) |
 
 ## 전체 목차
 
@@ -327,6 +341,150 @@ flowchart LR
 - [238. Memory RAS & Scrubbing — CE·UE·poison](238-ecc-scrubbing.md)
 - [239. QEMU Device Model — 가상 MMIO·IRQ](239-qemu-device-model.md)
 - [240. Accelerator Firmware & Runtime — queue·fence](240-accelerator-runtime-queues.md)
+
+### 시스템 메모리·IOMMU·PCIe 자원 관리
+
+- [241. NUMA — 메모리 locality](241-numa-memory.md)
+- [242. Huge Pages & THP — TLB reach](242-hugepages-thp.md)
+- [243. Page Pinning & GUP — DMA 버퍼 수명](243-page-pinning.md)
+- [244. CMA & Reserved Memory — 연속 메모리](244-cma-reserved-memory.md)
+- [245. SVA·ATS·PASID·PRI — 공유 주소 공간](245-iommu-sva-ats-pri.md)
+- [246. dma-buf & DMA Fence — 버퍼 공유](246-dma-buf.md)
+- [247. PCIe P2P DMA — 장치 간 직접 전송](247-pcie-p2p-dma.md)
+- [248. PCIe ACS & ARI — 격리와 function](248-pcie-acs-ari.md)
+- [249. PCIe Capability Discovery — 기능 탐색](249-pcie-capabilities.md)
+- [250. PCIe Switch·Redriver·Retimer — 연결과 신호](250-pcie-switch-retimer.md)
+- [251. Linux blk-mq — 다중 큐](251-block-mq.md)
+- [252. Asynchronous I/O & io_uring — 제출·완료](252-async-io-uring.md)
+- [253. Little's Law — 처리량·지연·큐](253-little-law.md)
+- [254. OS Latency & RTLA — IRQ와 thread 지연](254-rtla-latency.md)
+- [255. Memory Hotplug·Hotremove — 메모리 수명](255-memory-hotplug.md)
+
+### 고속 신호·전기적 계측·측정 신뢰성
+
+- [256. PCS·PMA·PHY — 링크 계층](256-pcs-pma-phy.md)
+- [257. Line Coding & Scrambling — 전송 인코딩](257-line-coding.md)
+- [258. Word Alignment & Lane Bonding — 레인 재결합](258-serdes-alignment.md)
+- [259. PAM4 & Flit/FEC — 오류 보호](259-pam4-flit-fec.md)
+- [260. PCIe Reference Clock & SSC — clocking](260-pcie-reference-clock.md)
+- [261. TDR — 반사와 임피던스](261-tdr-impedance.md)
+- [262. VNA & De-embedding — 기준면](262-vna-calibration.md)
+- [263. PDN Transient Response — ESR·ESL·공진](263-pdn-transient.md)
+- [264. IBIS·IBIS-AMI·SPICE — 채널 모델](264-channel-model-ibis.md)
+- [265. PCIe Lane Margining — 수신기 여유](265-lane-margining.md)
+- [266. Burst Errors & FEC Metrics — 상관 오류](266-ber-burst-errors.md)
+- [267. Differential Signaling — 차동·공통 모드](267-differential-signaling.md)
+- [268. EMI & EMC — 전자기 적합성](268-emi-emc.md)
+- [269. Measurement Uncertainty — 측정 불확도](269-measurement-uncertainty.md)
+- [270. Gage R&R — 반복성과 재현성](270-grr-measurement-system.md)
+
+### DDR·CPU·캐시·SoC 자원 심화
+
+- [271. DDR Timing — tRCD·tRP·tRAS·tRFC](271-ddr-timing-parameters.md)
+- [272. DRAM Address Mapping — channel·bank·row](272-dram-address-mapping.md)
+- [273. DRAM Refresh & Retention — 보존과 온도](273-dram-refresh-retention.md)
+- [274. On-Die ECC vs System ECC — 보호 경계](274-ddr5-ondie-ecc.md)
+- [275. Memory Sparing & Chipkill·PPR — 복구](275-chipkill-sparing-ppr.md)
+- [276. DRAM Disturbance & Rowhammer Defense — 방어 개념](276-memory-disturbance.md)
+- [277. TLB Shootdown — 주소 변환 동기화](277-tlb-shootdown.md)
+- [278. Page Fault & Copy-on-Write — fault 처리](278-page-fault-cow.md)
+- [279. Hardware Prefetch & Locality — 지연 숨기기](279-cache-prefetch.md)
+- [280. False Sharing — cache-line 경쟁](280-false-sharing-analysis.md)
+- [281. Arm NEON·SVE·SVE2 — SIMD](281-arm-neon-sve.md)
+- [282. CPU Feature Discovery — ID·HWCAP](282-arm-feature-discovery.md)
+- [283. Heterogeneous CPU & Topology — cluster](283-cpu-topology-heterogeneous.md)
+- [284. MMIO Ordering — posted write·readback](284-mmio-posted-ordering.md)
+- [285. Linux Clock·Reset·Regulator·GenPD — 자원 의존성](285-linux-resource-frameworks.md)
+
+### 성능 분석·시간 상관·검증 설계
+
+- [286. Hardware Counters — wrap·saturation](286-performance-counters-wrap.md)
+- [287. Latency Distribution — percentile·tail](287-latency-distribution.md)
+- [288. Coordinated Omission — 지연 측정 누락](288-coordinated-omission.md)
+- [289. Bandwidth Budget — 경로별 병목](289-bandwidth-bottleneck-model.md)
+- [290. Amdahl's & Gustafson's Law — 가속 한계](290-amdahl-gustafson.md)
+- [291. Timestamp Correlation — 시간 기준 정렬](291-clock-domain-timestamps.md)
+- [292. PTP & Hardware Timestamping — 시간 동기화](292-ptp-time-sync.md)
+- [293. Watchdog & Heartbeat Design — 진행성](293-watchdog-heartbeat.md)
+- [294. Transaction Identity & Epoch — 늦은 완료](294-transaction-identity-epoch.md)
+- [295. State-Based Testing — 상태·전이](295-test-sequence-model.md)
+- [296. Combinatorial Testing — pairwise·t-way](296-combinatorial-testing.md)
+- [297. Property-Based Testing — 불변식과 축소](297-property-based-testing.md)
+- [298. Formal Vacuity & Assumption Audit — 가정 검토](298-model-checking-vacuity.md)
+- [299. Failure Signature & Deduplication — 오류 분류](299-failure-signature-dedup.md)
+- [300. Regression Result Statistics — 분모와 재시험](300-regression-result-statistics.md)
+
+### ASIC 개발·물리 설계·제조·패키징
+
+- [301. ASIC Lifecycle — tape-out과 first silicon](301-asic-lifecycle.md)
+- [302. FPGA vs ASIC — prototype의 검증 경계](302-fpga-asic-differences.md)
+- [303. Logic Synthesis & LEC — 논리 동등성](303-logic-synthesis-lec.md)
+- [304. Physical Design — floorplan·CTS·routing](304-physical-design-flow.md)
+- [305. MMMC & OCV — timing mode·corner](305-mmmc-ocv.md)
+- [306. IR Drop & Electromigration — 전원망 제약](306-ir-drop-em.md)
+- [307. DRC·LVS·ERC — 물리 규칙과 연결](307-drc-lvs-erc.md)
+- [308. PDK·Liberty·LEF/DEF — 설계 데이터](308-pdk-library-models.md)
+- [309. Gate-Level Simulation & SDF — 지연 모델](309-post-layout-sdf.md)
+- [310. Pre-Silicon Emulation — 조기 통합 검증](310-rtl-emulation.md)
+- [311. FPGA Configuration & DFX — 재구성](311-fpga-partial-reconfiguration.md)
+- [312. Fabrication Defect & Process Variation — 결함과 변동](312-semiconductor-defects.md)
+- [313. Packaging & Interconnect — die·substrate](313-package-interconnect.md)
+- [314. Wafer Map & Binning — 제조 시험 데이터](314-wafer-map-binning.md)
+- [315. Physical Failure Analysis — 물리 원인](315-physical-failure-analysis.md)
+
+### Linux 장치 접근·펌웨어·시스템 통합
+
+- [316. VFS & Device Files — character·block](316-vfs-device-files.md)
+- [317. procfs·sysfs·debugfs·tracefs — 관측 인터페이스](317-procfs-sysfs-debugfs.md)
+- [318. UIO & VFIO — 사용자 공간 접근](318-uio-vfio.md)
+- [319. poll·epoll·eventfd — event notification](319-poll-epoll-eventfd.md)
+- [320. devres & Device Links — 자원 수명](320-devres-device-links.md)
+- [321. Linux Firmware Loader — image와 startup](321-firmware-loader.md)
+- [322. Remoteproc & RPMsg — 이종 코어 통신](322-remoteproc-rpmsg.md)
+- [323. Arm SCMI — 시스템 제어 firmware](323-scmi.md)
+- [324. ACPI APEI & CPER — 오류 record](324-apei-cper.md)
+- [325. Memory Failure & hwpoison — 오류 격리](325-linux-memory-failure.md)
+- [326. cgroups & Memory Pressure — 자원 제한](326-cgroups-memory-pressure.md)
+- [327. PID 1 & systemd — 서비스 준비](327-boot-root-service.md)
+- [328. Linux Permissions & Capabilities — 접근 제어](328-linux-permissions-capabilities.md)
+- [329. Dynamic Linking & Shared Libraries — ABI](329-dynamic-linking-library-abi.md)
+- [330. System Error Semantics — errno·부분 완료](330-io-error-codes.md)
+
+### 신뢰성 통계·안전·현장 실패 분석
+
+- [331. FIT·MTTF·MTBF·MTTR — failure와 복구](331-fit-mttf-mtbf.md)
+- [332. Arrhenius & Accelerated Life — 가속 모델](332-accelerated-life-models.md)
+- [333. Weibull & Censoring — 수명 분포](333-weibull-censoring.md)
+- [334. Cp·Cpk·Pp·Ppk — 공정 능력](334-process-capability.md)
+- [335. SPC & Control Charts — 관리 한계](335-spc-control-charts.md)
+- [336. RMA & Field Returns — 현장 실패](336-rma-field-returns.md)
+- [337. FMEA & Fault Tree Analysis — 원인 조합](337-fmea-fta.md)
+- [338. Diagnostic Coverage — 잠재·잔존 결함](338-diagnostic-coverage.md)
+- [339. Lockstep & Redundancy — 비교와 격리](339-lockstep-redundancy.md)
+- [340. End-to-End Data Protection — sequence·freshness](340-end-to-end-protection.md)
+- [341. Arm RAS Extensions — architecture error record](341-arm-ras-records.md)
+- [342. Devlink Health & Device Recovery — 상태와 복구](342-devlink-health.md)
+- [343. Rust Systems Programming & FFI — 소유권](343-rust-systems-ffi.md)
+- [344. C++ RAII & Atomics — 수명과 동시성](344-cpp-raii-atomics.md)
+- [345. Cross-Layer Diagnosis — 계층별 최초 실패](345-systems-concept-integration.md)
+
+### 고급 인터커넥트·장치 통합·AI 실행 구조
+
+- [346. AXI Interconnect & Bridges — 폭·주소 변환](346-axi-interconnect-bridges.md)
+- [347. AXI Exclusive & Atomic Transactions — 조건부 갱신](347-axi-exclusive-atomic.md)
+- [348. Interrupt Coalescing & Moderation — 완료 묶음](348-interrupt-coalescing.md)
+- [349. Register Specification — SVD·IP-XACT·SystemRDL](349-register-description-formats.md)
+- [350. Hardware–Firmware ABI — 버전과 호환성](350-hardware-firmware-abi.md)
+- [351. PCIe MPS·MRRS·Tags — 패킷 크기와 동시 읽기](351-pcie-mps-mrrs.md)
+- [352. PCIe Hotplug — 자원 수명](352-pcie-hotplug.md)
+- [353. CXL HDM Decoder — HPA·DPA·interleave](353-cxl-hdm-decoder.md)
+- [354. I3C — 동적 주소와 IBI](354-i3c.md)
+- [355. USB Type-C & PD — role·전력 협상](355-usb-typec-pd.md)
+- [356. USB SuperSpeed Link States — training과 절전](356-usb-link-states.md)
+- [357. SATA & AHCI — host controller](357-sata-ahci.md)
+- [358. SD/eMMC Tuning & RPMB — timing과 보호](358-sd-emmc-tuning-rpmb.md)
+- [359. Accelerator Double Buffering — 계산과 전송](359-accelerator-double-buffering.md)
+- [360. AI Compiler & Runtime — graph lowering·dispatch](360-ai-compiler-runtime.md)
 
 ## 다른 자료와 구분
 
