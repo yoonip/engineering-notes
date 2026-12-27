@@ -1,10 +1,10 @@
-# Post-Silicon Validation 핵심 개념 360 | Core Concepts
+# Post-Silicon Validation 핵심 개념 420 | Core Concepts
 
 보드 실습과 별도로 공부할 수 있는 독립 개념 학습 문서 모음입니다. 부팅부터 SoC 내부 구조, Linux, 고속 인터페이스, 신뢰성, 실리콘 특성 평가, 양산 시험 및 검증 방법론을 연결합니다.
 
 ## 사용 방법
 
-- 한 개념에 Markdown 문서 하나를 배정했습니다. 360개 문서는 모두 이 디렉터리 안에 있으며 개별 하위 디렉터리를 만들지 않았습니다.
+- 한 개념에 Markdown 문서 하나를 배정했습니다. 420개 문서는 모두 이 디렉터리 안에 있으며 개별 하위 디렉터리를 만들지 않았습니다.
 - 각 문서는 정의와 필요성, 구조 및 흐름도, 세 가지 가상 사례, 실무 검증 관점, 질문과 답, 관련 개념 및 참고 자료를 포함합니다.
 - 용어는 한국어 설명과 원문 기술 용어를 함께 표기합니다. 모든 수치·상황 예시는 개념 이해용이며 실제 장비 측정 또는 실험을 주장하지 않습니다.
 - 아래의 순번은 읽기 편의를 위한 것이며 중요도 순위가 아닙니다.
@@ -39,9 +39,9 @@ flowchart LR
 
 ## 학습 범위
 
-기초 68개, 첫 심화·확장 172개, 추가 심화 120개를 동일한 단일 디렉터리에 보관합니다. 총 360개 독립 개념 단위, 개념 예시 1,080개와 면접형 질문·답변 360개입니다. 기존 01~240의 문서 번호와 본문은 유지합니다.
+기초 68개, 첫 심화·확장 172개, 두 번째 심화 120개, 세 번째 심화 60개를 동일한 단일 디렉터리에 보관합니다. 총 420개의 독립 개념 문서, 개념 이해 사례 1,260개와 면접형 질문·답변 420개입니다. 기존 01~360의 번호와 본문은 유지합니다.
 
-241~360에서는 메모리·IOMMU·PCIe 자원 관리, 고속 신호와 계측, DDR·CPU·SoC 자원, 성능과 검증 설계, ASIC·제조·패키징, Linux 장치 접근과 펌웨어, 신뢰성·안전·현장 실패, 고급 인터커넥트와 AI 실행 구조를 확장합니다. 공식 규격·문서 일부를 대조했으며 참고 링크는 추가 학습의 출발점입니다. 모든 외부 링크나 규격의 전체 조항을 독립 검증했다는 뜻은 아닙니다.
+361~420에서는 디지털 회로 및 CDC 구현, 온칩 transaction과 PCIe 주소·ordering, 스토리지 및 산업 통신, Cortex-M/RTOS/Linux 내부 구조, RISC-V와 debug architecture, boot/power handoff 및 release 판단을 확장합니다. 공식 규격과 문서는 추가 학습의 출발점이며, 일부 공식 문서를 대조했습니다. 모든 외부 링크나 규격의 전체 조항을 독립적으로 재검증했다는 뜻은 아닙니다.
 
 ## 심화 연결 학습 경로
 
@@ -54,6 +54,16 @@ flowchart LR
 | 설계에서 제조·현장 실패까지 | [301](301-asic-lifecycle.md) → [305](305-mmmc-ocv.md) → [312](312-semiconductor-defects.md) → [315](315-physical-failure-analysis.md) → [336](336-rma-field-returns.md) |
 | 제품 검증 설계와 판정 | [269](269-measurement-uncertainty.md) → [270](270-grr-measurement-system.md) → [296](296-combinatorial-testing.md) → [298](298-model-checking-vacuity.md) → [300](300-regression-result-statistics.md) |
 | 복합 SoC 및 가속기 분석 | [345](345-systems-concept-integration.md) → [346](346-axi-interconnect-bridges.md) → [350](350-hardware-firmware-abi.md) → [359](359-accelerator-double-buffering.md) → [360](360-ai-compiler-runtime.md) |
+
+## 실무형 연결 학습 경로 (361~420)
+
+| 학습 목표 | 순서 |
+| --- | --- |
+| DDR/AXI를 digital logic까지 이해 | [361](361-cmos-inverter.md) → [363](363-flipflop-latch.md) → [366](366-async-fifo-gray.md) → [367](367-skid-buffer.md) → [371](371-ddr-burst-latency.md) → [372](372-axi-transaction-attributes.md) |
+| PCIe 초기화와 DMA 문제 분석 | [374](374-pcie-address-windows.md) → [375](375-pcie-ordering-attributes.md) → [376](376-pcie-byte-enables-rcb.md) → [407](407-dma-alignment-descriptors.md) → [408](408-pio-dma-comparison.md) |
+| Cortex-M firmware와 RTOS | [391](391-cortex-m-exception-return.md) → [393](393-vector-table-relocation.md) → [395](395-mcu-clock-tree.md) → [396](396-dma-request-mux.md) → [398](398-cortex-m7-dcache-dma.md) → [400](400-rtos-isr-queues.md) |
+| Linux device driver의 내부 동작 | [401](401-linux-irqdomain.md) → [402](402-seqcount-seqlock.md) → [403](403-linux-dmaengine.md) → [404](404-waitqueue-completion.md) → [405](405-linux-skb-data-path.md) |
+| ARM/RISC-V 시스템 비교와 검증 판단 | [409](409-arm-debug-dap.md) → [411](411-riscv-privilege-traps.md) → [412](412-riscv-sbi.md) → [413](413-riscv-interrupts.md) → [417](417-firmware-memory-handoff.md) → [418](418-risk-based-validation.md) → [420](420-release-readiness-evidence.md) |
 
 ## 전체 목차
 
@@ -485,6 +495,78 @@ flowchart LR
 - [358. SD/eMMC Tuning & RPMB — timing과 보호](358-sd-emmc-tuning-rpmb.md)
 - [359. Accelerator Double Buffering — 계산과 전송](359-accelerator-double-buffering.md)
 - [360. AI Compiler & Runtime — graph lowering·dispatch](360-ai-compiler-runtime.md)
+
+### 디지털 회로·CDC·온칩 통신의 내부 동작
+
+- [361. CMOS & Inverter — 논리 신호의 물리적 기반](361-cmos-inverter.md)
+- [362. Logic Levels & Noise Margin — VIH·VIL·VOH·VOL](362-logic-levels.md)
+- [363. Latch & Flip-Flop — 상태 저장](363-flipflop-latch.md)
+- [364. Combinational Hazards — glitch](364-glitch-combinational-hazards.md)
+- [365. Recovery & Removal Timing — reset timing](365-reset-timing.md)
+- [366. Asynchronous FIFO — Gray pointer](366-async-fifo-gray.md)
+- [367. Skid Buffer & Register Slice — READY와 timing](367-skid-buffer.md)
+- [368. Pulse Synchronization — CDC 이벤트 전달](368-pulse-clock-crossing.md)
+- [369. Clock Gating & Glitchless Mux — clock 제어](369-clock-gating-mux.md)
+- [370. SRAM Macro Ports — read-during-write](370-sram-ports.md)
+- [371. DRAM Burst & CAS Latency — 첫 응답과 burst](371-ddr-burst-latency.md)
+- [372. AXI AxCACHE·AxPROT·AxQOS — transaction 속성](372-axi-transaction-attributes.md)
+- [373. AMBA CHI — coherent fabric](373-chi-coherent-fabric.md)
+- [374. PCIe Inbound & Outbound Windows — 주소 변환](374-pcie-address-windows.md)
+- [375. PCIe Ordering Attributes — Relaxed Ordering·No Snoop](375-pcie-ordering-attributes.md)
+
+### PCIe·스토리지·주변장치·산업 통신 심화
+
+- [376. PCIe Byte Enable & RCB — 유효 byte와 completion](376-pcie-byte-enables-rcb.md)
+- [377. PCIe AtomicOps — atomic transaction](377-pcie-atomic-operations.md)
+- [378. Resizable BAR — aperture와 자원 배정](378-pcie-resizable-bar.md)
+- [379. PCI Power Management D-States — 장치 절전](379-pci-power-dstates.md)
+- [380. NVMe Admin & I/O Queues — 관리와 데이터 명령](380-nvme-admin-io-queues.md)
+- [381. NVMe Controller State & Reset — 초기화·재구성](381-nvme-controller-reset.md)
+- [382. NVMe SMART & Health Log — 오류·수명 기록](382-nvme-smart-health.md)
+- [383. UFS Architecture — UTP·UniPro·M-PHY](383-ufs-stack.md)
+- [384. I²C Electrical Timing — pull-up·rise time](384-i2c-pullup-timing.md)
+- [385. SPI Mode & Framing — CPOL·CPHA·CS](385-spi-mode-framing.md)
+- [386. SMBus & PMBus — 전원 관리 통신](386-smbus-pmbus.md)
+- [387. I²S & TDM — audio framing](387-i2s-tdm-audio.md)
+- [388. MIPI CSI-2 & DSI — camera·display](388-mipi-csi-dsi.md)
+- [389. TSN — 시간 민감 Ethernet](389-tsn-time-aware.md)
+- [390. CAN Error Confinement — 오류 상태·bus-off](390-can-error-confinement.md)
+
+### Cortex-M 펌웨어·RTOS·Linux 내부 구조
+
+- [391. Cortex-M Exception Entry & Return — EXC_RETURN](391-cortex-m-exception-return.md)
+- [392. Cortex-M SysTick·DWT — tick과 cycle counter](392-cortex-m-systick-dwt.md)
+- [393. Vector Table & VTOR — 예외 벡터](393-vector-table-relocation.md)
+- [394. GPIO Interrupt & Debounce — edge·bounce](394-gpio-exti-debounce.md)
+- [395. MCU Clock Tree — RCC·AHB/APB](395-mcu-clock-tree.md)
+- [396. DMA Request Routing & DMAMUX — peripheral request](396-dma-request-mux.md)
+- [397. UART Circular DMA & Idle Detection — 연속 수신](397-uart-dma-circular.md)
+- [398. Cortex-M7 Cache & DMA — cache line과 버퍼](398-cortex-m7-dcache-dma.md)
+- [399. Cortex-M FPU & Lazy Stacking — 문맥 저장](399-cortex-m-fpu-context.md)
+- [400. RTOS ISR-to-Task Handoff — 이벤트 전달](400-rtos-isr-queues.md)
+- [401. Linux irqdomain & IRQ Mapping — IRQ 번호](401-linux-irqdomain.md)
+- [402. Seqcount & Seqlock — 읽기 일관성](402-seqcount-seqlock.md)
+- [403. Linux DMAengine — channel·descriptor](403-linux-dmaengine.md)
+- [404. Linux Wait Queue & Completion — 대기·wakeup](404-waitqueue-completion.md)
+- [405. Linux sk_buff & Packet Path — 네트워크 버퍼](405-linux-skb-data-path.md)
+
+### 시스템 디버깅·RISC-V·부팅·검증 의사결정
+
+- [406. Socket Buffer & Flow Control — 소켓 backpressure](406-network-socket-buffer.md)
+- [407. DMA Alignment & Descriptor Layout — 정렬과 layout](407-dma-alignment-descriptors.md)
+- [408. PIO vs DMA — 전송 방식 비교](408-pio-dma-comparison.md)
+- [409. Arm Debug Access Port — DP·AP](409-arm-debug-dap.md)
+- [410. Breakpoint & Watchpoint — 관측 범위](410-debug-break-watchpoints.md)
+- [411. RISC-V Privilege & Traps — mode·CSR](411-riscv-privilege-traps.md)
+- [412. RISC-V SBI & OpenSBI — firmware 계약](412-riscv-sbi.md)
+- [413. RISC-V PLIC·AIA — 인터럽트 전달](413-riscv-interrupts.md)
+- [414. UEFI Secure Boot Policy — PK·KEK·db·dbx](414-uefi-secure-boot-policy.md)
+- [415. ACPI S·C·P·D States — 전력 상태 계층](415-acpi-power-states.md)
+- [416. Memory Reclaim & Swap — 자원 압박과 지연](416-linux-reclaim-swap.md)
+- [417. Firmware Memory Handoff — memory map 전달](417-firmware-memory-handoff.md)
+- [418. Risk-Based Validation — 검증 우선순위](418-risk-based-validation.md)
+- [419. Isolation & A/B Comparison — 가설 분리](419-isolation-test-design.md)
+- [420. Validation Release Readiness — 종료 기준과 증거](420-release-readiness-evidence.md)
 
 ## 다른 자료와 구분
 
