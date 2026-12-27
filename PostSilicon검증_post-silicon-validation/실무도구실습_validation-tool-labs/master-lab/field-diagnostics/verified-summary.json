@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-27",
+  "scope": "HOST_OFFLINE",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "gcc": "14.2.0",
+    "clang": "17.0.0",
+    "python": "3.13.5"
+  },
+  "batch": {
+    "status": "PASS",
+    "pass": 59,
+    "fail": 0,
+    "blocked": 0,
+    "compiler_configurations": 7,
+    "comparison_executions": 49,
+    "python_unit_tests": 35,
+    "manifest_verified": 136,
+    "manifest_total": 136
+  },
+  "cli": {
+    "input_type": "SYNTHETIC",
+    "successful_analysis_commands": 6,
+    "pci": {
+      "max_width": 2,
+      "current_width": 1,
+      "current_gtps": 2.5
+    },
+    "tlp": {
+      "operation": "MWr",
+      "header_dw": 4,
+      "length_dw": 2,
+      "address": "0x100002000"
+    },
+    "boot": {
+      "status": "FAIL",
+      "first_error": "handoff failed",
+      "time_us": 1000
+    },
+    "registers": {
+      "status": "FAIL",
+      "diff": "0x2"
+    },
+    "coverage": {
+      "status": "INCOMPLETE",
+      "required": 3,
+      "executed": 1,
+      "passed": 1
+    },
+    "dma": {
+      "status": "FAIL",
+      "B": {
+        "status": "PASS",
+        "latency_us": 4
+      },
+      "A": {
+        "status": "FAIL",
+        "latency_us": 12,
+        "issues": [
+          "SHORT_OR_LONG",
+          "DATA_MISMATCH",
+          "DEADLINE"
+        ]
+      }
+    }
+  },
+  "raw_report_sha256": "37f366fa991313fc7b638b52319ae13a0247b6f5ce1f43698ec293e2c87e1472",
+  "raw_manifest_sha256": "21dfd9d6a46868ec3005c178d730f870ae496512499972ef61c7574867766118",
+  "raw_report_and_binaries_published": false,
+  "physical_hardware_status": "NOT_RUN"
+}

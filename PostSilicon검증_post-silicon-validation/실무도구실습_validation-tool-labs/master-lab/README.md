@@ -18,6 +18,10 @@
 | [08. 보드별 실습 설계·면접 연결](08-board-plans.md) | STM32F767ZI, AX7015B, Nexys4 DDR, Pi4, ESP32와 호스트 | 실제 수행 여부 및 한계 |
 | [09. 실행 검증 기록](09-verified-results.md) | C/Python/CSV 원본과 실행 범위 | 실제 host 결과, 해시 |
 
+## 심화 실습: Field Diagnostics Lab
+
+[현장 실패 분석 실습실](field-diagnostics/README.md) — PCIe config/TLP, 부팅 checkpoint, register snapshot, DMA 거래·binary 비교, 시험계획 coverage 및 실제 GCC/Clang/Python 호스트 검증 기록. 기존 Master Lab과 독립 실행하며 실물 장비를 자동 제어하지 않는다.
+
 ## 바로 실행: 호스트 모델 전체
 
 필요한 환경은 GCC, Clang, Python 3이다. 새 Ubuntu 환경에서는 패키지 관리자의 설치 안내를 먼저 확인한다. 예: sudo apt install build-essential clang python3 git. 설치를 스크립트에 숨기지 않았다.
