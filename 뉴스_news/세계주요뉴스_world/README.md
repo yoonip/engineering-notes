@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-27 09:49 KST
+갱신: 2026-12-27 16:15 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -46,6 +46,18 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227003200071>) · 2026-12-27 05:21 KST · 작성·제공: 홍정규
 
+## 인도령 카슈미르 폭설로 눈사태·낙석…7명 사망
+
+> 인도 북부 인도령 카슈미르 지역에서 폭설에 따른 눈사태·낙석으로 7명이 숨지고 도로 차단과 항공편 운항 중...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227029000084>) · 2026-12-27 12:43 KST · 작성·제공: 박진형
+
+## \[쇼츠\] 쿠바 공격 임박?…코앞에 미군 자산 집결
+
+> \(서울=연합뉴스\) 미국이 쿠바를 조만간 타격할 수 있다는 관측 속에 미군 병력이 쿠바 주변으로 집결하면서 군사적 긴장감이 고조되고 있습니다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227041800704>) · 2026-12-27 15:29 KST · 작성·제공: 김건태
+
 ## 드라마 '해리 포터' 英서 270만명 시청…7년만에 HBO 최고 기록
 
 > 인기 소설을 원작으로 한 HBO 시리즈 '해리 포터와 마법사의 돌'이 영국에서 공개 첫날 큰 인기를 ...
@@ -61,6 +73,12 @@
 > 성탄절인 25일\(현지시간\) 브라질의 한 요양원에서 불이 나 최소 14명이 사망했다.
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227001400087>) · 2026-12-27 01:40 KST · 작성·제공: 송광호
+
+## 트럼프의 남미 우파연대 '흔들'…경제난·치안 악화에 민심 이반
+
+> 도널드 트럼프 미국 행정부와 연대하는 남미 우파 지도자들이 경제난과 치안 악화 속에 지지율 급락과 선거 부진 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261227038800009>) · 2026-12-27 15:06 KST · 작성·제공: 김아람
 
 ## 콩고민주공화국 에볼라 사망자 7천 명 넘어…무력 충돌로 방역 차질
 
@@ -90,9 +108,12 @@
 
 ## 다른 매체의 원문
 
+- [Serbia votes in presidential election in the wake of deadly factory blasts](<https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629>) · ABC News 미국
 - [Death toll in Congo's Ebola outbreak surpasses 7,000 people](<https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347>) · ABC News 미국
+- [Fire in a town in Japan's Hokkaido leaves at least two dead](<https://abcnews.com/International/wireStory/fire-town-japans-hokkaido-leaves-dead-missing-139192447>) · ABC News 미국
 - [Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba](<https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524>) · ABC News 미국
 - [A temporary Secretary-General to lead the U.N. at the start of 2027](<https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027>) · NPR
+- [Israeli protest against new government turns violent as Eisenkot warns against incitement](<https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement>) · NPR
 - [Israeli fire kills at least 4 people in Gaza, and other Mideast news](<https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news>) · NPR
 - [UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list](<https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list>) · NPR
 - [Fire in a Brazilian retirement home kills 14 people](<https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393>) · ABC News 미국

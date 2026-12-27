@@ -1,8 +1,14 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-27 09:49 KST
+갱신: 2026-12-27 16:15 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
+
+## 중고생 '조희대 탄핵규탄' 교복행진 국회 집결
+
+> 조희대 대법원장 탄핵소추에 반발하는 대학생들의 집회가 잇따르는 가운데, 오늘은 중고등학생들도 거리로 나섰습니다.'
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008911180&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 15:01 KST · 작성·제공: ship@sbs.co.kr\(배성재\)
 
 ## "입장 밝혀라"…"세종은 왜?" 이 대통령 '한은 이전' 반문
 
@@ -16,6 +22,10 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910763&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 07:11 KST · 작성·제공: yeah@sbs.co.kr\(박예린\)
 
+## 삼성·SK 반도체학과 합격하고도 안 갔다…수험생들 어디로
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910961&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 15:01 KST · 작성·제공: rousily@sbs.co.kr\(정경윤\)
+
 ## 디지스트 학생총회서 대법원장 탄핵소추 규탄 결의안 가결
 
 > 대구경북과학기술원\(DGIST\) 학생들이 27일 긴급 총회를 열어 국회의 조희대 대법원장 탄핵소추를 규탄하는 결...
@@ -27,6 +37,22 @@
 > 사흘 전, 헌법재판소는 이미 확정된 법원 판결의 위헌 여부를 따지는 재판소원 사건에서 사상 첫 인용 결정을 내렸습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910584&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-26 23:01 KST · 작성·제공: yeah@sbs.co.kr\(박예린 기자\)
+
+## 교복 입은 중고생들 '曺탄핵 규탄'…여야 당사로 행진 후 해산\(종합\)
+
+> 대학생들이 조희대 대법원장 탄핵소추를 규탄하는 총궐기대회를 연 지 나흘 만인 27일 중고등학생들도 교복...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261227029751004>) · 2026-12-27 16:02 KST · 작성·제공: 김동한
+
+## 장동혁 도보투쟁, 오세훈 1인 시위, 한동훈 만민공동회…각개전투 여론전 지속
+
+> 국민의힘 장동혁 대표와 오세훈 서울시장, 무소속 한동훈 의원 등이 조희대 대법원장 탄핵소추와 관련해 개별 여론전을 지속하고 있다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261227/135271283/1>) · 2026-12-27 15:46 KST
+
+## 업무차 캄보디아 갔다가…인신매매 혐의로 구금된 공무원
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008911299&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 15:54 KST · 작성·제공: newsservice@sbs.co.kr\(김은진\)
 
 ## 경찰, ‘曺 탄핵 반대’ 중고생 교복행진에 기동대 200여 명 배치
 
@@ -45,6 +71,18 @@
 > 왜 또 비슷한 아픔이 반복되는가어제 방송된 SBS '그것이 알고 싶다'에서는 '나체 폭군과 죽음의 폰 체크 - 영도 동거녀 학대치사 사건'이라는 부제로 또다시 발생한 관계성 범죄를…
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008910864&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-27 09:03 KST · 작성·제공: newsservice@sbs.co.kr\(SBS\)
+
+## 국회 탄핵 대리인단 "조희대 파면 확신…3월 선고 충분히 가능"
+
+> 국회 조희대 대법원장 탄핵소추단과 법률대리인단은 탄핵심판 첫 변론준비기일을 이틀 앞둔 27일 국회에서 ...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261227041500001>) · 2026-12-27 15:27 KST · 작성·제공: 김정진
+
+## 장동혁 “중·고생까지 교복 입고 나서…어른들이 헌정질서 수호해야”
+
+> 국민의힘 장동혁 대표가 27일 조희대 대법원장 탄핵소추에 반대해 국회 앞에서 ‘교복 행진’에 나선 중·고등학생들을 언급하며 “어른들이 지켜내지 못한 대한민국의 헌정질서를 지키겠다고 학생들이 나섰다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261227/135271447/1>) · 2026-12-27 15:32 KST
 
 ## 동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택
 
@@ -68,11 +106,29 @@
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261227012200004>) · 2026-12-27 08:37 KST · 작성·제공: 이민영
 
+## 오세훈, 李 직격 “세상만사에 입장 내면서 유독 탄핵에만 침묵”
+
+> 오세훈 서울시장이 27일 조희대 대법원장 탄핵소추를 둘러싼 논란이 지속되는 가운데 침묵을 지키고 있는 이재명 대통령을 향해 “무책임하고 오만하다”며 거듭 입장 표명을 촉구했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261227/135271345/1>) · 2026-12-27 15:22 KST
+
+## 천안 반도체 검사공장 신축 현장서 노동자 2명 추락해 사망
+
+> 27일 오전 10시 44분께 충남 천안시 서북구 성환읍 한 반도체 검사공장 신축 현장에서 60대 A씨와 30대...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261227036800063>) · 2026-12-27 14:33 KST · 작성·제공: 김소연
+
 ## 동국대 10년 만에 학생총회…한파 속 1301명 모여 ‘曺탄핵 규탄’ 논의
 
 > 조희대 대법원장 탄핵소추 규탄 여부를 논의하기 위해 소집된 동국대 학생총회가 영하권 한파 속에서 2시간20분 만에 개회 정족수를 충족해 정식으로 개회됐다.
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261226/135269388/1>) · 2026-12-26 23:14 KST
+
+## 정점식 "與, 曺탄핵 취소 결의안 상정하면 필리버스터 철회"
+
+> 국민의힘 정점식 원내대표는 27일 더불어민주당을 향해 "조희대 대법원장 탄핵 취소 결의안을 상정한다면 ...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261227036100001>) · 2026-12-27 14:27 KST · 작성·제공: 이정현
 
 ## 체감온도 영하 20도 한파 속…동국대, 탄핵 규탄안 97.5% 결의
 
