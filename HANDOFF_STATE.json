@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "scope": "Full tracked engineering-notes repository at one pinned source commit; concept-focused Post-Silicon work",
+  "as_of": "2026-12-27",
+  "timezone": "Asia/Seoul",
+  "repository": "yoonip/engineering-notes",
+  "source_commit": "9ae023207c02103b9408749b5a851b006ac96860",
+  "source_tree": "f90534ca797d9620c3c547a7517b494c163a2771",
+  "export_branch": "handoff-post-silicon-20261227-9ae0232",
+  "main_modified": false,
+  "inventory": {
+    "original_tracked_files": 11519,
+    "original_git_blob_bytes": 155441871,
+    "post_silicon_files": 599,
+    "post_silicon_bytes": 3298342,
+    "concept_documents": 420,
+    "concept_index_files": 1,
+    "examples_per_document": 3,
+    "concept_examples": 1260,
+    "interview_qa": 420,
+    "export_only_files": 4,
+    "expected_export_tracked_files": 11523
+  },
+  "paths": {
+    "start": "START_HERE_POSTSILICON_KO.md",
+    "manifest": "HANDOFF_GIT_TREE.tsv",
+    "verifier": "VERIFY_HANDOFF.py",
+    "concept_dir": "PostSilicon검증_post-silicon-validation/핵심개념_core-concepts",
+    "concept_index": "PostSilicon검증_post-silicon-validation/핵심개념_core-concepts/README.md",
+    "post_index": "PostSilicon검증_post-silicon-validation/README.md",
+    "executable_labs": "PostSilicon검증_post-silicon-validation/실행형실습_executable-labs",
+    "original_results": "PostSilicon검증_post-silicon-validation/실행형실습_executable-labs/RESULTS.md",
+    "tool_labs": "PostSilicon검증_post-silicon-validation/실무도구실습_validation-tool-labs",
+    "master_lab": "PostSilicon검증_post-silicon-validation/실무도구실습_validation-tool-labs/master-lab",
+    "related_projects": "프로젝트_projects"
+  },
+  "history": [
+    {
+      "concept_count": null,
+      "commit": "68b29c53e28ff4879147e4e90d28006901eb056d",
+      "event": "Initial executable labs: 60-topic plan, C/Python, ARM compile and kernel build"
+    },
+    {
+      "concept_count": 68,
+      "commit": "afb270f6177ca7998d4d62c73df0b13eeb0cc57a"
+    },
+    {
+      "concept_count": 240,
+      "commit": "5d4ce49b418e51d50818e50683e6f19f6b63889f"
+    },
+    {
+      "concept_count": 360,
+      "commit": "407870cd36dc7313516c68a73ff413719a7054ec"
+    },
+    {
+      "concept_count": 420,
+      "commit": "09b6c153528f073c88d4b218d5b5dca2154e9ec3"
+    }
+  ],
+  "prior_executable_lab_evidence": {
+    "source": "RESULTS.md, prior recorded evidence; not rerun in export",
+    "date": "2026-12-25",
+    "host": "x86_64 Linux sandbox",
+    "gcc": "14.2.0",
+    "clang": "17.0.0",
+    "python": "3.13.5",
+    "c_groups_per_build": 12,
+    "c_build_variants": [
+      "GCC normal",
+      "Clang normal",
+      "GCC ASan/UBSan",
+      "Clang ASan/UBSan"
+    ],
+    "c_result": "PASS each",
+    "python_tests": 11,
+    "python_result": "PASS",
+    "arm_targets": [
+      "cortex-a9",
+      "cortex-a72",
+      "cortex-m7"
+    ],
+    "arm_status": "BUILD_PASS; target execution NOT_RUN",
+    "kernel_headers": "6.12.107+deb13-amd64",
+    "kernel_status": "BUILD_PASS; module load NOT_RUN",
+    "runner_exit": 0,
+    "physical_hardware": "NOT_RUN in this initial lab"
+  },
+  "completion": {
+    "concept_docs": "AUTHORED_420",
+    "concept_index": "420 unique concept links previously checked",
+    "original_360_document_blobs": "preserved in 420-topic commit",
+    "last_expansion_sample_documents_reviewed": 9,
+    "external_link_exhaustive_validation": "NOT_RUN",
+    "entire_technical_standard_review": "NOT_RUN",
+    "complete_zip_local_verification": "NOT_RUN; network restriction",
+    "export_verifier_fixture_test": "PASS: directory, scoped verification, Unicode ZIP, changed/missing content"
+  },
+  "integrity": {
+    "manifest_source_tree": "f90534ca797d9620c3c547a7517b494c163a2771",
+    "manifest_git_blob_sha1": "5612214b481e3889a78b4fab32bc658a8fdd0d7d",
+    "manifest_rows": 11519,
+    "verifier_git_blob_sha1": "bab98b53aa9f1e7a1d966cc06e9f69328dbc3b8d",
+    "verification": "byte size + Git blob SHA-1; does not verify mode, extra handoff files or functional correctness"
+  },
+  "constraints": [
+    "Keep one concept per Markdown file in the same concept directory; no per-topic folders.",
+    "Preserve original numbering and file paths 01-420; next new concept number 421.",
+    "No physical board operations unless separately requested and supported.",
+    "Korean explanations with English technical terms; concrete examples and diagrams.",
+    "Avoid duplicate topics, favor deepening existing high-priority concepts.",
+    "Distinguish source review, host model, build, simulation, emulation, FPGA hardware and target silicon.",
+    "Preserve raw available evidence; mark not-run/blocked; no automatic retry masking first failure.",
+    "Check current repository head and avoid overwriting concurrent updates or force-push.",
+    "No secrets, private device/customer data, or unverified upstream bug claims."
+  ],
+  "next_actions": [
+    "Verify downloaded source snapshot against manifest.",
+    "Audit high-priority concepts against official documentation and record revisions/sections.",
+    "Deepen existing core concepts with diagrams, annotated runnable host examples, boundaries and debug decisions.",
+    "Re-run only supported host tests and record results with artifact identity.",
+    "Add truly missing topics starting at 421; update single index and validate links."
+  ],
+  "exclusions": [
+    "Separate repositories and untracked/uncommitted PC, board or server files.",
+    "Unsaved/expired temporary runtime artifacts and logs.",
+    "Git history, Actions artifacts and issue discussions are not part of GitHub source ZIP; clone for Git history."
+  ]
+}
