@@ -15,6 +15,7 @@
 | 글 | 구체적으로 살펴볼 내용 |
 | --- | --- |
 | [Intel 2026년 말 기술 발표 심층 리뷰](인텔2026년말기술발표_intel-engineering-review-20261228.md) | D270, Diamond Rapids, 18A-P, EMIB, AI·HPC·vRAN 및 post-silicon qualification (2026-12-28) |
+| [NVIDIA GTC 2026 — Vera Rubin과 AI Factory 설계 리뷰](엔비디아GTC2026과베라루빈_엔지니어링리뷰_nvidia-gtc-dec2026.md) | 2026-12-28 기준 Rubin·Vera·HBM4·NVLink·이종 추론·Kyber Galaxy·SLT와 제품화 검증, 벤치마크 및 계산 코드. |
 | [RTX 5090과 GPU 비교](그래픽처리장치의성능과전력_gpu.md) | 렌더링·생성 프레임·CPU 병목·전력과 다른 제품 급의 비교 조건 |
 | [M5와 Snapdragon SoC](통합시스템칩의지속성능_soc.md) | 통합 메모리·앱 호환성·가속기·완제품의 지속 성능과 배터리 |
 | [GAA와 후면 전력 공급](게이트구조와후면전력공급_gaa-backside-power.md) | N2·18A의 적용 상태, 게이트 제어·전압 강하·공정 비교의 조건 |
