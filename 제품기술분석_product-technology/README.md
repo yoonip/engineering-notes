@@ -10,6 +10,8 @@
 
 추가 확장: Etherloop·TTPoE·Code Foundations·Vision/ISP·Octovalve·Unboxed/Gigacasting·V4·Powershare/태양광. [통합 목차](테슬라핵심기술통합연구_tesla-systems-engineering2026.md) · [확장 실험](tesla-extended-technology-lab.js) · [확장 결과](tesla-extended-technology-lab-results.json) · [80-case 추가 DVP&R](tesla-extended-technology-dvpr.csv). 신규 8편, 합성 assertion 72개 통과; 실제 제품 시험은 미실행.
 
+세 번째 심화 확장: Dojo D1, 구동모터·SiC, 섀시·회생제동, 인포테인먼트 22V-296 RCA, 충돌 안전, 배터리 소재 순환, NACS·UWB 무선충전. [통합 연구 목차](테슬라핵심기술통합연구_tesla-systems-engineering2026.md) · [추가 실험](tesla-deep-systems-lab.js) · [실행 결과](tesla-deep-systems-lab-results.json) · [70-case DVP&R](tesla-deep-systems-dvpr.csv). 신규 7편, 126개 교육용 assertion PASS. 실제 Tesla 제품 시험은 미실행.
+
 ## 분야별 목록
 
 | 분야 | 다루는 대상 |
