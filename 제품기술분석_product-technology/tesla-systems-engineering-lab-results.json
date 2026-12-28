@@ -1,0 +1,3254 @@
+{
+  "schema": "tesla-cross-system-education-v1",
+  "date": "2026-12-28",
+  "status": "local synthetic engineering calculations and assertions; no product validation",
+  "limitations": [
+    "No proprietary Tesla implementation, real vehicle, robot, battery, accelerator, factory or grid was tested.",
+    "Only Semi range/consumption/peak charge and Megablock nominal energy/power/RTE are taken from published product figures; all other workload parameters and model inputs are illustrative.",
+    "The roofline is an upper bound, memory count is an algorithmic model, fleet model has no road topology or charging, task probability assumes independent steps, thermal model is a first-order lumped example, storage cost ignores final SOC value, tariffs, degradation and actual control requirements."
+  ],
+  "silicon": {
+    "roof": [
+      {
+        "id": "baseline",
+        "peak_tops": 100,
+        "bw_GBps": 100,
+        "ridge_ops_per_byte": 1000,
+        "rows": [
+          {
+            "intensity": 10,
+            "attainable_tops": 1,
+            "bound": "memory"
+          },
+          {
+            "intensity": 100,
+            "attainable_tops": 10,
+            "bound": "memory"
+          },
+          {
+            "intensity": 500,
+            "attainable_tops": 50,
+            "bound": "memory"
+          },
+          {
+            "intensity": 1000,
+            "attainable_tops": 100,
+            "bound": "both"
+          },
+          {
+            "intensity": 2000,
+            "attainable_tops": 100,
+            "bound": "compute"
+          },
+          {
+            "intensity": 10000,
+            "attainable_tops": 100,
+            "bound": "compute"
+          }
+        ]
+      },
+      {
+        "id": "compute_10x_only",
+        "peak_tops": 1000,
+        "bw_GBps": 100,
+        "ridge_ops_per_byte": 10000,
+        "rows": [
+          {
+            "intensity": 10,
+            "attainable_tops": 1,
+            "bound": "memory"
+          },
+          {
+            "intensity": 100,
+            "attainable_tops": 10,
+            "bound": "memory"
+          },
+          {
+            "intensity": 500,
+            "attainable_tops": 50,
+            "bound": "memory"
+          },
+          {
+            "intensity": 1000,
+            "attainable_tops": 100,
+            "bound": "memory"
+          },
+          {
+            "intensity": 2000,
+            "attainable_tops": 200,
+            "bound": "memory"
+          },
+          {
+            "intensity": 10000,
+            "attainable_tops": 1000,
+            "bound": "both"
+          }
+        ]
+      },
+      {
+        "id": "compute_10x_bw_2x",
+        "peak_tops": 1000,
+        "bw_GBps": 200,
+        "ridge_ops_per_byte": 5000,
+        "rows": [
+          {
+            "intensity": 10,
+            "attainable_tops": 2,
+            "bound": "memory"
+          },
+          {
+            "intensity": 100,
+            "attainable_tops": 20,
+            "bound": "memory"
+          },
+          {
+            "intensity": 500,
+            "attainable_tops": 100,
+            "bound": "memory"
+          },
+          {
+            "intensity": 1000,
+            "attainable_tops": 200,
+            "bound": "memory"
+          },
+          {
+            "intensity": 2000,
+            "attainable_tops": 400,
+            "bound": "memory"
+          },
+          {
+            "intensity": 10000,
+            "attainable_tops": 1000,
+            "bound": "compute"
+          }
+        ]
+      },
+      {
+        "id": "compute_10x_bw_5x",
+        "peak_tops": 1000,
+        "bw_GBps": 500,
+        "ridge_ops_per_byte": 2000,
+        "rows": [
+          {
+            "intensity": 10,
+            "attainable_tops": 5,
+            "bound": "memory"
+          },
+          {
+            "intensity": 100,
+            "attainable_tops": 50,
+            "bound": "memory"
+          },
+          {
+            "intensity": 500,
+            "attainable_tops": 250,
+            "bound": "memory"
+          },
+          {
+            "intensity": 1000,
+            "attainable_tops": 500,
+            "bound": "memory"
+          },
+          {
+            "intensity": 2000,
+            "attainable_tops": 1000,
+            "bound": "both"
+          },
+          {
+            "intensity": 10000,
+            "attainable_tops": 1000,
+            "bound": "compute"
+          }
+        ]
+      }
+    ],
+    "matmul": {
+      "N": 64,
+      "naive_modeled_external_bytes": 540672,
+      "naive_ops_per_byte": 0.969697,
+      "tiled": [
+        {
+          "tile": 4,
+          "reference_equal": true,
+          "input_reads": 131072,
+          "output_writes": 4096,
+          "modeled_external_bytes": 147456,
+          "local_tile_bytes": 96,
+          "ops_per_byte": 3.555556
+        },
+        {
+          "tile": 8,
+          "reference_equal": true,
+          "input_reads": 65536,
+          "output_writes": 4096,
+          "modeled_external_bytes": 81920,
+          "local_tile_bytes": 384,
+          "ops_per_byte": 6.4
+        },
+        {
+          "tile": 16,
+          "reference_equal": true,
+          "input_reads": 32768,
+          "output_writes": 4096,
+          "modeled_external_bytes": 49152,
+          "local_tile_bytes": 1536,
+          "ops_per_byte": 10.666667
+        },
+        {
+          "tile": 32,
+          "reference_equal": true,
+          "input_reads": 16384,
+          "output_writes": 4096,
+          "modeled_external_bytes": 32768,
+          "local_tile_bytes": 6144,
+          "ops_per_byte": 16
+        }
+      ]
+    }
+  },
+  "fleet": {
+    "demand_pattern": "12h: regular 1-2 requests/min; 3h peak 2-3 requests/min",
+    "cases": [
+      {
+        "cars": 24,
+        "service_minutes": 20,
+        "requests": 1080,
+        "started": 864,
+        "unstarted_at_end": 216,
+        "peak_queue": 216,
+        "wait_p50_min": 60,
+        "wait_p95_min": 171,
+        "max_wait_min": 172,
+        "utilization_pct": 98.778935,
+        "started_fraction_pct": 80
+      },
+      {
+        "cars": 36,
+        "service_minutes": 20,
+        "requests": 1080,
+        "started": 1080,
+        "unstarted_at_end": 0,
+        "peak_queue": 81,
+        "wait_p50_min": 3,
+        "wait_p95_min": 40,
+        "max_wait_min": 44,
+        "utilization_pct": 82.445988,
+        "started_fraction_pct": 100
+      },
+      {
+        "cars": 48,
+        "service_minutes": 20,
+        "requests": 1080,
+        "started": 1080,
+        "unstarted_at_end": 0,
+        "peak_queue": 0,
+        "wait_p50_min": 0,
+        "wait_p95_min": 0,
+        "max_wait_min": 0,
+        "utilization_pct": 61.834491,
+        "started_fraction_pct": 100
+      },
+      {
+        "cars": 36,
+        "service_minutes": 16,
+        "requests": 1080,
+        "started": 1080,
+        "unstarted_at_end": 0,
+        "peak_queue": 0,
+        "wait_p50_min": 0,
+        "wait_p95_min": 0,
+        "max_wait_min": 0,
+        "utilization_pct": 66.111111,
+        "started_fraction_pct": 100
+      }
+    ]
+  },
+  "robotics": {
+    "series": [
+      {
+        "step_probability": 0.95,
+        "steps": 10,
+        "task_success_pct": 59.873694
+      },
+      {
+        "step_probability": 0.95,
+        "steps": 50,
+        "task_success_pct": 7.694498
+      },
+      {
+        "step_probability": 0.95,
+        "steps": 100,
+        "task_success_pct": 0.592053
+      },
+      {
+        "step_probability": 0.95,
+        "steps": 500,
+        "task_success_pct": 0
+      },
+      {
+        "step_probability": 0.99,
+        "steps": 10,
+        "task_success_pct": 90.438208
+      },
+      {
+        "step_probability": 0.99,
+        "steps": 50,
+        "task_success_pct": 60.500607
+      },
+      {
+        "step_probability": 0.99,
+        "steps": 100,
+        "task_success_pct": 36.603234
+      },
+      {
+        "step_probability": 0.99,
+        "steps": 500,
+        "task_success_pct": 0.657048
+      },
+      {
+        "step_probability": 0.999,
+        "steps": 10,
+        "task_success_pct": 99.004488
+      },
+      {
+        "step_probability": 0.999,
+        "steps": 50,
+        "task_success_pct": 95.120563
+      },
+      {
+        "step_probability": 0.999,
+        "steps": 100,
+        "task_success_pct": 90.479215
+      },
+      {
+        "step_probability": 0.999,
+        "steps": 500,
+        "task_success_pct": 60.637894
+      },
+      {
+        "step_probability": 0.9999,
+        "steps": 10,
+        "task_success_pct": 99.900045
+      },
+      {
+        "step_probability": 0.9999,
+        "steps": 50,
+        "task_success_pct": 99.501223
+      },
+      {
+        "step_probability": 0.9999,
+        "steps": 100,
+        "task_success_pct": 99.004934
+      },
+      {
+        "step_probability": 0.9999,
+        "steps": 500,
+        "task_success_pct": 95.122705
+      }
+    ],
+    "actuator": [
+      {
+        "duty": 0.25,
+        "thermal_resistance_K_per_W": 0.8,
+        "thermal_capacitance_J_per_K": 120,
+        "ambient_C": 25,
+        "loss_energy_Wh": 14,
+        "peak_C": 38.552396,
+        "final_C": 34.079618
+      },
+      {
+        "duty": 0.5,
+        "thermal_resistance_K_per_W": 0.8,
+        "thermal_capacitance_J_per_K": 120,
+        "ambient_C": 25,
+        "loss_energy_Wh": 26,
+        "peak_C": 48.775822,
+        "final_C": 42.824178
+      },
+      {
+        "duty": 0.75,
+        "thermal_resistance_K_per_W": 0.8,
+        "thermal_capacitance_J_per_K": 120,
+        "ambient_C": 25,
+        "loss_energy_Wh": 38,
+        "peak_C": 57.520382,
+        "final_C": 53.047604
+      },
+      {
+        "duty": 1,
+        "thermal_resistance_K_per_W": 0.8,
+        "thermal_capacitance_J_per_K": 120,
+        "ambient_C": 25,
+        "loss_energy_Wh": 50,
+        "peak_C": 65,
+        "final_C": 65
+      }
+    ]
+  },
+  "vehicle": {
+    "lowVoltage": [
+      {
+        "volts": 12,
+        "load_W": 600,
+        "current_A": 50,
+        "assumed_wire_loop_ohm": 0.02,
+        "wire_loss_W": 50,
+        "drop_V": 1
+      },
+      {
+        "volts": 24,
+        "load_W": 600,
+        "current_A": 25,
+        "assumed_wire_loop_ohm": 0.02,
+        "wire_loss_W": 12.5,
+        "drop_V": 0.5
+      },
+      {
+        "volts": 48,
+        "load_W": 600,
+        "current_A": 12.5,
+        "assumed_wire_loop_ohm": 0.02,
+        "wire_loss_W": 3.125,
+        "drop_V": 0.25
+      }
+    ],
+    "semi": {
+      "public_range_mi": 500,
+      "public_kwh_per_mi": 1.7,
+      "public_peak_charge_MW": 1.2,
+      "implied_trip_energy_kwh": 850,
+      "illustrative_60pct_energy_kwh": 510,
+      "ideal_min_at_peak_min": 25.5,
+      "required_average_MW_for_30min": 1.02
+    }
+  },
+  "energy": {
+    "assumptions": {
+      "E_MWh": 9.4,
+      "P_MW": 4.7,
+      "RTE": 0.91,
+      "reserve_fraction": 0.2,
+      "interval_h": 0.25,
+      "synthetic_grid_prices": true
+    },
+    "cases": [
+      {
+        "policy": "none",
+        "initial_SOC_MWh": 4.7,
+        "final_SOC_MWh": 4.7,
+        "reserve_MWh": 1.8800000000000001,
+        "charged_MWh": 0,
+        "discharged_MWh": 0,
+        "loss_MWh": 0,
+        "min_SOC_MWh": 4.7,
+        "max_SOC_MWh": 4.7,
+        "peak_grid_import_MW": 6,
+        "grid_energy_cost_assumption_USD": 8820,
+        "balance_error_MWh": 0,
+        "trace": [
+          {
+            "h": 0,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 0.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 0.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 0.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 1,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 1.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 1.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 1.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 2,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 2.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 2.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 2.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 3,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 3.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 3.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 3.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 4,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 4.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 4.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 4.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 5.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 5.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 5.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 6,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 6.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 6.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 6.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 7,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 7.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 7.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 7.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 8,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 8.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 8.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 8.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 9,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 9.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 9.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 9.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 10,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 10.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 10.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 10.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 11,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 11.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 11.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 11.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 12,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 12.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 12.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 12.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 13,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 13.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 13.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 13.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 14,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 14.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 14.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 14.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 15,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 15.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 15.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 15.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 16,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 16.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 16.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 16.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 17,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 17.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 17.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 17.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 18,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 18.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 18.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 18.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 19,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 19.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 19.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 19.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 20,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 20.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 20.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 20.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 21,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 21.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 21.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 21.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 22,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 22.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 22.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 22.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 23,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 23.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 23.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          },
+          {
+            "h": 23.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 4.7
+          }
+        ]
+      },
+      {
+        "policy": "arbitrage_reserve",
+        "initial_SOC_MWh": 4.7,
+        "final_SOC_MWh": 1.88,
+        "reserve_MWh": 1.8800000000000001,
+        "charged_MWh": 4.926939,
+        "discharged_MWh": 7.173623,
+        "loss_MWh": 0.573316,
+        "min_SOC_MWh": 1.88,
+        "max_SOC_MWh": 9.4,
+        "peak_grid_import_MW": 7.7,
+        "grid_energy_cost_assumption_USD": 7725.825446,
+        "balance_error_MWh": 0,
+        "trace": [
+          {
+            "h": 0,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 4.7,
+            "discharge_MW": 0,
+            "grid_MW": 7.7,
+            "SOC_MWh": 5.820879
+          },
+          {
+            "h": 0.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 4.7,
+            "discharge_MW": 0,
+            "grid_MW": 7.7,
+            "SOC_MWh": 6.941757
+          },
+          {
+            "h": 0.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 4.7,
+            "discharge_MW": 0,
+            "grid_MW": 7.7,
+            "SOC_MWh": 8.062636
+          },
+          {
+            "h": 0.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 4.7,
+            "discharge_MW": 0,
+            "grid_MW": 7.7,
+            "SOC_MWh": 9.183514
+          },
+          {
+            "h": 1,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0.907755,
+            "discharge_MW": 0,
+            "grid_MW": 3.907755,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 1.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 1.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 1.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 2,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 2.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 2.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 2.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 3,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 3.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 3.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 3.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 4,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 4.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 4.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 4.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 5.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 5.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 5.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 6,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 6.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 6.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 6.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 7,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 7.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 7.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 7.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 8,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 8.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 8.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 8.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 9,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 9.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 9.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 9.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 10,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 10.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 10.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 10.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 11,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 11.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 11.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 11.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 12,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 12.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 12.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 12.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 13,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 13.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 13.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 13.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 14,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 14.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 14.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 14.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 15,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 15.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 15.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 15.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 16,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 16.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 16.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 16.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 17,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 4.7,
+            "grid_MW": 1.3,
+            "SOC_MWh": 8.168265
+          },
+          {
+            "h": 17.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 4.7,
+            "grid_MW": 1.3,
+            "SOC_MWh": 6.936531
+          },
+          {
+            "h": 17.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 4.7,
+            "grid_MW": 1.3,
+            "SOC_MWh": 5.704796
+          },
+          {
+            "h": 17.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 4.7,
+            "grid_MW": 1.3,
+            "SOC_MWh": 4.473061
+          },
+          {
+            "h": 18,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 4.7,
+            "grid_MW": 1.3,
+            "SOC_MWh": 3.241327
+          },
+          {
+            "h": 18.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 4.7,
+            "grid_MW": 1.3,
+            "SOC_MWh": 2.009592
+          },
+          {
+            "h": 18.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0.494491,
+            "grid_MW": 5.505509,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 18.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 19,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 19.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 19.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 19.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 20,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 20.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 20.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 20.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 21,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 21.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 21.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 21.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 22,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 22.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 22.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 22.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 23,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 23.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 23.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 23.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          }
+        ]
+      },
+      {
+        "policy": "peak_cap",
+        "initial_SOC_MWh": 4.7,
+        "final_SOC_MWh": 1.88,
+        "reserve_MWh": 1.8800000000000001,
+        "charged_MWh": 4.926939,
+        "discharged_MWh": 7.173623,
+        "loss_MWh": 0.573316,
+        "min_SOC_MWh": 1.88,
+        "max_SOC_MWh": 9.4,
+        "peak_grid_import_MW": 6,
+        "grid_energy_cost_assumption_USD": 7725.825446,
+        "balance_error_MWh": 0,
+        "trace": [
+          {
+            "h": 0,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 4.938485
+          },
+          {
+            "h": 0.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 5.17697
+          },
+          {
+            "h": 0.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 5.415454
+          },
+          {
+            "h": 0.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 5.653939
+          },
+          {
+            "h": 1,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 5.892424
+          },
+          {
+            "h": 1.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 6.130909
+          },
+          {
+            "h": 1.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 6.369394
+          },
+          {
+            "h": 1.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 6.607878
+          },
+          {
+            "h": 2,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 6.846363
+          },
+          {
+            "h": 2.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 7.084848
+          },
+          {
+            "h": 2.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 7.323333
+          },
+          {
+            "h": 2.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 7.561818
+          },
+          {
+            "h": 3,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 7.800302
+          },
+          {
+            "h": 3.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 8.038787
+          },
+          {
+            "h": 3.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 8.277272
+          },
+          {
+            "h": 3.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 8.515757
+          },
+          {
+            "h": 4,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 8.754242
+          },
+          {
+            "h": 4.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 8.992726
+          },
+          {
+            "h": 4.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 1,
+            "discharge_MW": 0,
+            "grid_MW": 4,
+            "SOC_MWh": 9.231211
+          },
+          {
+            "h": 4.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0.707755,
+            "discharge_MW": 0,
+            "grid_MW": 3.707755,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 5.25,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 5.5,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 5.75,
+            "price_assumption_per_MWh": 40,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 6,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 6.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 6.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 6.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 7,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 7.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 7.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 7.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 8,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 8.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 8.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 8.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 9,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 9.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 9.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 9.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 10,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 10.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 10.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 10.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 11,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 11.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 11.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 11.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 12,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 12.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 12.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 12.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 13,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 13.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 13.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 13.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 14,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 14.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 14.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 14.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 15,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 15.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 15.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 15.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 16,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 16.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 16.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 16.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 9.4
+          },
+          {
+            "h": 17,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 8.875858
+          },
+          {
+            "h": 17.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 8.351715
+          },
+          {
+            "h": 17.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 7.827573
+          },
+          {
+            "h": 17.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 7.30343
+          },
+          {
+            "h": 18,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 6.779288
+          },
+          {
+            "h": 18.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 6.255145
+          },
+          {
+            "h": 18.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 5.731003
+          },
+          {
+            "h": 18.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 5.206861
+          },
+          {
+            "h": 19,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 4.682718
+          },
+          {
+            "h": 19.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 4.158576
+          },
+          {
+            "h": 19.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 3.634433
+          },
+          {
+            "h": 19.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 3.110291
+          },
+          {
+            "h": 20,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 2.586149
+          },
+          {
+            "h": 20.25,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 2,
+            "grid_MW": 4,
+            "SOC_MWh": 2.062006
+          },
+          {
+            "h": 20.5,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0.694491,
+            "grid_MW": 5.305509,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 20.75,
+            "price_assumption_per_MWh": 180,
+            "load_MW": 6,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 6,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 21,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 21.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 21.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 21.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 22,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 22.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 22.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 22.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 23,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 23.25,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 23.5,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          },
+          {
+            "h": 23.75,
+            "price_assumption_per_MWh": 90,
+            "load_MW": 3,
+            "charge_MW": 0,
+            "discharge_MW": 0,
+            "grid_MW": 3,
+            "SOC_MWh": 1.88
+          }
+        ]
+      }
+    ]
+  },
+  "manufacturing": {
+    "cells": [
+      {
+        "format": "2170",
+        "volume_cm3": 24.245241,
+        "surface_cm2": 53.108624,
+        "surface_volume_per_mm": 0.219048
+      },
+      {
+        "format": "4680",
+        "volume_cm3": 132.952201,
+        "surface_cm2": 148.84866,
+        "surface_volume_per_mm": 0.111957
+      }
+    ],
+    "OEE": [
+      {
+        "availability": 0.8,
+        "performance": 0.85,
+        "quality": 0.95,
+        "OEE_pct": 64.6,
+        "hypothetical_good_units_per_1000_ideal_slots": 646
+      },
+      {
+        "availability": 0.8,
+        "performance": 0.85,
+        "quality": 0.99,
+        "OEE_pct": 67.32,
+        "hypothetical_good_units_per_1000_ideal_slots": 673.2
+      },
+      {
+        "availability": 0.8,
+        "performance": 0.95,
+        "quality": 0.95,
+        "OEE_pct": 72.2,
+        "hypothetical_good_units_per_1000_ideal_slots": 722
+      },
+      {
+        "availability": 0.8,
+        "performance": 0.95,
+        "quality": 0.99,
+        "OEE_pct": 75.24,
+        "hypothetical_good_units_per_1000_ideal_slots": 752.4
+      },
+      {
+        "availability": 0.9,
+        "performance": 0.85,
+        "quality": 0.95,
+        "OEE_pct": 72.675,
+        "hypothetical_good_units_per_1000_ideal_slots": 726.75
+      },
+      {
+        "availability": 0.9,
+        "performance": 0.85,
+        "quality": 0.99,
+        "OEE_pct": 75.735,
+        "hypothetical_good_units_per_1000_ideal_slots": 757.35
+      },
+      {
+        "availability": 0.9,
+        "performance": 0.95,
+        "quality": 0.95,
+        "OEE_pct": 81.225,
+        "hypothetical_good_units_per_1000_ideal_slots": 812.25
+      },
+      {
+        "availability": 0.9,
+        "performance": 0.95,
+        "quality": 0.99,
+        "OEE_pct": 84.645,
+        "hypothetical_good_units_per_1000_ideal_slots": 846.45
+      },
+      {
+        "availability": 0.95,
+        "performance": 0.85,
+        "quality": 0.95,
+        "OEE_pct": 76.7125,
+        "hypothetical_good_units_per_1000_ideal_slots": 767.125
+      },
+      {
+        "availability": 0.95,
+        "performance": 0.85,
+        "quality": 0.99,
+        "OEE_pct": 79.9425,
+        "hypothetical_good_units_per_1000_ideal_slots": 799.425
+      },
+      {
+        "availability": 0.95,
+        "performance": 0.95,
+        "quality": 0.95,
+        "OEE_pct": 85.7375,
+        "hypothetical_good_units_per_1000_ideal_slots": 857.375
+      },
+      {
+        "availability": 0.95,
+        "performance": 0.95,
+        "quality": 0.99,
+        "OEE_pct": 89.3475,
+        "hypothetical_good_units_per_1000_ideal_slots": 893.475
+      }
+    ]
+  },
+  "tests": {
+    "count": 69,
+    "passed": 69,
+    "labels": [
+      "roof baseline ai=10",
+      "roof baseline ai=100",
+      "roof baseline ai=500",
+      "roof baseline ai=1000",
+      "roof baseline ai=2000",
+      "roof baseline ai=10000",
+      "roof compute_10x_only ai=10",
+      "roof compute_10x_only ai=100",
+      "roof compute_10x_only ai=500",
+      "roof compute_10x_only ai=1000",
+      "roof compute_10x_only ai=2000",
+      "roof compute_10x_only ai=10000",
+      "roof compute_10x_bw_2x ai=10",
+      "roof compute_10x_bw_2x ai=100",
+      "roof compute_10x_bw_2x ai=500",
+      "roof compute_10x_bw_2x ai=1000",
+      "roof compute_10x_bw_2x ai=2000",
+      "roof compute_10x_bw_2x ai=10000",
+      "roof compute_10x_bw_5x ai=10",
+      "roof compute_10x_bw_5x ai=100",
+      "roof compute_10x_bw_5x ai=500",
+      "roof compute_10x_bw_5x ai=1000",
+      "roof compute_10x_bw_5x ai=2000",
+      "roof compute_10x_bw_5x ai=10000",
+      "10x peak alone leaves memory-bound example unchanged",
+      "5x bandwidth raises memory-bound roof to 50 TOPS",
+      "tiled matmul 4 matches golden",
+      "tiled memory accounting 4",
+      "tiled matmul 8 matches golden",
+      "tiled memory accounting 8",
+      "tiled matmul 16 matches golden",
+      "tiled memory accounting 16",
+      "tiled matmul 32 matches golden",
+      "tiled memory accounting 32",
+      "fleet accounting 24/20",
+      "fleet accounting 36/20",
+      "fleet accounting 48/20",
+      "fleet accounting 36/16",
+      "more fleet capacity reduces unmet requests in fixture",
+      "independent 100-step series calculation",
+      "thermal model bounded 0.25",
+      "thermal model bounded 0.5",
+      "thermal model bounded 0.75",
+      "thermal model bounded 1",
+      "actuator duty affects peak temperature in synthetic model",
+      "same load and resistance 12V/48V I2R ratio",
+      "Semi trip energy arithmetic",
+      "Semi ideal peak-power lower bound",
+      "storage energy conservation none",
+      "storage SOC bounds none",
+      "storage energy conservation arbitrage_reserve",
+      "storage SOC bounds arbitrage_reserve",
+      "storage energy conservation peak_cap",
+      "storage SOC bounds peak_cap",
+      "baseline synthetic load peak",
+      "peak cap limited by finite energy",
+      "4680 external geometric volume larger than 2170",
+      "OEE bounded by each factor 0.8/0.85/0.95",
+      "OEE bounded by each factor 0.8/0.85/0.99",
+      "OEE bounded by each factor 0.8/0.95/0.95",
+      "OEE bounded by each factor 0.8/0.95/0.99",
+      "OEE bounded by each factor 0.9/0.85/0.95",
+      "OEE bounded by each factor 0.9/0.85/0.99",
+      "OEE bounded by each factor 0.9/0.95/0.95",
+      "OEE bounded by each factor 0.9/0.95/0.99",
+      "OEE bounded by each factor 0.95/0.85/0.95",
+      "OEE bounded by each factor 0.95/0.85/0.99",
+      "OEE bounded by each factor 0.95/0.95/0.95",
+      "OEE bounded by each factor 0.95/0.95/0.99"
+    ]
+  }
+}
