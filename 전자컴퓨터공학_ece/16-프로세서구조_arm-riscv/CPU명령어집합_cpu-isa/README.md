@@ -120,6 +120,23 @@ CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 
 
 [시스템 명령 실제 CSV](system_words_observed.csv) · [synthetic exception model](exception_decode_model.mjs) · [Sv39 결과](sv39_walk_result.json). 46~53번 SVG 추가. Privileged assembly는 실제 조립/디스어셈블만 완료했다. Synthetic models do not access real privileged registers or OS page tables.
 
+## 7차 심화 확장 — 실제 페이지 권한·캐시·타이머·재현 자동화
+
+| 장 | 내용 |
+|---|---|
+| [30. Native 페이지 권한 시험](30-native-page-permission-validation.md) | mmap/mprotect, SIGSEGV/SEGV_ACCERR, 7개 시험 그룹 PASS |
+| [31. Cache·TLB 모델 및 실측](31-cache-tlb-model-and-native-measurement.md) | 40,960개 LRU 비교, 실제 4 KiB~16 MiB working-set 측정 |
+| [32. PMU·Timer·성능 evidence](32-pmu-timer-performance-evidence.md) | native timer measured, PMU BLOCKED, IPC/CPI 해석 |
+| [33. 재현용 검증 Workbench](33-reproducible-system-validation-workbench.md) | 실행한 batch, SHA-256 manifest, 구분된 상태 기록 |
+
+![Page permission validation](figures/54-native-page-permissions.svg)
+
+![Measured cache workload](figures/58-cache-host-measurement.svg)
+
+![Reproducible evidence](figures/61-validation-evidence-pipeline.svg)
+
+[실제 VM 로그](host_vm_result.txt) · [캐시 측정 CSV](host_cache_result.csv) · [PMU/타이머 로그](host_pmu_result.txt) · [실행 스크립트](run_isa_system_labs.sh). 54~61번 SVG 추가. Native Linux x86-64 evidence이며 실제 ARM/RISC-V 실물에서 실행하지 않았다. PMU는 환경에서 사용할 수 없어 BLOCKED로 유지했다.
+
 ## ISA를 한 문장으로
 
 ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.
@@ -140,7 +157,7 @@ flowchart TD
 
 - 호스트: GCC 14.2.0, C11, UBSan, 10 assertion 그룹 PASS.
 - 컴파일 및 ELF 분석: Clang 17.0.0, x86-64, AArch64 Armv8-A, Cortex-A9 A32, Cortex-M7 T32, RV64IMAC 모두 성공.
-- 교차 생성된 명령어는 llvm-objdump로 확인했다. 다른 아키텍처에서의 런타임 실행, 멀티코어 메모리 모델 시험 및 실물 칩 검증은 수행하지 않았다.
+- 초기 04장에서는 교차 생성된 명령어를 llvm-objdump로 확인했다. 이후 14·17·20·23~25·30~32장의 native host 실행과 별도 JS 모델을 확장했다. 다른 아키텍처의 실제 런타임 및 실물 칩 검증은 아직 수행하지 않았다.
 - 이 글은 교육용 독립 설명이며 특정 제조사의 정식 준수 인증이나 명령어 전체의 검증 보고서가 아니다. 구현·리비전·확장 및 OS ABI 차이는 각 대상의 원문 사양을 우선한다.
 
 ## 공식 자료 읽는 순서
@@ -165,4 +182,4 @@ flowchart TD
 
 ## English overview
 
-An ISA specifies architectural state, instruction encodings and semantics, exceptions, privileged behavior and memory ordering. These notes separate the architectural contract from microarchitectural choices, compare Arm A32/T32/A64, x86-64 and RISC-V, and turn requirements into validation experiments. Five compiler targets were successfully built and disassembled; only the native host assertions were executed. No physical target or complete conformance suite was tested.
+An ISA specifies architectural state, instruction encodings and semantics, exceptions, privileged behavior and memory ordering. These notes separate the architectural contract from microarchitectural choices, compare Arm A32/T32/A64, x86-64 and RISC-V, and turn requirements into validation experiments. Multiple compiler targets were built and disassembled; native x86-64 exercises and separately scoped educational models were executed. No physical target or complete conformance suite was tested.

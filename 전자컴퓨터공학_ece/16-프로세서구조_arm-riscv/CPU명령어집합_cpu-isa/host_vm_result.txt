@@ -1,0 +1,7 @@
+PASS RW boundaries: page_size=4096
+PASS read-only read
+PASS read-only write: SIGSEGV/SEGV_ACCERR in child
+PASS PROT_NONE read: SIGSEGV/SEGV_ACCERR in child
+PASS PROT_NONE write: SIGSEGV/SEGV_ACCERR in child
+PASS restored RW
+PASS unmap

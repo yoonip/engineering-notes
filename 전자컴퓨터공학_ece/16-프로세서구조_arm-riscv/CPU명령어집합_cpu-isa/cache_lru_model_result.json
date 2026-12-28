@@ -1,0 +1,160 @@
+{
+  "compared": 40960,
+  "configurations": 20,
+  "cases": [
+    {
+      "sets": 1,
+      "ways": 1,
+      "accesses": 2048,
+      "hits": 3,
+      "misses": 2045
+    },
+    {
+      "sets": 1,
+      "ways": 2,
+      "accesses": 2048,
+      "hits": 5,
+      "misses": 2043
+    },
+    {
+      "sets": 1,
+      "ways": 4,
+      "accesses": 2048,
+      "hits": 14,
+      "misses": 2034
+    },
+    {
+      "sets": 1,
+      "ways": 8,
+      "accesses": 2048,
+      "hits": 35,
+      "misses": 2013
+    },
+    {
+      "sets": 2,
+      "ways": 1,
+      "accesses": 2048,
+      "hits": 6,
+      "misses": 2042
+    },
+    {
+      "sets": 2,
+      "ways": 2,
+      "accesses": 2048,
+      "hits": 17,
+      "misses": 2031
+    },
+    {
+      "sets": 2,
+      "ways": 4,
+      "accesses": 2048,
+      "hits": 33,
+      "misses": 2015
+    },
+    {
+      "sets": 2,
+      "ways": 8,
+      "accesses": 2048,
+      "hits": 73,
+      "misses": 1975
+    },
+    {
+      "sets": 4,
+      "ways": 1,
+      "accesses": 2048,
+      "hits": 20,
+      "misses": 2028
+    },
+    {
+      "sets": 4,
+      "ways": 2,
+      "accesses": 2048,
+      "hits": 40,
+      "misses": 2008
+    },
+    {
+      "sets": 4,
+      "ways": 4,
+      "accesses": 2048,
+      "hits": 78,
+      "misses": 1970
+    },
+    {
+      "sets": 4,
+      "ways": 8,
+      "accesses": 2048,
+      "hits": 133,
+      "misses": 1915
+    },
+    {
+      "sets": 8,
+      "ways": 1,
+      "accesses": 2048,
+      "hits": 38,
+      "misses": 2010
+    },
+    {
+      "sets": 8,
+      "ways": 2,
+      "accesses": 2048,
+      "hits": 72,
+      "misses": 1976
+    },
+    {
+      "sets": 8,
+      "ways": 4,
+      "accesses": 2048,
+      "hits": 132,
+      "misses": 1916
+    },
+    {
+      "sets": 8,
+      "ways": 8,
+      "accesses": 2048,
+      "hits": 278,
+      "misses": 1770
+    },
+    {
+      "sets": 16,
+      "ways": 1,
+      "accesses": 2048,
+      "hits": 65,
+      "misses": 1983
+    },
+    {
+      "sets": 16,
+      "ways": 2,
+      "accesses": 2048,
+      "hits": 123,
+      "misses": 1925
+    },
+    {
+      "sets": 16,
+      "ways": 4,
+      "accesses": 2048,
+      "hits": 255,
+      "misses": 1793
+    },
+    {
+      "sets": 16,
+      "ways": 8,
+      "accesses": 2048,
+      "hits": 494,
+      "misses": 1554
+    }
+  ],
+  "conflict_example": {
+    "addresses": [
+      0,
+      64,
+      0,
+      64,
+      0,
+      64,
+      0,
+      64
+    ],
+    "direct_hits": 0,
+    "two_way_hits": 6
+  }
+}
