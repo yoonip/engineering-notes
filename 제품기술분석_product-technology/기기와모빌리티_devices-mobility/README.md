@@ -4,6 +4,12 @@
 
 | 글 | 비교할 내용 |
 | --- | --- |
+| [Tesla 구동모터·SiC 인버터](테슬라구동모터와SiC인버터_tesla-drive-unit2026.md) | PMSM·유도기·dq torque·전력 손실·Plaid carbon-wrapped rotor |
+| [Tesla 섀시·서스펜션·회생제동](테슬라섀시와서스펜션회생제동_tesla-chassis2026.md) | quarter-car 동역학·감쇠·회생 에너지·brake blending |
+| [Tesla Infotainment·CPU 과열 RCA](테슬라인포테인먼트와CPU과열RCA_tesla-cockpit-rca2026.md) | 실제 22V-296 리콜 조사·GPU/display timing·thermal sensitivity |
+| [Tesla 충돌 안전·탑승자 보호](테슬라충돌안전과탑승자보호_tesla-crashworthiness2026.md) | IIHS 2026 Model Y 평가·구조·restraint·품질 |
+| [Tesla 리튬 정제·소재 재활용](테슬라리튬정제와배터리재활용_tesla-circular-materials2026.md) | 물질수지·수거율·회수율·순도·closed-loop return |
+| [Tesla NACS·무선충전·UWB](테슬라NACS와무선충전UWB_tesla-wireless-charging2026.md) | SAE 표준·FCC 2026 waiver·WPT·energy accounting |
 | [Tesla Etherloop](테슬라Etherloop와차량네트워크_tesla-etherloop2026.md) | 차량용 Ethernet·zonal E/E·PHY·SI/PI·결정적 통신 |
 | [Tesla Octovalve·열관리](테슬라Octovalve와통합열관리_tesla-thermal2026.md) | 열펌프·COP·배터리 예열·통합 열 설계 |
 | [Tesla V4 Supercharger](테슬라V4슈퍼차저의전력배분_tesla-v4-charging2026.md) | 공유 캐비닛·전력 배분·충전 곡선·검증 |
