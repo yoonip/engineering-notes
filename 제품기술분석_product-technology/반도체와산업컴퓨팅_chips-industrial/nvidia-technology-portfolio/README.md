@@ -65,6 +65,54 @@ python3 platform_models.py
 
 각 항목의 원출처는 해당 심층 보고서에 링크했다.
 
+## 추가 심층 분석: 시스템·실리콘·데이터 엔지니어링 21–30
+
+| 분야 | 보고서 | 주요 분석 대상 |
+|---|---|---|
+| GPU microarchitecture | [21 GPU generations](21-gpu-architecture-generations.md) | Volta–Blackwell, SIMT, resource limits, occupancy, coalescing, async/TMA |
+| Linux driver | [22 GSP and open GPU kernel modules](22-linux-gpu-driver-gsp.md) | kernel vs user mode, GSP firmware, DRM, UVM, bring-up |
+| 메모리 | [23 Unified memory, HMM and ATS](23-unified-memory-hmm-ats.md) | UVA, mapping, migration, residency, synchronization |
+| 맞춤형 반도체 | [24 NVLink Fusion and Korean NPU](24-nvlink-fusion-custom-silicon-korea.md) | MGX, custom XPU, Rebellions R200/SKT, silicon-to-rack integration |
+| Scale-out network | [25 Quantum-X800 and SHARP](25-quantum-x800-infiniband-sharp.md) | InfiniBand 800G, port rate, bisection, collectives |
+| 성능 계측 | [26 Nsight and CUPTI](26-nsight-cupti-performance-methodology.md) | system timeline, profiling, counters, overlap, replay overhead |
+| AI 모델 서빙 | [27 Triton Inference Server](27-triton-inference-server-scheduling.md) | backend, model repository, dynamic batch, instance, SLO |
+| 데이터 파이프라인 | [28 NVIDIA DALI](28-dali-data-pipeline.md) | CPU/mixed/GPU, prefetch, layout, data correctness |
+| 산업 영상 검사 | [29 DeepStream and GStreamer](29-deepstream-video-analytics.md) | decoding, batching, product inspection, timestamps and metadata |
+| 이동통신 | [30 AI Aerial, cuPHY, cuMAC](30-aerial-ran-cuphy-cumac.md) | PHY/MAC boundary, numerology, QPSK/AWGN, real-time validation |
+
+### 실제 실행한 신규 교육 실험
+
+[deep_systems_models.py](deep_systems_models.py) · [DEEP_SYSTEMS_RUN_LOG.txt](DEEP_SYSTEMS_RUN_LOG.txt)
+
+```bash
+python3 deep_systems_models.py
+```
+
+Python 3 표준 라이브러리만 사용하는 CPU-only code. 2026-12-28 로컬 컨테이너에서 **14/14 unittest PASS**. Git blob SHA: c068de6eb762c34349969249d32b3c98eb8537f9. SHA-256: cbdd35533e660e87cebe627eafba6e26f6b3e9be1de4b3268f61c4bba0b67300. GitHub 업로드 코드와 로컬 실행 파일의 blob 일치 확인.
+
+| 실제 실행 결과 | 조건 및 해석 |
+|---|---|
+| 4 vs 32 sectors | 32-lane aligned contiguous vs 32-byte stride, 단순 sector count |
+| 4 resident blocks | 가상 SM resource constraints, 실제 occupancy 미측정 |
+| 2.310144 ms | 1024×4 KiB migration + 가정한 serial fault overhead |
+| 14.4 TB/s | 144×800 Gb/s one-direction nominal sum, bisection 아님 |
+| 8.0 ms | synthetic interval union; 10 ms duration 단순 합과 다름 |
+| [[3,2,1,0],[5]] ms | ideal batch formation wait, 실제 server latency 아님 |
+| 90 ms | 10 batches, ideal 4/6/8 ms pipeline |
+| 36.75 MiB | 64×224×224×3 FP32 tensor payload |
+| 0.25 ms | normal-CP nominal slot, μ=2 |
+| 7.95% / 2.3625% / 0.2225% | uncoded QPSK synthetic AWGN, Eb/N0=0/3/6 dB |
+
+실제 GPU, SDK, network switch, NPU, radio, commercial RAN, camera 및 driver build는 NOT_RUN. 보고서의 command 및 CUDA sample은 학습용이며 실물에서 검증했다고 주장하지 않는다. 실험 로그는 실행한 Python code에만 해당한다.
+
+### 신규 주요 공개 근거
+
+- NVIDIA·Rebellions·SK Telecom NVLink Fusion 협력: 2026-11-08 발표, R200 system deployment 목표 2028년. 현재 배치 완료로 분류하지 않는다. [공식 발표](https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion)
+- NVLink Fusion product page의 260 TB/s와 기존 Rubin 제품 표의 216 TB/s는 서로 다른 자료의 aggregate 표시값이다. 동일 SKU와 방향, configuration을 확인하기 전 직접 비교하지 않는다.
+- NVIDIA open GPU kernel modules 공개 repository의 확인 버전 620.85.02. Matching firmware/user-space release 필요; 전체 GPU stack이 open source라는 의미는 아니다.
+- CUDA 13.2.1 Unified/System Memory guide의 HMM·ATS 설명은 supported platform 기준이다. Windows/WSL 및 일부 Tegra 등의 제약을 분리한다.
+- Aerial release 26-2 문서는 공개 SDK 기술 자료이며 실제 상용 RAN의 성능을 검증한 것으로 보지 않는다.
+
 ## 기술 발표의 evidence ledger
 
 | 시점 | 사건 | 공개 자료에서 확인한 단계 |
