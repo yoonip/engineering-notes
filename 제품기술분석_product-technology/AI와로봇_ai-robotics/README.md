@@ -17,6 +17,7 @@
 
 | 글 | 살펴보는 차이 |
 | --- | --- |
+| [Tesla Vision·카메라·ISP](테슬라비전카메라ISP검증_tesla-vision-isp2026.md) | 광학·센서 SNR·노출·모션 블러·보정·실리콘 검증 |
 | [Tesla FSD·Robotaxi·Cybercab](테슬라FSD와로보택시시스템_tesla-autonomy2026.md) | E2E 모델, ODD, 서비스 운영, 규제와 fleet queue (2026-12-28) |
 | [Tesla Optimus 통합 설계](테슬라옵티머스의통합설계와검증_tesla-optimus-engineering2026.md) | 동역학·actuator·열·작업 신뢰도·초기 생산 및 검증 (2026-12-28) |
 | [Tesla Reality View — 실시간 생성과 실리콘 검증](테슬라리얼리티뷰의실시간생성과실리콘검증_tesla-reality-view2026.md) | FSD V15.2·UVE·MeanFlow·AI4/AI5, 12/27 AI 리더 발언, 84개 합성 assertion 및 42-case DVP&R. [실험 1](tesla-reality-view-lab.js) · [결과 1](tesla-reality-view-lab-results.json) · [실험 2](tesla-reality-view-evidence-lab.js) · [결과 2](tesla-reality-view-evidence-lab-results.json) · [검증계획](tesla-reality-view-dvpr.csv) |
