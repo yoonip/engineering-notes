@@ -43,8 +43,9 @@ function runRealityViewLab() {
       if(mode==="off")continue;
       const uiStart=shared?end:Math.max(t,uiFree);
       // A conservative bound on this model's UI service (13..22 + 16 stress + 12 burst).
+      // The periodic burst is known to this toy scheduler; real workload bounds need measurement.
       // This model assumes the bound is correct; no real scheduler guarantee follows.
-      const bound=22+(stress?16:0)+12;
+      const bound=22+(stress?16:0)+(k%37===0?12:0);
       if(mode==="guarded"&&uiStart+bound>(k+1)*T+1e-9){
         skipped++;
         if(partial.length){aborted++;partial=[];}
@@ -97,7 +98,8 @@ function runRealityViewLab() {
   assert(JSON.stringify(fixed.oldest_chunk_feature_age_ms)===JSON.stringify(late.oldest_chunk_feature_age_ms),"late tag does not remove oldest input age");
   assert(guarded.drive_deadline_misses===0,"bounded admission protects synthetic baseline in this trace");
   assert(guarded.skipped_ui_slices>0,"bounded admission sometimes defers visualization");
-  assert(guarded.displayed_new_fps<fixed.displayed_new_fps,"guarded policy trades frame coverage for isolation");
+  assert(guarded.displayed_new_fps>0 && guarded.displayed_new_fps<fixed.displayed_new_fps,"guarded policy retains some frame coverage while trading throughput for isolation");
+  assert(guarded.aborted_partial_chunks>0,"guarded policy records aborted chunks");
   for(const s of scenarios){
     assert(s.displayed_new_frames_in_window<=s.scheduled_frames,"display accounting "+s.mode+" "+s.conditioning);
     assert(s.accepted_ui_slices+s.skipped_ui_slices===(s.mode==="off"?0:N),"slice accounting "+s.mode+" "+s.conditioning);
@@ -148,6 +150,6 @@ function runRealityViewLab() {
   assert(externalMath.relative_drop_pct>18&&externalMath.relative_drop_pct<19,"reported median arithmetic");
   assert(geometry[2].offset_m[2].lateral_m>0.17&&geometry[2].offset_m[2].lateral_m<0.18,"projection example");
   assert(computeGrid.length===9,"compute sensitivity grid");
-  return {schema:"reality-view-educational-lab-v1",date:"2026-12-28",status:"synthetic assertions passed; not product validation",seed,assumptions:{ticks:N,feature_hz:18,display_hz:36,slices_per_chunk:4,frames_per_chunk:8,drive_deadline_ms:deadline,drive_ms:"22..29 plus 10 during periodic stress",ui_ms:"13..22 plus 16 during stress, plus 12 every 37 ticks",stress:"ticks 80..103 in each group of 120",percentile:"nearest rank",display:"ideal 36 Hz aligned slots, excludes frames beyond observation window",age:"reference UVE snapshot tag to display, NOT sensor-to-display or measured content age",guard:"admit only if known conservative synthetic bound fits before next tick",limitations:"no real model, rendering, SRAM/DRAM, power, hardware, vehicle, operating system, capture, real scheduler, or Tesla telemetry; late tag is not proof that information was incorporated"},scenarios,quantization,externalMath,geometry,computeGrid,tests:{count:tests.length,passed:tests.length,labels:tests}};
+  return {schema:"reality-view-educational-lab-v2",date:"2026-12-28",status:"synthetic assertions passed; not product validation",seed,assumptions:{ticks:N,feature_hz:18,display_hz:36,slices_per_chunk:4,frames_per_chunk:8,drive_deadline_ms:deadline,drive_ms:"22..29 plus 10 during periodic stress",ui_ms:"13..22 plus 16 during stress, plus 12 every 37 ticks",stress:"ticks 80..103 in each group of 120",percentile:"nearest rank",display:"ideal 36 Hz aligned slots, excludes frames beyond observation window",age:"reference UVE snapshot tag to display, NOT sensor-to-display or measured content age",guard:"admit only if a known mode-dependent synthetic bound (including the known periodic burst) fits before next tick",limitations:"no real model, rendering, SRAM/DRAM, power, hardware, vehicle, operating system, capture, real scheduler, or Tesla telemetry; late tag is not proof that information was incorporated"},scenarios,quantization,externalMath,geometry,computeGrid,tests:{count:tests.length,passed:tests.length,labels:tests}};
 }
 if (typeof module !== 'undefined') { module.exports = { runRealityViewLab }; if (require.main === module) console.log(JSON.stringify(runRealityViewLab(), null, 2)); }
