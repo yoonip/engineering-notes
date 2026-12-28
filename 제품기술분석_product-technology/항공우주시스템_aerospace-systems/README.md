@@ -9,6 +9,8 @@
 | [Starship V3 Flight 16 — 완전 재사용 기술 리더 리뷰](스타십V3완전재사용기술리뷰_starship-v3-flight16-engineering-review.md) | 시스템 아키텍처, V3 변경, 회수·재비행·검증 | F1~16, V3 항전·추진·TPS·FAA 조사·HLS·산업화·NASA 표준·품질·계측·통계 (52장 통합판, 2026-12-28) |
 | [Starship 공개 근거·산업 품질 실습 코드](starship-evidence-and-quality-lab.mjs) | 공개 사건 집계·가상 계측·제조·수명 데이터 | JavaScript V8 자체 시험 29 PASS; 실제 기체 성능 모델 아님 |
 | [Starlink](위성인터넷의용량과가입자속도_starlink2026.md) | 위상 배열, 저궤도 지연, PoP·DNS·CDN | V3 위성과 V5 단말, 사양과 독립 망 측정 |
+| [SpaceX 핵심 기술 포트폴리오](스페이스X핵심기술포트폴리오_spacex-technology-portfolio.md) | Falcon·Dragon·Starlink·Mobile·광통신·반도체·검증 | 43장 통합 기술 리더 리뷰, 2026-12-28 |
+| [SpaceX 공개 사양 및 통신 품질 실습 코드](spacex-portfolio-evidence-lab.mjs) | 공표 제원 산술·가상 전력/지연 데이터 | V8 자체 시험 28 PASS; 실물/네트워크 측정 아님 |
 | [항공 터보팬](항공터보팬의추력과정비_turbofan-engines.md) | 운동량 추력, 바이패스 유동, 팬과 터빈의 회전수 | LEAP·PW1100G, 인증·인도·정비 지시, 수소·전기 추진 |
 
 각 글에 원자료 링크, 기초 용어, 자체 계산과 확인 문제 세 개를 넣었습니다. SpaceX 등 제조사의 제품·임무 설명과 NASA 자료, DLR의 독립 분석, 대학 연구진의 망 측정, 전문 해설·직접 인터뷰의 역할을 구분합니다. 영상을 모두 시청하거나 실물을 시험한 것처럼 쓰지 않았으며 확인한 자료 형태를 본문에 밝힙니다.
