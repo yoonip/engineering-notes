@@ -1,0 +1,65 @@
+{
+  "classifications": {
+    "16-bit": 49152,
+    "32-bit": 14336,
+    "long-or-reserved": 2048
+  },
+  "cb_roundtrips": 4096,
+  "cj_roundtrips": 2048,
+  "known_linked_halfwords": [
+    {
+      "halfword": "0x451d",
+      "op": "C.LI",
+      "rd": 10,
+      "imm": 7
+    },
+    {
+      "halfword": "0x157d",
+      "op": "C.ADDI",
+      "rd": 10,
+      "imm": -1
+    },
+    {
+      "halfword": "0x454c",
+      "op": "C.LW",
+      "rs1": 10,
+      "reg": 11,
+      "offset": 12
+    },
+    {
+      "halfword": "0xc54c",
+      "op": "C.SW",
+      "rs1": 10,
+      "reg": 11,
+      "offset": 12
+    },
+    {
+      "halfword": "0x050e",
+      "op": "C.SLLI",
+      "rd": 10,
+      "shamt": 3
+    },
+    {
+      "halfword": "0xc509",
+      "op": "C.BEQZ",
+      "rs1": 10,
+      "offset": 10
+    },
+    {
+      "halfword": "0xc199",
+      "op": "C.BEQZ",
+      "rs1": 11,
+      "offset": 6
+    },
+    {
+      "halfword": "0xa009",
+      "op": "C.J",
+      "offset": 2
+    },
+    {
+      "halfword": "0x0001",
+      "op": "C.NOP"
+    }
+  ],
+  "scope": "RV32C selected forms only; prefix classification is not legality or complete length decoding"
+}

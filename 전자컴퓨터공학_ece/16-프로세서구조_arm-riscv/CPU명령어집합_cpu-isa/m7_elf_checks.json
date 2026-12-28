@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "vector_base_and_size": true,
+    "initial_msp": true,
+    "thumb_entry": true,
+    "entry_in_text": true,
+    "data_vma": true,
+    "data_lma": true,
+    "data_payload": true,
+    "data_bounds": true,
+    "bss_nobits": true,
+    "bss_bounds": true,
+    "stack_reservation": true,
+    "word_aligned_copy_ranges": true
+  },
+  "passed": 12,
+  "entry": "0x10000009",
+  "data_lma": "0x10000070",
+  "data_vma": "0x20000000",
+  "bss_vma": "0x20000004",
+  "scope": "synthetic ELF structure only; no execution"
+}

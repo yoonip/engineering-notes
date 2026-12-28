@@ -1,0 +1,7 @@
+target,abi,register_args,stack_args,text_bytes,registers,observed_sequence
+"x86-64","SysV AMD64","6","3","65","RDI RSI RDX RCX R8 R9","pushq / callq / incl"
+"A64","AAPCS64","8","1","60","W0-W7","str w9,[sp]; bl"
+"A9","AAPCS32","4","5","64","R0-R3","str/stmib; bl"
+"M7","AAPCS32","4","5","56","R0-R3","str/strd; bl"
+"RV32","ILP32","8","1","48","a0-a7","sw; auipc/jalr"
+"RV64","LP64","8","1","48","a0-a7","sd; auipc/jalr"

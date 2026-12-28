@@ -1,0 +1,7 @@
+target,text_bytes,popcount,clz,ctz,rotate
+"x86-64 baseline","140","software SWAR","BSR + zero check","F3 0F BC with zero check","ROL"
+"x86 optional","60","POPCNT","LZCNT","TZCNT","ROL"
+"A64","52","CNT + reduction","CLZ","RBIT + CLZ","ROR"
+"M7","64","software","CLZ","RBIT + CLZ","RORS"
+"RV64IMAC","240","software","software","software","shift/or"
+"RV64IMAC_Zbb","24","CPOPW","CLZW","CTZW","ROLW"
