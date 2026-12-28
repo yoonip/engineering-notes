@@ -2,6 +2,19 @@
 
 기준일: 2026-12-28 KST. [기존 676줄 종합 분석](../뉴럴링크2026LINK와BCI시스템검증_neuralink-link-engineering-review-20261228.md)을 확장하는 독립적인 엔지니어링 설계 리뷰다. 공개 연구, 회사 발표, 규제기관 문서, 자체 계산 및 합성 데이터 실험을 구분한다. 실제 Neuralink 장치를 계측하거나 인체·동물 실험을 하지 않았다. 아래 설계 검토 항목은 의료기기 구현·치료·이식 절차가 아니다.
 
+## 전문 기술 확장 자료 (2026-12-28)
+
+| 독립 기술 리뷰 | 주요 분석 |
+|---|---|
+| [R1·CONVOY 정밀 로봇 및 광학 계측](robotics-optics-motion.md) | 카메라, OCT, 좌표계, 모션, 운동학 및 검증 |
+| [Blindsight·VOICE 감각 및 음성 보철](sensory-vision-speech.md) | 시각·언어 인터페이스, 독립 논문, 기능 평가 |
+| [패키징·전원·무선 통신·재료 신뢰성](implant-packaging-power-reliability.md) | 밀봉, 유연 전극, 무선 전력, 열과 수명 |
+| [BCI 플랫폼 비교 및 신경 정보량](bci-platforms-neural-information.md) | 접근 방식, FDA 기록, 신경 차원성 및 확장 한계 |
+| [datarepo·멀티모달 데이터 인프라](datarepo-multimodal-infrastructure.md) | 데이터 카탈로그, 시간·버전·분모 관리, NWB와 DANDI |
+| [추가 정량 검증 코드](technology_metrics.cjs) · [결과 JSON](technology_metrics_results.json) | WER, 설명분산, 영상 데이터율, 가상 데이터 조인의 9개 오프라인 검사 |
+
+위 자료는 공개 기술 및 독립적인 분석이다. 실제 의료기기 구현이나 임상 시험 결과를 주장하지 않는다.
+
 ## 1. 2026년 발표에서 도출하는 개발 게이트
 
 | 증거 | 해석 | 다음 판단에 필요한 정보 |
