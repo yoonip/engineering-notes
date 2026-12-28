@@ -1,5 +1,9 @@
 # NVIDIA GTC Washington 2026: Vera Rubin과 AI Factory의 엔지니어링 설계 리뷰
 
+## NVIDIA 전체 기술 포트폴리오 확장
+
+[Vera Rubin을 넘어선 10개 분야 심층 기술 리뷰](nvidia-technology-portfolio/README.md) — RTX/DLSS 5, Isaac/GR00T, DRIVE, Omniverse/OpenUSD, CPO/DOCA, CUDA-Q, 과학·바이오 AI, TensorRT/Nemotron, DGX/RTX Spark, CUDA-X 산업 전문 라이브러리. 실제 실행한 Python 산술 모델과 10개 단위 테스트 포함.
+
 ## 후속 심층 기술 리뷰 (2026-12-28)
 
 기존 종합 리뷰에서 다음 세 개의 심층 리뷰와 독립 계산 실습으로 확장했다.
