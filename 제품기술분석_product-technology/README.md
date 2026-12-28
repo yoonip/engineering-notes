@@ -4,6 +4,10 @@
 
 반도체·컴퓨팅·AI·로봇·항공우주·방산·의료·에너지·물·통신·제조·보안·전력망·농업·식품의 제품과 시스템을 공개 자료로 분석합니다. 원리, 기술적 배경, 경쟁 방식, 공개 시험 자료와 적용 조건을 설명합니다. 표준·공급망·서비스·사업 모델과 도입·전환 비용도 함께 살펴봅니다. 각 글은 기초 용어, 가정을 밝힌 계산과 확인 문제를 다룹니다. 목차 기준일은 2026-10-21이며 자료 확인일·인용한 시험의 실시일·제품 판은 본문에 따로 표시합니다.
 
+## Tesla 핵심 기술 시스템 연구 (2026-12-28)
+
+[통합 기술 연구 목차](테슬라핵심기술통합연구_tesla-systems-engineering2026.md) — 자체 AI 칩, FSD·Robotaxi, Optimus, Cortex·Dojo, 차량 전장·Semi, 4680·LFP, Megapack·전력망을 기존 Reality View 연구와 연결합니다. [공통 실험](tesla-systems-engineering-lab.js) · [실행 결과](tesla-systems-engineering-lab-results.json) · [70-case DVP&R](tesla-systems-dvpr.csv). 제품 실측이 아닌 공개 자료 및 독립 합성 검증입니다.
+
 ## 분야별 목록
 
 | 분야 | 다루는 대상 |
