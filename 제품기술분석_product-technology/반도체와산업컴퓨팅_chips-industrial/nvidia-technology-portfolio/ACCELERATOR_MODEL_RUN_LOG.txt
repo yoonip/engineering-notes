@@ -1,0 +1,37 @@
+CPU-ONLY REFERENCE EXERCISES -- NOT NVIDIA PRODUCT MEASUREMENTS
+CNN cross-correlation: [[-4, -4], [-4, -4]]
+Tiled GEMM: [[4, 5], [10, 11]]
+Out-of-range delayed/current: 1 0
+Stable softmax: [0.090031, 0.244728, 0.665241]
+Exact kNN: [0, 2]
+Synthetic recall@4: 0.5
+Synthetic reciprocal rank: 0.3333333333333333
+zlib repeated: 4096 -> 31 B, CRC32=cb597eaf
+zlib random: 4096 -> 4107 B, CRC32=edab69ca
+Oscillator energy explicit/semi-implicit: 10479.577819 / 0.521321
+Poisson residual dx=.1/.05: 0.08090766 / 0.02027688
+RGB-to-BGR, padded rows: [3, 2, 1, 6, 5, 4]
+test_bad_stride (__main__.Tests.test_bad_stride) ... ok
+test_color_stride (__main__.Tests.test_color_stride) ... ok
+test_compress (__main__.Tests.test_compress) ... ok
+test_conv (__main__.Tests.test_conv) ... ok
+test_conv_bad (__main__.Tests.test_conv_bad) ... ok
+test_current (__main__.Tests.test_current) ... ok
+test_empty_payload (__main__.Tests.test_empty_payload) ... ok
+test_explicit_energy (__main__.Tests.test_explicit_energy) ... ok
+test_gemm (__main__.Tests.test_gemm) ... ok
+test_gemm_tail (__main__.Tests.test_gemm_tail) ... ok
+test_knn (__main__.Tests.test_knn) ... ok
+test_poisson_order (__main__.Tests.test_poisson_order) ... ok
+test_rank (__main__.Tests.test_rank) ... ok
+test_rank_miss (__main__.Tests.test_rank_miss) ... ok
+test_recall (__main__.Tests.test_recall) ... ok
+test_scaling (__main__.Tests.test_scaling) ... ok
+test_semi_energy (__main__.Tests.test_semi_energy) ... ok
+test_softmax (__main__.Tests.test_softmax) ... ok
+test_softmax_shift (__main__.Tests.test_softmax_shift) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.001s
+
+OK
