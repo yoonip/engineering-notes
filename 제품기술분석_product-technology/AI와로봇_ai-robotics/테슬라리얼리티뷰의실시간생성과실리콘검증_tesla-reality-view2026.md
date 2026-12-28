@@ -26,6 +26,8 @@ Reality View의 가장 중요한 혁신은 사실적인 화면 자체가 아니�
 - 7–10: 시간·메모리·AI4/AI5·실리콘 검증
 - 11–14: HMI·안전·데이터·통계·릴리스
 - 15–18: 경쟁 비교, 독립 실험, 조직 실행 계획, 면접 및 자료
+- 19–28: V15.2 외부 측정, 실제 실행한 scheduling/quantization lab, 계측·실리콘 검증
+- 29–38: 12/27 AI 리더 발언, 시간 동기·데이터 무결성·의미 신선도·신뢰도 실험 및 42-case DVP&R
 
 ## 1. 제품 타임라인과 용어
 
@@ -1134,6 +1136,462 @@ flowchart TD
 - 추가 의사결정: 실제 hardware/vehicle evidence 없이는 product validation 또는 safety release sign-off 불가.
 
 **Engineering leadership conclusion:** 표시 품질을 향상시키는 것과 차량의 현실 이해, 판단 및 제어 타이밍을 보장하는 것은 별도의 검증 의무다. 최신 외부 측정에서 화면 표시 지연은 개선된 것으로 보고되지만, 제품 신뢰성을 판단하려면 sensor-to-display freshness, semantic fidelity, shared-resource isolation, HMI understanding, independent safety evidence를 동시에 확보해야 한다.
+
+
+---
+
+# Part III. 검증 증거·시간 동기화·의미 정확성·제품 인터페이스 (2026-12-28 추가 개정)
+
+**추가 개정의 핵심:** 12/27 Tesla AI 책임자의 제품 목적 설명을 반영하고, 단순 성능 계산을 넘어서 시계 동기화, 데이터 무결성, 독립 ground truth, 공간 정밀도, 신뢰도 통계, DVP&R을 연결한다. 기존 1–28절 및 39개 assertion 실험은 보존하였다. 새 실험은 별도의 45개 assertion을 실행했다. 제품 실측과 안전 적합성 검증은 여전히 NOT RUN이다.
+
+| 신규 자료 | 역할 |
+| --- | --- |
+| [Evidence lab source](tesla-reality-view-evidence-lab.js) | 시간축·전송 무결성·의미 신선도·기하·통계의 독립 합성 실험 |
+| [Evidence lab results](tesla-reality-view-evidence-lab-results.json) | 실행 결과, 가정, 모든 assertion 이름 |
+| [DVP&R CSV](tesla-reality-view-dvpr.csv) | 42개 검증 계획: ID, 요구사항, 시험, 지표, 근거, 담당 역할, 제품 상태 |
+| [Prior scheduling/quantization lab](tesla-reality-view-lab.js) · [results](tesla-reality-view-lab-results.json) | 이전 개정 39개 assertion, 신규 실험과 별도 |
+
+## 29. 12/27 제품 리더의 설명: 왜 Reality View가 필요한가?
+
+Tesla AI 책임자 Ashok Elluswamy는 12월 27일 공개 글에서 무감독 운행을 가정해도 목적지에서 차량이 어디로 향하는지 탑승자가 이해하고 원하는 것을 전달할 수 있는 기능이 중요하다고 설명했다 [S35, S36]. Reality View를 이 문제에 대한 답으로 제시했다. 관련 팀 리드의 재게시도 확인했다 [S37]. 직접 X 원문을 열어 검증한 것은 아니며, 공개 미러와 보도를 대조했다.
+
+이 설명은 기존 1–28절의 화면 성능 분석을 보완한다. 시각화의 장기적 목적은 수동 운전에서 보이는 장면을 예쁘게 재현하는 것에 한정되지 않는다. 자동화된 시스템이 의도를 표현하고 탑승자의 의도를 받는 **bidirectional intent communication**이라는 제품 문제로 재해석할 수 있다.
+
+| 질문 | 단순 디스플레이의 관점 | 의도 인터페이스의 관점 |
+| --- | --- | --- |
+| 주요 산출물 | 주변 장면을 보여 주는 이미지 | 탑승자가 이해할 수 있는 현재 상태와 요청 결과 |
+| 중요한 정확성 | 이미지 외관 및 시점 | 공간·시간·목표·방향·승인 상태의 일관성 |
+| 대표 실패 | 흐릿함, 왜곡, frame drop | 다른 위치를 의도로 이해함, 승인 상태를 오해함 |
+| 적합한 검증 | visual quality + latency | ground truth, 의도 일치, 상태 이해, 취소/거부의 명확성 |
+| 제품 성공의 증거 | 화면의 품질 | 사용자가 올바르게 이해하고 검증된 요청을 전달하는지 |
+
+12월 26일 V15.2 릴리스 자료 [S38]와 12월 27일 표시 지연 보도 [S24]를 다시 확인했다. 409ms 중앙값은 외부의 한정된 표본에 대한 보고이며, 전체 fleet·차량 제어·HMI 이해도를 대표하지 않는다. 현재 감독형 FSD의 책임과 무감독 운행을 가정한 미래 제품 설계의 목표를 혼동하지 않는다.
+
+~~~mermaid
+flowchart LR
+  W[Physical surroundings] --> E[Observed / inferred state]
+  E --> R[Reality View]
+  R --> H[Human understands intent]
+  H --> I[User intent request]
+  I --> V[Independent validated intent interface]
+  V --> P[Approved plan and state]
+  P --> R
+  E --> V
+~~~
+
+개념적 관계도이다. Tesla 내부 인터페이스·상태 기계를 복원한 것이 아니다. 특히 화면의 출력은 독립 안전 검증의 대체물이 아니다.
+
+### 29.1 의도 인터페이스의 관측 가능성
+
+요청한 위치와 시스템이 이해한 위치, 승인된 목표의 차이를 별도로 평가할 필요가 있다.
+
+- 사람이 인식한 후보 위치(UX experiment에서 기록)
+- 사용자의 명시적 요청(좌표 또는 의미적 목표)
+- 시스템이 확인한 현재 후보
+- 독립 검증 후의 승인·거부 상태
+- 화면에 표시된 목표와 상태
+- 사용자 이해도 및 오류 원인
+
+동일한 상태를 화면·음성 등 여러 채널로 표현할 때 의미가 일치해야 한다. 이는 아키텍처 검토 원칙이며 실제 Tesla의 승인 알고리즘을 설명하지 않는다. 차량과의 통신·구동 코드·실차 조작은 이 연구 범위에서 제외한다.
+
+## 30. 실리콘 검증의 시작점: 분산된 시계를 하나의 시간축에 맞추기
+
+Sensor timestamp, ISP completion, accelerator scheduling, CPU monotonic time, display present는 서로 다른 clock domain에서 기록될 수 있다. timestamp 단위가 같더라도 원점, 주파수, reset epoch, 계측 위치가 다르면 단순한 뺄셈으로 end-to-end latency를 얻을 수 없다.
+
+### 30.1 Offset, frequency error, jitter의 차이
+
+reference time을 t, 장치 timestamp를 c라 할 때 단순화한 구간별 모델:
+
+$$c_e(t)=b_e+(1+\epsilon_e)(t-t_{0,e})+\eta(t)$$
+
+- b: clock offset.
+- epsilon: fractional frequency error. 100ppm은 10^-4, 300초 동안 30ms의 누적 차이를 만들 수 있다.
+- eta: timestamp noise/jitter. 실물에서는 oscillator wander, 온도, timestamp 위치, 전송 지연이 포함될 수 있다.
+- e: clock epoch. reset 또는 counter 재초기화 시 별도 모델이 필요하다.
+
+독립 reference anchor를 사용해 선형 변환 t_hat=a c + k를 맞춘다. anchor 샘플과 평가 샘플을 구분한다. 실제 802.1AS/gPTP 또는 IEEE 1588 구현은 이 선형 회귀보다 복잡하다. 네트워크 지연, 시각 기준점, 재동기화 및 오류 예산이 별도 요구사항이다 [S39]. Tesla가 특정 표준·토폴로지를 사용한다는 결론은 내리지 않는다.
+
+~~~mermaid
+flowchart TD
+  R[Independent reference clock] --> A[Camera A timestamp anchors]
+  R --> B[Camera B timestamp anchors]
+  A --> F[Fit by device and reset epoch]
+  B --> F
+  F --> H[Independent holdout event comparison]
+  H --> U[Uncertainty and residual report]
+  U --> M[Correlated pipeline latency trace]
+~~~
+
+### 30.2 실제 실행한 합성 시계 실험
+
+두 가상 장치와 두 epoch, 각각 30개 anchor와 300개 interstitial holdout으로 구성했다. anchor noise는 균등 분포 ±0.2ms, ppm 및 offset은 의도적으로 선택한 가상 값이다. 미래 anchor를 포함한 **오프라인 적합 결과**이고 온라인 동기 정확도는 아니다. 평가 timestamp에는 별도의 센서 지터를 추가하지 않았으므로 실제 시스템보다 유리한 조건이다.
+
+| Camera / epoch | 가정 ppm | 추정 ppm | anchors | holdout | Raw p99 ms | Offset-only p99 ms | 보정 p99 ms | 보정 max ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A/0 | 100 | 99.632 | 30 | 300 | 41.650 | 29.640 | 0.064 | 0.065 |
+| B/0 | -80 | -79.872 | 30 | 300 | 31.720 | 23.591 | 0.045 | 0.045 |
+| A/1 | 120 | 119.897 | 30 | 300 | 39.580 | 35.537 | 0.038 | 0.038 |
+| B/1 | -60 | -59.782 | 30 | 300 | 22.790 | 17.947 | 0.053 | 0.053 |
+
+~~~mermaid
+xychart-beta
+  title "Synthetic clock alignment error p99 (ms)"
+  x-axis ["A/0","B/0","A/1","B/1"]
+  y-axis "ms" 0 --> 45
+  bar [41.65,31.72,39.58,22.79]
+  bar [29.640,23.591,35.537,17.947]
+  bar [0.064,0.045,0.038,0.053]
+~~~
+
+Series 순서는 raw, offset-only, affine calibration이다. 작은 보정값은 이 축에서 거의 보이지 않을 수 있다. 실제 Tesla 동기 오차가 아니다.
+
+reset 이후 A 장치가 310,000ms에 기록한 가상 local timestamp는 10,005.2ms이다. 이전 epoch의 보정 모델을 적용하면 오차가 300007.861ms, 새 epoch를 적용하면 0.037ms이다. 이 반례는 clock_id뿐 아니라 epoch와 유효 구간을 추적해야 함을 보여 준다.
+
+### 30.3 시간 오차 예산과 계측 품질
+
+| 원인 | 검증 가능한 증거 | 주의 |
+| --- | --- | --- |
+| exposure timestamp 기준 | 광학 기준 이벤트 | 시작/중간/종료 중 어느 시점인지 정의 |
+| clock drift | 장시간 reference 비교 | 한 번의 offset 보정만으로 부족 |
+| reset / wrap | epoch, counter width, reset trace | 시간 역전이나 잘못된 구간 비교 방지 |
+| pipeline timestamp | 계측 위치와 event definition | enqueue, start, done을 구분 |
+| display scan-out | 물리 광학 reference와 present trace | compositor 완료가 화면 표시 완료는 아님 |
+| measurement uncertainty | 교정 이력, 반복 분포, 기준기 오차 | 독립 오차 합성 가정 명시 |
+
+예시: 100ppm의 독립 시계 차이를 60초 동안 보정하지 않으면 단순 drift 항은 6ms이다. 장면에서 상대 속도가 15m/s라면 6ms는 9cm의 상대 이동량에 해당한다. 실제 공간 인식 오차는 움직임 보정과 기하에 따라 달라지므로 별도 평가한다.
+
+## 31. DMA·메모리·프레임 무결성: 바이트와 의미를 분리하여 검증하기
+
+### 31.1 Producer-consumer 경계
+
+시각 특징 또는 영상이 producer에서 consumer로 이동할 때 data bytes, metadata, ownership 및 completion이 같은 generation을 가리켜야 한다. 시스템 설계 검토의 초점은 데이터 소유권이 언제 바뀌는가이다.
+
+~~~mermaid
+stateDiagram-v2
+  [*] --> Free
+  Free --> ProducerOwned: allocate generation
+  ProducerOwned --> Ready: complete data and publish metadata
+  Ready --> ConsumerOwned: validate generation
+  ConsumerOwned --> Free: consumption complete
+  ProducerOwned --> Invalid: abort or reset
+  Ready --> Invalid: incompatible or stale
+  Invalid --> Free: approved cleanup
+~~~
+
+이 상태 기계는 오프라인 교육용 개념 설계다. 실제 Tesla DMA queue 구현이나 레지스터를 의미하지 않는다.
+
+Linux의 일반 DMA 지침은 coherent mapping도 메모리 ordering 요구를 없애지 않는다고 설명한다 [S40, S41]. CPU producer/consumer의 일반적인 ring buffer에서는 적절한 acquire/release 및 인덱스 관리가 중요하다 [S42]. 실제 DMA 장치의 ordering, cache visibility, streaming mapping, MMIO 및 interrupt 계약은 플랫폼 드라이버와 하드웨어 명세에 따라 다르므로 CPU용 ring buffer 코드를 임의로 device DMA에 적용하지 않는다.
+
+| 구분 | 질문 | 확인 근거 |
+| --- | --- | --- |
+| Byte integrity | 동일 payload가 전달되었나? | reference bytes/CRC |
+| Metadata consistency | payload와 epoch/version/sequence가 일치하나? | canonical schema + trace |
+| Ownership | 누가 언제 buffer에 쓰고 읽을 수 있나? | approved driver/RTL/trace |
+| Visibility / ordering | completion 이후 실제 최신 bytes가 보이나? | platform-specific coherence tests |
+| Semantic fidelity | payload가 현실 상태를 올바르게 표현하나? | independent ground truth |
+
+### 31.2 실제 실행한 독립 무결성 시험
+
+가상 record 형식: 32-bit word 4개를 명시적 little-endian으로 직렬화한 CRC-32/ISO-HDLC, sequence, clock epoch, version, capture/display timestamps. CRC의 표준 check vector "123456789" -> 0xCBF43926도 확인하였다. 이 CRC는 **payload에만 적용되는 교육용 checksum**이다. 메타데이터 전체를 보호하는 무결성 프로토콜이나 인증 방식이 아니다.
+
+총 129,600개 local sequential records, 정상 129,470개, 한 가지 오류씩 넣은 130개 fixture. 36fps로 단순 환산한 레코드 개수는 1시간 분량이지만, record 내부 capture 간격은 교육용 25ms이고 실제 한 시간 동안 구동하거나 동시 DMA를 실행하지 않았다.
+
+| Fixture | Injected | Expected reason detected | Unexpected reason |
+| --- | ---: | ---: | ---: |
+| epoch | 19 | 19 | 0 |
+| version | 19 | 19 | 0 |
+| sequence | 19 | 19 | 0 |
+| crc | 19 | 19 | 0 |
+| payload_shape | 18 | 18 | 0 |
+| timestamp_order | 18 | 18 | 0 |
+| stale | 18 | 18 | 0 |
+
+- 검출 누락 0, 정상 record 오검출 0.
+- 각 fixture는 독립 expected sequence와 비교한다. 동시 다중 오류, 하드웨어 결함, 모든 bit pattern에 대한 coverage는 아니다.
+- 별도의 stream fixture에서는 도착 당시 gap 2, duplicate 1, reorder 1, 최종 누락 1을 확인했다. 도착 순간 gap과 실제 최종 누락을 구분해야 한다.
+- checksum이 정확해도 의미가 잘못된 payload를 만들 수 있는 반례가 통과했다. CRC만으로 현실 인식 정확도나 진위를 증명할 수 없다.
+
+~~~mermaid
+xychart-beta
+  title "Synthetic record validation: expected vs detected"
+  x-axis ["Epoch","Version","Sequence","CRC","Shape","Time","Stale"]
+  y-axis "count" 0 --> 20
+  bar [19,19,19,19,18,18,18]
+  bar [19,19,19,19,18,18,18]
+~~~
+
+### 31.3 Post-silicon bring-up에서 다음으로 필요한 실측
+
+제품 경로에서 검증하려면 승인된 개발 환경의 실제 producer/consumer, buffer lifetime, DMA completion, clock/reset, memory visibility 증거가 필요하다. 입력 pattern, ring index wrap, descriptor lifecycle, transfer size 및 alignment 경계, 동시 traffic, suspend/resume, error reporting, version change를 DVP&R에 연결한다. 모든 실제 hardware case는 NOT RUN이다.
+
+검증의 순서: offline functional reference -> 소프트웨어 단독 실행 -> 승인된 FPGA/SoC bench -> 실제 device driver/integration -> qualified PVT -> release review. 본 repo의 JS record 검사는 첫 단계에 해당한다. AX7015B의 일반 DMA/AXI 실습에 이러한 **검증 원칙**을 활용할 수 있지만 이번 결과를 보드 실측으로 기록하지 않는다.
+
+## 32. Timestamp 신선도와 실제 장면 신선도는 다르다
+
+### 32.1 독립 ground truth가 필요한 이유
+
+가장 중요한 반례: feature metadata의 timestamp가 더 최근 값이어도 생성 영상 속의 특정 객체는 이전 관측을 표현할 수 있다. 데이터가 빠르게 흐르는 것, 태그가 최신인 것, 장면이 실제로 최신인 것은 각각 다른 주장이다.
+
+~~~mermaid
+flowchart LR
+  GT[Independent event truth] --> CMP[Compare object state at display]
+  S[Old observation] --> G[Generated representation]
+  T[New metadata tag] --> G
+  G --> CMP
+  T --> A[Metadata age metric]
+  CMP --> F[Actual semantic delay metric]
+~~~
+
+### 32.2 실행 모델
+
+- 200초, 18Hz 가상 feature와 36Hz 표시 슬롯 총 7,200개.
+- 매 5초 구간에 1~3초 동안 존재하는 이진 가상 객체, 총 40회의 onset.
+- 표시 내용은 일정 지연을 둔 과거 feature의 객체 상태를 사용한다. 실제 렌더링·신경망·객체 인식은 하지 않는다.
+- 500ms와 400ms의 가정은 외부 지연 보도와 비슷한 규모의 설명용 입력일 뿐 Tesla 실측값을 재현하거나 예측한 것이 아니다.
+- 새로운 metadata tag만 200ms 기준으로 바꾸는 경우, 실제 내용은 기존 500ms 지연을 유지한다.
+- 별도 경우에는 각 객체 onset 후 첫 1초의 표시를 의도적으로 unavailable 처리한다.
+- unavailable은 실제로 객체가 없다는 뜻이 아니므로 UNKNOWN 상태로 세고, 조건부 recall에서 제외하더라도 coverage-adjusted recall에서는 누락된 positive 기회로 포함한다.
+
+### 32.3 실제 실행 결과
+
+| Case | Valid coverage | Actual source age p50 ms | Metadata age p50 ms | Onset response p50 ms | Conditional recall | Availability-adjusted recall | Longest unavailable ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 500ms content / old tag | 99.75% | 500.00 | 500.00 | 500.00 | 75.00% | 75.00% | 500.00 |
+| 500ms content / new tag | 99.75% | 500.00 | 222.22 | 500.00 | 75.00% | 75.00% | 500.00 |
+| 400ms content / new tag | 99.79% | 416.67 | 416.67 | 416.67 | 79.17% | 79.17% | 416.67 |
+| 500ms content / periodic gaps | 79.75% | 500.00 | 500.00 | 1000.00 | 100.00% | 50.00% | 1000.00 |
+
+~~~mermaid
+xychart-beta
+  title "Semantic freshness counterexample: p50 age in ms"
+  x-axis ["Baseline","Retag only","Newer source","Gaps"]
+  y-axis "ms" 0 --> 600
+  bar [500,500,416.667,500]
+  bar [500,222.222,416.667,500]
+~~~
+
+Series 순서: actual source age, metadata tag age. 단순 tag 교체는 metadata age를 500→222.22ms로 줄였으나 실제 content age와 onset response는 500ms로 그대로다. 반대로 관측 소스 지연 자체를 변경하면 이진 이벤트 응답이 개선된다. 두 경우를 같은 최적화로 평가해서는 안 된다.
+
+~~~mermaid
+xychart-beta
+  title "Conditional versus availability-adjusted recall (%)"
+  x-axis ["Baseline","Retag only","Newer source","Gaps"]
+  y-axis "percent" 0 --> 100
+  bar [75,75,79.167,100]
+  bar [75,75,79.167,50]
+~~~
+
+Series 순서: conditional recall, availability-adjusted recall. Gap case는 표시된 프레임만 보면 recall 100%지만, 전체 positive 기회를 포함하면 50%다. 오래된 화면이나 unavailable 상태를 평가 집합에서 제거하면 성능을 과대평가할 수 있다.
+
+### 32.4 Confusion accounting
+
+| Case | TP | FP | FN | TN | UNKNOWN | UNKNOWN positive | Events responded |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Baseline | 2160 | 720 | 720 | 3582 | 18 | 0 | 40/40 |
+| Retag only | 2160 | 720 | 720 | 3582 | 18 | 0 | 40/40 |
+| Newer content | 2280 | 600 | 600 | 3705 | 15 | 0 | 40/40 |
+| Periodic gaps | 1440 | 720 | 0 | 3582 | 1458 | 1440 | 40/40 |
+
+$$Recall_{conditional}=\frac{TP}{TP+FN},\qquad
+Recall_{availability}=\frac{TP}{TP+FN+U_+}$$
+
+여기서 U+는 truth가 positive이지만 해당 슬롯에 유효한 출력이 없었던 경우이다. 이 지표는 본 연구가 정의한 진단용 계산이다. 외부 표준 metric이나 Tesla 사내 metric으로 주장하지 않는다.
+
+### 32.5 실제 제품에서는 무엇을 추가해야 하나
+
+객체별 class/identity, emergence 및 disappearance latency, occlusion/reappearance, 위치·속도·heading error, hallucination duration, sign state, confidence/unknown 표시, 동작 가능 여부, scenario별 coverage. 영상 품질뿐 아니라 의미가 실제 세계와 일치하는지 독립적으로 검증하는 것이 목적이다.
+
+비교해야 할 데이터: synchronized ground truth event, feature lineage, rendered frame presentation, 실제 사용자 인터페이스의 상태. 실제 Tesla의 ground truth 자료는 확보하지 못하였다.
+
+## 33. 공간 정확도: 거리 추정과 카메라 기하의 비선형 오차
+
+가상의 두 카메라가 rectified stereo pinhole 구조라고 가정한다. focal length f=900px, baseline B=0.2m는 **설명용 가정**이며 Tesla 카메라 사양이 아니다. UVE가 이 알고리즘을 사용한다는 근거도 없다.
+
+$$Z=\frac{fB}{d},\qquad |\Delta Z|\approx \frac{Z^2}{fB}|\Delta d|$$
+
+정확한 구간은 disparity d에 ±δ를 적용하여 fB/(d+δ)와 fB/(d-δ)를 계산한다(d>δ인 경우). 먼 물체에서 작은 disparity 차이가 큰 거리 오차가 될 수 있다.
+
+| 실제 거리 m | 이상적 disparity px | ±0.25px 최악 오차 m | ±0.5px 최악 오차 m | ±1px 최악 오차 m |
+| ---: | ---: | ---: | ---: | ---: |
+| 2 | 90.00 | 0.0056 | 0.0112 | 0.0225 |
+| 5 | 36.00 | 0.0350 | 0.0704 | 0.1429 |
+| 10 | 18.00 | 0.1408 | 0.2857 | 0.5882 |
+| 20 | 9.00 | 0.5714 | 1.1765 | 2.5000 |
+| 40 | 4.50 | 2.3529 | 5.0000 | 11.4286 |
+| 60 | 3.00 | 5.4545 | 12.0000 | 30.0000 |
+
+~~~mermaid
+xychart-beta
+  title "Hypothetical stereo depth uncertainty (m)"
+  x-axis ["2m","5m","10m","20m","40m","60m"]
+  y-axis "worst absolute error" 0 --> 30
+  line [0.006,0.035,0.141,0.571,2.353,5.455]
+  line [0.011,0.070,0.286,1.176,5,12]
+  line [0.022,0.143,0.588,2.5,11.429,30]
+~~~
+
+Series 순서는 ±0.25px, ±0.5px, ±1px. 60m/±0.5px에서 선형 근사 10m, 정확한 최대 편차 12m로 차이가 난다. 오차가 작다는 가정의 범위를 벗어나면 선형식의 정확성이 떨어진다.
+
+실제 multi-camera neural representation에서는 baseline·intrinsics·extrinsics뿐 아니라 motion, occlusion, calibration revision, training distribution, temporal fusion, learned depth uncertainty 등을 분리해 평가해야 한다. 목표 위치 표시에서 가까운 장애물과 먼 객체는 각각 다른 metric과 범위가 필요하다.
+
+## 34. 신뢰도 통계: PASS가 많아도 위험이 0이라는 뜻은 아니다
+
+### 34.1 독립 이항 모델의 0-failure upper bound
+
+n개의 독립 동일분포 Bernoulli 시험에서 0 failures를 관측했다고 가정한다. 한쪽 95% 정확 상한은
+
+$$P(X=0\mid p)=(1-p)^n,\quad p_U=1-0.05^{1/n}$$
+
+이다. 작은 p에 대해서는 -ln(0.05)/n ≈ 2.996/n (rule of three). NIST exact binomial 계산 자료 [S43, S44]를 참고했다. 95% two-sided 구간의 upper bound는 alpha/2를 사용하므로 여기의 one-sided 결과와 다르다.
+
+| 가정한 독립 시험 수 | 0 failures 관측 시 95% 상한 ppm |
+| ---: | ---: |
+| 100 | 29513.050 |
+| 1,000 | 2991.250 |
+| 10,000 | 299.528 |
+| 100,000 | 29.957 |
+| 1,000,000 | 2.996 |
+
+역으로 원하는 upper bound p*를 충족하려면 0 failures 조건에서
+
+$$n\ge\left\lceil\frac{\ln(0.05)}{\ln(1-p^*)}\right\rceil$$
+
+| 가정한 목표 확률 | 최소 독립 무실패 시험 수 |
+| ---: | ---: |
+| 1e-3 | 2,995 |
+| 1e-4 | 29,956 |
+| 1e-5 | 299,572 |
+| 1e-6 | 2,995,731 |
+
+위 코드는 각 n이 목표를 만족하고 n-1은 만족하지 않는다는 것까지 assertion으로 확인했다.
+
+### 34.2 왜 이번 record 수를 fleet safety로 바꾸면 안 되는가
+
+129,600개의 레코드는 같은 코드, 같은 데이터 생성기, 한정된 fixture에 의해 생성된 합성 데이터이다. 독립적인 실제 주행 사건이 아니며, 오류 검출과 차량 안전은 다른 문제이다. 0 오검출이라는 결과를 이용해 자동차의 사고 확률이나 개입률에 대한 confidence bound를 제시할 수 없다.
+
+실제 release evidence는 사전에 정의된 event, exposure, ODD, 차량 및 버전, scenario slice, 환경, 클러스터 상관성, label 품질을 갖춰야 한다. 단위가 다른 frame·mile·trip·intervention을 섞지 않는다.
+
+## 35. 제품 검증의 구조화: 42개 DVP&R 계획
+
+[tesla-reality-view-dvpr.csv](tesla-reality-view-dvpr.csv)는 실제 제품의 기능·성능 요구와 비교할 수 있도록 작성한 **독립 제안 템플릿**이다. 행마다 ID, 요구사항, 시험 영역, 시나리오, 방법/근거, 지표, acceptance basis, 교육용 상태, 제안 담당 역할, Tesla product status를 기록했다.
+
+| 영역 | Case 수 | 핵심 질문 |
+| --- | ---: | --- |
+| Clock domains | 6 | 이벤트들이 동일한 시간축에서 비교되는가 |
+| Transport | 10 | 최신의 올바른 generation이 전달되는가 |
+| Semantic freshness | 6 | 의미와 실제 정보 나이는 검증되는가 |
+| Geometry | 4 | 좌표 및 공간 정확도를 확인할 수 있는가 |
+| Runtime | 5 | 제한된 연산·메모리·열에서 실시간 요구를 지키는가 |
+| Numerics | 2 | 가속기 수치 정확도와 오차를 설명할 수 있는가 |
+| HMI | 5 | 사용자와 시스템의 의도가 일치하는가 |
+| Reliability | 4 | 통계·복구·릴리스 근거를 확보했는가 |
+| **Total** | **42** | 제품 판정은 전부 NOT RUN |
+
+상태는 서로 구별한다.
+
+- PROPOSED: 시험 계획.
+- SIM PASS: 제한된 교육용 코드의 기대값 충족.
+- MEASURED: 실제 승인된 계측의 원시 증거 존재.
+- PRODUCT PASS: 승인된 요구사항과 시험 조건에 따른 리뷰 완료.
+- HOLD/NOT RUN: 근거가 부족하거나 아직 미실행.
+
+실제 프로젝트에서는 requirement ID의 revision, 환경 manifest, 실제 run ID, raw evidence hash, reviewer, residual risk를 추가해야 한다. 본 CSV에는 이를 실행한 사내 시험 결과가 없기 때문에 제품 상태를 임의로 PASS 처리하지 않았다.
+
+## 36. 설계 리더의 의사결정: 검증 순서와 release blocker
+
+~~~mermaid
+flowchart TD
+  A[Versioned product and intent requirements] --> B[Clock and data provenance evidence]
+  B --> C[Independent semantic and geometric evidence]
+  C --> D[Resource, timing, PVT evidence]
+  D --> E[HMI comprehension and safety review]
+  E --> F{All required evidence meets approved criteria?}
+  F -->|No / missing| H[Hold; investigate and retest]
+  F -->|Yes| G[Authorized release review]
+  H --> B
+~~~
+
+| Priority | 미해결 기술 질문 | 필요한 deliverable |
+| --- | --- | --- |
+| P0 | 주행 경로와 시각화의 자원 간섭이 요구사항 내인가 | independent timing/QoS/thermal trace |
+| P0 | 실제 물리 상태와 표시된 목표/상태가 일치하는가 | synchronized ground truth + HMI study |
+| P0 | clock epoch·calibration·buffer generation 일관성이 확보되는가 | versioned provenance + bench report |
+| P1 | 오래된 정보와 unavailable 상태를 사용자에게 구분해 주는가 | scenario-level freshness/coverage results |
+| P1 | 최적화 이후 numerics와 모델 의미 정확성이 유지되는가 | golden reference and independent semantic regression |
+| P1 | 낮은 품질·reset·OTA 후 정상 상태로 복귀하는가 | recovery state and release matrix |
+| P2 | UI 품질/전력/개발 비용을 어떻게 개선하는가 | performance-quality Pareto and evidence |
+
+P0는 본 연구가 제안하는 검증 우선순위이지 Tesla 내부 조직의 실제 결함이나 출시 중단 결정을 나타내지 않는다. 정확한 허용 기준과 safety 책임자 승인 없이 실제 제품 release 여부를 결론 내리지 않는다.
+
+### 36.1 직무별 evidence handoff
+
+| 역할 | 제공 자료 | 다음 팀에 전달하는 질문 |
+| --- | --- | --- |
+| Camera/ISP | timestamps, calibration, optical residual | UVE 입력의 정합성과 유효성은? |
+| AI/model | versioned tensors, semantic slice performance | 표현의 정확성·정보 lineage가 유지되는가? |
+| Silicon/firmware | cycles, stalls, clocks, DMA/CRC, PVT trace | 동일 workload의 tail latency는? |
+| Runtime/compiler | scheduling, allocation, kernel/precision report | resource isolation과 numerical equivalence는? |
+| HMI/UX | displayed state and comprehension study | 사람의 의도와 승인된 목표가 일치하는가? |
+| Quality/safety | requirements, coverage, unresolved risk | 독립적 승인 기준을 충족했는가? |
+
+이 handoff의 핵심은 단일 평균 수치를 공유하는 것이 아니라 trace 가능한 요구사항과 해당 증거를 전달하는 것이다.
+
+## 37. 재현, 코드 검토와 결과 확인
+
+### 37.1 실행 명령
+
+Node.js 설치 환경에서 해당 디렉터리로 이동한 다음 실행한다.
+
+~~~bash
+node tesla-reality-view-lab.js
+node tesla-reality-view-evidence-lab.js
+~~~
+
+JSON 파일로 저장하고 비교:
+
+~~~bash
+node tesla-reality-view-evidence-lab.js > evidence-replay.json
+~~~
+
+Windows PowerShell에서는 UTF-8 출력이 필요할 경우 다음과 같이 저장할 수 있다.
+
+~~~powershell
+node .\tesla-reality-view-evidence-lab.js | Set-Content -Encoding utf8 .\evidence-replay.json
+~~~
+
+소스는 표준 JavaScript이며 별도 npm 패키지, 장치 접속, 네트워크 요청, Tesla 자료를 요구하지 않는다. 이번 실행 환경에서는 JS 함수 자체를 실행하고 커밋에서 읽은 소스를 다시 실행하여 JSON 객체 직렬화가 기존 저장 결과와 일치함을 확인했다. Node.js CLI 바이너리를 별도로 실행한 것은 아니다.
+
+### 37.2 전체 실험 기록
+
+| Lab | Assertion 수 | 결과 | 증거 |
+| --- | ---: | --- | --- |
+| Prior scheduler / quantization | 39 | PASS (이전 독립 실행) | [결과](tesla-reality-view-lab-results.json) |
+| Evidence clock / transport / semantic / geometry / statistics | 45 | PASS (이번 실행 및 재실행 일치) | [결과](tesla-reality-view-evidence-lab-results.json) |
+| 합계 | 84 | 교육용 assertions | 제품 검증 case 수와 별개 |
+| DVP&R | 42 계획 행 | Product NOT RUN | [CSV](tesla-reality-view-dvpr.csv) |
+
+코드의 한계: 시간·데이터 생성기가 결정적이고, error fixtures가 한정적이며, 시계 모델은 offline fit이고, ground truth는 binary event, stereo는 ideal pinhole, 통계는 IID 가정이다. 실제 센서·차량·가속기·DMA·동시성·네트워크·OS scheduler·인증·모델 실행을 시험하지 않았다.
+
+코드의 검증 목적은 **정확히 어떤 주장을 해당 실험으로 입증할 수 있는지** 구분하는 것이다.
+
+## 38. 새 근거와 남은 기술 과제
+
+| ID | 공개 자료 (2026-12-28 확인) | 근거 및 한계 |
+| --- | --- | --- |
+| S35 | [Tesla AI lead on destination communication, TeslaNorth, 2026-12-27](https://teslanorth.com/2026/12/27/tesla-why-reality-view-exists-ashok-elluswamy/) | 공개 발언의 보도. 내부 구조·검증 수치 아님 |
+| S36 | [Ashok Elluswamy 공개 글 미러](https://xitter.gq/aelluswamy?filter=posts) | 12/27 글과 12/24 발표. X 직접 원문 대신 미러 확인; 프로필 링크는 향후 내용이 바뀔 수 있음 |
+| S37 | [Lawson 공개 글 미러](https://www.teapawt.net/lawsonfulton) | 해당 취지의 재게시; 독립 실측 아님 |
+| S38 | [2026.44.25.15 / FSD 15.2 release notes](https://stats.tessie.com/versions/2026.44.25.15) | 12/26 릴리스 추적, 제3자 기록 |
+| S39 | [IEEE 802.1AS-2020 revision project](https://1.ieee802.org/maintenance/802-1as-2020-rev/) | 네트워크 시간 동기화 표준의 범위; Tesla 적용 근거 아님 |
+| S40 | [Linux dynamic DMA mapping guide](https://www.kernel.org/doc/html/latest/core-api/dma-api-howto.html) | 일반 DMA mapping·barrier 원칙 |
+| S41 | [Linux DMA API](https://www.kernel.org/doc/html/latest/core-api/dma-api.html) | coherent memory 및 device address 계약 |
+| S42 | [Linux circular buffers](https://www.kernel.org/doc/html/latest/core-api/circular-buffers.html) | CPU producer/consumer ordering 원칙; 장치별 DMA 계약과 구별 |
+| S43 | [NIST Exact Binomial](https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbino.htm) | 단측/양측 정확 이항 한계 |
+| S44 | [NIST Engineering Statistics Handbook, confidence intervals](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) | 작은 실패 수의 정확 이항 구간; 본문의 단측 계산과 구별 |
+
+**검증 리더의 다음 연구 우선순위:** (1) 생성 영상의 독립 semantic event benchmark, (2) 실제 승인된 범용 SoC/FPGA를 활용한 clock·DMA·backpressure bench, (3) 모델 수치/성능 profile의 paired comparison, (4) 공개 데이터의 scenario별 평가, (5) 사용자 의도 및 제품 상태의 이해도 검증. 이번 문서에서 이 후속 연구의 실제 수행을 주장하지 않는다.
+
+**개정 결론:** Reality View는 현실을 이해하고 표현하는 AI와 차량 컴퓨팅을 사람의 의사결정에 연결하는 제품 인터페이스이다. 엔지니어링 리더에게 중요한 증거는 화질뿐 아니라 시간축의 신뢰성, 데이터의 generation 및 의미 일관성, 자원 격리, 공간 정확성, 사용자 상태 이해, 검증 결과의 추적 가능성이다.
 
 ---
 
