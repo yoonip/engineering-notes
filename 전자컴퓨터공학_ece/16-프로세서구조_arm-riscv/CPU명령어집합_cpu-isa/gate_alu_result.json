@@ -1,0 +1,14 @@
+{
+  "full_adder_truth_table": 8,
+  "alu8_cases": 327680,
+  "alu32_cases": 10645,
+  "alu_cases": 338325,
+  "compared_fields": [
+    "r",
+    "n",
+    "z",
+    "c",
+    "v"
+  ],
+  "scope": "JS combinational gate model; not RTL simulation or physical execution"
+}

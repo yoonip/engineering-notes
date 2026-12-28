@@ -137,6 +137,22 @@ CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 
 
 [실제 VM 로그](host_vm_result.txt) · [캐시 측정 CSV](host_cache_result.csv) · [PMU/타이머 로그](host_pmu_result.txt) · [실행 스크립트](run_isa_system_labs.sh). 54~61번 SVG 추가. Native Linux x86-64 evidence이며 실제 ARM/RISC-V 실물에서 실행하지 않았다. PMU는 환경에서 사용할 수 없어 BLOCKED로 유지했다.
 
+## 8차 심화 확장 — ISA에서 RTL·압축 인코딩·비트 조작까지
+
+| 장 | 내용 |
+|---|---|
+| [34. ISA→RTL ALU](34-isa-to-rtl-alu.md) | Full adder, ripple carry, 338,325개 gate-model comparisons, SystemVerilog/testbench (RTL NOT_RUN) |
+| [35. RISC-V C 압축 명령어](35-riscv-compressed-instructions.md) | 실제 mixed-length linked ELF, prefix 65,536개 분류, CB/CJ offset model |
+| [36. 비트 조작 확장](36-bit-manipulation-extensions.md) | Native C 278,528 결과 비교, 6종 compiler targets, Zbb, 실제 .text size |
+
+![Gate ALU](figures/62-ripple-carry-alu.svg)
+
+![Mixed compressed stream](figures/64-rvc-linked-stream.svg)
+
+![Bitops code size](figures/67-bitops-size.svg)
+
+62~67번 SVG 추가. Native host, cross-assembly, JS model, unexecuted RTL을 구분한다. RTL simulator/physical target은 이번 작업에서 미실행이다.
+
 ## ISA를 한 문장으로
 
 ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.

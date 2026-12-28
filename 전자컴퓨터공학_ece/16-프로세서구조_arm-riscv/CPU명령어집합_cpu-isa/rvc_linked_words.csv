@@ -1,0 +1,11 @@
+pc,encoding,length_bytes,disassembly
+0x00,451d,2,"li a0,7"
+0x02,157d,2,"addi a0,a0,-1"
+0x04,454c,2,"lw a1,12(a0)"
+0x06,c54c,2,"sw a1,12(a0)"
+0x08,050e,2,"slli a0,a0,3"
+0x0a,c509,2,"beqz a0,0x14"
+0x0c,c199,2,"beqz a1,0x12"
+0x0e,ff3ff06f,4,"j 0x00"
+0x12,a009,2,"j 0x14"
+0x14,0001,2,"nop"
