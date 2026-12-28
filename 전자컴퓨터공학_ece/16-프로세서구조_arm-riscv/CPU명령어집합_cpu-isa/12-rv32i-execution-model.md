@@ -100,7 +100,7 @@ flowchart TD
 | I-type 9개 산술/논리/shift 형식 | 9회 |
 | load signed/unsigned 및 store neighbor | 8회 |
 | branch signed/unsigned, taken/not taken | 12회 |
-| LUI/AUIPC/JAL/JALR, x0, misalignment, unsupported, ECALL/EBREAK, program signature | 14회 |
+| LUI/AUIPC/JAL/JALR, x0, misalignment, unsupported, ECALL/EBREAK, program signature | 15회 |
 | 전체 assertion | 1384 PASS |
 | 직접 확인된 정상 mnemonic 종류 | 37 (ADD, ADDI, AND, ANDI, AUIPC, BEQ, BGE, BGEU, BLT, BLTU, BNE, JAL, JALR, LB, LBU, LH, LHU, LUI, LW, OR, ORI, SB, SH, SLL, SLLI, SLT, SLTI, SLTIU, SLTU, SRA, SRAI, SRL, SRLI, SUB, SW, XOR, XORI) |
 | 실제 assembler/linker | RV32I ELF32 생성 및 disassembly 성공 |
