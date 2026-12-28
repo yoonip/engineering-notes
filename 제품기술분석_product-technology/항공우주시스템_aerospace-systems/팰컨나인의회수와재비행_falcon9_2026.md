@@ -1,5 +1,7 @@
 # Falcon 9: 로켓을 착륙시킨 다음 다시 발사하기 / Falcon 9 recovery and reflight
 
+> **2026-12-28 심화 자료:** [SpaceX 핵심 기술 포트폴리오 — 독립 기술 리더 리뷰](스페이스X핵심기술포트폴리오_spacex-technology-portfolio.md)에서 Falcon·Dragon·Starlink V3·Mobile·광통신·자체 반도체와 시스템 검증을 연결한 후속 분석을 읽을 수 있습니다. 기존 글의 조사 시점은 그대로 보존합니다.
+
 확인일은 2026-10-20입니다. Falcon 9의 1단 회수·재비행과 그에 필요한 추진·제어·정비를 살펴봅니다. 이 글은 공개 문서와 기술 해설을 대조한 분석 글이며 발사체를 직접 시험한 기록은 아닙니다.
 
 ![Falcon 9 1단이 해상 무인 선박에 착륙하는 NASA 공개 사진](https://www.nasa.gov/wp-content/uploads/2021/12/crs-24-landing.jpg)
