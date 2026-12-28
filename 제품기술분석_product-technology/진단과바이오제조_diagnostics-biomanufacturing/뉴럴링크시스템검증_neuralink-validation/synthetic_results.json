@@ -1,0 +1,122 @@
+{
+  "scope": "Synthetic educational offline test; no Neuralink device or patient data; not clinical validation.",
+  "seed": 20261228,
+  "checks": [
+    {
+      "name": "baseline complete",
+      "status": "PASS"
+    },
+    {
+      "name": "known sequence gaps",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "reordering detection",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid count rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "tail latency ordering",
+      "status": "PASS"
+    },
+    {
+      "name": "held-out evaluation coverage",
+      "status": "PASS"
+    },
+    {
+      "name": "distribution shift exposed",
+      "status": "PASS"
+    },
+    {
+      "name": "mask-aware benefit in redundant toy data",
+      "status": "PASS"
+    },
+    {
+      "name": "all missing yields abstention, not prediction",
+      "status": "PASS"
+    },
+    {
+      "name": "unit and dimensional checks",
+      "status": "PASS"
+    }
+  ],
+  "passed": 11,
+  "failed": 0,
+  "calculations": {
+    "historical_2019_asic_payload_mbps": 49.408,
+    "historical_2019_asic_average_uw_per_channel": 23.4375,
+    "historical_2021_soc_average_uw_per_channel": 24.121094,
+    "historical_2019_system_a_recording_payload_mbps": 259.392,
+    "historical_2019_system_b_recording_payload_mbps": 571.392,
+    "synthetic_raw_payload_mbps": 204.8,
+    "synthetic_feature_payload_kbps": 163.84,
+    "zero_events_20_people_upper_95_percent": 13.910834
+  },
+  "telemetry": {
+    "clean": {
+      "expected": 400,
+      "valid": 400,
+      "missing": 0,
+      "missing_ids": [],
+      "duplicates": 0,
+      "order_violations": 0,
+      "invalid": 0,
+      "p50_ms": 10,
+      "p95_ms": 12,
+      "p99_ms": 50,
+      "max_ms": 52
+    },
+    "mixed": {
+      "expected": 400,
+      "valid": 396,
+      "missing": 4,
+      "missing_ids": [
+        17,
+        18,
+        90,
+        222
+      ],
+      "duplicates": 1,
+      "order_violations": 1,
+      "invalid": 1,
+      "p50_ms": 10,
+      "p95_ms": 12,
+      "p99_ms": 51,
+      "max_ms": 52
+    }
+  },
+  "decoder": {
+    "baseline": {
+      "n": 500,
+      "rmse": 0.107146,
+      "coverage": 1
+    },
+    "future_scale_shift": {
+      "n": 500,
+      "rmse": 0.342162,
+      "coverage": 1
+    },
+    "masked_mean_fill": {
+      "n": 500,
+      "rmse": 0.454595,
+      "coverage": 1
+    },
+    "masked_aware": {
+      "n": 500,
+      "rmse": 0.126916,
+      "coverage": 1
+    },
+    "all_missing_abstain": {
+      "n": 0,
+      "rmse": null,
+      "coverage": 0
+    }
+  }
+}
