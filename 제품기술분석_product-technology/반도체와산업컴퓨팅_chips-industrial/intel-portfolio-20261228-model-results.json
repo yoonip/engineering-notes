@@ -1,0 +1,87 @@
+{
+  "classification": "EDUCATIONAL_MODEL_NOT_HARDWARE_MEASUREMENT",
+  "selfTest": {
+    "status": "PASS",
+    "checks": 24
+  },
+  "units": "GB and TB decimal unless noted; link rates directional unless labeled bidirectional",
+  "client": {
+    "memoryGBps": 128,
+    "batteryHours": [
+      {
+        "watts": 6,
+        "hours": 10
+      },
+      {
+        "watts": 12,
+        "hours": 5
+      }
+    ],
+    "frameGeneration": {
+      "realFPS": 30,
+      "idealPresentedFPS": 120,
+      "renderIntervalMs": 33.333333333333336,
+      "presentationSpacingMs": 8.333333333333334
+    }
+  },
+  "workstation": {
+    "rdimmGBps": 409.6,
+    "mrdimmGBps": 512
+  },
+  "clearwaterRack": {
+    "nominalSockets": 128,
+    "exampleTdpSumKW": 57.6,
+    "nominalMemoryGBpsPerCore": 2.6666666666666665
+  },
+  "network": {
+    "pcie5x8GBps": 31.50769230769231,
+    "ethernet200Gbps": [
+      {
+        "frameBytes": 64,
+        "millionFramesPerSec": 297.6190476190476
+      },
+      {
+        "frameBytes": 1518,
+        "millionFramesPerSec": 16.25487646293888
+      }
+    ]
+  },
+  "optical": {
+    "publicDemoRateModel": {
+      "oneWayTbps": 2.048,
+      "bidirectionalTbps": 4.096,
+      "oneWayGBps": 256,
+      "bidirectionalModelW": 20.48,
+      "oneWayPropagationNs": 500
+    },
+    "assumedLinkBudget": {
+      "rxDbm": -5,
+      "marginDb": 4
+    }
+  },
+  "ai": {
+    "trainingStateGB": 112,
+    "ringPerRankGB": 3.5,
+    "arcRoofline": [
+      {
+        "intensity": 10,
+        "B65TF": 6.08,
+        "B70TF": 6.08
+      },
+      {
+        "intensity": 20,
+        "B65TF": 12.16,
+        "B70TF": 12.16
+      },
+      {
+        "intensity": 50,
+        "B65TF": 12.28,
+        "B70TF": 22.94
+      }
+    ]
+  },
+  "research": {
+    "syntheticSynapticEventsPerSec": 200000000,
+    "toyIndependentNoErrorProbability": 0.36769542477096373
+  }
+}
