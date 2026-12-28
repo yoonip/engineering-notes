@@ -1,0 +1,17 @@
+[
+  {
+    "width": 8,
+    "operand_pairs": 65536,
+    "operation_comparisons": 524288
+  },
+  {
+    "width": 32,
+    "operand_pairs": 1088,
+    "operation_comparisons": 8704
+  },
+  {
+    "width": 64,
+    "operand_pairs": 1088,
+    "operation_comparisons": 8704
+  }
+]

@@ -1,0 +1,8 @@
+PASS native ADD8: 65536 operand pairs, result/CF/OF/SF/ZF
+PASS native SUB8: 65536 operand pairs, result/CF/OF/SF/ZF
+round nearest    bits=0x4b800000
+round upward     bits=0x4b800001
+round downward   bits=0x4b800000
+round towardzero bits=0x4b800000
+separate=0x00000000 fused=0xa8800000
+PASS binary32 rounding and fused semantics

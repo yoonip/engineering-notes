@@ -56,6 +56,23 @@ CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 
 
 이번 증거는 JavaScript 교육 모델의 실제 실행, Clang으로 조립·링크한 ELF 및 native x86-64 C11/POSIX 실습이다. 별도 실물 RISC-V/Arm, privileged trap handler, PVT 및 전체 ISA 준수 시험은 수행하지 않았다.
 
+## 3차 심화 확장 — 실제 명령·산술 확장·링커·메모리 모델
+
+| 장 | 내용 |
+|---|---|
+| [16. Integer M extension](16-integer-multiply-divide.md) | MULH/MULHSU/MULHU/DIV/REM, signed/unsigned, 실제 RV32IM/RV64IM 인코딩, 541,696개 교육 모델 비교 |
+| [17. Native x86 flags 및 FP](17-native-flags-and-floating-point.md) | 실제 ADD8/SUB8 131,072 operand pairs, rounding modes와 fmaf 결과 |
+| [18. ELF relocation](18-elf-relocation-real-binaries.md) | 실제 x86/A64/RV64 linked ELF, RIP-relative, ADRP, HI20/LO12, .sdata placement |
+| [19. 메모리 순서 모델](19-memory-model-state-enumeration.md) | SC/TSO finite state enumeration, SB/MP/fence/forwarding, 실제 모델 결과 JSON |
+
+![Native flags](figures/24-native-flags.svg)
+
+![ELF relocation](figures/29-relocation.svg)
+
+![Litmus outcomes](figures/32-litmus-outcomes.svg)
+
+3차 추가 그림은 24~32번 SVG이다. Native x86 flag/FP experiment, cross-target assembly/link, JS arithmetic and ordering models는 각각 서로 다른 evidence level이며 Arm/RISC-V physical target 및 정식 compliance를 완료한 것은 아니다.
+
 ## ISA를 한 문장으로
 
 ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.
