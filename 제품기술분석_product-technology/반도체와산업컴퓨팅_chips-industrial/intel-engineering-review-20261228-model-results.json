@@ -1,0 +1,410 @@
+{
+  "selfTest": {
+    "status": "PASS",
+    "checks": 16
+  },
+  "classification": "SYNTHETIC_MODEL_ONLY",
+  "sourceInputs": {
+    "D270PeakFP8TF": 1300,
+    "D270MemoryTBps": 1.5,
+    "capacityMarketingGB": [
+      160,
+      480
+    ]
+  },
+  "assumptions": {
+    "denseGQA": {
+      "layers": 32,
+      "kvHeads": 8,
+      "headDim": 128,
+      "bytes": 2,
+      "tokens": 32768
+    },
+    "weightParametersB": 35,
+    "weightBits": 4,
+    "reserveGiB": 16,
+    "linkEffectiveGBps": 50,
+    "servingWindowSeconds": 2,
+    "ttftLimitMs": 150,
+    "tpotLimitMs": 15
+  },
+  "capacity": [
+    {
+      "marketingGB": 160,
+      "convertedGiB": 149.01161193847656,
+      "sessions": 29
+    },
+    {
+      "marketingGB": 480,
+      "convertedGiB": 447.0348358154297,
+      "sessions": 103
+    }
+  ],
+  "transferMs": [
+    {
+      "gib": 1,
+      "ms": 21.47483648
+    },
+    {
+      "gib": 4,
+      "ms": 85.89934592
+    },
+    {
+      "gib": 16,
+      "ms": 343.59738368
+    }
+  ],
+  "roofline": [
+    {
+      "ai": 10,
+      "ceilingTF": 15
+    },
+    {
+      "ai": 100,
+      "ceilingTF": 150
+    },
+    {
+      "ai": 500,
+      "ceilingTF": 750
+    },
+    {
+      "ai": 1000,
+      "ceilingTF": 1300
+    }
+  ],
+  "serving": {
+    "attempts": 8,
+    "complete": 7,
+    "qualified": 5,
+    "qualifiedFraction": 0.625,
+    "completedTokensPerSecond": 350,
+    "qualifiedTokensPerSecond": 250,
+    "completedP95TTFTms": 220,
+    "completedP95TPOTms": 26
+  },
+  "confidence": [
+    {
+      "n": 100,
+      "upper95": 0.029513049607039932
+    },
+    {
+      "n": 10000,
+      "upper95": 0.000299528359776612
+    },
+    {
+      "n": 1000000,
+      "upper95": 0.000002995727786352544
+    }
+  ],
+  "amdahl": [
+    {
+      "acceleratedFraction": 0.5,
+      "speedup": 1.6
+    },
+    {
+      "acceleratedFraction": 0.9,
+      "speedup": 3.0769230769230775
+    },
+    {
+      "acceleratedFraction": 0.99,
+      "speedup": 3.883495145631068
+    }
+  ],
+  "pdnExampleMv": 100,
+  "packageYieldModel": 0.7982161249999998,
+  "shmoo": {
+    "total": 48,
+    "pass": 22,
+    "fail": 26,
+    "points": [
+      {
+        "tempC": 25,
+        "voltageMv": 650,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 650,
+        "freqMhz": 2200,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 650,
+        "freqMhz": 2600,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 650,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 700,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 700,
+        "freqMhz": 2200,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 700,
+        "freqMhz": 2600,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 700,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 750,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 750,
+        "freqMhz": 2200,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 750,
+        "freqMhz": 2600,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 750,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 800,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 800,
+        "freqMhz": 2200,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 800,
+        "freqMhz": 2600,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 25,
+        "voltageMv": 800,
+        "freqMhz": 3000,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 650,
+        "freqMhz": 1800,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 650,
+        "freqMhz": 2200,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 650,
+        "freqMhz": 2600,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 650,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 700,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 700,
+        "freqMhz": 2200,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 700,
+        "freqMhz": 2600,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 700,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 750,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 750,
+        "freqMhz": 2200,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 750,
+        "freqMhz": 2600,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 750,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 800,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 800,
+        "freqMhz": 2200,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 800,
+        "freqMhz": 2600,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 75,
+        "voltageMv": 800,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 650,
+        "freqMhz": 1800,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 650,
+        "freqMhz": 2200,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 650,
+        "freqMhz": 2600,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 650,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 700,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 700,
+        "freqMhz": 2200,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 700,
+        "freqMhz": 2600,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 700,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 750,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 750,
+        "freqMhz": 2200,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 750,
+        "freqMhz": 2600,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 750,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 800,
+        "freqMhz": 1800,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 800,
+        "freqMhz": 2200,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 800,
+        "freqMhz": 2600,
+        "status": "MODEL_PASS"
+      },
+      {
+        "tempC": 95,
+        "voltageMv": 800,
+        "freqMhz": 3000,
+        "status": "MODEL_FAIL"
+      }
+    ]
+  }
+}
