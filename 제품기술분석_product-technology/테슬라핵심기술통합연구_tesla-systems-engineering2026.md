@@ -146,3 +146,98 @@ node tesla-systems-engineering-lab.js
 | 결과 JSON | 92731ec35447da9796b380505b696baccf7000a7 |
 
 **최종 판단:** AI나 반도체 성능 하나만으로 제품 개발이 완성되는 것이 아니다. 모델·데이터·실리콘·전력·기구·제조·사용자 인터페이스의 연결 관계에서 정량적인 요구사항과 독립 검증 증거가 필요하다.
+
+---
+
+## 10. 확장 연구 — 세부 기반 기술 8편 (2026-12-28, 추가 개정)
+
+이번 확장에서는 기존 7편 및 Reality View 연구를 그대로 보존하고 개별 기반 기술을 깊게 조사했다. Tesla 공식 문서/SEC 공개 자료/공개 GitHub/특허/연구 문헌과 외부 보도에서 확인 가능한 내용만 제품에 귀속했다. 실제 차량, 외부 네트워크, 설비 및 Tesla hardware에 연결하지 않았다.
+
+| 신규 전문 보고서 | 검토 내용 |
+| --- | --- |
+| [Etherloop·Automotive Ethernet](기기와모빌리티_devices-mobility/테슬라Etherloop와차량네트워크_tesla-etherloop2026.md) | Zonal E/E, PHY, SI/PI, 실시간 통신 |
+| [TTPoE·AI Fabric](반도체와산업컴퓨팅_chips-industrial/테슬라TTPoE와AI패브릭_tesla-ttpoe2026.md) | Dojo transport, BDP, hardware offload, high-speed links |
+| [Code Foundations·Linux·OTA·Fleet Telemetry](반도체와산업컴퓨팅_chips-industrial/테슬라코드기반과OTA텔레메트리_tesla-code-foundations2026.md) | boot, kernel, DMA, scheduler, HIL, data validity |
+| [Tesla Vision·카메라·ISP](AI와로봇_ai-robotics/테슬라비전카메라ISP검증_tesla-vision-isp2026.md) | 광학, shot noise, SNR, motion blur, calibration |
+| [Octovalve·통합 열관리](기기와모빌리티_devices-mobility/테슬라Octovalve와통합열관리_tesla-thermal2026.md) | 열펌프, 냉각수, COP, battery preconditioning |
+| [Unboxed Process·Gigacasting](반도체와산업컴퓨팅_chips-industrial/테슬라Unboxed와Gigacasting_tesla-unboxed-manufacturing2026.md) | 병렬 제조, takt, bottleneck, tolerance, EOL |
+| [V4 Supercharger](기기와모빌리티_devices-mobility/테슬라V4슈퍼차저의전력배분_tesla-v4-charging2026.md) | 공유 전력, charge curve, interconnection, interoperability |
+| [Powershare·Solar Inverter·Solar Roof](전력망과분산에너지_grid-distributed-energy/테슬라Powershare와태양광_tesla-distributed-energy2026.md) | V2H/V2G, MPPT, clipping, grid and energy accounting |
+
+[확장 실험 소스](tesla-extended-technology-lab.js) · [실행 JSON](tesla-extended-technology-lab-results.json) · [80-case 추가 DVP&R](tesla-extended-technology-dvpr.csv). 앞서 작성한 [70-case DVP&R](tesla-systems-dvpr.csv) 및 [Reality View 42-case DVP&R](AI와로봇_ai-robotics/tesla-reality-view-dvpr.csv)과 병합하지 않아 기존 ID와 참조 관계를 보존했다.
+
+### 10.1 공개 기술 근거
+
+| 항목 | 근거 | 확인 범위 |
+| --- | --- | --- |
+| Etherloop | [2024 Q4 SEC exhibit, slide 15](https://www.sec.gov/Archives/edgar/data/1318605/000162828025002993/exhibit991.htm) | Gigabit Ethernet과 분산 controller 및 배선 감소에 대한 회사 설명 |
+| TTPoE | [Tesla 공식 공개 repository](https://github.com/teslamotors/ttpoe) | Hot Chips 2024 발표, Dojo v1 hardware transport에 대한 README |
+| Code Foundations | [Tesla SI](https://www.tesla.com/SI) | OTA bootloader, customized Linux, high-volume sensors, multi-SoC, HIL 개발 목표 |
+| Tesla Vision | [Model 3 한국 Cameras 매뉴얼](https://www.tesla.com/ownersmanual/model3/en_kr/GUID-682FF4A7-D083-4C95-925A-5EE3752F4865.html) | 카메라와 일부 기능의 자체 보정 및 제한 |
+| Octovalve | [US12668095B2, USPTO](https://patentsgazette.uspto.gov/week26/OG/html/1547-5/US12668095-20260630.html) | 2026-06-30 등록 열관리 시스템, 현재 차량 설계 확정 아님 |
+| Unboxed | [InsideEVs, 2026-09-09](https://insideevs.com/news/807603/tesla-cybercab-unboxed-production-video/) | 9/8 공개 영상에 대한 보도; 실제 takt/yield 미확인 |
+| V4 | [Tesla Supercharger for Business](https://www.tesla.com/supercharger-for-business) | 500kW passenger post, cabinet 1,200kW/8 posts, 615A continuous |
+| Powershare / solar | [Powershare](https://www.tesla.com/powershare) · [Solar Inverter](https://www.tesla.com/support/energy/solar-inverter/tesla-solar-inverter) | 호환 조건, 미국 제품 정격 및 기능; 시장별 확인 필요 |
+
+### 10.2 새로운 독립 실험 결과
+
+| 실험 | 핵심 결과 (설명용 모델) |
+| --- | --- |
+| Ethernet serialization | 1Gb/s에서 1,500B payload + 가상 38B overhead → 12.304µs |
+| Bandwidth-delay product | 100Gb/s와 가상 RTT 100µs → 1.25MB |
+| Camera | f=900px, Z=20m, 30m/s lateral, 15ms exposure → 20.25px motion |
+| Telemetry | 0.5s→5s sample interval에서 valid coverage 95.83→59.42% |
+| Thermal | -10°C 가상 COP 1→3: 전기 입력 4.7→1.7kW |
+| Factory | 병렬 모델 first-unit 195→100초, steady interval 60초 동일; slow join 75초 |
+| V4 | 800V에서 동일 수요 8 posts → 가상 균등 150kW/post |
+| PV/Powershare | DC/AC clipping 및 available energy/backup duration의 조건부 계산 |
+
+~~~mermaid
+flowchart LR
+  A[Sensor and ISP] --> B[Embedded Linux and DMA]
+  B --> C[On-device AI]
+  C --> D[Vehicle network and HMI]
+  E[Data-center fabric] --> F[Training and model artifacts]
+  F --> C
+  G[Manufacturing qualification] --> A
+  G --> B
+  G --> D
+  H[Thermal / charging / power] -.-> C
+  H -.-> D
+~~~
+개념적인 연구 관계도이며 실제 Tesla system architecture를 복원한 것은 아니다.
+
+소스 함수 재실행: **72/72 assertions PASS**. GitHub에서 다시 조회한 소스를 JavaScript 실행 환경에서 평가한 결과가 저장한 JSON과 일치하였다. Node.js CLI 자체는 별도로 실행하지 않았다. 모든 제품 검증 case는 NOT RUN이다.
+
+실행 방법(일반 Node.js 환경, 네트워크/장치 접속 불필요):
+~~~bash
+node tesla-extended-technology-lab.js
+~~~
+
+### 10.3 누적 작업 상태
+| 자료 | 이전 | 추가 | 누적 |
+| --- | ---: | ---: | ---: |
+| 전문 기술 보고서 (Reality View 포함, 통합 목차 제외) | 8 | 8 | 16 |
+| 독립 합성 assertion | 153 | 72 | 225 |
+| 제품 검증 계획 case (실측 미실행) | 112 | 80 | 192 |
+
+기존 실험의 결과를 새 실험과 섞어 실제 Tesla 제품 검증 건수로 표현하지 않는다.
+
+### 10.4 신규 파일 확인 기록
+| 보고서 | Git blob SHA |
+| --- | --- |
+| Etherloop·Automotive Ethernet | 8f6eb45474461bf9286d7ba2990999ba3d33a942 |
+| TTPoE·AI Fabric | d6c8503481c8cba56a945f091b625a84e842bbd6 |
+| Code Foundations·Linux·OTA·Fleet Telemetry | 3fdd330d9ac17573a6726367e156d0b12d639bbc |
+| Tesla Vision·카메라·ISP | 80c47b3a43c21ec523666083ce0e250560d52748 |
+| Octovalve·통합 열관리 | 00fe9edc821242fac2e32b41e5a40ac88ab40fbb |
+| Unboxed Process·Gigacasting | 7e1028d5df7d9751c50859a273514457e3571fe1 |
+| V4 Supercharger | 5d4f57879d40e943c227ef2efc29d8b697c935ee |
+| Powershare·Solar Inverter·Solar Roof | 2a320e0099a7060928679819225ee9bafd10cc8e |
+| 추가 실험 코드 | bf0625c01e7ccd0c91b6b4aec8d11c7eb76d8d87 |
+| 추가 실험 결과 | 0cea653a810f81df7d890e722c7f963f224a8924 |
+| 추가 DVP&R | 8472a2b282e6dc8c11a67b39739c0ba864fae265 |
+
+### 10.5 개발 리더의 통합 질문
+
+컴퓨팅·통신·물리 시스템은 독립적으로만 최적화할 수 없다. 카메라 시간축과 ISP 출력이 정확해야 저수준 runtime과 inference pipeline을 검증할 수 있고, vehicle network의 mixed load와 thermal/energy budget을 별도로 평가해야 한다. 제조의 EOL 결과와 현장 버전별 증거는 이러한 인터페이스 계약을 유지하는 수단이다. 정확한 Tesla 내부 부품·프로토콜·제어 설정, 실측 데이터 및 제품 출하 판정은 미확인으로 남긴다.
