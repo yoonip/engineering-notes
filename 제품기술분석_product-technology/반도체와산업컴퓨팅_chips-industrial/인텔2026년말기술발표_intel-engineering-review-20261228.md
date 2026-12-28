@@ -470,3 +470,11 @@ print("BER 1e-12, 32 Gb/s required seconds:", bits_for_ber(1e-12)/32e9)
 ## 16. 한 줄 결론
 
 인텔의 이번 기술 전략은 단순히 더 빠른 CPU나 GPU를 만드는 것이 아니라, 모델의 메모리·연산 요구와 서버의 I/O·전력·냉각·소프트웨어·공정 공급을 함께 최적화하는 것이다. 기술 리더의 판단은 발표 수치를 반복하는 것이 아니라, 그 수치가 성립하는 조건과 실패 시의 데이터 무결성·복구 가능성·양산 증거를 확인하는 데 있다.
+
+
+## 후속 심층 리뷰 및 검산 자료 (2026-12-28)
+
+- [설계 트레이드오프·Inference/HPC·Foundry·Qualification 30개 심화 리뷰](인텔2026년말심화검증_intel-architecture-qualification-20261228.md)
+- [실행 가능한 수치 모델](intel-engineering-review-20261228-model.mjs) · [합성 입력 검산 결과 JSON](intel-engineering-review-20261228-model-results.json)
+
+후속 모델의 16개 자체 검사를 JavaScript 실행 환경에서 확인했다. 실제 장비 측정은 수행하지 않았으며 Node.js 실행은 별도 검증 대상이다.
