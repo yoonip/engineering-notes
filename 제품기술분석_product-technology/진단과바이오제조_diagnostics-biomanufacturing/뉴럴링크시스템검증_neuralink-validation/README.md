@@ -268,6 +268,49 @@ xychart-beta
 
 제한: 테스트는 완전 합성 신호, 고정 seed, 32개 특징에만 적용했다. 비동기 실제 클럭, 손실의 시간적 상관, 유효 프레임이 전혀 없는 경우, 무작위 seed 반복, 실제 신경 데이터, 전체 1,024채널 시스템 부하 및 하드웨어 타이밍은 검증하지 않았다. 정량 데이터율 계산만 1,024채널 가정을 포함한다. 합성 데이터에서 기대한 테스트가 통과한 것을 실제 장치의 기능 확인으로 확대 해석하지 않는다.
 
+
+## 5.4 C11 펌웨어 데이터 표현 실습 — 실제 컴파일 및 검사
+
+[소스 코드](feature_pack_test.c) · [GCC/Clang 결과와 SHA-256](feature_pack_results.json)
+
+기존 32개 합성 특징의 오프라인 모델 평가에 더하여, 여기서는 1,024개 가상 채널의 4비트 정수 특징을 512바이트로 변환하고 복원한다. 회사의 패킷 형식은 사용하지 않았으며, 비트 순서는 이 예제를 위해 정의했다.
+
+| 입력 배열 | 출력 바이트 | 의미 |
+|---|---|---|
+| 0x0, 0x1 | 0x10 | 앞 채널은 하위 4비트, 뒤 채널은 상위 4비트 |
+| 0xE, 0xF | 0xFE | 가능한 최댓값 조합 |
+| 0x10 | 거절 | 4비트 표현 범위 초과 |
+| 1,024개 특징 | 512바이트 | 교육용 40 bin/s 가정에서 163,840 bit/s |
+
+```mermaid
+flowchart LR
+ A[1024 x uint8 feature array] --> B[Size and value checks]
+ B --> C[512 byte packed array]
+ C --> D[Offline unpack]
+ D --> E[Compare all 1024 values]
+```
+
+### 재현 방법 (Linux, GCC / Clang)
+
+```sh
+cc -std=c11 -Wall -Wextra -Wpedantic -Werror -O2 feature_pack_test.c -o feature_pack_test
+./feature_pack_test
+cc -std=c11 -Wall -Wextra -Wpedantic -Werror -fsanitize=undefined -O1 feature_pack_test.c -o feature_pack_ubsan
+./feature_pack_ubsan
+clang -std=c11 -Wall -Wextra -Wpedantic -Werror -fsanitize=address,undefined -O1 feature_pack_test.c -o feature_pack_clang
+./feature_pack_clang
+```
+
+| 실행 환경 | 결과 |
+|---|---|
+| GCC 14.2.0, -O2, 엄격 경고 | 13/13 PASS |
+| GCC 14.2.0, UBSan | 13/13 PASS |
+| Clang 17.0.0, ASan+UBSan | 13/13 PASS |
+
+13개 고유 검사 항목을 세 가지 컴파일 구성으로 각각 실행했다. 39회 assertion 성공을 39개 독립 테스트로 세지 않는다. 게시된 C 파일의 Git blob SHA가 실제 실행 파일의 원본과 동일함을 확인했다.
+
+**설계 판단:** 정해진 길이와 범위 검증이 끝나기 전에 출력 배열을 변경하지 않는다. 4비트를 넘는 값을 묵시적으로 자르지 않는다. 수신 측에서는 byte count를 확인하며 채널 순서를 명시한다. 이 코드는 비중첩 배열, 고정 1024채널이라는 전제를 가진 교육용 산술·경계 검사다. 실제 Neuralink 포맷, 임상 시스템, 실물 하드웨어 또는 무선 성능을 검증하지 않았다. ASan/UBSan 무검출은 모든 결함의 부재를 입증하지 않는다.
+
 ## 6. 신경 디코더의 장기 안정성: 실패 분류와 평가 설계
 
 회사 업데이트 목록 [3]의 자기지도학습 결과는 시점이 다른 신경 기록에 대한 적응 문제와 관련된다. 하지만 50,000시간이라는 데이터 규모만으로 환자 간 일반화가 보장되지 않는다.
