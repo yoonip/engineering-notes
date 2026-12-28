@@ -141,7 +141,7 @@ AMD 공개 reliability 페이지 [2]에는 HTOL, TCT, HAST, THB, HTS, ESD, latch
 ### 5.1 Arrhenius acceleration (교육 모델)
 Thermally activated mechanism의 acceleration factor:
 AF = exp[(Ea/kB) × (1/T_use − 1/T_stress)].
-온도는 kelvin, Ea는 eV, kB≈8.61733e−5 eV/K. 가상의 Ea=.7 eV, Tuse=328.15 K, Tstress=398.15 K라면 약 77.45배. 이는 특정 failure mechanism을 가정한 계산이며 실제 제품의 test temperature, activation energy 또는 수명 예측이 아니다. 여러 failure mechanism, voltage, humidity, current density, duty cycle이 섞이면 단일 AF를 일반화하지 않는다. 모델이 일치하는 stress range의 검증이 필요하다.
+온도는 kelvin, Ea는 eV, kB≈8.61733e−5 eV/K. 가상의 Ea=.7 eV, Tuse=328.15 K, Tstress=398.15 K라면 약 77.65배. 이는 특정 failure mechanism을 가정한 계산이며 실제 제품의 test temperature, activation energy 또는 수명 예측이 아니다. 여러 failure mechanism, voltage, humidity, current density, duty cycle이 섞이면 단일 AF를 일반화하지 않는다. 모델이 일치하는 stress range의 검증이 필요하다.
 
 ### 5.2 FIT와 zero failures
 FIT = failures per 10^9 device-hours. 일정 hazard와 독립 Poisson model을 가정할 때 1,000,000 device-hours 동안 failure 0개면 단측 95% upper bound = −ln(.05)/1e6 per hour ≈ 2,995.7 FIT.
