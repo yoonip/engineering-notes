@@ -8,6 +8,8 @@
 
 [통합 기술 연구 목차](테슬라핵심기술통합연구_tesla-systems-engineering2026.md) — 자체 AI 칩, FSD·Robotaxi, Optimus, Cortex·Dojo, 차량 전장·Semi, 4680·LFP, Megapack·전력망을 기존 Reality View 연구와 연결합니다. [공통 실험](tesla-systems-engineering-lab.js) · [실행 결과](tesla-systems-engineering-lab-results.json) · [70-case DVP&R](tesla-systems-dvpr.csv). 제품 실측이 아닌 공개 자료 및 독립 합성 검증입니다.
 
+추가 확장: Etherloop·TTPoE·Code Foundations·Vision/ISP·Octovalve·Unboxed/Gigacasting·V4·Powershare/태양광. [통합 목차](테슬라핵심기술통합연구_tesla-systems-engineering2026.md) · [확장 실험](tesla-extended-technology-lab.js) · [확장 결과](tesla-extended-technology-lab-results.json) · [80-case 추가 DVP&R](tesla-extended-technology-dvpr.csv). 신규 8편, 합성 assertion 72개 통과; 실제 제품 시험은 미실행.
+
 ## 분야별 목록
 
 | 분야 | 다루는 대상 |
