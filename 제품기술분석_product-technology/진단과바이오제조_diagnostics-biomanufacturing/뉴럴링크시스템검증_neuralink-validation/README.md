@@ -29,6 +29,19 @@
 
 공식 직무의 역량과 현재 제품 사양은 구분한다. 신규 3DIC 공고는 기존 임상용 N1이 3DIC라는 근거가 아니다. 모든 정량 예제는 독립적인 오프라인 계산이며 실제 의료기기 또는 임상 데이터의 검증을 주장하지 않는다.
 
+## 전문 기술 확장 자료 III: 폐루프 제어·계측·생산 검사·개발 플랫폼·임상 증거
+
+| 독립 기술 리뷰 | 주요 분석 |
+|---|---|
+| [폐루프 BCI·HCI·운영체제 접근성](closed-loop-bci-hci-accessibility.md) | 상태 추정, Kalman filter, Fitts' law, 사용자 피드백, HID·접근성, FDA 2026-08 인간공학 지침 |
+| [PCB·RF 계측·SI/PI·EMC](electrical-instrumentation-rf-sipi.md) | VNA, S-parameter, 전력망, FEM/FDTD, 계측 불확실성, 무선 공존 |
+| [생산 검사·HIL·자동화](manufacturing-test-hil-automation.md) | 공개 MRU·EATS 업무, PCBA, fixture, DFX, 수락 검사, takt·OEE |
+| [SDK·빌드·인프라·릴리스 보증](software-platform-release-assurance.md) | 공개 Bazel/Nix/HITL 역량, reproducible build, 품질 및 방어적 보안, FDA 2026-02 지침 |
+| [임상 생물통계·시스템 증거 평가](clinical-evidence-systems-metrics.md) | 반복측정, 결측, MDDT, 검사 오분류, p99 비가산성 |
+| [Systems Metrics III 실행 코드](systems_metrics_v3.cjs) · [결과 JSON](systems_metrics_v3_results.json) | 23개 고유 자동 검사, 일반 공학·합성 예제 |
+
+공개 채용 직무, 실제 제품 사양, 규제 지침 및 독립적인 합성 실험을 구분한다. 실제 의료기기 또는 임상 자료를 시험하지 않았다.
+
 ## 1. 2026년 발표에서 도출하는 개발 게이트
 
 | 증거 | 해석 | 다음 판단에 필요한 정보 |
