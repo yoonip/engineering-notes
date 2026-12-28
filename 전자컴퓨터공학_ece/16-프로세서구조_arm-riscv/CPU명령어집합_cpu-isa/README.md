@@ -153,6 +153,23 @@ CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 
 
 62~67번 SVG 추가. Native host, cross-assembly, JS model, unexecuted RTL을 구분한다. RTL simulator/physical target은 이번 작업에서 미실행이다.
 
+## 9차 심화 확장 — 실제 ABI·startup ELF·coverage 및 재현
+
+| 장 | 내용 |
+|---|---|
+| [37. ABI와 스택](37-abi-stack-register-arguments.md) | Native SysV 1000 calls, 8000 argument values, 1000 alignments; 6종 실제 cross build |
+| [38. Cortex-M7 startup/linker/ELF](38-cortex-m7-startup-link-elf.md) | 가상 ROM/RAM 링크, VMA/LMA, Thumb vector, 독립 ELF 12개 검사 |
+| [39. Mutation testing과 coverage](39-mutation-and-coverage-method.md) | 실제 모델 12 baseline, 84 mutant runs, 7/7 detected |
+| [40. Core validation workbench](40-core-validation-reproduction.md) | 실행한 batch, 46개 output SHA-256 검증, model/build/native/NOT_RUN 분리 |
+
+![ABI argument placement](figures/68-abi-argument-map.svg)
+
+![Synthetic startup ELF](figures/70-m7-link-layout.svg)
+
+![Mutation detection matrix](figures/72-mutation-coverage.svg)
+
+68~73번 SVG 추가. [실행 스크립트](run_isa_core_labs.sh) · [native ABI 로그](abi_capture_result.txt) · [ELF 검사 결과](m7_elf_checks.json) · [mutation 결과](isa_mutation_result.json). 실물 보드 및 RTL 시뮬레이션은 수행하지 않았다.
+
 ## ISA를 한 문장으로
 
 ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.

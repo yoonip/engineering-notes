@@ -1,0 +1,111 @@
+{
+  "baseline_cases": 12,
+  "mutant_executions": 84,
+  "detected_mutants": 7,
+  "baseline": [
+    {
+      "id": "ADD_WRAP",
+      "pass": true
+    },
+    {
+      "id": "SUB_BORROW",
+      "pass": true
+    },
+    {
+      "id": "SLT_NEGATIVE",
+      "pass": true
+    },
+    {
+      "id": "SLTU_UNSIGNED",
+      "pass": true
+    },
+    {
+      "id": "SRA_SIGN",
+      "pass": true
+    },
+    {
+      "id": "SLL_MASK",
+      "pass": true
+    },
+    {
+      "id": "ADDI_NEG",
+      "pass": true
+    },
+    {
+      "id": "X0_DISCARD",
+      "pass": true
+    },
+    {
+      "id": "RD_ALIAS",
+      "pass": true
+    },
+    {
+      "id": "BEQ_TAKEN",
+      "pass": true
+    },
+    {
+      "id": "BEQ_NOT_TAKEN",
+      "pass": true
+    },
+    {
+      "id": "BEQ_BACKWARD",
+      "pass": true
+    }
+  ],
+  "results": [
+    {
+      "mutant": "zero_extend_imm",
+      "detected_by": [
+        "ADDI_NEG"
+      ]
+    },
+    {
+      "mutant": "sub_as_add",
+      "detected_by": [
+        "SUB_BORROW"
+      ]
+    },
+    {
+      "mutant": "signed_as_unsigned",
+      "detected_by": [
+        "SLT_NEGATIVE"
+      ]
+    },
+    {
+      "mutant": "sra_as_srl",
+      "detected_by": [
+        "SRA_SIGN"
+      ]
+    },
+    {
+      "mutant": "unmasked_shift",
+      "detected_by": [
+        "SLL_MASK"
+      ]
+    },
+    {
+      "mutant": "write_x0",
+      "detected_by": [
+        "X0_DISCARD"
+      ]
+    },
+    {
+      "mutant": "pc_plus_two",
+      "detected_by": [
+        "ADD_WRAP",
+        "SUB_BORROW",
+        "SLT_NEGATIVE",
+        "SLTU_UNSIGNED",
+        "SRA_SIGN",
+        "SLL_MASK",
+        "ADDI_NEG",
+        "X0_DISCARD",
+        "RD_ALIAS",
+        "BEQ_TAKEN",
+        "BEQ_NOT_TAKEN",
+        "BEQ_BACKWARD"
+      ]
+    }
+  ],
+  "scope": "local educational model with deliberately injected defects; not RTL or silicon bug evidence"
+}
