@@ -14,6 +14,9 @@
 
 | 글 | 구체적으로 살펴볼 내용 |
 | --- | --- |
+| [Tesla TTPoE·AI Fabric](테슬라TTPoE와AI패브릭_tesla-ttpoe2026.md) | Dojo 공개 transport, BDP·hardware offload·고속 링크 검증 |
+| [Tesla Code Foundations·OTA·Telemetry](테슬라코드기반과OTA텔레메트리_tesla-code-foundations2026.md) | Linux·부트·DMA·스케줄링·HIL·데이터 유효성 |
+| [Tesla Unboxed·Gigacasting](테슬라Unboxed와Gigacasting_tesla-unboxed-manufacturing2026.md) | 병렬 모듈 생산, takt·병목·공차·EOL |
 | [Tesla AI4·AI4.5·AI5·AI6](테슬라AI실리콘과메모리시스템_tesla-ai-silicon2026.md) | 메모리 병목·Roofline·타일링·양자화·post-silicon 검증 (2026-12-28) |
 | [Tesla Cortex·Dojo 3·Terafab](테슬라CortexDojo반도체공장_tesla-compute-infrastructure2026.md) | 분산 학습, 고속 링크, 전력·냉각 및 fab qualification (2026-12-28) |
 | [Intel 2026년 말 기술 발표 심층 리뷰](인텔2026년말기술발표_intel-engineering-review-20261228.md) | D270, Diamond Rapids, 18A-P, EMIB, AI·HPC·vRAN 및 post-silicon qualification (2026-12-28) |
