@@ -4,6 +4,8 @@
 
 | 글 | 비교할 내용 |
 | --- | --- |
+| [Tesla Cybertruck·Semi·차량 전장](테슬라차량전장과세미충전_tesla-vehicle-systems2026.md) | 48V·steer-by-wire·모터·충전 인프라·전력/열 검증 (2026-12-28) |
+| [Tesla 4680·LFP·배터리 제조](테슬라4680과배터리제조_tesla-battery-manufacturing2026.md) | 셀 기하·화학·BMS·품질·생산 OEE (2026-12-28) |
 | [폴더블과 접힘 구조](폴더블의화면과접힘_foldables2026.md) | Fold8의 실제 열·지속 성능, Duo의 예약·출시 단계, 화면 비율과 굽힘 |
 | [OLED·microLED·Micro RGB](표시판의발광구조_oled-microled2026.md) | 자발광과 백라이트, 시험창·펌웨어에 따른 휘도, 제조 수율 |
 | [XR 헤드셋](확장현실의화면과공간추적_xr2026.md) | Galaxy XR·M5 Vision Pro, 추적 실험의 세대, 지연·주사율·착용 하중 |
