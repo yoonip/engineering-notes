@@ -1,5 +1,7 @@
 # Starship: 궤도 비행과 완전 재사용 사이에 남은 기술 / Starship orbital flight and full reuse
 
+> **2026-12-28 후속 자료:** 이 글은 Flight 14 당시의 기록으로 보존합니다. Flight 16의 양단 회수와 이후 남은 재사용 검증에 관한 [심화 기술 리더 리뷰](스타십V3완전재사용기술리뷰_starship-v3-flight16-engineering-review.md)를 함께 읽으세요.
+
 확인일은 2026-10-20입니다. Starship과 Super Heavy의 구조, Raptor 엔진, 귀환·열보호·재비행을 살펴봅니다. 공개 비행 기록과 독립적인 발사체 분석을 읽은 분석 글이며 내부 설계나 원가를 직접 검증한 자료는 아닙니다.
 
 ```mermaid
