@@ -1,0 +1,705 @@
+{
+  "schema": "reality-view-educational-lab-v1",
+  "date": "2026-12-28",
+  "status": "synthetic assertions passed; not product validation",
+  "seed": 20261228,
+  "assumptions": {
+    "ticks": 3600,
+    "feature_hz": 18,
+    "display_hz": 36,
+    "slices_per_chunk": 4,
+    "frames_per_chunk": 8,
+    "drive_deadline_ms": 45,
+    "drive_ms": "22..29 plus 10 during periodic stress",
+    "ui_ms": "13..22 plus 16 during stress, plus 12 every 37 ticks",
+    "stress": "ticks 80..103 in each group of 120",
+    "percentile": "nearest rank",
+    "display": "ideal 36 Hz aligned slots, excludes frames beyond observation window",
+    "age": "reference UVE snapshot tag to display, NOT sensor-to-display or measured content age",
+    "guard": "admit only if known conservative synthetic bound fits before next tick",
+    "limitations": "no real model, rendering, SRAM/DRAM, power, hardware, vehicle, operating system, capture, real scheduler, or Tesla telemetry; late tag is not proof that information was incorporated"
+  },
+  "scenarios": [
+    {
+      "mode": "off",
+      "conditioning": null,
+      "ticks": 3600,
+      "horizon_s": 200,
+      "deadline_ms": 45,
+      "drive_response_ms": {
+        "n": 3600,
+        "p50": 26.363847,
+        "p95": 37.372624,
+        "p99": 38.723911,
+        "p999": 38.974965,
+        "max": 38.998371
+      },
+      "stress_drive_response_ms": {
+        "n": 720,
+        "p50": 35.72236,
+        "p95": 38.723911,
+        "p99": 38.953816,
+        "p999": 38.998371,
+        "max": 38.998371
+      },
+      "normal_drive_response_ms": {
+        "n": 2880,
+        "p50": 25.448787,
+        "p95": 28.663254,
+        "p99": 28.944908,
+        "p999": 28.994374,
+        "max": 28.999529
+      },
+      "drive_queue_wait_ms": {
+        "n": 3600,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "p999": 0,
+        "max": 0
+      },
+      "drive_deadline_misses": 0,
+      "drive_deadline_miss_rate": 0,
+      "accepted_ui_slices": 0,
+      "skipped_ui_slices": 0,
+      "aborted_partial_chunks": 0,
+      "incomplete_slices_at_end": 0,
+      "completed_chunks": 0,
+      "scheduled_frames": 0,
+      "displayed_new_frames_in_window": 0,
+      "displayed_new_fps": 0,
+      "reference_feature_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "p999": null,
+        "max": null
+      },
+      "oldest_chunk_feature_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "p999": null,
+        "max": null
+      },
+      "display_gap_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "p999": null,
+        "max": null
+      },
+      "max_reference_travel_at_50kmh_m": null
+    },
+    {
+      "mode": "isolated",
+      "conditioning": "first_snapshot_tag",
+      "ticks": 3600,
+      "horizon_s": 200,
+      "deadline_ms": 45,
+      "drive_response_ms": {
+        "n": 3600,
+        "p50": 26.363847,
+        "p95": 37.372624,
+        "p99": 38.723911,
+        "p999": 38.974965,
+        "max": 38.998371
+      },
+      "stress_drive_response_ms": {
+        "n": 720,
+        "p50": 35.72236,
+        "p95": 38.723911,
+        "p99": 38.953816,
+        "p999": 38.998371,
+        "max": 38.998371
+      },
+      "normal_drive_response_ms": {
+        "n": 2880,
+        "p50": 25.448787,
+        "p95": 28.663254,
+        "p99": 28.944908,
+        "p999": 28.994374,
+        "max": 28.999529
+      },
+      "drive_queue_wait_ms": {
+        "n": 3600,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "p999": 0,
+        "max": 0
+      },
+      "drive_deadline_misses": 0,
+      "drive_deadline_miss_rate": 0,
+      "accepted_ui_slices": 3600,
+      "skipped_ui_slices": 0,
+      "aborted_partial_chunks": 0,
+      "incomplete_slices_at_end": 0,
+      "completed_chunks": 900,
+      "scheduled_frames": 7200,
+      "displayed_new_frames_in_window": 7192,
+      "displayed_new_fps": 35.96,
+      "reference_feature_age_ms": {
+        "n": 7192,
+        "p50": 305.555556,
+        "p95": 416.666667,
+        "p99": 416.666667,
+        "p999": 416.666667,
+        "max": 416.666667
+      },
+      "oldest_chunk_feature_age_ms": {
+        "n": 7192,
+        "p50": 305.555556,
+        "p95": 416.666667,
+        "p99": 416.666667,
+        "p999": 416.666667,
+        "max": 416.666667
+      },
+      "display_gap_ms": {
+        "n": 7191,
+        "p50": 27.777778,
+        "p95": 27.777778,
+        "p99": 27.777778,
+        "p999": 27.777778,
+        "max": 55.555556
+      },
+      "max_reference_travel_at_50kmh_m": 5.787037
+    },
+    {
+      "mode": "shared",
+      "conditioning": "first_snapshot_tag",
+      "ticks": 3600,
+      "horizon_s": 200,
+      "deadline_ms": 45,
+      "drive_response_ms": {
+        "n": 3600,
+        "p50": 28.186498,
+        "p95": 320.095082,
+        "p99": 353.091225,
+        "p999": 374.201076,
+        "max": 378.161606
+      },
+      "stress_drive_response_ms": {
+        "n": 720,
+        "p50": 189.959311,
+        "p95": 339.039233,
+        "p99": 362.176855,
+        "p999": 374.201076,
+        "max": 374.201076
+      },
+      "normal_drive_response_ms": {
+        "n": 2880,
+        "p50": 26.969768,
+        "p95": 303.311699,
+        "p99": 349.568274,
+        "p999": 374.980035,
+        "max": 378.161606
+      },
+      "drive_queue_wait_ms": {
+        "n": 3600,
+        "p50": 0,
+        "p95": 288.612219,
+        "p99": 324.63076,
+        "p999": 347.873335,
+        "max": 352.069941
+      },
+      "drive_deadline_misses": 1459,
+      "drive_deadline_miss_rate": 0.405278,
+      "accepted_ui_slices": 3600,
+      "skipped_ui_slices": 0,
+      "aborted_partial_chunks": 0,
+      "incomplete_slices_at_end": 0,
+      "completed_chunks": 900,
+      "scheduled_frames": 7200,
+      "displayed_new_frames_in_window": 7179,
+      "displayed_new_fps": 35.895,
+      "reference_feature_age_ms": {
+        "n": 7179,
+        "p50": 666.666667,
+        "p95": 777.777778,
+        "p99": 777.777778,
+        "p999": 777.777778,
+        "max": 777.777778
+      },
+      "oldest_chunk_feature_age_ms": {
+        "n": 7179,
+        "p50": 666.666667,
+        "p95": 777.777778,
+        "p99": 777.777778,
+        "p999": 777.777778,
+        "max": 777.777778
+      },
+      "display_gap_ms": {
+        "n": 7178,
+        "p50": 27.777778,
+        "p95": 27.777778,
+        "p99": 27.777778,
+        "p999": 27.777778,
+        "max": 83.333333
+      },
+      "max_reference_travel_at_50kmh_m": 10.802469
+    },
+    {
+      "mode": "shared",
+      "conditioning": "latest_snapshot_tag",
+      "ticks": 3600,
+      "horizon_s": 200,
+      "deadline_ms": 45,
+      "drive_response_ms": {
+        "n": 3600,
+        "p50": 28.186498,
+        "p95": 320.095082,
+        "p99": 353.091225,
+        "p999": 374.201076,
+        "max": 378.161606
+      },
+      "stress_drive_response_ms": {
+        "n": 720,
+        "p50": 189.959311,
+        "p95": 339.039233,
+        "p99": 362.176855,
+        "p999": 374.201076,
+        "max": 374.201076
+      },
+      "normal_drive_response_ms": {
+        "n": 2880,
+        "p50": 26.969768,
+        "p95": 303.311699,
+        "p99": 349.568274,
+        "p999": 374.980035,
+        "max": 378.161606
+      },
+      "drive_queue_wait_ms": {
+        "n": 3600,
+        "p50": 0,
+        "p95": 288.612219,
+        "p99": 324.63076,
+        "p999": 347.873335,
+        "max": 352.069941
+      },
+      "drive_deadline_misses": 1459,
+      "drive_deadline_miss_rate": 0.405278,
+      "accepted_ui_slices": 3600,
+      "skipped_ui_slices": 0,
+      "aborted_partial_chunks": 0,
+      "incomplete_slices_at_end": 0,
+      "completed_chunks": 900,
+      "scheduled_frames": 7200,
+      "displayed_new_frames_in_window": 7179,
+      "displayed_new_fps": 35.895,
+      "reference_feature_age_ms": {
+        "n": 7179,
+        "p50": 500,
+        "p95": 611.111111,
+        "p99": 611.111111,
+        "p999": 611.111111,
+        "max": 611.111111
+      },
+      "oldest_chunk_feature_age_ms": {
+        "n": 7179,
+        "p50": 666.666667,
+        "p95": 777.777778,
+        "p99": 777.777778,
+        "p999": 777.777778,
+        "max": 777.777778
+      },
+      "display_gap_ms": {
+        "n": 7178,
+        "p50": 27.777778,
+        "p95": 27.777778,
+        "p99": 27.777778,
+        "p999": 27.777778,
+        "max": 83.333333
+      },
+      "max_reference_travel_at_50kmh_m": 8.487654
+    },
+    {
+      "mode": "guarded",
+      "conditioning": "latest_snapshot_tag",
+      "ticks": 3600,
+      "horizon_s": 200,
+      "deadline_ms": 45,
+      "drive_response_ms": {
+        "n": 3600,
+        "p50": 26.363847,
+        "p95": 37.372624,
+        "p99": 38.723911,
+        "p999": 38.974965,
+        "max": 38.998371
+      },
+      "stress_drive_response_ms": {
+        "n": 720,
+        "p50": 35.72236,
+        "p95": 38.723911,
+        "p99": 38.953816,
+        "p999": 38.998371,
+        "max": 38.998371
+      },
+      "normal_drive_response_ms": {
+        "n": 2880,
+        "p50": 25.448787,
+        "p95": 28.663254,
+        "p99": 28.944908,
+        "p999": 28.994374,
+        "max": 28.999529
+      },
+      "drive_queue_wait_ms": {
+        "n": 3600,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "p999": 0,
+        "max": 0
+      },
+      "drive_deadline_misses": 0,
+      "drive_deadline_miss_rate": 0,
+      "accepted_ui_slices": 0,
+      "skipped_ui_slices": 3600,
+      "aborted_partial_chunks": 0,
+      "incomplete_slices_at_end": 0,
+      "completed_chunks": 0,
+      "scheduled_frames": 0,
+      "displayed_new_frames_in_window": 0,
+      "displayed_new_fps": 0,
+      "reference_feature_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "p999": null,
+        "max": null
+      },
+      "oldest_chunk_feature_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "p999": null,
+        "max": null
+      },
+      "display_gap_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "p999": null,
+        "max": null
+      },
+      "max_reference_travel_at_50kmh_m": null
+    }
+  ],
+  "quantization": [
+    {
+      "scale": 0.0625,
+      "vectors": 1500,
+      "logits": 24000,
+      "clipped": 9504,
+      "clip_rate": 0.396,
+      "top1_changes": 568,
+      "top1_change_rate": 0.378667,
+      "max_probability_error": {
+        "n": 1500,
+        "p50": 0.253725,
+        "p95": 0.857144,
+        "p99": 0.879464,
+        "p999": 0.908847,
+        "max": 0.909086
+      },
+      "kl_p_to_q": {
+        "n": 1500,
+        "p50": 0.358652,
+        "p95": 1.949655,
+        "p99": 2.150306,
+        "p999": 2.3956,
+        "max": 2.397826
+      }
+    },
+    {
+      "scale": 0.125,
+      "vectors": 1500,
+      "logits": 24000,
+      "clipped": 5337,
+      "clip_rate": 0.222375,
+      "top1_changes": 380,
+      "top1_change_rate": 0.253333,
+      "max_probability_error": {
+        "n": 1500,
+        "p50": 0.008919,
+        "p95": 0.821213,
+        "p99": 0.857573,
+        "p999": 0.886081,
+        "max": 0.888924
+      },
+      "kl_p_to_q": {
+        "n": 1500,
+        "p50": 0.000586,
+        "p95": 1.778,
+        "p99": 1.956342,
+        "p999": 2.17224,
+        "max": 2.197512
+      }
+    },
+    {
+      "scale": 0.25,
+      "vectors": 1500,
+      "logits": 24000,
+      "clipped": 2811,
+      "clip_rate": 0.117125,
+      "top1_changes": 318,
+      "top1_change_rate": 0.212,
+      "max_probability_error": {
+        "n": 1500,
+        "p50": 0.01695,
+        "p95": 0.667189,
+        "p99": 0.779805,
+        "p999": 0.847351,
+        "max": 0.868869
+      },
+      "kl_p_to_q": {
+        "n": 1500,
+        "p50": 0.002196,
+        "p95": 1.111158,
+        "p99": 1.546161,
+        "p999": 1.912063,
+        "max": 2.040446
+      }
+    },
+    {
+      "scale": "adaptive",
+      "vectors": 1500,
+      "logits": 24000,
+      "clipped": 0,
+      "clip_rate": 0,
+      "top1_changes": 21,
+      "top1_change_rate": 0.014,
+      "max_probability_error": {
+        "n": 1500,
+        "p50": 0.00148,
+        "p95": 0.017977,
+        "p99": 0.039783,
+        "p999": 0.072497,
+        "max": 0.078209
+      },
+      "kl_p_to_q": {
+        "n": 1500,
+        "p50": 0.000015,
+        "p95": 0.001225,
+        "p99": 0.003771,
+        "p999": 0.010707,
+        "max": 0.012919
+      }
+    }
+  ],
+  "externalMath": {
+    "reported_medians_ms": [
+      501,
+      501,
+      484,
+      409
+    ],
+    "absolute_drop_ms": 92,
+    "relative_drop_pct": 18.363273,
+    "hypothetical_35pct_from_501_ms": 325.65,
+    "travel_m": [
+      {
+        "speed_kmh": 10,
+        "at_501ms": 1.391667,
+        "at_409ms": 1.136111
+      },
+      {
+        "speed_kmh": 25,
+        "at_501ms": 3.479167,
+        "at_409ms": 2.840278
+      },
+      {
+        "speed_kmh": 50,
+        "at_501ms": 6.958333,
+        "at_409ms": 5.680556
+      },
+      {
+        "speed_kmh": 100,
+        "at_501ms": 13.916667,
+        "at_409ms": 11.361111
+      }
+    ]
+  },
+  "geometry": [
+    {
+      "yaw_error_deg": 0.1,
+      "offset_m": [
+        {
+          "distance_m": 2,
+          "lateral_m": 0.003491
+        },
+        {
+          "distance_m": 5,
+          "lateral_m": 0.008727
+        },
+        {
+          "distance_m": 20,
+          "lateral_m": 0.034907
+        },
+        {
+          "distance_m": 50,
+          "lateral_m": 0.087267
+        }
+      ]
+    },
+    {
+      "yaw_error_deg": 0.25,
+      "offset_m": [
+        {
+          "distance_m": 2,
+          "lateral_m": 0.008727
+        },
+        {
+          "distance_m": 5,
+          "lateral_m": 0.021817
+        },
+        {
+          "distance_m": 20,
+          "lateral_m": 0.087267
+        },
+        {
+          "distance_m": 50,
+          "lateral_m": 0.218168
+        }
+      ]
+    },
+    {
+      "yaw_error_deg": 0.5,
+      "offset_m": [
+        {
+          "distance_m": 2,
+          "lateral_m": 0.017454
+        },
+        {
+          "distance_m": 5,
+          "lateral_m": 0.043634
+        },
+        {
+          "distance_m": 20,
+          "lateral_m": 0.174537
+        },
+        {
+          "distance_m": 50,
+          "lateral_m": 0.436343
+        }
+      ]
+    },
+    {
+      "yaw_error_deg": 1,
+      "offset_m": [
+        {
+          "distance_m": 2,
+          "lateral_m": 0.03491
+        },
+        {
+          "distance_m": 5,
+          "lateral_m": 0.087275
+        },
+        {
+          "distance_m": 20,
+          "lateral_m": 0.349101
+        },
+        {
+          "distance_m": 50,
+          "lateral_m": 0.872753
+        }
+      ]
+    }
+  ],
+  "computeGrid": [
+    {
+      "tokens": 256,
+      "nfe": 1,
+      "dense_weight_tops": 2.304
+    },
+    {
+      "tokens": 256,
+      "nfe": 2,
+      "dense_weight_tops": 4.608
+    },
+    {
+      "tokens": 256,
+      "nfe": 4,
+      "dense_weight_tops": 9.216
+    },
+    {
+      "tokens": 1024,
+      "nfe": 1,
+      "dense_weight_tops": 9.216
+    },
+    {
+      "tokens": 1024,
+      "nfe": 2,
+      "dense_weight_tops": 18.432
+    },
+    {
+      "tokens": 1024,
+      "nfe": 4,
+      "dense_weight_tops": 36.864
+    },
+    {
+      "tokens": 4096,
+      "nfe": 1,
+      "dense_weight_tops": 36.864
+    },
+    {
+      "tokens": 4096,
+      "nfe": 2,
+      "dense_weight_tops": 73.728
+    },
+    {
+      "tokens": 4096,
+      "nfe": 4,
+      "dense_weight_tops": 147.456
+    }
+  ],
+  "tests": {
+    "count": 37,
+    "passed": 37,
+    "labels": [
+      "four feature periods equal eight frame slots",
+      "invented drive-only baseline meets deadline",
+      "ideal isolated engine does not alter drive response",
+      "invented contended trace produces deadline misses",
+      "changing tag alone cannot accelerate driving",
+      "tag changes do not increase frame output",
+      "late tag reduces reference age by three periods in model",
+      "late tag does not remove oldest input age",
+      "bounded admission protects synthetic baseline in this trace",
+      "bounded admission sometimes defers visualization",
+      "guarded policy trades frame coverage for isolation",
+      "display accounting off null",
+      "slice accounting off null",
+      "chunk accounting off null",
+      "display accounting isolated first_snapshot_tag",
+      "slice accounting isolated first_snapshot_tag",
+      "chunk accounting isolated first_snapshot_tag",
+      "nonnegative feature age isolated first_snapshot_tag",
+      "display accounting shared first_snapshot_tag",
+      "slice accounting shared first_snapshot_tag",
+      "chunk accounting shared first_snapshot_tag",
+      "nonnegative feature age shared first_snapshot_tag",
+      "display accounting shared latest_snapshot_tag",
+      "slice accounting shared latest_snapshot_tag",
+      "chunk accounting shared latest_snapshot_tag",
+      "nonnegative feature age shared latest_snapshot_tag",
+      "display accounting guarded latest_snapshot_tag",
+      "slice accounting guarded latest_snapshot_tag",
+      "chunk accounting guarded latest_snapshot_tag",
+      "stable softmax sum",
+      "stable softmax rank",
+      "larger fixed scale reduces clipping on invented logits",
+      "per-vector max-abs scale avoids clipping on this trace",
+      "probability error bounded",
+      "reported median arithmetic",
+      "projection example",
+      "compute sensitivity grid"
+    ]
+  }
+}
