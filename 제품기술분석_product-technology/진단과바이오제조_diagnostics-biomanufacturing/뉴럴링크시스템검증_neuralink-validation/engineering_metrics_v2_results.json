@@ -1,0 +1,210 @@
+{
+  "scope": "Offline generic industrial statistics and synthetic digital signals; no Neuralink device, neural data, medical decisions or patient data.",
+  "checks": [
+    {
+      "name": "centered capability",
+      "status": "PASS"
+    },
+    {
+      "name": "same Cp different Cpk",
+      "status": "PASS"
+    },
+    {
+      "name": "undefined zero variance",
+      "status": "PASS"
+    },
+    {
+      "name": "three die conditional yield",
+      "status": "PASS"
+    },
+    {
+      "name": "first event uses full risk set",
+      "status": "PASS"
+    },
+    {
+      "name": "censor does not count as event",
+      "status": "PASS"
+    },
+    {
+      "name": "tied events and censor",
+      "status": "PASS"
+    },
+    {
+      "name": "all censored leaves curve at one",
+      "status": "PASS"
+    },
+    {
+      "name": "survival nonincreasing",
+      "status": "PASS"
+    },
+    {
+      "name": "balanced queue complete",
+      "status": "PASS"
+    },
+    {
+      "name": "burst overflow despite low average",
+      "status": "PASS"
+    },
+    {
+      "name": "sustained overload accounting",
+      "status": "PASS"
+    },
+    {
+      "name": "conservation for all queues",
+      "status": "PASS"
+    },
+    {
+      "name": "aliasing example",
+      "status": "PASS"
+    },
+    {
+      "name": "precision recall F1",
+      "status": "PASS"
+    },
+    {
+      "name": "empty classification denominator",
+      "status": "PASS"
+    },
+    {
+      "name": "ideal dynamic power voltage squared",
+      "status": "PASS"
+    },
+    {
+      "name": "periodic job utilization",
+      "status": "PASS"
+    }
+  ],
+  "passed": 18,
+  "capability": {
+    "centered": {
+      "cp": 1.6666666666666667,
+      "cpk": 1.6666666666666667
+    },
+    "shifted": {
+      "cp": 1.6666666666666667,
+      "cpk": 0.6666666666666666
+    }
+  },
+  "three_die_conditional_yield": 0.8402274999999999,
+  "kaplan_meier": {
+    "records": [
+      {
+        "time": 2,
+        "event": true
+      },
+      {
+        "time": 3,
+        "event": false
+      },
+      {
+        "time": 4,
+        "event": true
+      },
+      {
+        "time": 4,
+        "event": true
+      },
+      {
+        "time": 4,
+        "event": false
+      },
+      {
+        "time": 6,
+        "event": false
+      }
+    ],
+    "curve": [
+      {
+        "time": 2,
+        "at_risk": 6,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.8333333333333334
+      },
+      {
+        "time": 3,
+        "at_risk": 5,
+        "events": 0,
+        "censored": 1,
+        "survival": 0.8333333333333334
+      },
+      {
+        "time": 4,
+        "at_risk": 4,
+        "events": 2,
+        "censored": 1,
+        "survival": 0.4166666666666667
+      },
+      {
+        "time": 6,
+        "at_risk": 1,
+        "events": 0,
+        "censored": 1,
+        "survival": 0.4166666666666667
+      }
+    ]
+  },
+  "queue": {
+    "stable": {
+      "produced": 8,
+      "completed": 8,
+      "dropped": 0,
+      "remaining": 0,
+      "peak": 2,
+      "trace": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "burst": {
+      "produced": 9,
+      "completed": 5,
+      "dropped": 4,
+      "remaining": 0,
+      "peak": 5,
+      "trace": [
+        3,
+        1,
+        0,
+        0
+      ]
+    },
+    "overload": {
+      "produced": 50,
+      "completed": 40,
+      "dropped": 6,
+      "remaining": 4,
+      "peak": 8,
+      "trace": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "aliasing": {
+    "sample_rate_hz": 1000,
+    "frequency_a_hz": 700,
+    "frequency_b_hz": 300,
+    "max_sample_difference": 9.037215420448774e-14
+  },
+  "classification": {
+    "precision": 0.75,
+    "recall": 0.9,
+    "f1": 0.8181818181818182
+  },
+  "power": {
+    "baseline_normalized": 1,
+    "scaled_voltage_normalized": 0.81
+  },
+  "utilization": 0.30000000000000004
+}
