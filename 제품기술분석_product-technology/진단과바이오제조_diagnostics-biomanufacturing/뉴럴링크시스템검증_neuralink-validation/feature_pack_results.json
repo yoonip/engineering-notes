@@ -1,0 +1,84 @@
+{
+  "scope": "Offline synthetic C11; no device, patient data or real protocol",
+  "date": "2026-12-28",
+  "source_sha256": "1796153c0938da19745dd8a6a2acc7b94e60b90f93ef00d94d003bf2576605df",
+  "source_git_blob": "832d4f361c6fa39792bfbd5eb1de69716ac154b3",
+  "checks": [
+    {
+      "name": "pack_1024",
+      "status": "PASS"
+    },
+    {
+      "name": "defined_nibble_order",
+      "status": "PASS"
+    },
+    {
+      "name": "unpack_1024",
+      "status": "PASS"
+    },
+    {
+      "name": "roundtrip_all_codes",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid_16_rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid_input_no_partial_write",
+      "status": "PASS"
+    },
+    {
+      "name": "short_pack_buffer",
+      "status": "PASS"
+    },
+    {
+      "name": "wrong_channel_count",
+      "status": "PASS"
+    },
+    {
+      "name": "truncated_packed_input",
+      "status": "PASS"
+    },
+    {
+      "name": "short_unpack_buffer",
+      "status": "PASS"
+    },
+    {
+      "name": "null_input",
+      "status": "PASS"
+    },
+    {
+      "name": "max_boundary",
+      "status": "PASS"
+    },
+    {
+      "name": "zero_boundary",
+      "status": "PASS"
+    }
+  ],
+  "runs": [
+    {
+      "compiler": "GCC 14.2.0",
+      "flags": "-std=c11 -Wall -Wextra -Wpedantic -Werror -O2",
+      "passed": 13,
+      "failed": 0
+    },
+    {
+      "compiler": "GCC 14.2.0",
+      "flags": "-std=c11 -Wall -Wextra -Wpedantic -Werror -fsanitize=undefined -O1",
+      "passed": 13,
+      "failed": 0
+    },
+    {
+      "compiler": "Clang 17.0.0",
+      "flags": "-std=c11 -Wall -Wextra -Wpedantic -Werror -fsanitize=address,undefined -O1",
+      "passed": 13,
+      "failed": 0
+    }
+  ],
+  "payload_bytes_per_bin": 512,
+  "assumed_bins_per_second": 40,
+  "payload_bit_per_second": 163840,
+  "limitations": "Nonoverlapping buffers are a precondition; fixed-size synthetic offline tests only. No timing, clinical, device or transport validation."
+}
