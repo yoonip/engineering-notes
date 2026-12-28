@@ -35,7 +35,8 @@ Reality View의 가장 중요한 혁신은 사실적인 화면 자체가 아니�
 | 2026-11-22 | CEO가 UVE 분기, 모델 규모, 생성 주기와 지연 개선 계획 설명 | X 원문 주소는 접근 불가; 공개 미러와 전문 매체의 인용 대조 [S3–S5] |
 | 2026-12-20 전후 | 2026.44.25.8 계열 릴리스 노트 | HW4, V15, Reality View 관련 항목을 제3자 기록에서 확인 [S6] |
 | 2026-12-23 | 2026.44.25.12 / V15.1.6 | 릴리스 기록 [S7] |
-| 2026-12-26 | 2026.44.25.15 / V15.2, Tap to Go | 공개 릴리스 추적 자료 [S8, S9] |
+| 2026-12-24~26 | 2026.44.25.15 / V15.2, Tap to Go | 24일 직원 배포·25일 초기 접근 사용자·26일 보도 [S8, S9, S22, S23]. 전체 차량 배포일 아님. |
+| 2026-12-27 | 외부 사용자 표시 지연 비교 보도 | V15.0.1 501ms → V15.2 409ms 중앙값 [S24]; 별도 분석 19절 |
 | 2026-12-28 | 본 보고서 | 확인한 기록의 스냅샷. 모든 차량, 국가, 하드웨어에 배포됐다는 뜻이 아니다. |
 
 Reality Vision은 이번 기능의 공식 명칭이 아니다. **Reality View**는 시각화 기능, Tesla Vision은 카메라 중심 인식 전략, UVE는 공통 특징 인코더, FSD는 차량의 운전 보조 시스템이다. Robotaxi와 Optimus는 공통 표현의 활용 대상이 될 수 있으나, 동일한 차량 시각화 모델이나 주행 정책을 그대로 사용한다는 의미가 아니다.
@@ -53,21 +54,22 @@ Reality Vision은 이번 기능의 공식 명칭이 아니다. **Reality View**�
 | ID | 항목 | 증거 | 등급 / 주의 |
 | --- | --- | --- | --- |
 | E01 | V15와 Reality View 소개 | S1, S2 | A. 동영상 설명·제품 페이지 |
-| E02 | 가상 카메라 시점의 연속 생성 영상 | S1, S2 | A. 원시 카메라 영상과 다름 |
+| E02 | 가상 카메라 시점의 연속 생성 영상 | S1, S22 | A/B. 공식 영상 설명과 릴리스 노트 전재; 원시 카메라 영상과 다름 |
 | E03 | UVE 특징을 주행 모델과 영상 모델에 공유 | S3–S5 | B. 모델 I/O 규격·정밀도 비공개 |
 | E04 | 약 3B 주행 모델, 약 1B 별도 생성 모델 | S3–S5 | B. 전체 FSD 파라미터 합계로 해석 불가 |
 | E05 | 조건부 MeanFlow, 이전 생성 영상에 노이즈를 추가하여 갱신 | S3–S5 | B. 학습 손실·샘플러 구조 미공개 |
 | E06 | 18Hz UVE, 36fps에 해당하는 8장 영상 묶음, 4주기에 걸친 처리 | S3–S5 | B. 실제 표시 FPS·개별 프레임 지연 미공개 |
 | E07 | AI4 TRIP 절반 상당 자원, SoC B의 세 엔진 중 일부 | S3, S5 | B. 물리 분할·시간 분할·QoS 정책은 불명 |
 | E08 | 소형 디코더 SRAM 이동, INT8 위주 가속기, softmax 에뮬레이션 28단계 | S3 | B. 명령어·정확한 SRAM 크기 불명 |
-| E09 | 지연 약 35% 감소 목표 | S3, S5 | B. 달성된 개선율 아님 |
+| E09 | 지연 약 35% 감소 목표 | S3, S5 | B. 달성된 개선율 아님. 외부 초기 V15.2 비교 약 18.36% [S24] |
 | E10 | AI5 약 12배 연산량 개선 언급 | S3 | B. 발언 기준 전망; 워크로드·비교 조건 불명 |
 | E11 | 비전 인코더 공통 사용, 인터넷 영상 수백만 개로 학습 | S6, S8 | B. 데이터 종류·정량 ablation 미공개 |
 | E12 | 안전 관련 개입률 25배 개선 주장 | S1, S6, S8 | A/B. 노출·기준·신뢰구간 없어 독립 검증 불가 |
 | E13 | 기존 명시적 시각화 신호를 통합하고 총연산 감소 | S6, S8 | B. 차량 제어에 필요한 명시적 신호까지 삭제했다는 의미 아님 |
 | E14 | V15.2 Tap to Go의 저속 이용 조건 | S8 | B. 국가·차량별 실제 이용 가능성은 별도 확인 |
 | E15 | FSD (Supervised)는 능동 감독 필요 | S2, S10 | A. 감독형 제품의 책임은 운전자에게 있음 |
-| E16 | 실제 화면 지연·텍스처 변화 관찰 | S5 | C. 사용자·매체 사용기이며 정량 실측 아님 |
+| E16 | 화면 지연·텍스처 변화 관찰 | S5, S24 | C. 초기 사용기 및 외부 소표본 측정; 제품 전체 지연 분포는 불명 |
+| E17 | 인접 기둥 누락·실재하지 않는 차량 표현 사례 | S25, S26 | C. 사용자 영상에 대한 보도; 실제 주행 정책 오류 또는 원인으로 확정 불가 |
 
 **비공개:** 정확한 카메라 입력 형식, UVE tensor shape, 양자화 기법, 모델 layer·head 수, 실제 메모리 대역폭, 모델별 WCET, SoC 간 failover, 기능 안전 구조, 차량 네트워크 토폴로지, 특정 국가의 V15.2 배포율.
 
@@ -633,7 +635,7 @@ print("MB/s:", 1920 * 1080 * 3 * 36 / 1e6)
 | ID | 출처 / 링크 | 성격 |
 | --- | --- | --- |
 | S1 | [Tesla, Introducing Tesla Self-Driving V15 (2026-11-21)](https://www.youtube.com/watch?v=eNBqkc7V1nU) | 공식 발표, 영상 설명 |
-| S2 | [Tesla FSD 공식 제품 페이지](https://www.tesla.com/fsd) | 공식 Reality View 설명 및 감독 조건 |
+| S2 | [Tesla FSD 공식 제품 페이지](https://www.tesla.com/fsd) | 12/28 재조회 시 동적 페이지의 세부 설명을 추출하지 못함. 기능은 S1/S22, 감독 조건은 S10에서 확인 |
 | S3 | [Elon Musk 공개 설명 원문 주소](https://x.com/elonmusk/status/2124458557525397780) · [확인한 미러와 후속 답글](https://www.nitter.gq/elonmusk/status/2124458557525397780) | 2026-11-22 발언; X 직접 열람 실패 |
 | S4 | [공개 발언의 추가 미러](https://twiscan.com/zh_TW/x/elonmusk/2124458557525397780) | 동일 발언의 전재, 독립 실측 아님 |
 | S5 | [Teslarati: V15 first-hand look](https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/) · [latency report](https://www.teslarati.com/tesla-fsd-v15s-reality-drive-one-complaint-musk-solution/) | 전문 매체 사용기 및 발언 인용 |
@@ -653,6 +655,485 @@ print("MB/s:", 1920 * 1080 * 3 * 36 / 1e6)
 | S19 | [ISO/PAS 8800:2024 Safety and artificial intelligence](https://www.iso.org/standard/83303.html) | AI 안전 규격 공식 공개 요약 |
 | S20 | [nuScenes dataset](https://www.nuscenes.org/) | 공개 다중센서 데이터 |
 | S21 | [Tesla vehicle safety report methodology](https://www.tesla.com/fsd/safety) | 제조사 충돌·노출 방법론, 25배 개입률과 별개 |
+
+
+---
+
+# Part II. 심화 설계·검증 및 실행 증거 (2026-12-28 개정)
+
+> 개정판: 이전 1–18절을 보존하고 사실관계와 출처를 정정했다. 19–28절은 최신 외부 측정, 계산 가능한 모델, 독립 실험 및 엔지니어링 리더 검토 문서이다. 실제 Tesla 모델 구조·실리콘 성능·제어 동작을 역으로 복원하거나 사내 기밀을 확보한 것이 아니다.
+
+## 19. V15.2: 발표, 배포와 외부 측정 업데이트
+
+| 날짜 | 확인한 사건 | 증거 |
+| --- | --- | --- |
+| 11/21 | Tesla 공식 V15 소개, 새 생성형 UI | S1 |
+| 11/22 | CEO가 조건부 mean-flow, UVE, half-TRIP, 4-cycle 처리 설명 | S3, S27 |
+| 12/14 | V15.1.1: 주차·지도·UI 업데이트 보도 | S28 |
+| 12/17 | 초기 사용자 영상의 주변 물체 누락·잘못된 표현 보도 | S25 |
+| 12/24 | Tesla의 Tap to Go 공개 및 직원 대상 V15.2 배포 기록 | S22, S23 |
+| 12/25 | 초기 접근 사용자 배포 | S23 |
+| 12/26 | 사용자 초기 이용 및 지연 비교 영상 공개 | S24, S29 |
+| 12/27 | 외부 지연 비교 결과 보도 | S24 |
+| 12/28 | 본 개정 검토 | 소표본 보고와 공식 자료를 분리 |
+
+### 19.1 외부 표시 지연 결과
+
+[S24]에 따르면 Dirty Tesla의 비교는 실제 차량이 특정 지점을 통과하는 영상과 그 사건이 Reality View에 표시되는 시점을 맞춰 비교했다. 각 버전 최소 6회라고 보도되었다. 개별 원시 timestamp와 모든 표본, 카메라 프레임률, 온도·부하·차종 조건은 본 검토에서 직접 확보하지 못했다. 아래 중앙값은 기사에 보고된 결과이다.
+
+| FSD | 표시 지연 중앙값 | V15.0.1 대비 감소 |
+| --- | ---: | ---: |
+| 15.0.1 | 501 ms | 기준 |
+| 15.1.3 | 501 ms | 0 ms |
+| 15.1.6 | 484 ms | 17 ms |
+| 15.2 | 409 ms | 92 ms / 18.36% |
+
+~~~mermaid
+xychart-beta
+  title "Reported external median display lag (ms; limited sample)"
+  x-axis ["15.0.1","15.1.3","15.1.6","15.2"]
+  y-axis "milliseconds" 0 --> 600
+  bar [501,501,484,409]
+~~~
+
+- 35% 목표를 501ms에 산술 적용하면 325.65ms이다. 실제 Tesla 내부 baseline 또는 목표 달성치라고 할 수 없다.
+- 409ms는 18Hz 주기 약 7.36개, 36fps 표시 간격 약 14.72개에 해당한다. 여러 구간의 단순 비율이지 처리 pipeline의 단계 수가 아니다.
+- 표본별 값이 없으므로 paired confidence interval, p99, 차량 간 변동, 온도에 따른 latency를 계산하지 않았다.
+- 제어 loop latency, 제동 반응 시간, 실제 물체 위치 오차 및 위험률을 이 표시 지연에서 추정하지 않는다.
+
+정속 차량의 이동량 비교 (설명용):
+
+| 차량 속도 km/h | 501ms 동안 m | 409ms 동안 m | 감소 m |
+| ---: | ---: | ---: | ---: |
+| 10 | 1.392 | 1.136 | 0.256 |
+| 25 | 3.479 | 2.840 | 0.639 |
+| 50 | 6.958 | 5.681 | 1.278 |
+| 100 | 13.917 | 11.361 | 2.556 |
+
+가령 25km/h에서 화면 지연 409ms에 해당하는 이동량은 2.840m이다. **실제 화면의 공간 오차는 아니다.** Ego-motion 보정·객체 운동·가상 시점 변환 등으로 표시 위치는 달라질 수 있다. 25km/h는 설명용 속도이며 Tap to Go 허용 조건을 우회하거나 실제 차량 시험을 하라는 뜻이 아니다.
+
+### 19.2 외부 사용자 보고와 RCA의 경계
+
+[S25, S26]은 주차 주변 기둥이 화면에 나타나지 않는 사례 및 V15.0.2에서 실제 존재하지 않는 차량 표현 사례를 전달한다. 원본 영상의 모든 프레임, 정확한 센서 가시영역, 내부 feature, 버전별 재현률은 확보하지 못했다. 따라서 다음은 원인 후보에 불과하다.
+
+| 관찰 | 가능한 설명(복수 후보) | 필요한 독립 증거 |
+| --- | --- | --- |
+| 인접 기둥 누락 | 시야 사각, depth/geometry 오류, UVE 정보 손실, renderer omission | 동기화된 카메라·독립 ground truth·가상 시점·버전 |
+| 가상의 차량 표현 | 반사·잘못된 대응·과거 생성 상태·시간 불일치 | 영상과 실제 객체 GT, 프레임별 provenance |
+| 표시 지연 | feature age, generator queue, chunk buffering, display scan-out | 각 경계 timestamp, queue depth, compute cycles |
+| 차선·표지 개선 | 모델 품질·정밀도·decoder·시점 조건 변경 | 같은 입력, 같은 HW, 조건 고정 비교 |
+
+**표시 오류와 실제 주행 인식 오류를 혼동하면 안 된다.** 그렇다고 표시 오류가 무해하다고 할 수도 없다. HMI 오해, 특히 시각화에 대한 이동 의도 입력이 추가된 상황은 자체 검증이 필요하다. FSD (Supervised)의 운전자는 여전히 주의와 개입 책임을 가진다 [S10, S30].
+
+## 20. Chunk scheduling을 정확하게 해석하기
+
+공개 발언은 18Hz feature, 8 images at 36fps, 4-cycle 분산 실행을 말한다. 이 설명으로부터 launch interval, 겹치는 묶음의 개수, 실제 새 화면 수를 확정할 수 없다.
+
+| 가능한 일반적 구현 | 의미 | Tesla 확인 여부 |
+| --- | --- | --- |
+| 비중첩 4-cycle chunk | 4.5 chunks/s × 8 frames = 36fps | 하나의 해석, 미확인 |
+| 매 UVE tick에 새 chunk를 시작하는 overlapping pipeline | 내부 후보 18×8=144 images/s, 표시 선택 또는 overlap 필요 | 미확인 |
+| Rolling/interleaved generation | 계산 중 최신 feature를 추가, 앞뒤 묶음 재사용 | 개선 방향만 공개, 구현 미확인 |
+| Dynamic scheduling | 부하·장면·모드에 따라 작업 분할 및 cadence 변경 | 제안, 미확인 |
+
+half TRIP이 SoC B의 세 TRIP 중 0.5 engine에 해당한다는 발언 [S27]을 엔진 수로 단순 나누면 약 1/6이다. 이를 SoC 전체 TOPS, 소비전력, die 면적, 메모리 대역폭의 1/6이라고 해석할 수 없다. 물리적 반쪽인지, 시간 예산인지, 다른 자원까지 포함되는지 모른다.
+
+~~~mermaid
+flowchart LR
+  A[Feature at t0] --> S0[Work slice 0]
+  B[Feature at t1] --> S1[Work slice 1]
+  C[Feature at t2] --> S2[Work slice 2]
+  D[Feature at t3] --> S3[Work slice 3]
+  S0 --> S1 --> S2 --> S3 --> OUT[8 output slots]
+  D -. possible late conditioning .-> S3
+~~~
+
+도식은 21절 실험이 사용하는 한 가지 추상화이다. 실제 transformer 층 배치가 아니다. 늦게 도착한 feature를 주입하면 일부 참조 정보는 최신화되지만 과거 feature의 영향은 남는다. 영상 전체가 가장 최근 feature와 같은 시각의 장면이라는 결론은 성립하지 않는다.
+
+### 20.1 MeanFlow의 수학을 한 단계 더
+
+공개 연구의 noise 방향 관례에서 t=1은 noise, t=0은 data이며 ODE trajectory의 평균 속도를
+
+$$u(z_t,r,t)=\frac{1}{t-r}\int_r^t v(z_\tau,\tau)\,d\tau$$
+
+로 정의한다. 정확한 평균 속도가 주어지면
+
+$$z_r=z_t-(t-r)u(z_t,r,t)$$
+
+이다. 시간에 대한 total derivative를 취하면
+
+$$v(z_t,t)=u+(t-r)\frac{d u}{dt},\qquad
+\frac{d u}{dt}=\partial_t u+(\nabla_z u)v$$
+
+관계가 성립한다(초기 시각 r 고정). MeanFlow 논문 [S11, S31]은 이 관계로 학습을 구성한다. 실제 학습 target의 stop-gradient, JVP(jacobian-vector product), conditioning, guidance 및 sampler는 논문 구현에 따라 다르다.
+
+Improved MeanFlow [S32]는 학습 target의 재매개변수화와 guidance 조건화를 제안했다. 1-NFE ImageNet 결과가 빠른 생성의 연구 근거이지만, Tesla가 해당 개선 논문을 사용했다는 증거는 없다. 정적 ImageNet FID를 움직이는 차량의 물체 위치 정확도나 safety KPI로 이전할 수도 없다.
+
+## 21. 실제 실행한 독립 실험: shared-resource scheduler
+
+### 21.1 산출물과 재현
+
+- [tesla-reality-view-lab.js](tesla-reality-view-lab.js) — 표준 JavaScript, Node.js용 실행 진입점, 외부 패키지 없음.
+- [tesla-reality-view-lab-results.json](tesla-reality-view-lab-results.json) — 실제 코드 출력 및 assertion 목록.
+- 실행: `node tesla-reality-view-lab.js`
+- 파일 저장(일반 터미널): `node tesla-reality-view-lab.js > replay-results.json`
+- Windows PowerShell에서 UTF-8로 저장: `node tesla-reality-view-lab.js | Set-Content -Encoding utf8 replay-results.json`
+
+실행 기록: 2026-12-28, JavaScript 실행 환경에서 소스 함수 실행, 개선된 버전 39/39 assertions 통과. GitHub에 소스·JSON 업로드 후 커밋된 소스를 읽어 다시 실행했고 결과 JSON의 파싱된 데이터와 직렬화 비교가 일치하였다. **Node.js 바이너리 자체는 이 실행 환경에서 별도로 시험하지 않았으며** Node용 진입점은 제공한다.
+
+### 21.2 모델의 정확한 범위
+
+이 실험은 Tesla 차량·모델·실리콘의 성능 시뮬레이터가 아니다. 관측 주기와 자원 경합의 관계를 이해하는 synthetic discrete-event model이다.
+
+| 가정 | 값 |
+| --- | --- |
+| Seed | 20261228 |
+| Feature ticks | 3,600 |
+| 관측 창 | 200s |
+| Feature cadence | 18Hz |
+| Display cadence | ideal 36Hz |
+| Chunk | 4개 작업 slice → 8개 display slot |
+| 가상 주행 deadline | 45ms (Tesla 기준 아님) |
+| 가상 주행 서비스 | 22~29ms, 주기적 stress 구간 +10ms |
+| 가상 UI 서비스 | 13~22ms, stress +16ms, 37 tick마다 +12ms |
+| Stress | 매 120 tick 중 80~103 |
+| 비교 원칙 | 동일한 workload·seed, 다섯 가지 정책 |
+| 통계 | nearest-rank p50/p95/p99/p99.9, max |
+| Age | UVE feature timestamp tag → 표시 slot. 실제 pixel 정보 나이나 sensor latency 아님 |
+
+비선점 단일 자원에서 다음 작업 시작과 응답:
+
+$$S_k=\max(A_k,F_{k-1}),\quad F_k=S_k+C_k,\quad R_k=F_k-A_k$$
+
+A: release time, S: start, F: finish, C: service, R: response. UI가 같은 자원을 사용하면 이전 UI 작업의 F도 다음 주행 시작에 영향을 미친다. 별도 엔진의 shared DRAM/thermal interference는 이 모형에 포함하지 않았으므로 ideal isolation은 낙관적 상한의 예일 뿐이다.
+
+### 21.3 실행 결과 (synthetic, 실제 Tesla 데이터 아님)
+
+| 정책 | 주행 p99 ms | 45ms 초과 수 / 3600 | 초과율 | 새 영상 fps | 참조 age p50 ms | 참조 age p99 ms | oldest age p50 ms | 최대 표시 gap ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| UI off | 38.72 | 0 | 0.00% | 0.00 | — | — | — | — |
+| Ideal isolated engine | 38.72 | 0 | 0.00% | 35.96 | 305.56 | 416.67 | 305.56 | 55.56 |
+| Shared / first tag | 353.09 | 1459 | 40.53% | 35.90 | 666.67 | 777.78 | 666.67 | 83.33 |
+| Shared / late tag | 353.09 | 1459 | 40.53% | 35.90 | 500.00 | 611.11 | 666.67 | 83.33 |
+| Shared / guarded + late tag | 38.72 | 0 | 0.00% | 27.06 | 138.89 | 250.00 | 305.56 | 1638.89 |
+
+~~~mermaid
+xychart-beta
+  title "Synthetic driving p99 (ms)"
+  x-axis ["UI off","Isolated","Shared old","Shared late","Guarded"]
+  y-axis "ms" 0 --> 400
+  bar [38.724,38.724,353.091,353.091,38.724]
+~~~
+
+~~~mermaid
+xychart-beta
+  title "Synthetic new display frames per second"
+  x-axis ["UI off","Isolated","Shared old","Shared late","Guarded"]
+  y-axis "new frames/s" 0 --> 40
+  bar [0,35.96,35.895,35.895,27.06]
+~~~
+
+**결과 해석:**
+
+- Shared 정책은 평균 35.895fps를 내지만 가상의 주행 deadline을 1,459번(40.53%) 넘겼다. UI fps가 정상이더라도 다른 경로가 지연될 수 있다는 반례다. 숫자를 실제 Tesla 위험률로 읽으면 안 된다.
+- 같은 shared schedule에서 최신 tag로 바꾸면 p50 reference age가 666.67→500ms(166.67ms, UVE 3주기) 감소하지만 주행 p99와 oldest age는 그대로다. 단순히 tag를 갱신하는 것은 실제 정보 융합이나 pixel fidelity 개선을 입증하지 않는다.
+- Guarded는 이 가상의 workload에서 deadline miss를 0으로 줄였으나 800개 slice를 건너뛰고 44개의 부분 chunk를 폐기했으며 677개 chunk를 완료했다. 새 영상 fps는 27.06, **최대 표시 공백 약 1.639초**이다. 이 공백은 HMI 측면에서 별도 문제가 될 수 있다.
+- Guarded age는 표시된 프레임만 조건부로 계산한다. 많은 출력이 폐기되므로 age가 낮아도 화면 제공의 품질을 단독으로 입증하지 못한다. age + max gap + valid-frame coverage를 함께 평가한다.
+- 첫 구현에서 모든 tick에 burst 최대치를 적용한 결과 시각화가 전혀 나오지 않았다. mode별 상한을 알고 있다는 합성 가정을 추가하여 재실행했다. 실제 제품에서 그러한 정확한 WCET 또는 사전 workload 정보가 확보된다는 보장은 없다.
+
+### 21.4 추가 정책 실험의 우선순위
+
+~~~mermaid
+flowchart TD
+  R[Driving task release] --> H[Protect control timing budget]
+  H --> A{UI compute and memory reservation available?}
+  A -->|Yes| G[Run bounded UI work]
+  A -->|No| D[Degrade UI workload or availability]
+  G --> Q[Check timestamp provenance and valid coverage]
+  D --> Q
+  Q --> M[Measure drive tail latency plus UI age/gap]
+~~~
+
+제안되는 다음 비교: 작은 tile 기반 preemption, 고정 시간 슬롯, 독립 엔진 + DRAM QoS, 입력 샘플 thinning, chunk 길이 변경, 모델 품질 단계 전환, 표시 상태 제한. 실제 채택에는 worst-case 응답 및 독립 안전성 검증이 필요하다.
+
+## 22. 실제 실행한 독립 실험: INT8 logit quantization
+
+### 22.1 정의와 방법
+
+Musk는 TRIP의 INT8 중심 처리와 softmax 에뮬레이션을 설명했다 [S27]. 실제 28-step kernel은 공개되지 않았으므로 이 실험은 해당 구현을 재현하지 않는다. 합성 logit 1,500개 벡터(각 16개 원소, 총 24,000개)를 symmetric int8 범위 [-127,127]로 quantize-dequantize한 뒤 안정적인 floating-point softmax를 비교하였다.
+
+$$q_i=\mathrm{clip}(\mathrm{round}(x_i/s),-127,127),\qquad \hat x_i=sq_i$$
+
+$$p_i=\frac{\exp(x_i-\max x)}{\sum_j\exp(x_j-\max x)}$$
+
+비교 지표: saturation/clipping rate, top-1 index 변경, 벡터별 최대 절대 확률 오차, KL divergence D(P||Q). Top-1 tie는 첫 인덱스를 선택한다. 이는 attention의 ranking 민감도를 보여주는 간접 예시이지 차량 인식의 분류 오류율이 아니다.
+
+### 22.2 실행 결과
+
+| Scale | Clipped logits | Clip % | Top-1 changes | Top-1 % | P99 max probability error | P99 KL |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0.0625 | 9504/24000 | 39.60% | 568/1500 | 37.87% | 0.8795 | 2.1503 |
+| 0.125 | 5337/24000 | 22.24% | 380/1500 | 25.33% | 0.8576 | 1.9563 |
+| 0.25 | 2811/24000 | 11.71% | 318/1500 | 21.20% | 0.7798 | 1.5462 |
+| adaptive | 0/24000 | 0.00% | 21/1500 | 1.40% | 0.0398 | 0.0038 |
+
+~~~mermaid
+xychart-beta
+  title "Synthetic logit quantization top-1 changes (%)"
+  x-axis ["0.0625","0.125","0.25","Adaptive"]
+  y-axis "percent" 0 --> 40
+  bar [37.87,25.33,21.2,1.4]
+~~~
+
+Adaptive per-vector scaling은 이 분포에서 clipping을 없앴으나 top-1 변경 21개가 남았다. dynamic scaling 비용, scale metadata, multiplier 정밀도, 타일 간 동기, integer exp/division/reduction, accumulation width는 실험에 포함하지 않았다. 고정 scale과 adaptive scale 중 무엇이 실제 accelerator에서 유리한지는 정확도뿐 아니라 cycles, SRAM traffic, data movement, compiler mapping을 함께 측정해야 한다.
+
+### 22.3 실제 kernel 검증 명세 제안
+
+| 입력 클래스 | 비교할 결과 | 관측할 하드웨어 항목 |
+| --- | --- | --- |
+| all equal / near tie | normalization, tie policy | reduction and accumulator |
+| large magnitude / mixed signs | saturation, finite outputs | quantization scale, exp approximation |
+| sparse / masked logits | mask semantics, zero probability | padding, tail handling |
+| all-masked / invalid input | 정의된 error contract | exception/fallback path |
+| long sequence | sum error, probability divergence | tiling, SRAM spill, latency |
+| temperature scaling | sensitivity to scale | quantized multiply, rounding |
+| repeated identical tensor | deterministic tolerance | firmware/compiler version, HW revision |
+
+이 표는 제조사 승인된 microbench의 요구사항 제안이다. 실제 TRIP 레지스터·ISA·driver 또는 내부 테스트 데이터를 사용하지 않았다.
+
+## 23. 모델 연산량, attention 메모리 및 AI5 Amdahl 분석
+
+### 23.1 파라미터 수와 연산량 구분
+
+가상의 dense model에서 P개 모든 가중치가 토큰당 한 번 MAC에 사용된다는 단순 가정:
+
+$$\mathrm{OPS/s}\approx 2P\,N\,K\,f_{chunk}$$
+
+P=10억, N=token count, K=함수 평가 수(NFE), f_chunk=36/8=4.5Hz로 설정하였다. 2는 MAC을 multiply+add 두 연산으로 세는 관례이다. 실제 layer별 token count, sparse/MoE 활성 가중치, attention, encoder, decoder, convolution, elementwise 연산을 모르므로 실제 Tesla 소요 TOPS가 아니다.
+
+| Token count | NFE=1 TOPS | NFE=2 TOPS | NFE=4 TOPS |
+| ---: | ---: | ---: | ---: |
+| 256 | 2.304 | 4.608 | 9.216 |
+| 1,024 | 9.216 | 18.432 | 36.864 |
+| 4,096 | 36.864 | 73.728 | 147.456 |
+
+실제 유효 throughput이 peak의 eta라면 필요한 peak의 단순 하한은 workload/eta이다. eta=0.4라면 9.216 TOPS workload가 적어도 23.04 TOPS peak를 요구하는 식이다(기타 병목 제외). 따라서 숫자만 맞춰 특정 AI4 엔진 크기를 역산하지 않는다.
+
+### 23.2 Attention 계산과 SRAM 압력
+
+일반적인 self-attention에서 N tokens, hidden width d, h heads라면 Q/K/V 및 output projection은 약 8Nd² operations, QKᵀ와 AV는 약 4N²d operations (2 ops/MAC 가정). 표준 2개 linear layer MLP의 중간 폭 m은 약 4Ndm ops이다. norm/softmax, bias, activation 등 제외.
+
+QKᵀ score를 모든 head에 대해 FP16으로 한 번에 저장하는 순진한 구현의 메모리는 hN²×2 bytes. 가상의 h=16:
+
+| N | Score tensor (MiB) | FP16 가정 |
+| ---: | ---: | --- |
+| 256 | 2 | 16 heads |
+| 1,024 | 32 | 16 heads |
+| 4,096 | 512 | 16 heads |
+
+이 수치는 Tesla token 길이, head 수, SRAM 용량과 무관한 예시이다. FlashAttention [S33]은 GPU에서 tiled exact attention으로 외부 메모리 I/O를 감소시키는 접근을 제안했다. TRIP에서 같은 kernel이 동작한다는 증거는 없지만, on-chip storage와 data movement를 같이 최적화해야 하는 이유를 보여준다.
+
+### 23.3 Memory bandwidth accounting
+
+1B INT8 원시 가중치를 chunk마다 외부 메모리에서 한 번씩 읽고 완전 재사용한다고 가정하면 4.5GB/s. NFE 4회 각각 전량 읽으면 18GB/s. 18Hz의 slice마다 1GB를 전량 읽는 가정에서도 18GB/s이지만 이는 다른 실행 조건이다. 4개 slice 각각이 전체 weight pass를 수행한다고 공개 발언으로부터 추론할 수 없다.
+
+별도의 BW 항목:
+
+$$B_{total}=B_{weights}+B_{activations}+B_{attention}+B_{camera}+B_{decoder}+B_{display}+B_{other}$$
+
+각 항목에서 실제 DRAM read+write bytes와 on-chip traffic을 분리한다. Peak BW보다 effective BW가 중요하고, 최악 동시 부하에서의 tail latency가 요구사항을 만족해야 한다.
+
+### 23.4 AI5를 평가하는 Amdahl's law
+
+공개 발언은 AI5의 연산량 약 12배를 언급하지만 [S27], 동일 workload·정밀도·power 조건의 독립 실측이 없다. 특정 처리 구간만 12배 가속되고 전체 지연 중 가속 가능 비율을 f라 가정하면
+
+$$S=\frac{1}{(1-f)+f/12}$$
+
+| 가속 가능 비중(가정) | 전체 speedup | 409ms를 가상 baseline으로 적용한 값 |
+| ---: | ---: | ---: |
+| 30% | 1.38× | 296.5ms |
+| 60% | 2.22× | 184.1ms |
+| 90% | 5.71× | 71.6ms |
+
+가상의 민감도 분석이며 AI5 성능 전망치 또는 Tesla 내부 모델 예산이 아니다. Camera cadence, memory, UI, OS, display scan-out, thermal ceiling은 추가 제약이다.
+
+## 24. Timing metrology: 제대로 측정하려면
+
+### 24.1 측정 설계 (통제된 시험 환경 제안)
+
+1. 승인된 simulator 또는 optical bench에서 명확한 timestamp가 있는 scene transition을 사용한다. 실제 도로에서 인위적으로 위험 상황을 만들지 않는다.
+2. 동일 환경에서 display present 및 독립 optical reference를 공통 시간축에 기록한다.
+3. 두 사건의 기준을 사전에 정의한다(예: 화면의 객체가 기준선을 통과하는 첫 관측 프레임). 기준은 버전 간 일관되게 적용한다.
+4. 동일 HW revision, 카메라·calibration, software/model version, view mode, display brightness/refresh, thermal/load 조건을 기록한다.
+5. capture→feature→generator→compositor→physical display를 별도 trace로 측정한다. 주행 제어 지연은 별도 승인된 HIL evidence로 확인한다.
+6. 반복·다른 날·다른 장치·환경에서 평가하고 개별 사건 데이터, 표본 수, 분산, quantiles와 uncertainty를 공개 가능한 형태로 보존한다.
+
+외부 카메라의 프레임 시간 분해능: 30fps=33.3ms, 60fps=16.7ms, 120fps=8.33ms. 사건 두 개를 frame-level로 양자화하면 각각의 timestamp 오차가 결합될 수 있다. 두 timestamp의 오차가 각각 한 frame 이내인 보수적 모델이라면 차이의 최대 불확실성은 2 frame이다. 실제 오차는 exposure, rolling shutter, camera/display sync, threshold 기준에 따라 달라진다.
+
+### 24.2 Trace schema 제안
+
+| 필드 | 의미 | 검사 |
+| --- | --- | --- |
+| run_id / scenario_id | 재현 가능한 시험 단위 | unique, versioned |
+| firmware / model / calibration hash | 실행 구성 | 동일 조건 또는 명시적 변경 |
+| clock_id / clock_epoch | 시간 기준 | reset 및 동기 오차 관리 |
+| sensor_capture_ns | 관측 시각 | monotonic within epoch |
+| feature_ready_ns / feature_seq | UVE 산출 | gap·reorder 추적 |
+| generation_enqueue/start/end_ns | generator 경계 | queue vs compute 분리 |
+| source_feature_first/last_seq | 입력 provenance 범위 | 어떤 입력이 사용됐는지 확인 |
+| display_present_ns | frame present | scan-out 오차 정의 |
+| displayed_valid / degraded | 표시 상태 | stale/invalid 검출 |
+| control_release/finish_ns | 독립 주행 작업 시간 | deadline distribution |
+| die_temp / rail / clock / throttle | 물리 상태 | latency와 상관 |
+| queue_depth / memory_stall / bytes | 자원 상태 | 병목 후보 |
+| ground_truth_event / uncertainty | 외부 참조 | 근거·정밀도 명시 |
+
+이 스키마는 공개 실험용 또는 제조사의 승인된 환경용 제안이며 Tesla 실제 telemetry나 내부 접근 방법이 아니다. timestamp만으로는 생성 영상의 특정 픽셀이 최신 정보에 실제 반응했는지 알 수 없다. controlled ground-truth event 및 visual semantic evaluation이 필요하다.
+
+### 24.3 Age of Information과 coverage
+
+Age of Information(AoI) 연구 [S34]의 핵심은 빠른 처리율뿐 아니라 수신자가 가지고 있는 정보의 신선도를 계량한다는 점이다. 출력을 받지 못한 시간까지 고려하려면 표시된 프레임의 조건부 age 통계와 별개로 wall-clock time-weighted age, valid coverage, longest invalid interval을 평가한다.
+
+$$\Delta(t)=t-u(t)$$
+
+u(t): 시각 t에 이용 가능한 가장 최근의 유효한 관측 시각. 화면 내용에 여러 관측이 섞인 경우에는 범위 또는 객체별 age가 필요하다. 실제 생성기의 의미적 freshness는 metadata만으로 대체할 수 없다.
+
+### 24.4 표본수와 tail risk
+
+p99.9 이상 꼬리를 안정적으로 특성화하려면 소표본 중앙값 이상이 필요하다. 10,000개 독립 표본이면 상위 0.1%가 기대상 10개뿐이다. 자기상관이 강한 연속 frame은 유효 표본수가 더 작을 수 있다. 블록 bootstrap, 주행 세션/장치 단위 stratification, worst-case scenario 별 결과를 함께 제시한다.
+
+가상의 non-inferiority 기준은 사전에 safety/quality owner가 정의한다. 동일 workload에서 UI off/on의 paired 차이와 신뢰구간을 비교하되 실제 Tesla deadline과 margin이 비공개이므로 본 보고서는 출하 수치를 지정하지 않는다.
+
+## 25. 공간 정확도, camera calibration, UI interaction
+
+독립 기하 모델에서 거리 d, yaw 오차 theta에 대한 단순 횡방향 편차는 d tan(theta)이다. 실제 vehicle projection에는 다른 방향 오차와 왜곡, ground plane, 자세·거리 추정이 포함된다.
+
+| yaw 오차 ° (가정) | 2m 오차 cm | 5m 오차 cm | 20m 오차 cm | 50m 오차 cm |
+| ---: | ---: | ---: | ---: | ---: |
+| 0.1 | 0.35 | 0.87 | 3.49 | 8.73 |
+| 0.25 | 0.87 | 2.18 | 8.73 | 21.82 |
+| 0.5 | 1.75 | 4.36 | 17.45 | 43.63 |
+| 1 | 3.49 | 8.73 | 34.91 | 87.28 |
+
+### 25.1 사용자 입력과 지오메트리 계약
+
+터치 좌표를 직접 실제 위치로 사용하지 않는다. 일반적인 가상 카메라 ray는
+
+$$r=R^T K^{-1}[u,v,1]^T$$
+
+처럼 표현할 수 있다. 3D 표면과의 교차, depth/ground truth 추정, 자차 pose 및 time alignment가 별도 필요하다. 이는 교육용 camera model이며 실제 Tesla의 알고리즘이 아니다.
+
+리더는 UI가 표시한 의도, 주행 시스템이 승인한 목표, 진행 중인 실제 상태가 사용자에게 일관되게 전달되는지를 검증한다. 예를 들어 holographic car가 표현하는 위치·방향과 실제 시스템의 승인된 의도는 UI contract에 맞아야 한다. 목적은 요청의 확인·거부·취소·불확실성 표현의 평가이지 차량을 외부에서 제어하는 구현이 아니다.
+
+### 25.2 HMI validation matrix (simulator/authorized HIL only)
+
+| ID | 조건 | 확인할 증거 |
+| --- | --- | --- |
+| UI-01 | 두 parking 후보가 가까운 합성 장면 | 사용자의 의도와 시스템의 승인 목표 일치 |
+| UI-02 | 가상 카메라 pose 변경·전환 | 오래된 view와 최신 view의 구분 |
+| UI-03 | 가상의 표시 gap 또는 stale frame | 제한·경고 상태 전달, 사용자의 이해 |
+| UI-04 | 동일 화면에서 cancellation | 취소 상태 및 의도 반영 확인 |
+| UI-05 | 표시와 독립 ground truth 불일치 | 사용자가 화면을 절대적인 증거로 오인하는지 |
+| UI-06 | 주간·야간·역광·작은 객체 | 의미 충실도, object-level 오류 |
+| UI-07 | 휠/보행자/기둥 등 가까운 객체가 가려짐 | 관측 범위 및 표시 한계 전달 |
+| UI-08 | 화면 회전·분할·확대·지도 전환 | 목표 표시와 상태 일관성 |
+| UI-09 | 기능 unavailable / 지역·HW 차이 | 사용자가 활성화 상태를 오해하지 않는지 |
+
+## 26. Architecture trade study 및 리더의 선택지
+
+| 대안 | 가능한 장점 | 우려 | 검증 근거 |
+| --- | --- | --- | --- |
+| A. 공통 encoder + 별도 생성 모델 | 표현 재사용, 사용자 경험 | 공통 원인 오류, 계산 경합 | 독립 GT, runtime trace |
+| B. 제한적 explicit overlay | 중요 표지·위험 정보의 의미 표현 | 별도 신호와 생성 이미지 충돌 가능 | semantic consistency, HMI study |
+| C. 관측 영상 중심의 대체 view | 표시 provenance 명확화 | 사각, 왜곡, 시야 제약 | 관측 범위와 이해도 |
+| D. Quality-adaptive generator | 부하·열에 따른 유연성 | 품질 불안정·상태 전환 | rate/quality hysteresis, coverage |
+| E. Separate accelerator reservation | 주행 타이밍 보호 가능 | SRAM/DRAM/전원 공유, 면적·비용 | mixed-load PVT, QoS |
+| F. Late feature conditioning | 참조 정보 최신화 가능 | 시간 불일치, recurrence error | event age and geometry GT |
+
+특정 대안을 Tesla가 실제 선택했다는 뜻이 아니다. 주행 안전 요구를 만족하는 것이 hard constraint이고, 남는 설계 공간에서 사용자 이해도, latency, power, bandwidth, 개발 비용을 최적화한다. 품질·안전·연산량을 하나의 임의 weighted score로 합쳐 안전 문제를 상쇄하지 않는다.
+
+## 27. Post-Silicon 검증 리더의 실행 문서
+
+### 27.1 요구사항 추적 매트릭스 (제안)
+
+| ID | 검증 항목 | 독립 근거 | 판정 원칙 | 담당 역할(예시) |
+| --- | --- | --- | --- | --- |
+| RV-SYS-01 | driving deadline preservation | UI off/on paired trace | 승인된 timing budget 및 회귀 한계 충족 | runtime/silicon |
+| RV-SYS-02 | validity/age coverage | provenance + display trace | 정의한 age/gap 조건과 상태 전달 | HMI/runtime |
+| RV-NUM-01 | numerical correctness | golden tensors | kernel·end-to-end 허용 오차 | compiler/model |
+| RV-MEM-01 | buffer integrity | sequence + checksum + trace | 일관된 ownership·completion | firmware |
+| RV-THM-01 | thermal and power characterization | rail, clock, temp, response | 스펙 내 margin, 정의된 열 제한 상태 | silicon/power |
+| RV-GEO-01 | world-to-view consistency | synchronized GT | scenario/class별 기하 요구 | perception |
+| RV-HMI-01 | intent/state comprehension | approved simulator study | misuse/ambiguity requirements | UX/safety |
+| RV-COM-01 | common-cause failure analysis | independent GT | 공유 표현의 오류 상관 분석 | safety/model |
+| RV-OTA-01 | version compatibility | manifest & regression | 승인된 update/recovery contract | release |
+| RV-FLD-01 | field evidence process | incident RCA record | 재현·원인·개선·회귀 증거 추적 | quality |
+
+각 항목은 상태 `PROPOSED / NOT RUN / PASS / FAIL / HOLD`, 요구사항 버전, 담당자, test case ID, raw evidence hash, reviewer와 연결한다. 위 목록의 Tesla 제품 판정은 모두 NOT RUN이다. 21~22절의 합성 코드 assertion만 별도 PASS이며 제품 요구사항 통과를 의미하지 않는다.
+
+### 27.2 PVT / power / latency shmoo
+
+제조사의 승인된 전압·주파수·온도 범위 내에서만 수행하는 실물 평가 제안.
+
+~~~mermaid
+flowchart TD
+  A[Approved PVT matrix] --> B[Warm-up and baseline]
+  B --> C[Replay same workload UI off/on]
+  C --> D[Collect numerical integrity and timing]
+  D --> E[Correlate power rails clock temperature memory stalls]
+  E --> F[Map pass fail hold per requirement]
+  F --> G[Repeat corner and independent review]
+~~~
+
+측정 장비 예시: 승인된 전원 모니터링·전력 분석기, thermal chamber, reference optical camera, SoC trace/PMU, UART/debug 로그, HIL bench. 실제 Tesla 장비 접근이나 계측 레지스터 주소는 공개되지 않았다.
+
+### 27.3 RCA의 판정 기준
+
+- SW model output divergence가 first failure인지, DMA completion 이후의 stale buffer인지, clock/timebase 문제인지 분리한다.
+- 화면 정상/비정상과 주행 trace 정상/비정상을 2×2로 나누어 공통 원인 가설을 검토한다.
+- 공통 encoder 실패는 UI와 driving 결과가 함께 잘못될 수 있다. 두 경로의 일치 자체를 독립 검증으로 취급하지 않는다.
+- 충분한 재현·독립 증거가 없으면 HOLD. 증상 완화가 root cause 입증을 대신하지 않는다.
+- 릴리스 이후 재현성·데이터 제한·실제 노출 조건을 추적하며 변경 사항과 회귀 결과를 연결한다.
+
+### 27.4 4주 단위 가상 개발 실행안
+
+| Week | 업무 | 구체적 deliverable |
+| --- | --- | --- |
+| 1 | 요구·관측 정의, 최신 release 기준선 | versioned trace schema, evidence ledger, approved workload |
+| 2 | kernel과 resource behavior | golden tensor tests, cycles/bandwidth/thermal evidence |
+| 3 | end-to-end + HMI | replay/HIL slices, age/gap/geometry, common-cause assessment |
+| 4 | 통합 회귀 및 review | paired distributions, unresolved risk list, go/hold decision |
+
+이는 리더가 사용할 수 있는 작업 분해 예시이며 실제 Tesla 팀 조직, 일정, 채용 또는 릴리스 계획이 아니다. 독립 safety 승인 이전에 제품 출시 결정을 내릴 수 없다.
+
+## 28. 심화 참고문헌·개정 결과
+
+| ID | 공개 자료 | 검토 범위 |
+| --- | --- | --- |
+| S22 | [V15.2 / 2026.44.25.15 release notes](https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes) | 제3자 전재, 12/24 날짜 및 HW4·Tap to Go 조건 |
+| S23 | [Tesla Releases FSD V15.2, 2026-12-26](https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls) | 직원/초기 접근 사용자 배포 구분 |
+| S24 | [Reality View lag and graphics, 2026-12-27](https://www.notateslaapp.com/news/5266/tesla-fsd-v152-cuts-reality-view-lag-and-improves-graphics) | 외부 소표본 중앙값 비교 및 화질 관찰 |
+| S25 | [Reality View does not see everything, 2026-12-17](https://www.notateslaapp.com/news/5211/teslas-reality-view-is-great-for-parking-but-it-doesnt-see-everything) | 사용자 영상에 대한 누락·오표현 보도 |
+| S26 | [PlugStatus: FSD v15 missing objects](https://plugstatus.com/news/tesla-fsd-v15-reality-view-misses-objects-parking-owner-videos/) | V15.0.2 등 사례의 추가 보도 |
+| S27 | [Musk 11/22 발언·TRIP 후속 설명 공개 미러](https://www.teapawt.org/elonmusk/status/2124458557525397780) | 원문 직접 접근 제약; 독립 실측 아님 |
+| S28 | [FSD V15.1.1, 2026-12-14](https://www.notateslaapp.com/news/5196/new-features-in-tesla-fsd-v1511-santa-mode-reality-view-home-garage-parking-mini-map-more) | 중간 버전 기능 보도 |
+| S29 | [Tap to Go early-access footage report, 2026-12-26](https://www.notateslaapp.com/news/5264/first-look-at-new-parking-options-and-parking-direction-in-reality-view-with-fsd-v152-videos) | 초기 사용자 사례; 영상 장면 전체 직접 판독 아님 |
+| S30 | [Tesla Model Y owner manual: About Self-Driving](https://www.tesla.com/ownersmanual/modely/en_kr/GUID-101D1BF5-52D2-469A-A57D-E7230BBEE94B.html) | 시장·차량·HW·SW별 기능 차이, 감독 필요 |
+| S31 | [CMU CSD MeanFlow technical explanation](https://www.cs.cmu.edu/~csd-phd-blog/2026/mean-flows/) | 평균 속도 해석, 논문 설명 |
+| S32 | [Improved Mean Flows, 2025-12-01](https://arxiv.org/abs/2512.02012) | 생성 연구, 실제 Tesla 사용 근거 아님 |
+| S33 | [FlashAttention, NeurIPS 2022](https://proceedings.neurips.cc/paper_files/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract.html) | attention의 memory I/O 연구, TRIP 적용 미확인 |
+| S34 | [Yates et al., Age of Information: An Introduction and Survey](https://arxiv.org/abs/2007.08564) | 신선도 지표와 자원 제약의 일반적 이론 |
+
+### 개정판 판정
+
+- 공개 자료 업데이트: 완료(2026-12-28 확인 범위).
+- 12/24 직원 배포·12/25 early access·12/26 보도 구분: 반영.
+- 계산/코드: 독립 합성 실험 39개 assertion PASS, 소스와 결과를 GitHub에서 다시 비교하여 일치 확인.
+- Tesla 실물 차량·AI4/AI5·실제 모델·실제 안전성 평가: NOT RUN.
+- 정확한 launch interval, NFE, tensor layout, engine allocation, WCET, actual memory bandwidth 및 35% 지연 목표 달성 여부: UNKNOWN.
+- 추가 의사결정: 실제 hardware/vehicle evidence 없이는 product validation 또는 safety release sign-off 불가.
+
+**Engineering leadership conclusion:** 표시 품질을 향상시키는 것과 차량의 현실 이해, 판단 및 제어 타이밍을 보장하는 것은 별도의 검증 의무다. 최신 외부 측정에서 화면 표시 지연은 개선된 것으로 보고되지만, 제품 신뢰성을 판단하려면 sensor-to-display freshness, semantic fidelity, shared-resource isolation, HMI understanding, independent safety evidence를 동시에 확보해야 한다.
 
 ---
 
