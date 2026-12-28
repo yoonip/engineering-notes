@@ -1,5 +1,19 @@
 # NVIDIA GTC Washington 2026: Vera Rubin과 AI Factory의 엔지니어링 설계 리뷰
 
+## 후속 심층 기술 리뷰 (2026-12-28)
+
+기존 종합 리뷰에서 다음 세 개의 심층 리뷰와 독립 계산 실습으로 확장했다.
+
+| 심화 자료 | 주요 내용 |
+|---|---|
+| [I. Silicon, Memory, CUDA](nvidia-rubin-silicon-microarchitecture-20261228.md) | NV-HBI, 패키지, HBM4, CUDA/PTX/SASS, TMA, NVFP4 오차, Vera CPU |
+| [II. Rack, Fabric, Power, Cooling](nvidia-rubin-rack-fabric-power-20261228.md) | 18 compute trays, 227 kW TDP, 3-rack SU, dual-plane RDMA, CDU, FAT/SAT |
+| [III. Serving, SLT, RAS, 경쟁 플랫폼](nvidia-rubin-validation-serving-20261228.md) | Dynamo, queue, NVIDIA/AMD/TPU 비교, FMEA, 통계 신뢰도, release evidence |
+| [실행 가능한 Python 모델](nvidia_system_models.py) | 양자화, 냉각, FIFO latency, zero-failure probability; 로컬 unittest 8/8 통과, blob SHA 확인 |
+
+실물 GPU 검증 및 CUDA 예제 실행은 NOT_RUN이다. 공개 사양과 예시 계산을 구별한다.
+
+
 **기준일:** 2026-12-28 KST | **주요 발표일:** 2026-12-01~03 GTC Washington, D.C.  
 **관점:** GPU/CPU 아키텍처, Silicon Validation, System Level Test(SLT), 시스템 제품화 및 AI 인프라 엔지니어링 리더가 검토할 질문과 의사결정.  
 **성격:** 공개 자료에 근거한 독립 기술 분석. NVIDIA 내부 문서, 실제 직무 수행, 실측, 미공개 설계 또는 승인된 출하 기준을 주장하지 않는다.
