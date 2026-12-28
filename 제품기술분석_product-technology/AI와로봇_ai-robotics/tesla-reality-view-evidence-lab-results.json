@@ -1,0 +1,659 @@
+{
+  "schema": "reality-view-evidence-lab-v1",
+  "date": "2026-12-28",
+  "seed": 20261228,
+  "status": "offline synthetic assertions passed; no Tesla product or safety validation",
+  "limitations": [
+    "All clock parameters, faults, data, display content and limits are invented teaching inputs.",
+    "Clock fits use offline anchors, not a real synchronization protocol or online estimator.",
+    "The transport run is 129600 sequential records, not a wall-clock one-hour soak; it excludes concurrent DMA, cache, hardware, and actual payload semantics.",
+    "The semantic model is a binary event, not real images or a neural model; tag age is not pixel provenance.",
+    "The stereo model is an ideal pinhole example and does not assert Tesla uses stereo disparity.",
+    "Binomial confidence bounds assume independent identically distributed trials; synthetic counts cannot be used as fleet exposure."
+  ],
+  "clock": {
+    "anchor_noise_assumption_ms": "uniform +/-0.2",
+    "reports": [
+      {
+        "camera": "A",
+        "epoch": 0,
+        "assumed_ppm": 100,
+        "assumed_offset_ms": 12,
+        "anchors": 30,
+        "holdout": 300,
+        "estimated_ppm": 99.632341,
+        "raw_abs_error_ms": {
+          "n": 300,
+          "p50": 26.95,
+          "p95": 40.45,
+          "p99": 41.65,
+          "p999": 41.95,
+          "max": 41.95
+        },
+        "offset_only_abs_error_ms": {
+          "n": 300,
+          "p50": 14.940338,
+          "p95": 28.440338,
+          "p99": 29.640338,
+          "p999": 29.940338,
+          "max": 29.940338
+        },
+        "calibrated_abs_error_ms": {
+          "n": 300,
+          "p50": 0.027437,
+          "p95": 0.05969,
+          "p99": 0.064101,
+          "p999": 0.065204,
+          "max": 0.065204
+        }
+      },
+      {
+        "camera": "B",
+        "epoch": 0,
+        "assumed_ppm": -80,
+        "assumed_offset_ms": -8,
+        "anchors": 30,
+        "holdout": 300,
+        "estimated_ppm": -79.871678,
+        "raw_abs_error_ms": {
+          "n": 300,
+          "p50": 19.96,
+          "p95": 30.76,
+          "p99": 31.72,
+          "p999": 31.96,
+          "max": 31.96
+        },
+        "offset_only_abs_error_ms": {
+          "n": 300,
+          "p50": 11.830934,
+          "p95": 22.630934,
+          "p99": 23.590934,
+          "p999": 23.830934,
+          "max": 23.830934
+        },
+        "calibrated_abs_error_ms": {
+          "n": 300,
+          "p50": 0.025824,
+          "p95": 0.043148,
+          "p99": 0.044688,
+          "p999": 0.045073,
+          "max": 0.045073
+        }
+      },
+      {
+        "camera": "A",
+        "epoch": 1,
+        "assumed_ppm": 120,
+        "assumed_offset_ms": 4,
+        "anchors": 30,
+        "holdout": 300,
+        "estimated_ppm": 119.89706,
+        "raw_abs_error_ms": {
+          "n": 300,
+          "p50": 21.94,
+          "p95": 38.14,
+          "p99": 39.58,
+          "p999": 39.94,
+          "max": 39.94
+        },
+        "offset_only_abs_error_ms": {
+          "n": 300,
+          "p50": 17.896933,
+          "p95": 34.096933,
+          "p99": 35.536933,
+          "p999": 35.896933,
+          "max": 35.896933
+        },
+        "calibrated_abs_error_ms": {
+          "n": 300,
+          "p50": 0.022722,
+          "p95": 0.036617,
+          "p99": 0.037852,
+          "p999": 0.038161,
+          "max": 0.038161
+        }
+      },
+      {
+        "camera": "B",
+        "epoch": 1,
+        "assumed_ppm": -60,
+        "assumed_offset_ms": -5,
+        "anchors": 30,
+        "holdout": 300,
+        "estimated_ppm": -59.782453,
+        "raw_abs_error_ms": {
+          "n": 300,
+          "p50": 13.97,
+          "p95": 22.07,
+          "p99": 22.79,
+          "p999": 22.97,
+          "max": 22.97
+        },
+        "offset_only_abs_error_ms": {
+          "n": 300,
+          "p50": 9.126847,
+          "p95": 17.226847,
+          "p99": 17.946847,
+          "p999": 18.126847,
+          "max": 18.126847
+        },
+        "calibrated_abs_error_ms": {
+          "n": 300,
+          "p50": 0.020641,
+          "p95": 0.050011,
+          "p99": 0.052622,
+          "p999": 0.053275,
+          "max": 0.053275
+        }
+      }
+    ],
+    "epochExample": {
+      "reference_ms": 310000,
+      "local_stamp_ms": 10005.2,
+      "wrong_epoch_abs_error_ms": 300007.860935,
+      "correct_epoch_abs_error_ms": 0.037183
+    }
+  },
+  "transport": {
+    "records": 129600,
+    "nominal_equivalent_slots_at_36fps_s": 3600,
+    "good": 129470,
+    "injected": 130,
+    "missed": 0,
+    "falsePositive": 0,
+    "byFault": {
+      "epoch": {
+        "injected": 19,
+        "detected": 19,
+        "unexpected_reasons": 0
+      },
+      "version": {
+        "injected": 19,
+        "detected": 19,
+        "unexpected_reasons": 0
+      },
+      "sequence": {
+        "injected": 19,
+        "detected": 19,
+        "unexpected_reasons": 0
+      },
+      "crc": {
+        "injected": 19,
+        "detected": 19,
+        "unexpected_reasons": 0
+      },
+      "payload_shape": {
+        "injected": 18,
+        "detected": 18,
+        "unexpected_reasons": 0
+      },
+      "timestamp_order": {
+        "injected": 18,
+        "detected": 18,
+        "unexpected_reasons": 0
+      },
+      "stale": {
+        "injected": 18,
+        "detected": 18,
+        "unexpected_reasons": 0
+      }
+    },
+    "sequenceFixture": {
+      "missing_at_arrival": 2,
+      "duplicate": 1,
+      "reordered": 1,
+      "final_missing": 1
+    },
+    "semantic_counterexample": "CRC and metadata consistency can pass even when payload meaning is wrong"
+  },
+  "semantic": {
+    "duration_s": 200,
+    "feature_hz": 18,
+    "display_hz": 36,
+    "cases": [
+      {
+        "name": "old_content_old_tag",
+        "content_delay_assumption_ms": 500,
+        "tag_delay_assumption_ms": 500,
+        "slots": 7200,
+        "valid": 7182,
+        "unknown": 18,
+        "unknown_positive": 0,
+        "coverage": 0.9975,
+        "tp": 2160,
+        "fp": 720,
+        "fn": 720,
+        "tn": 3582,
+        "conditional_recall": 0.75,
+        "availability_adjusted_recall": 0.75,
+        "precision": 0.75,
+        "longest_unavailable_ms": 500,
+        "actual_source_age_ms": {
+          "n": 7182,
+          "p50": 500,
+          "p95": 527.777778,
+          "p99": 527.777778,
+          "p999": 527.777778,
+          "max": 527.777778
+        },
+        "reported_tag_age_ms": {
+          "n": 7182,
+          "p50": 500,
+          "p95": 527.777778,
+          "p99": 527.777778,
+          "p999": 527.777778,
+          "max": 527.777778
+        },
+        "event_onset_response_ms": {
+          "n": 40,
+          "p50": 500,
+          "p95": 500,
+          "p99": 500,
+          "p999": 500,
+          "max": 500
+        },
+        "events_responded": 40,
+        "total_events": 40
+      },
+      {
+        "name": "old_content_new_tag",
+        "content_delay_assumption_ms": 500,
+        "tag_delay_assumption_ms": 200,
+        "slots": 7200,
+        "valid": 7182,
+        "unknown": 18,
+        "unknown_positive": 0,
+        "coverage": 0.9975,
+        "tp": 2160,
+        "fp": 720,
+        "fn": 720,
+        "tn": 3582,
+        "conditional_recall": 0.75,
+        "availability_adjusted_recall": 0.75,
+        "precision": 0.75,
+        "longest_unavailable_ms": 500,
+        "actual_source_age_ms": {
+          "n": 7182,
+          "p50": 500,
+          "p95": 527.777778,
+          "p99": 527.777778,
+          "p999": 527.777778,
+          "max": 527.777778
+        },
+        "reported_tag_age_ms": {
+          "n": 7182,
+          "p50": 222.222222,
+          "p95": 250,
+          "p99": 250,
+          "p999": 250,
+          "max": 250
+        },
+        "event_onset_response_ms": {
+          "n": 40,
+          "p50": 500,
+          "p95": 500,
+          "p99": 500,
+          "p999": 500,
+          "max": 500
+        },
+        "events_responded": 40,
+        "total_events": 40
+      },
+      {
+        "name": "newer_content_new_tag",
+        "content_delay_assumption_ms": 400,
+        "tag_delay_assumption_ms": 400,
+        "slots": 7200,
+        "valid": 7185,
+        "unknown": 15,
+        "unknown_positive": 0,
+        "coverage": 0.997917,
+        "tp": 2280,
+        "fp": 600,
+        "fn": 600,
+        "tn": 3705,
+        "conditional_recall": 0.791667,
+        "availability_adjusted_recall": 0.791667,
+        "precision": 0.791667,
+        "longest_unavailable_ms": 416.666667,
+        "actual_source_age_ms": {
+          "n": 7185,
+          "p50": 416.666667,
+          "p95": 444.444444,
+          "p99": 444.444444,
+          "p999": 444.444444,
+          "max": 444.444444
+        },
+        "reported_tag_age_ms": {
+          "n": 7185,
+          "p50": 416.666667,
+          "p95": 444.444444,
+          "p99": 444.444444,
+          "p999": 444.444444,
+          "max": 444.444444
+        },
+        "event_onset_response_ms": {
+          "n": 40,
+          "p50": 416.666667,
+          "p95": 416.666667,
+          "p99": 416.666667,
+          "p999": 416.666667,
+          "max": 416.666667
+        },
+        "events_responded": 40,
+        "total_events": 40
+      },
+      {
+        "name": "old_content_with_periodic_gaps",
+        "content_delay_assumption_ms": 500,
+        "tag_delay_assumption_ms": 500,
+        "slots": 7200,
+        "valid": 5742,
+        "unknown": 1458,
+        "unknown_positive": 1440,
+        "coverage": 0.7975,
+        "tp": 1440,
+        "fp": 720,
+        "fn": 0,
+        "tn": 3582,
+        "conditional_recall": 1,
+        "availability_adjusted_recall": 0.5,
+        "precision": 0.666667,
+        "longest_unavailable_ms": 1000,
+        "actual_source_age_ms": {
+          "n": 5742,
+          "p50": 500,
+          "p95": 527.777778,
+          "p99": 527.777778,
+          "p999": 527.777778,
+          "max": 527.777778
+        },
+        "reported_tag_age_ms": {
+          "n": 5742,
+          "p50": 500,
+          "p95": 527.777778,
+          "p99": 527.777778,
+          "p999": 527.777778,
+          "max": 527.777778
+        },
+        "event_onset_response_ms": {
+          "n": 40,
+          "p50": 1000,
+          "p95": 1000,
+          "p99": 1000,
+          "p999": 1000,
+          "max": 1000
+        },
+        "events_responded": 40,
+        "total_events": 40
+      }
+    ]
+  },
+  "geometry": {
+    "focal_px": 900,
+    "baseline_m": 0.2,
+    "depthGrid": [
+      {
+        "distance_m": 2,
+        "ideal_disparity_px": 90,
+        "errors": [
+          {
+            "abs_disparity_error_px": 0.25,
+            "near_depth_m": 1.99446,
+            "far_depth_m": 2.005571,
+            "worst_abs_depth_error_m": 0.005571,
+            "linearized_abs_depth_error_m": 0.005556
+          },
+          {
+            "abs_disparity_error_px": 0.5,
+            "near_depth_m": 1.98895,
+            "far_depth_m": 2.011173,
+            "worst_abs_depth_error_m": 0.011173,
+            "linearized_abs_depth_error_m": 0.011111
+          },
+          {
+            "abs_disparity_error_px": 1,
+            "near_depth_m": 1.978022,
+            "far_depth_m": 2.022472,
+            "worst_abs_depth_error_m": 0.022472,
+            "linearized_abs_depth_error_m": 0.022222
+          }
+        ]
+      },
+      {
+        "distance_m": 5,
+        "ideal_disparity_px": 36,
+        "errors": [
+          {
+            "abs_disparity_error_px": 0.25,
+            "near_depth_m": 4.965517,
+            "far_depth_m": 5.034965,
+            "worst_abs_depth_error_m": 0.034965,
+            "linearized_abs_depth_error_m": 0.034722
+          },
+          {
+            "abs_disparity_error_px": 0.5,
+            "near_depth_m": 4.931507,
+            "far_depth_m": 5.070423,
+            "worst_abs_depth_error_m": 0.070423,
+            "linearized_abs_depth_error_m": 0.069444
+          },
+          {
+            "abs_disparity_error_px": 1,
+            "near_depth_m": 4.864865,
+            "far_depth_m": 5.142857,
+            "worst_abs_depth_error_m": 0.142857,
+            "linearized_abs_depth_error_m": 0.138889
+          }
+        ]
+      },
+      {
+        "distance_m": 10,
+        "ideal_disparity_px": 18,
+        "errors": [
+          {
+            "abs_disparity_error_px": 0.25,
+            "near_depth_m": 9.863014,
+            "far_depth_m": 10.140845,
+            "worst_abs_depth_error_m": 0.140845,
+            "linearized_abs_depth_error_m": 0.138889
+          },
+          {
+            "abs_disparity_error_px": 0.5,
+            "near_depth_m": 9.72973,
+            "far_depth_m": 10.285714,
+            "worst_abs_depth_error_m": 0.285714,
+            "linearized_abs_depth_error_m": 0.277778
+          },
+          {
+            "abs_disparity_error_px": 1,
+            "near_depth_m": 9.473684,
+            "far_depth_m": 10.588235,
+            "worst_abs_depth_error_m": 0.588235,
+            "linearized_abs_depth_error_m": 0.555556
+          }
+        ]
+      },
+      {
+        "distance_m": 20,
+        "ideal_disparity_px": 9,
+        "errors": [
+          {
+            "abs_disparity_error_px": 0.25,
+            "near_depth_m": 19.459459,
+            "far_depth_m": 20.571429,
+            "worst_abs_depth_error_m": 0.571429,
+            "linearized_abs_depth_error_m": 0.555556
+          },
+          {
+            "abs_disparity_error_px": 0.5,
+            "near_depth_m": 18.947368,
+            "far_depth_m": 21.176471,
+            "worst_abs_depth_error_m": 1.176471,
+            "linearized_abs_depth_error_m": 1.111111
+          },
+          {
+            "abs_disparity_error_px": 1,
+            "near_depth_m": 18,
+            "far_depth_m": 22.5,
+            "worst_abs_depth_error_m": 2.5,
+            "linearized_abs_depth_error_m": 2.222222
+          }
+        ]
+      },
+      {
+        "distance_m": 40,
+        "ideal_disparity_px": 4.5,
+        "errors": [
+          {
+            "abs_disparity_error_px": 0.25,
+            "near_depth_m": 37.894737,
+            "far_depth_m": 42.352941,
+            "worst_abs_depth_error_m": 2.352941,
+            "linearized_abs_depth_error_m": 2.222222
+          },
+          {
+            "abs_disparity_error_px": 0.5,
+            "near_depth_m": 36,
+            "far_depth_m": 45,
+            "worst_abs_depth_error_m": 5,
+            "linearized_abs_depth_error_m": 4.444444
+          },
+          {
+            "abs_disparity_error_px": 1,
+            "near_depth_m": 32.727273,
+            "far_depth_m": 51.428571,
+            "worst_abs_depth_error_m": 11.428571,
+            "linearized_abs_depth_error_m": 8.888889
+          }
+        ]
+      },
+      {
+        "distance_m": 60,
+        "ideal_disparity_px": 3,
+        "errors": [
+          {
+            "abs_disparity_error_px": 0.25,
+            "near_depth_m": 55.384615,
+            "far_depth_m": 65.454545,
+            "worst_abs_depth_error_m": 5.454545,
+            "linearized_abs_depth_error_m": 5
+          },
+          {
+            "abs_disparity_error_px": 0.5,
+            "near_depth_m": 51.428571,
+            "far_depth_m": 72,
+            "worst_abs_depth_error_m": 12,
+            "linearized_abs_depth_error_m": 10
+          },
+          {
+            "abs_disparity_error_px": 1,
+            "near_depth_m": 45,
+            "far_depth_m": 90,
+            "worst_abs_depth_error_m": 30,
+            "linearized_abs_depth_error_m": 20
+          }
+        ]
+      }
+    ]
+  },
+  "reliability": {
+    "zeroFailureConfidence": 0.95,
+    "table": [
+      {
+        "trials": 100,
+        "zero_fail_95pct_upper": 0.029513,
+        "upper_ppm": 29513.049607
+      },
+      {
+        "trials": 1000,
+        "zero_fail_95pct_upper": 0.002991,
+        "upper_ppm": 2991.249545
+      },
+      {
+        "trials": 10000,
+        "zero_fail_95pct_upper": 0.0003,
+        "upper_ppm": 299.52836
+      },
+      {
+        "trials": 100000,
+        "zero_fail_95pct_upper": 0.00003,
+        "upper_ppm": 29.956874
+      },
+      {
+        "trials": 1000000,
+        "zero_fail_95pct_upper": 0.000003,
+        "upper_ppm": 2.995728
+      }
+    ],
+    "trialPlan": [
+      {
+        "target_failure_probability": 0.001,
+        "min_independent_zero_failure_trials": 2995
+      },
+      {
+        "target_failure_probability": 0.0001,
+        "min_independent_zero_failure_trials": 29956
+      },
+      {
+        "target_failure_probability": 0.00001,
+        "min_independent_zero_failure_trials": 299572
+      },
+      {
+        "target_failure_probability": 0.000001,
+        "min_independent_zero_failure_trials": 2995731
+      }
+    ]
+  },
+  "tests": {
+    "count": 45,
+    "passed": 45,
+    "labels": [
+      "clock A/0: holdout max < synthetic 0.5ms",
+      "clock A/0: drift model improves p99",
+      "clock B/0: holdout max < synthetic 0.5ms",
+      "clock B/0: drift model improves p99",
+      "clock A/1: holdout max < synthetic 0.5ms",
+      "clock A/1: drift model improves p99",
+      "clock B/1: holdout max < synthetic 0.5ms",
+      "clock B/1: drift model improves p99",
+      "old clock fit is invalid after modeled reset",
+      "epoch-aware fit resolves modeled reset",
+      "CRC-32 standard check vector",
+      "transport epoch: all single-fault fixtures identified",
+      "transport version: all single-fault fixtures identified",
+      "transport sequence: all single-fault fixtures identified",
+      "transport crc: all single-fault fixtures identified",
+      "transport payload_shape: all single-fault fixtures identified",
+      "transport timestamp_order: all single-fault fixtures identified",
+      "transport stale: all single-fault fixtures identified",
+      "transport count conservation",
+      "transport zero misses/false positives for listed fixture classes",
+      "stream distinguishes temporary gap, recovered order, duplicate, final missing",
+      "valid checksum alone does not prove payload semantics",
+      "retagging does not improve semantic confusion counts",
+      "retagging alone improves apparent metadata age",
+      "retagging does not improve content age",
+      "actual source update improves synthetic event response",
+      "conditional recall masks unavailable positive observations",
+      "semantic old_content_old_tag: slot count conservation",
+      "semantic old_content_old_tag: responds to all synthetic events",
+      "semantic old_content_new_tag: slot count conservation",
+      "semantic old_content_new_tag: responds to all synthetic events",
+      "semantic newer_content_new_tag: slot count conservation",
+      "semantic newer_content_new_tag: responds to all synthetic events",
+      "semantic old_content_with_periodic_gaps: slot count conservation",
+      "semantic old_content_with_periodic_gaps: responds to all synthetic events",
+      "disparity error grows with distance in pinhole model",
+      "depth interval brackets reference for positive disparities",
+      "zero failure planning bound 0.001",
+      "zero failure planning minimal N 0.001",
+      "zero failure planning bound 0.0001",
+      "zero failure planning minimal N 0.0001",
+      "zero failure planning bound 0.00001",
+      "zero failure planning minimal N 0.00001",
+      "zero failure planning bound 0.000001",
+      "zero failure planning minimal N 0.000001"
+    ]
+  }
+}
