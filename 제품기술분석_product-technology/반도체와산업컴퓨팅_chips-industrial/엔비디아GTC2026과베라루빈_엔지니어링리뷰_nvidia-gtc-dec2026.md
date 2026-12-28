@@ -390,7 +390,7 @@ Goodput = SLA와 정확도를 충족한 유효 출력 tokens / elapsed seconds. 
 
 ### 12.3 Signal integrity and power integrity
 
-SerDes PRBS、BER、eye diagram、jitter、equalization、training、FEC/replay counter를 시간에 맞춰 분석한다. TX/RX margin은 공개된 사용 가능 인터페이스 또는 승인된 lab tool로 측정한다. 내부 register map, lane topology 및 제조사 비공개 시험 방법은 여기서 제시하지 않는다.
+SerDes PRBS, BER, eye diagram, jitter, equalization, training, FEC/replay counter를 시간에 맞춰 분석한다. TX/RX margin은 공개된 사용 가능 인터페이스 또는 승인된 lab tool로 측정한다. 내부 register map, lane topology 및 제조사 비공개 시험 방법은 여기서 제시하지 않는다.
 
 Zero-error confidence: 독립 오류의 Poisson 근사에서 관측 0건이면 95% 단측 상한 ≈ −ln(0.05)/N ≈ 2.996/N. 가정 100 Gb/s lane을 60초 관측하면 N=6e12 bits, BER 상한 약 5e−13. BER < 1e−15를 같은 가정으로 보여주려면 약 29,957초(8.32시간) 무오류 필요. burst error와 lane별 차이는 독립성 가정을 깨므로 총 비트 수를 무작정 합산하지 않는다.
 
@@ -467,6 +467,32 @@ python3 nvidia_gtc_dec2026_calculations.py
 ~~~
 
 계산 모델의 목적은 단위를 통일하고 조건 변경의 영향을 이해하는 것이다. 제품 구매 결정 또는 우주 열 설계 최종 승인을 위한 시뮬레이터가 아니다.
+
+### 14.1 계산 코드 실행 기록 (2026-12-28)
+
+Python 3 실행 환경에서 표준 라이브러리 계산을 실제 수행했고, GitHub에서 다시 읽은 코드의 Git blob SHA가 로컬 실행 파일의 Git blob SHA와 일치함을 확인했다.
+
+- 코드 Git blob SHA: d837a42a81defaf89cd752ec22be964e5e8eb0f4
+- 결과: 6개 산술 assertion 통과. **GPU/CPU/랙/우주 시스템 실물 테스트는 수행하지 않음.**
+
+~~~text
+Rack HBM capacity: 20.736 TB
+Rack HBM endpoint bandwidth sum: 1382.4 TB/s
+BF16 ridge point: 208.33 FLOP/B
+Illustrative KV: 10.0 GiB/request; 160.0 GiB/16 requests
+Ring all-reduce transfer-only time: 1.972 ms
+Agent GPU-only speedup: 1.290x
+Disaggregation minimum effective bandwidth: 23.861 GB/s
+Disaggregation total at 10 GB/s: 424.748 ms
+Ideal radiator area (100 kW hypothetical): 138.26 m^2
+100 MW / 40k GPU equivalents: 2.50 kW/GPU-equivalent
+Facility 100 MW at assumed PUE 1.15: 86.96 MW IT
+Published example TPS/kW: Rubin 410.49, GB300 36.84; ratio 11.142x
+Published example TTFT P90 ratio: 2.028x
+Zero-error BER upper bound: 4.993e-13
+Time for BER bound 1e-15 at hypothetical 100 Gb/s: 8.321 h
+PASS: six arithmetic assertions (not device validation)
+~~~
 
 ## 15. 리더의 위험 등록부 (제안)
 
