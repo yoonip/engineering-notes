@@ -192,4 +192,6 @@ flowchart LR
 - [C7] [W3C WCAG 2.2 input modalities](https://www.w3.org/WAI/WCAG22/Understanding/input-modalities.html).
 - [C8] [FDA Applying Human Factors and Usability Engineering to Medical Devices, August 2026](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/applying-human-factors-and-usability-engineering-medical-devices).
 
+- [C9] [MacKenzie, Fitts' Law as a Research and Design Tool in HCI, 1992](https://www.yorku.ca/mack/hci1992.html) — 명목 ID와 속도·정확도 평가의 연구 근거.
+
 공개 웹 설명과 논문 초록을 중심으로 검토했다. 실제 Neuralink의 모델·OS 구현, 전체 사용자별 지연 분포, 임상 자료 및 사용성 검증 원본은 확인하지 못했다. 의료기기 내부 동작을 재현하거나 실물 및 환자 시험을 수행하지 않았다.
