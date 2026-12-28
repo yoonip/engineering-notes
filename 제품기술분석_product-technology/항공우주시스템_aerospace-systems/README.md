@@ -11,6 +11,8 @@
 | [Starlink](위성인터넷의용량과가입자속도_starlink2026.md) | 위상 배열, 저궤도 지연, PoP·DNS·CDN | V3 위성과 V5 단말, 사양과 독립 망 측정 |
 | [SpaceX 핵심 기술 포트폴리오](스페이스X핵심기술포트폴리오_spacex-technology-portfolio.md) | Falcon·Dragon·Starlink·Mobile·광통신·반도체·검증 | 43장 통합 기술 리더 리뷰, 2026-12-28 |
 | [SpaceX 공개 사양 및 통신 품질 실습 코드](spacex-portfolio-evidence-lab.mjs) | 공표 제원 산술·가상 전력/지연 데이터 | V8 자체 시험 28 PASS; 실물/네트워크 측정 아님 |
+| [SpaceX 차세대 컴퓨팅과 반도체 제조](스페이스X차세대컴퓨팅과반도체제조_spacex-starmind-silicon-space-systems.md) | Starmind·AI1·Terafab·PLP·XBAW·실리콘 검증·태양전지·EVA | 35장 심화 리뷰, 2026-12-28 |
+| [차세대 기술 오프라인 실습](spacex-nextgen-engineering-lab.mjs) | 단말 제원·가상 수율·메모리 병목·오류 기록 분석 | V8 자체 시험 25 PASS, 실제 제품 검증 아님 |
 | [항공 터보팬](항공터보팬의추력과정비_turbofan-engines.md) | 운동량 추력, 바이패스 유동, 팬과 터빈의 회전수 | LEAP·PW1100G, 인증·인도·정비 지시, 수소·전기 추진 |
 
 각 글에 원자료 링크, 기초 용어, 자체 계산과 확인 문제 세 개를 넣었습니다. SpaceX 등 제조사의 제품·임무 설명과 NASA 자료, DLR의 독립 분석, 대학 연구진의 망 측정, 전문 해설·직접 인터뷰의 역할을 구분합니다. 영상을 모두 시청하거나 실물을 시험한 것처럼 쓰지 않았으며 확인한 자료 형태를 본문에 밝힙니다.
