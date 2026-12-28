@@ -235,7 +235,7 @@ Counter multiplexing, overflow/wrap, sampling period, privilege, event availabil
 - [수치 모델 코드](intel-portfolio-iv-20261228-model.mjs)
 - [검산 JSON](intel-portfolio-iv-20261228-model-results.json)
 
-Node.js에서 코드 실행 가능. 외부 장비를 제어하지 않으며 공정·FPGA·offload·network·compiler 관련 단순 수치 모델을 검산한다. JavaScript 실행 환경에서 자체 검사 후 결과를 저장할 계획이며, 실제 Node.js 별도 실행 여부는 결과 문서에서 구분한다.
+Node.js에서 코드 실행 가능. 외부 장비를 제어하지 않으며 공정·FPGA·offload·network·compiler 관련 단순 수치 모델을 검산한다. JavaScript 실행 환경에서 28개 자체 검사를 실제 실행하여 모두 통과했고 결과 JSON을 저장했다. Node.js 별도 실행과 SYCL 컴파일 및 Intel 장비 측정은 수행하지 않았다.
 
 ## 출처 (2026-12-28 확인)
 
