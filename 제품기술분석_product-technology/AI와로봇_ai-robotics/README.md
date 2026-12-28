@@ -17,7 +17,7 @@
 
 | 글 | 살펴보는 차이 |
 | --- | --- |
-| [Tesla Reality View — 실시간 생성과 실리콘 검증](테슬라리얼리티뷰의실시간생성과실리콘검증_tesla-reality-view2026.md) | 2026-12-28 기준 FSD V15.2, UVE·MeanFlow·AI4 TRIP, 실시간 지연·Post-Silicon·안전 및 출하 검토. |
+| [Tesla Reality View — 실시간 생성과 실리콘 검증](테슬라리얼리티뷰의실시간생성과실리콘검증_tesla-reality-view2026.md) | 2026-12-28 개정: FSD V15.2 최신 외부 측정, UVE·MeanFlow·AI4/AI5·Post-Silicon·HMI 및 39개 assertion을 통과한 독립 합성 실험 ([코드](tesla-reality-view-lab.js) · [결과](tesla-reality-view-lab-results.json)). |
 | [FSD와 Waymo](운전보조와무인운전_fsd-waymo.md) | 감독형 운전 보조와 운전자 없는 서비스의 운행 영역·개입·사고율을 구별합니다. |
 | [Tesla Optimus](옵티머스의공장작업_tesla-optimus.md) | 시연과 생산 계획, 자율·원격 조작, 손의 힘과 연속 작업의 어려움을 설명합니다. |
 | [Boston Dynamics Atlas](아틀라스의부품운반_boston-dynamics-atlas.md) | 전동 제품형의 하중·배터리와 공장 통합 조건을 살펴봅니다. |
