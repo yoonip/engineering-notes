@@ -36,7 +36,7 @@ u''(x)≈[u(x+h)−2u(x)+u(x−h)]/h².
 ### 실제 CPU reference
 
 x=0.5에서 [accelerator_models.py](accelerator_models.py)로 residual을 계산했다.
-| h | |u''_FD+π²u| |
+| h | Absolute PDE residual |
 |---:|---:|
 | 0.1 | 0.08090766 |
 | 0.05 | 0.02027688 |
