@@ -1,5 +1,5 @@
 {
-  "schema": "reality-view-educational-lab-v1",
+  "schema": "reality-view-educational-lab-v2",
   "date": "2026-12-28",
   "status": "synthetic assertions passed; not product validation",
   "seed": 20261228,
@@ -16,7 +16,7 @@
     "percentile": "nearest rank",
     "display": "ideal 36 Hz aligned slots, excludes frames beyond observation window",
     "age": "reference UVE snapshot tag to display, NOT sensor-to-display or measured content age",
-    "guard": "admit only if known conservative synthetic bound fits before next tick",
+    "guard": "admit only if a known mode-dependent synthetic bound (including the known periodic burst) fits before next tick",
     "limitations": "no real model, rendering, SRAM/DRAM, power, hardware, vehicle, operating system, capture, real scheduler, or Tesla telemetry; late tag is not proof that information was incorporated"
   },
   "scenarios": [
@@ -356,39 +356,39 @@
       },
       "drive_deadline_misses": 0,
       "drive_deadline_miss_rate": 0,
-      "accepted_ui_slices": 0,
-      "skipped_ui_slices": 3600,
-      "aborted_partial_chunks": 0,
-      "incomplete_slices_at_end": 0,
-      "completed_chunks": 0,
-      "scheduled_frames": 0,
-      "displayed_new_frames_in_window": 0,
-      "displayed_new_fps": 0,
+      "accepted_ui_slices": 2800,
+      "skipped_ui_slices": 800,
+      "aborted_partial_chunks": 44,
+      "incomplete_slices_at_end": 2,
+      "completed_chunks": 677,
+      "scheduled_frames": 5416,
+      "displayed_new_frames_in_window": 5412,
+      "displayed_new_fps": 27.06,
       "reference_feature_age_ms": {
-        "n": 0,
-        "p50": null,
-        "p95": null,
-        "p99": null,
-        "p999": null,
-        "max": null
+        "n": 5412,
+        "p50": 138.888889,
+        "p95": 250,
+        "p99": 250,
+        "p999": 250,
+        "max": 250
       },
       "oldest_chunk_feature_age_ms": {
-        "n": 0,
-        "p50": null,
-        "p95": null,
-        "p99": null,
-        "p999": null,
-        "max": null
+        "n": 5412,
+        "p50": 305.555556,
+        "p95": 416.666667,
+        "p99": 416.666667,
+        "p999": 416.666667,
+        "max": 416.666667
       },
       "display_gap_ms": {
-        "n": 0,
-        "p50": null,
-        "p95": null,
-        "p99": null,
-        "p999": null,
-        "max": null
+        "n": 5411,
+        "p50": 27.777778,
+        "p95": 27.777778,
+        "p99": 83.333333,
+        "p999": 1527.777778,
+        "max": 1638.888889
       },
-      "max_reference_travel_at_50kmh_m": null
+      "max_reference_travel_at_50kmh_m": 3.472222
     }
   ],
   "quantization": [
@@ -660,8 +660,8 @@
     }
   ],
   "tests": {
-    "count": 37,
-    "passed": 37,
+    "count": 39,
+    "passed": 39,
     "labels": [
       "four feature periods equal eight frame slots",
       "invented drive-only baseline meets deadline",
@@ -673,7 +673,8 @@
       "late tag does not remove oldest input age",
       "bounded admission protects synthetic baseline in this trace",
       "bounded admission sometimes defers visualization",
-      "guarded policy trades frame coverage for isolation",
+      "guarded policy retains some frame coverage while trading throughput for isolation",
+      "guarded policy records aborted chunks",
       "display accounting off null",
       "slice accounting off null",
       "chunk accounting off null",
@@ -692,6 +693,7 @@
       "display accounting guarded latest_snapshot_tag",
       "slice accounting guarded latest_snapshot_tag",
       "chunk accounting guarded latest_snapshot_tag",
+      "nonnegative feature age guarded latest_snapshot_tag",
       "stable softmax sum",
       "stable softmax rank",
       "larger fixed scale reduces clipping on invented logits",
