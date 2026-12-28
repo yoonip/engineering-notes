@@ -36,6 +36,26 @@ CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 
 
 [14개 SVG 전체 그림 목록](10-visual-labs.md#6-학습용-시각-자료-모음-자체-제작-svg) — GitHub에서 직접 보는 벡터 도식. 각 장의 Mermaid 관계도와 계산 예제도 함께 읽는다. 그림의 파이프라인, 레지스터, 예외, MMU, DMA는 교육용 도식이며 코드 크기 그래프는 실제 빌드 측정값이다.
 
+## 2차 심화 확장 — 명령 실행·부팅·동시성·실패 분석
+
+| 문서 | 내용 |
+|---|---|
+| [11. 명령어별 동작과 Assembly](11-instruction-reference-and-assembly.md) | 정수/논리/shift, signed/unsigned load, branch/JAL/JALR, 실제 기계어 해석 |
+| [12. RV32I 실행 모델과 trace](12-rv32i-execution-model.md) | 실제 assembler+linker로 생성한 ELF word, 1384개 모델 검사, 29 retired instruction의 trace |
+| [13. Reset·Boot·ELF·Privilege](13-reset-boot-elf-and-privilege.md) | Boot ROM/startup, sections/segments, LMA/VMA, exception/context switch |
+| [14. C11 Atomic native 실습](14-native-atomic-and-memory-model.md) | 4 threads 400,000 increments, 20,000회 release/acquire message, source/log |
+| [15. ISA 디버깅 워크북](15-isa-debugging-workbook.md) | 시험 매트릭스, first failure, 면접 질문, board validation scope |
+
+![RV32I register map](figures/15-rv-register-map.svg)
+
+![Actual model array trace](figures/17-array-sum.svg)
+
+![Native host atomic counter](figures/21-atomic-counter.svg)
+
+[RV32I 모델 코드](rv32i_model.mjs) · [RV32I assembly](rv32_sum.S) · [JSON](rv32i_model_result.json) · [CSV trace](rv32i_trace.csv) · [C11 실습](atomic_host_lab.c) · [host 실행 로그](atomic_host_result.txt)
+
+이번 증거는 JavaScript 교육 모델의 실제 실행, Clang으로 조립·링크한 ELF 및 native x86-64 C11/POSIX 실습이다. 별도 실물 RISC-V/Arm, privileged trap handler, PVT 및 전체 ISA 준수 시험은 수행하지 않았다.
+
 ## ISA를 한 문장으로
 
 ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.

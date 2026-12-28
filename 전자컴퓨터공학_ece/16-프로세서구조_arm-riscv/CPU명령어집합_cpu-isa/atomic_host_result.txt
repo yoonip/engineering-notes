@@ -1,0 +1,3 @@
+atomic increments: expected=400000 actual=400000
+message transfers: 20000 mismatches=0
+PASS native host only

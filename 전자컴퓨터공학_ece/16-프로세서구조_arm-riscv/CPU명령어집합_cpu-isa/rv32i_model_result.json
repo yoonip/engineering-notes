@@ -1,0 +1,322 @@
+{
+  "checks": 1384,
+  "mnemonics": [
+    "ADD",
+    "ADDI",
+    "AND",
+    "ANDI",
+    "AUIPC",
+    "BEQ",
+    "BGE",
+    "BGEU",
+    "BLT",
+    "BLTU",
+    "BNE",
+    "JAL",
+    "JALR",
+    "LB",
+    "LBU",
+    "LH",
+    "LHU",
+    "LUI",
+    "LW",
+    "OR",
+    "ORI",
+    "SB",
+    "SH",
+    "SLL",
+    "SLLI",
+    "SLT",
+    "SLTI",
+    "SLTIU",
+    "SLTU",
+    "SRA",
+    "SRAI",
+    "SRL",
+    "SRLI",
+    "SUB",
+    "SW",
+    "XOR",
+    "XORI"
+  ],
+  "trace": [
+    {
+      "pc": 0,
+      "word": 659,
+      "name": "ADDI",
+      "next": 4,
+      "rd": 5,
+      "value": 0,
+      "store": null
+    },
+    {
+      "pc": 4,
+      "word": 787,
+      "name": "ADDI",
+      "next": 8,
+      "rd": 6,
+      "value": 0,
+      "store": null
+    },
+    {
+      "pc": 8,
+      "word": 11734115,
+      "name": "BEQ",
+      "next": 12,
+      "rd": null,
+      "value": null,
+      "store": null
+    },
+    {
+      "pc": 12,
+      "word": 336771,
+      "name": "LW",
+      "next": 16,
+      "rd": 7,
+      "value": 7,
+      "store": null
+    },
+    {
+      "pc": 16,
+      "word": 7504563,
+      "name": "ADD",
+      "next": 20,
+      "rd": 5,
+      "value": 7,
+      "store": null
+    },
+    {
+      "pc": 20,
+      "word": 4523283,
+      "name": "ADDI",
+      "next": 24,
+      "rd": 10,
+      "value": 260,
+      "store": null
+    },
+    {
+      "pc": 24,
+      "word": 1245971,
+      "name": "ADDI",
+      "next": 28,
+      "rd": 6,
+      "value": 1,
+      "store": null
+    },
+    {
+      "pc": 28,
+      "word": 4276088943,
+      "name": "JAL",
+      "next": 8,
+      "rd": null,
+      "value": null,
+      "store": null
+    },
+    {
+      "pc": 8,
+      "word": 11734115,
+      "name": "BEQ",
+      "next": 12,
+      "rd": null,
+      "value": null,
+      "store": null
+    },
+    {
+      "pc": 12,
+      "word": 336771,
+      "name": "LW",
+      "next": 16,
+      "rd": 7,
+      "value": 4294967295,
+      "store": null
+    },
+    {
+      "pc": 16,
+      "word": 7504563,
+      "name": "ADD",
+      "next": 20,
+      "rd": 5,
+      "value": 6,
+      "store": null
+    },
+    {
+      "pc": 20,
+      "word": 4523283,
+      "name": "ADDI",
+      "next": 24,
+      "rd": 10,
+      "value": 264,
+      "store": null
+    },
+    {
+      "pc": 24,
+      "word": 1245971,
+      "name": "ADDI",
+      "next": 28,
+      "rd": 6,
+      "value": 2,
+      "store": null
+    },
+    {
+      "pc": 28,
+      "word": 4276088943,
+      "name": "JAL",
+      "next": 8,
+      "rd": null,
+      "value": null,
+      "store": null
+    },
+    {
+      "pc": 8,
+      "word": 11734115,
+      "name": "BEQ",
+      "next": 12,
+      "rd": null,
+      "value": null,
+      "store": null
+    },
+    {
+      "pc": 12,
+      "word": 336771,
+      "name": "LW",
+      "next": 16,
+      "rd": 7,
+      "value": 9,
+      "store": null
+    },
+    {
+      "pc": 16,
+      "word": 7504563,
+      "name": "ADD",
+      "next": 20,
+      "rd": 5,
+      "value": 15,
+      "store": null
+    },
+    {
+      "pc": 20,
+      "word": 4523283,
+      "name": "ADDI",
+      "next": 24,
+      "rd": 10,
+      "value": 268,
+      "store": null
+    },
+    {
+      "pc": 24,
+      "word": 1245971,
+      "name": "ADDI",
+      "next": 28,
+      "rd": 6,
+      "value": 3,
+      "store": null
+    },
+    {
+      "pc": 28,
+      "word": 4276088943,
+      "name": "JAL",
+      "next": 8,
+      "rd": null,
+      "value": null,
+      "store": null
+    },
+    {
+      "pc": 8,
+      "word": 11734115,
+      "name": "BEQ",
+      "next": 12,
+      "rd": null,
+      "value": null,
+      "store": null
+    },
+    {
+      "pc": 12,
+      "word": 336771,
+      "name": "LW",
+      "next": 16,
+      "rd": 7,
+      "value": 12,
+      "store": null
+    },
+    {
+      "pc": 16,
+      "word": 7504563,
+      "name": "ADD",
+      "next": 20,
+      "rd": 5,
+      "value": 27,
+      "store": null
+    },
+    {
+      "pc": 20,
+      "word": 4523283,
+      "name": "ADDI",
+      "next": 24,
+      "rd": 10,
+      "value": 272,
+      "store": null
+    },
+    {
+      "pc": 24,
+      "word": 1245971,
+      "name": "ADDI",
+      "next": 28,
+      "rd": 6,
+      "value": 4,
+      "store": null
+    },
+    {
+      "pc": 28,
+      "word": 4276088943,
+      "name": "JAL",
+      "next": 8,
+      "rd": null,
+      "value": null,
+      "store": null
+    },
+    {
+      "pc": 8,
+      "word": 11734115,
+      "name": "BEQ",
+      "next": 32,
+      "rd": null,
+      "value": null,
+      "store": null
+    },
+    {
+      "pc": 32,
+      "word": 5578787,
+      "name": "SW",
+      "next": 36,
+      "rd": null,
+      "value": null,
+      "store": {
+        "addr": 272,
+        "n": 4,
+        "value": 27
+      }
+    },
+    {
+      "pc": 36,
+      "word": 165139,
+      "name": "ADDI",
+      "next": 40,
+      "rd": 10,
+      "value": 27,
+      "store": null
+    },
+    {
+      "pc": 40,
+      "trap": "breakpoint",
+      "addr": 40
+    }
+  ],
+  "retired": 29,
+  "sum": 27,
+  "stored": 27,
+  "trap": {
+    "reason": "breakpoint",
+    "pc": 40,
+    "addr": 40
+  }
+}
