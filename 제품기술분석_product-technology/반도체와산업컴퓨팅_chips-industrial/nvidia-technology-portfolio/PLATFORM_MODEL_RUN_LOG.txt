@@ -1,0 +1,34 @@
+2026-12-28 — CPU-only local Python execution
+Git blob SHA: 7e36aac79915813ebd780d621fb7a99b27989b1e
+SHA-256: fb0eb8897cbe86fda53782c69bf4e6730f3e0ea4b7b5bd7c70788cb96f2b42a2
+
+test_checkpoint (__main__.TestModels.test_checkpoint) ... ok
+test_copy (__main__.TestModels.test_copy) ... ok
+test_gemm (__main__.TestModels.test_gemm) ... ok
+test_gpu_hours (__main__.TestModels.test_gpu_hours) ... ok
+test_graph (__main__.TestModels.test_graph) ... ok
+test_halo (__main__.TestModels.test_halo) ... ok
+test_invalid (__main__.TestModels.test_invalid) ... ok
+test_pipeline (__main__.TestModels.test_pipeline) ... ok
+test_rtf (__main__.TestModels.test_rtf) ... ok
+test_video (__main__.TestModels.test_video) ... ok
+test_wer_edits (__main__.TestModels.test_wer_edits) ... ok
+test_wer_identity (__main__.TestModels.test_wer_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.000s
+
+OK
+SYNTHETIC MODELS ONLY
+4K60 RGB24 raw: 11943.936 Mbps
+1 GB serial copy at 8 and 16 GB/s: 187.500 ms
+4096-square GEMM: 137,438,953,472 FLOP
+Graph strict break-even iterations: 101
+4-stage 8-microbatch ideal efficiency: 72.727%
+Checkpoint interval approximation: 200.0 s
+8 GPUs x 2 hours: 16.0 GPU-hours
+64^3 cube one-cell six-face halo: 98304 bytes
+Synthetic WER: 75.0%
+Synthetic RTF: 0.20
+
+NVIDIA hardware / CUDA SDK tests: NOT_RUN.

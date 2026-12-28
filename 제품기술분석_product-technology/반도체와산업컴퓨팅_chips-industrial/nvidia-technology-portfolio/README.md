@@ -17,6 +17,54 @@
 | 로컬 컴퓨팅 | [09 Arm-based local AI systems](09-local-ai-arm-workstations.md) | DGX Spark, RTX Spark, DGX Station, memory locality, ARM64 compatibility |
 | 산업 전문 라이브러리 | [10 CUDA-X specialized engineering](10-cudax-specialized-engineering.md) | Holoscan Sensor Bridge, cuLitho, cuOpt, cuDF, cuDSS, Warp, PhysicsNeMo |
 
+## 추가 심층 분석: 플랫폼 기반 기술 11–20
+
+| 분야 | 보고서 | 주요 분석 대상 |
+|---|---|---|
+| GPU 가상화 | [11 MIG, vGPU, MPS](11-gpu-virtualization-mig-vgpu.md) | resource isolation, GPU Operator, time-slicing, SLA |
+| 영상·클라우드 게임 | [12 NVENC/NVDEC and cloud gaming](12-video-codecs-cloud-gaming.md) | AV1/HEVC, color/chroma, FFmpeg, GeForce NOW latency |
+| Storage | [13 GPUDirect Storage](13-gpudirect-storage-io.md) | cuFile, DMA, NVMe, O_DIRECT, direct/fallback path and integrity |
+| GPU compiler | [14 NVCC, CUTLASS and CUDA Graphs](14-cuda-compiler-kernel-graphs.md) | PTX/cubin/fatbin, tiling, CuTe, graph replay |
+| 분산 학습 | [15 Megatron and NeMo training](15-megatron-distributed-training.md) | DP/TP/PP/CP/EP, gradient, pipeline, checkpoints |
+| 임베디드 SoC | [16 Jetson Thor boot and BSP](16-jetson-boot-bsp-bringup.md) | BootROM, MB1/MB2, UEFI, Linux, MMIO, IRQ, DMA, DVFS |
+| 클러스터 운영 | [17 GPU cluster operations](17-gpu-cluster-operations.md) | DCGM Exporter, Prometheus, Slurm, telemetry and RCA |
+| HPC | [18 NVSHMEM, MPI, OpenACC](18-hpc-nvshmem-mpi.md) | PGAS, symmetric heap, halo exchange, scaling |
+| 음성·미디어 AI | [19 Riva and Maxine](19-speech-media-ai.md) | streaming ASR/TTS, WER/CER, RTF, temporal quality |
+| 신뢰 컴퓨팅 | [20 Confidential Computing](20-confidential-computing-trust.md) | CVM/CoCo, attestation, protected execution, defensive assurance |
+
+## 추가 실행 모델과 검증 기록
+
+[platform_models.py](platform_models.py) 및 [PLATFORM_MODEL_RUN_LOG.txt](PLATFORM_MODEL_RUN_LOG.txt). Python 3 표준 라이브러리만으로 실행한 **12/12 unit tests PASS**. 로컬 Git blob SHA 7e36aac79915813ebd780d621fb7a99b27989b1e와 업로드된 코드 일치 확인. 실제 GPU/SDK/외부 cluster의 성능 측정은 NOT_RUN.
+
+```bash
+python3 platform_models.py
+```
+
+| CPU-only educational calculation | 실제 실행 결과 |
+|---|---:|
+| 4K60 RGB24 raw | 11,943.936 Mb/s |
+| 1 GB 직렬 copy, 8 및 16 GB/s | 187.500 ms |
+| 4096³ GEMM | 137,438,953,472 FLOP |
+| CUDA Graph 가상 strict break-even | 101 iterations |
+| 4 stages / 8 microbatches ideal efficiency | 72.727% |
+| 가상 checkpoint optimal interval | 200 s |
+| 8 GPUs × 2 hours | 16 GPU-hours |
+| 64³ FP32 6-face halo | 98,304 B |
+| 합성 음성 WER | 75% |
+| 합성 RTF | 0.20 |
+
+위 값은 명시된 가정에 대한 산술 실험이다. 실제 NVIDIA 장비에서 관측한 throughput이나 latency가 아니다. 보고서의 CUDA, OpenACC 및 system tool 예제는 실환경 실행하지 않았다.
+
+### 문서 버전에 따른 중요한 차이
+
+- Video Codec SDK 13.0의 FFmpeg guide에는 Jetson Thor hardware acceleration 미지원, 13.1 guide에는 JetPack 7.1 이상 지원으로 설명된다.
+- Jetson Linux r38.4의 kernel/toolchain 사양과 r39.2의 power-management 설명은 해당 문서 버전에 귀속된다. 현재 모든 SKU의 동일 configuration을 의미하지 않는다.
+- Kubernetes time-slicing logical replicas와 MIG hardware isolation은 동일하지 않다.
+- GDS는 CUDA 12.2/GDS 1.7부터 non-O_DIRECT file descriptors도 지원하지만, API 지원과 실제 direct DMA path는 구별한다.
+- Confidential Containers reference architecture v1.0.0 GA는 2026-04-29이며 특정 supported hardware configuration에 한정한다.
+
+각 항목의 원출처는 해당 심층 보고서에 링크했다.
+
 ## 기술 발표의 evidence ledger
 
 | 시점 | 사건 | 공개 자료에서 확인한 단계 |
