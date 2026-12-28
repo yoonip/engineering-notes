@@ -1,0 +1,9 @@
+target,load,add,store,configuration
+"x86-64 SSE2","movdqu","paddd","movdqu","4 lanes"
+"AArch64 Advanced SIMD","ldr q","add v0.4s","str q","4 lanes"
+"Cortex-A9 Neon","vld1.32","vadd.i32","vst1.32","4 lanes"
+"Cortex-M7 Thumb","ldm.w / ldr","add / add.w","str","scalar"
+"RV64GC","lw","add","sw","scalar"
+"RV64GCV","vle32.v","vadd.vv","vse32.v","vsetivli 4, e32,m1"
+"AArch64 SVE","ld1w","add z0.s","st1w","cntw / whilelo"
+"RV64GCV scalable","vle32.v","vadd.vv","vse32.v","vsetvli e32,m1"

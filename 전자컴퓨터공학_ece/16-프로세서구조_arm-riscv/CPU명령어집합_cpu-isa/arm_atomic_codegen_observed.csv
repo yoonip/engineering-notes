@@ -1,0 +1,5 @@
+operation,armv8_a,armv8_1_a_lse
+fetch_add_acqrel,"LDAXR; ADD; STLXR; CBNZ; MOV; RET","LDADDAL; RET"
+exchange_relaxed,"MOV; LDXR; STXR; CBNZ; RET","SWP; RET"
+load_acquire,"LDAR; RET","LDAR; RET"
+store_release,"STLR; RET","STLR; RET"

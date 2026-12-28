@@ -1,0 +1,4 @@
+SSE2=1 XSAVE=1 OSXSAVE=1 AVX=1
+XCR0=0xe7 AVX_usable=1
+AVX2=1 AVX2_usable=1
+AVX512F=1 AVX512F_state_usable=1

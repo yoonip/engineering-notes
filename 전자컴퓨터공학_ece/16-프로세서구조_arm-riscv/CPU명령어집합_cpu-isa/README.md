@@ -73,6 +73,23 @@ CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 
 
 3차 추가 그림은 24~32번 SVG이다. Native x86 flag/FP experiment, cross-target assembly/link, JS arithmetic and ordering models는 각각 서로 다른 evidence level이며 Arm/RISC-V physical target 및 정식 compliance를 완료한 것은 아니다.
 
+## 4차 심화 확장 — 벡터 ISA, A64 조건/원자 명령, feature detection
+
+| 장 | 내용 |
+|---|---|
+| [20. SIMD·Neon·SVE·RVV](20-vector-simd-sve-rvv.md) | 8개 실제 object build, native SSE2 40,004 lane 비교, scalable vector partition 모델 |
+| [21. A64 조건 코드](21-arm-a64-condition-codes.md) | NZCV, CMP, CSET, CSEL, signed/unsigned 조건, 실제 assembler words |
+| [22. ARM exclusive 및 LSE](22-arm-exclusive-lse-atomics.md) | 실제 Armv8-A vs Armv8.1-A+LSE compiler output, LDAXR/STLXR/LDADDAL/SWP |
+| [23. CPU feature discovery](23-isa-feature-discovery-and-validation.md) | native CPUID/XGETBV, OS context, runtime dispatch, 검증 증거 계층 |
+
+![SIMD lanes](figures/33-simd-lanes.svg)
+
+![Vector code generation](figures/34-vector-codegen.svg)
+
+![Arm atomic comparison](figures/38-arm-exclusive-lse.svg)
+
+4차 확장에는 33~40번 SVG를 추가하였다. Native SSE2 실행과 CPUID/XCR0 probe는 host evidence이며 A64 및 RVV instruction 실행은 수행하지 않았다. 모델의 결과와 cross-compile 및 실제 실행의 범위를 구분한다.
+
 ## ISA를 한 문장으로
 
 ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.
