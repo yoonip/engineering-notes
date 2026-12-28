@@ -4,6 +4,9 @@
 
 | 글 | 비교할 내용 |
 | --- | --- |
+| [Tesla Etherloop](테슬라Etherloop와차량네트워크_tesla-etherloop2026.md) | 차량용 Ethernet·zonal E/E·PHY·SI/PI·결정적 통신 |
+| [Tesla Octovalve·열관리](테슬라Octovalve와통합열관리_tesla-thermal2026.md) | 열펌프·COP·배터리 예열·통합 열 설계 |
+| [Tesla V4 Supercharger](테슬라V4슈퍼차저의전력배분_tesla-v4-charging2026.md) | 공유 캐비닛·전력 배분·충전 곡선·검증 |
 | [Tesla Cybertruck·Semi·차량 전장](테슬라차량전장과세미충전_tesla-vehicle-systems2026.md) | 48V·steer-by-wire·모터·충전 인프라·전력/열 검증 (2026-12-28) |
 | [Tesla 4680·LFP·배터리 제조](테슬라4680과배터리제조_tesla-battery-manufacturing2026.md) | 셀 기하·화학·BMS·품질·생산 OEE (2026-12-28) |
 | [폴더블과 접힘 구조](폴더블의화면과접힘_foldables2026.md) | Fold8의 실제 열·지속 성능, Duo의 예약·출시 단계, 화면 비율과 굽힘 |
