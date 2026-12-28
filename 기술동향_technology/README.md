@@ -20,6 +20,12 @@
 | AMD 기술 심화 9 | [FP8·MXFP4·ZenDNN](AMD_심화_09_Numerics_ZenDNN_MXFP.md) | MFMA, hipBLASLt, precision, DA8W4, CPU AI inference |
 | AMD 기술 심화 10 | [AMD64·SVM·uProf](AMD_심화_10_AMD64_SVM_uProf.md) | ISA/ABI, C11 atomics, NPT, PMU/IBS, profiling |
 | AMD 심화 7–10 실습 | [Python 모델](amd_platform_models.py) · [C11 코드](amd_atomic_publication.c) · [실행 기록](AMD_심화_07-10_검증기록.md) | 15 unit tests, 10000 FIFO operations, 101 C11 runs |
+| AMD 기술 심화 11 | [Vitis AI·AI Engine·Dataflow](AMD_심화_11_VitisAI_AIE_Dataflow.md) | compiler IR, graph, SDF, FIFO, quantization, AIE validation |
+| AMD 기술 심화 12 | [SerDes·Photonics·CPO](AMD_심화_12_SerDes_Photonics_CPO.md) | GTM2, CTLE, FFE/DFE, CDR, Ethernet, optical budget |
+| AMD 기술 심화 13 | [ISP·VCU·VVAS·DCN](AMD_심화_13_ISP_VCU_VVAS_DCN.md) | RAW/Bayer, codec, video bandwidth, Zero-Copy, scanout |
+| AMD 기술 심화 14 | [RPU·OpenAMP·Zephyr](AMD_심화_14_RPU_OpenAMP_Zephyr.md) | Cortex-R52, TCM, RPMsg, VirtIO, real-time, lockstep |
+| AMD 기술 심화 15 | [Advanced Packaging·PDN·Thermal](AMD_심화_15_AdvancedPackaging_PDN_Thermal.md) | MI300 3.5D, hybrid bonding, EDA, thermal, GPU partitioning |
+| AMD 심화 11–15 실습 | [Python 모델](amd_edge_models.py) · [C11 영상 모델](amd_edge_pipeline.c) · [실행 기록](AMD_심화_11-15_검증기록.md) | 17 unit tests, 256 toy-channel sequences, 100 frames, 25,600 pixel comparisons |
 | AI 추론 시스템 | [MLPerf Inference v6.1과 비교 조건](AI추론평가_2026-10.md) | 단일 모델 처리에서 RAG·도구 사용·전체 시스템 평가로 넓어지는 범위 |
 | 모델 배포 | [공급사와 실제 모델](../AI모델과수치실험_ai-models/PROVIDERS.md) | API, 공개 가중치, 연구 코드가 제공하는 접근 범위 |
 | 새 AI 모델 | [AI 모델 동향과 분석](../AI모델동향_ai-model-updates/README.md) | 날짜가 있는 출시·평가·배포 조건의 변화 |
