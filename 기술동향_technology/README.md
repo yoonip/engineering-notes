@@ -7,6 +7,10 @@
 | 주제 | 읽을 글 | 관찰할 변화 |
 | --- | --- | --- |
 | AMD 2026년 12월 기술 발표 | [Engineering leadership 심층 리뷰](AMD_2026-12-28_기술리더십리뷰.md) · [수치 검산 코드](AMD_2026-12-28_calculations.py) | Lux, Hyperloom, CDNA5, Helios, Zen 6, Kria 및 post-silicon 검증 |
+| AMD 기술 심화 1 | [CPU·칩렛·캐시·GPU·NPU](AMD_심화_01_CPU_Chiplet_GPU_NPU.md) | Zen, 3D V-Cache, Infinity Fabric, MI300A, RDNA, XDNA |
+| AMD 기술 심화 2 | [Adaptive SoC·FPGA·PCIe·DMA](AMD_심화_02_AdaptiveSoC_PCIe.md) | Zynq, Versal, AXI, XDMA, RFSoC, Alveo, CDC |
+| AMD 기술 심화 3 | [DPU·RAS·기밀 컴퓨팅·물리 검증](AMD_심화_03_DPU_RAS_Confidential_Computing.md) | Pensando, RDMA, SEV, ECC, SI/PI, firmware |
+| AMD 심화 공통 실습 | [Python 모델 및 unit test](amd_core_models.py) · [검증 기록](AMD_심화_검증기록.md) | AMAT, PCIe, DMA, Ethernet, 가용성, SECDED |
 | AI 추론 시스템 | [MLPerf Inference v6.1과 비교 조건](AI추론평가_2026-10.md) | 단일 모델 처리에서 RAG·도구 사용·전체 시스템 평가로 넓어지는 범위 |
 | 모델 배포 | [공급사와 실제 모델](../AI모델과수치실험_ai-models/PROVIDERS.md) | API, 공개 가중치, 연구 코드가 제공하는 접근 범위 |
 | 새 AI 모델 | [AI 모델 동향과 분석](../AI모델동향_ai-model-updates/README.md) | 날짜가 있는 출시·평가·배포 조건의 변화 |
