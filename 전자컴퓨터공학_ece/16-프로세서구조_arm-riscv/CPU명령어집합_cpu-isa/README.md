@@ -106,6 +106,20 @@ CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 
 
 41~45번 SVG를 추가하였다. Native tests were run on the available x86 host, not the user's personal hardware. The initial long SB trial was incomplete; the smaller run completed. A64 is assembly/disassembly evidence only.
 
+## 6차 심화 확장 — 특권 상태·예외·시스템 레지스터·MMU
+
+| 장 | 내용 |
+|---|---|
+| [27. ARM 시스템 레지스터와 예외 벡터](27-arm-system-registers-exception-vectors.md) | A64 16개 실제 instruction words, ESR/ELR/FAR/VBAR, vector table |
+| [28. Cortex-M7과 RISC-V 특권 ISA](28-cortex-m7-and-riscv-privileged-state.md) | M7 11개 및 RV64 13개 실제 instruction words, CSR/cause 비교 |
+| [29. Sv39 MMU 모델과 memory attributes](29-sv39-page-walk-and-memory-attributes.md) | 4 KiB/2 MiB/1 GiB translation, U/S/SUM/MXR/A/D, 6153개 모델 검사 |
+
+![A64 exception vector layout](figures/47-a64-vector-layout.svg)
+
+![Sv39 superpages](figures/51-sv39-superpages.svg)
+
+[시스템 명령 실제 CSV](system_words_observed.csv) · [synthetic exception model](exception_decode_model.mjs) · [Sv39 결과](sv39_walk_result.json). 46~53번 SVG 추가. Privileged assembly는 실제 조립/디스어셈블만 완료했다. Synthetic models do not access real privileged registers or OS page tables.
+
 ## ISA를 한 문장으로
 
 ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.

@@ -1,0 +1,27 @@
+{
+  "checks": 6153,
+  "permission_cases": 6144,
+  "examples": [
+    {
+      "va": "0x12345abc",
+      "level": 0,
+      "pa": "0x80001abc"
+    },
+    {
+      "va": "0x12345abc",
+      "level": 1,
+      "pa": "0x80345abc"
+    },
+    {
+      "va": "0x12345abc",
+      "level": 2,
+      "pa": "0x92345abc"
+    },
+    {
+      "va": "0xffffffc000000fff",
+      "level": 0,
+      "pa": "0x90000fff"
+    }
+  ],
+  "scope": "synthetic Sv39 baseline; Svade-style A/D fault; no physical memory or OS page-table access"
+}

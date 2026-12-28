@@ -1,0 +1,91 @@
+{
+  "field_checks": 25,
+  "arm": [
+    {
+      "raw": "0x92000047",
+      "ec": 36,
+      "il": 1,
+      "iss": 71,
+      "kind": "data-abort",
+      "fsc": 7,
+      "fault": "translation",
+      "level": 3,
+      "write": true,
+      "fnv": false
+    },
+    {
+      "raw": "0x9600000f",
+      "ec": 37,
+      "il": 1,
+      "iss": 15,
+      "kind": "data-abort",
+      "fsc": 15,
+      "fault": "permission",
+      "level": 3,
+      "write": false,
+      "fnv": false
+    },
+    {
+      "raw": "0x82000006",
+      "ec": 32,
+      "il": 1,
+      "iss": 6,
+      "kind": "instruction-abort",
+      "fsc": 6,
+      "fault": "translation",
+      "level": 2,
+      "fnv": false
+    },
+    {
+      "raw": "0x56000000",
+      "ec": 21,
+      "il": 1,
+      "iss": 0,
+      "kind": "svc-a64"
+    },
+    {
+      "raw": "0x96000410",
+      "ec": 37,
+      "il": 1,
+      "iss": 1040,
+      "kind": "data-abort",
+      "fsc": 16,
+      "fault": "other",
+      "write": false,
+      "fnv": true
+    }
+  ],
+  "riscv": [
+    {
+      "raw": "0x80000007",
+      "xlen": 32,
+      "interrupt": true,
+      "code": 7
+    },
+    {
+      "raw": "0x8000000000000005",
+      "xlen": 64,
+      "interrupt": true,
+      "code": 5
+    },
+    {
+      "raw": "0xd",
+      "xlen": 64,
+      "interrupt": false,
+      "code": 13
+    },
+    {
+      "raw": "0xf",
+      "xlen": 32,
+      "interrupt": false,
+      "code": 15
+    },
+    {
+      "raw": "0x8",
+      "xlen": 64,
+      "interrupt": false,
+      "code": 8
+    }
+  ],
+  "scope": "synthetic values; basic examples only; actual FAR validity and fault classification require the selected architectural revision"
+}
