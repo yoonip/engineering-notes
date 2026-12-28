@@ -1,0 +1,167 @@
+{
+  "scope": "Offline generic engineering and synthetic statistical examples. No real BCI, medical device, patient data, RF test or clinical efficacy.",
+  "checks": [
+    {
+      "name": "narrower target increases nominal index",
+      "status": "PASS"
+    },
+    {
+      "name": "zero distance nominal index",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid width rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "amplitude dB",
+      "status": "PASS"
+    },
+    {
+      "name": "reflected power fraction",
+      "status": "PASS"
+    },
+    {
+      "name": "return loss positive",
+      "status": "PASS"
+    },
+    {
+      "name": "takt time",
+      "status": "PASS"
+    },
+    {
+      "name": "steady state bottleneck bound",
+      "status": "PASS"
+    },
+    {
+      "name": "OEE multiplicative example",
+      "status": "PASS"
+    },
+    {
+      "name": "inspection total accounting",
+      "status": "PASS"
+    },
+    {
+      "name": "accepted denominator",
+      "status": "PASS"
+    },
+    {
+      "name": "inspection sensitivity",
+      "status": "PASS"
+    },
+    {
+      "name": "residual defect fraction",
+      "status": "PASS"
+    },
+    {
+      "name": "pooled session weighting",
+      "status": "PASS"
+    },
+    {
+      "name": "equal subject weighting",
+      "status": "PASS"
+    },
+    {
+      "name": "observation count not unit count",
+      "status": "PASS"
+    },
+    {
+      "name": "observed success denominator",
+      "status": "PASS"
+    },
+    {
+      "name": "worst case missing bounds",
+      "status": "PASS"
+    },
+    {
+      "name": "observed estimate within bounds",
+      "status": "PASS"
+    },
+    {
+      "name": "non-additive p99 counterexample",
+      "status": "PASS"
+    },
+    {
+      "name": "resource bound",
+      "status": "PASS"
+    },
+    {
+      "name": "initial failure preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid not counted as success",
+      "status": "PASS"
+    }
+  ],
+  "passed": 23,
+  "pointing": {
+    "wide": 3.4594316186372973,
+    "narrow": 4.392317422778761,
+    "zero_distance": 0,
+    "invalid_width": null
+  },
+  "reflection": {
+    "gamma": 0.1,
+    "s11_db": -20,
+    "reflected_power_fraction": 0.010000000000000002,
+    "return_loss_db": 20
+  },
+  "manufacturing": {
+    "available_minutes": 420,
+    "requested_parts": 210,
+    "stages_minutes": [
+      1.2,
+      2.5,
+      1.6
+    ],
+    "takt": 2,
+    "ideal_steady_state_bottleneck_per_day": 168,
+    "oee": 0.8379
+  },
+  "qc": {
+    "true_bad_rejected": 9,
+    "true_bad_accepted": 1,
+    "true_good_rejected": 3,
+    "true_good_accepted": 87,
+    "sensitivity": 0.9,
+    "specificity": 0.9666666666666667,
+    "accepted_bad_fraction": 0.011363636363636364,
+    "accepted": 88,
+    "total": 100
+  },
+  "weighted": {
+    "observations": 102,
+    "units": 3,
+    "pooled": 0.9803921568627451,
+    "unit_mean": 0.3333333333333333
+  },
+  "completion": {
+    "planned": 10,
+    "observed": 8,
+    "success": 6,
+    "missing": 2,
+    "observed_only": 0.75,
+    "lower_bound": 0.6,
+    "upper_bound": 0.8
+  },
+  "lat": {
+    "n": 100,
+    "stage_a_p99": 1,
+    "stage_b_p99": 1,
+    "end_to_end_p99": 101
+  },
+  "jobs": {
+    "count": 8,
+    "minutes_each": 10,
+    "software_workers": 4,
+    "software_ideal_minutes": 20,
+    "one_station_minutes": 80
+  },
+  "execution": {
+    "first_pass": 0,
+    "retest_pass": 1,
+    "attempts": 3,
+    "invalid": 1
+  }
+}
