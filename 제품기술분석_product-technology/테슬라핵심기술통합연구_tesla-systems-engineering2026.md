@@ -241,3 +241,88 @@ node tesla-extended-technology-lab.js
 ### 10.5 개발 리더의 통합 질문
 
 컴퓨팅·통신·물리 시스템은 독립적으로만 최적화할 수 없다. 카메라 시간축과 ISP 출력이 정확해야 저수준 runtime과 inference pipeline을 검증할 수 있고, vehicle network의 mixed load와 thermal/energy budget을 별도로 평가해야 한다. 제조의 EOL 결과와 현장 버전별 증거는 이러한 인터페이스 계약을 유지하는 수단이다. 정확한 Tesla 내부 부품·프로토콜·제어 설정, 실측 데이터 및 제품 출하 판정은 미확인으로 남긴다.
+
+---
+
+## 11. 심화 연구 — 실리콘·구동·섀시·실제 RCA·안전·순환 소재·무선충전 (2026-12-28 추가 개정)
+
+이전 16편은 보존하고 아래 신규 7개 독립 기술 보고서를 추가하였다. 공식 자료·규제기관 기록·외부 분석에서 역사적 사양과 현재 기능의 범위를 분리했다. 실제 Tesla 제품의 시험 및 내부 구현 확인은 하지 않았다.
+
+| 신규 전문 보고서 | 상세 주제 |
+| --- | --- |
+| [Dojo D1·Training Tile](반도체와산업컴퓨팅_chips-industrial/테슬라DojoD1과트레이닝타일_tesla-dojo-d1-2026.md) | 분산 SRAM, 2D mesh, BF16, known-good die, multi-die packaging |
+| [구동모터·SiC 인버터](기기와모빌리티_devices-mobility/테슬라구동모터와SiC인버터_tesla-drive-unit2026.md) | PMSM/유도기, dq torque, power loss, Plaid carbon-wrapped rotor |
+| [섀시·Adaptive Suspension·회생제동](기기와모빌리티_devices-mobility/테슬라섀시와서스펜션회생제동_tesla-chassis2026.md) | quarter-car, 진동 주파수 응답, 에너지 회수, brake blending |
+| [Infotainment·Cockpit·CPU 과열 RCA](기기와모빌리티_devices-mobility/테슬라인포테인먼트와CPU과열RCA_tesla-cockpit-rca2026.md) | AMD Ryzen/RDNA, frame timing, thermal model, 실제 22V-296 조사 경과 |
+| [충돌 안전·탑승자 보호](기기와모빌리티_devices-mobility/테슬라충돌안전과탑승자보호_tesla-crashworthiness2026.md) | IIHS 2026 Model Y, 구조, restraint, crashworthiness |
+| [리튬 정제·배터리 소재 재활용](기기와모빌리티_devices-mobility/테슬라리튬정제와배터리재활용_tesla-circular-materials2026.md) | 원소 mass balance, 회수율·순도·재투입, 품질 |
+| [NACS·무선충전·UWB](기기와모빌리티_devices-mobility/테슬라NACS와무선충전UWB_tesla-wireless-charging2026.md) | SAE J3400/J2954, FCC waiver, WPT energy and positioning |
+
+[신규 공통 실험 소스](tesla-deep-systems-lab.js) · [실행 JSON](tesla-deep-systems-lab-results.json) · [70-case 신규 DVP&R](tesla-deep-systems-dvpr.csv).
+
+### 11.1 근거가 있는 기술 사건과 확인 범위
+
+| 기술/사건 | 공개 근거 | 해석 범위 |
+| --- | --- | --- |
+| D1 / Training Tile (2021–22) | [HC34 microarchitecture DOI](https://doi.org/10.1109/HCS55958.2022.9895534) · [발표 전재](https://www.servethehome.com/tesla-dojo-ai-system-microarchitecture/) | 역사적 354 node/die·440MB SRAM·25 dies/tile; Dojo3 사양으로 확대하지 않음 |
+| Model S Plaid drive | [공식 manual](https://www.tesla.com/ownersmanual/models/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html) | 수냉식 PMSM 및 carbon-fiber-wrapped rotor, 구체 공정·제어 미공개 |
+| Cybertruck suspension | [공식 manual](https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-52FD0453-C200-4757-AC74-8D9BC4F00937.html) | coil/adaptive air 장착형 구분 |
+| 22V-296, 2022 | [NHTSA 접수 확인](https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V296-6974.pdf) · [Tesla 조사 경과](https://static.nhtsa.gov/odi/rcl/2022/RMISC-22V296-1470.pdf) | 129,960 잠재 영향 모집단; HTOE, field returns, controlled experiments, thermal model, OTA. 두 문서 첫 페이지 이미지 확인 |
+| 2026 Model Y | [IIHS 평가](https://www.iihs.org/ratings/vehicle/tesla/model-y-4-door-suv/2026) | G crashworthiness 및 M seat-belt reminder, A LATCH; 일부 시험은 Tesla 수행 후 IIHS rating |
+| 소재 회수 (2026-08-13) | [Tesla recycling article](https://www.tesla.com/learn/closing-loop-and-recovering-material-our-batteries) | 회사 주장 주요 소재 >90% 회수, Nevada 2025 약 3,000t 처리, Texas 연말 목표; 실제 원소별 분모와 연말 달성 미확인 |
+| 무선충전 위치 정렬 (2026-02-18) | [FCC ET Docket 25-101](https://docs.fcc.gov/public/attachments/DA-26-168A1.pdf) | UWB 관련 특정 규정 waiver. 첫 페이지 이미지 확인; 완전한 충전 제품/운영 승인 아님 |
+
+### 11.2 실행한 독립 모델의 결과
+
+| 모델 | 주요 결과 |
+| --- | --- |
+| D1 hierarchy | 공개 rounded rating의 25 die 단순합: 8,850 nodes, 11GB SRAM, 9.05 PFLOPS nominal |
+| 2D mesh | 5×5의 평균 3.33 hops, 16×16은 10.67 hops; generic topology arithmetic |
+| BF16 reference | finite FP32 입력의 round-to-nearest-even midpoint 검증 |
+| PMSM/drive | 일반 dq magnet/reluctance torque 분해, mechanical/electrical energy balance |
+| Suspension | 가상 1.2Hz에서 damping 증가가 body accel을 감소시키지만 4Hz에서 증가하는 상충 관계 |
+| Regen and crash physics | kinetic energy 및 에너지 경계 산술; 실제 제동 거리·부상률 아님 |
+| Cockpit | 1,800 frame synthetic workload: shared 658 deadline misses, p99 100ms vs baseline 13ms |
+| Thermal | 독립 first-order RC model의 thermal resistance 변화에 따른 온도 민감도 |
+| Circularity | collection 80% × process 90% × quality 95% = qualified return 68.4% |
+| Wireless | 60kWh delivered, 가정 효율 80/90/95%에 따른 source/loss accounting |
+
+~~~mermaid
+flowchart TD
+  A[Public facts and incident evidence] --> B[Interface and requirement definition]
+  B --> C[Independent numerical models]
+  C --> D[Versioned validation plan]
+  D --> E[Authorized physical testing - NOT RUN]
+  E --> F[Independent product acceptance - NOT RUN]
+~~~
+코드는 JS 실행 환경에서 실제 함수 실행 및 GitHub 재조회 후 replay 결과 일치 확인. Node.js CLI 바이너리 자체는 별도로 실행하지 않았다. **126/126 교육용 assertion PASS**. 동일 수치 모델의 여러 조건 검사이며 독립 실물 시험 횟수가 아니다.
+
+~~~bash
+node tesla-deep-systems-lab.js
+~~~
+
+### 11.3 전체 연구 누적 상태
+
+| 항목 | 이전 | 추가 | 누적 |
+| --- | ---: | ---: | ---: |
+| 독립 전문 보고서 (Reality View 포함) | 16 | 7 | 23 |
+| 교육용 assertion | 225 | 126 | 351 |
+| 제품 검증 제안 case | 192 | 70 | 262 |
+
+제품 검증 계획은 기존 [70-case](tesla-systems-dvpr.csv), [80-case](tesla-extended-technology-dvpr.csv), [Reality View 42-case](AI와로봇_ai-robotics/tesla-reality-view-dvpr.csv), [신규 70-case](tesla-deep-systems-dvpr.csv)를 각각 보존하였다. 모든 실제 제품 판정은 NOT RUN이며 실제 제품 검증 결과와 혼동하지 않는다. 과거 자료와 assertion의 수는 이전 저장된 작업 상태의 누적 기록이다.
+
+### 11.4 Git blob manifest
+| 보고서 | SHA |
+| --- | --- |
+| Dojo D1·Training Tile | c53553455950079571f81328a5fb67e471a29984 |
+| 구동모터·SiC 인버터 | 1678ede3e3bcdb4a8ef4011a3cc6eb2772b23b7f |
+| 섀시·Adaptive Suspension·회생제동 | d6b051081a5b8e014bf0143b8ff34f27e2d39504 |
+| Infotainment·Cockpit·CPU 과열 RCA | 245f9dcc04c4aa5444cb7834d4180cfcbb687d8f |
+| 충돌 안전·탑승자 보호 | a99107c5f6a9ba2acc3ac1e2c5c4b109e49c9b1d |
+| 리튬 정제·배터리 소재 재활용 | 674675f48b4fdc58b16f728ec417eb29c507fae8 |
+| NACS·무선충전·UWB | c8dfd0746be37f158dded05a8aadf4c5e6496525 |
+| 신규 공통 코드 | 0a272deeb45c7926cf5839f27b624179af3af2ae |
+| 실행 JSON | 93c6c883801990da979c152692204570311fdda4 |
+| 신규 DVP&R | 30766c2311d3935a8b7f23dade97a0fdf76324c4 |
+
+**Engineering conclusion:** 반도체의 높은 peak 연산량, 차량의 높은 출력, 높은 회수율과 우수한 안전 등급을 각각 검증 경계에 맞게 해석해야 한다. 제품 책임자는 물리적인 데이터와 공정·소프트웨어의 변경 이력, 계측 불확실성, 사용자의 안전 및 제품별 검증 증거를 연결해야 한다.
