@@ -1,0 +1,62 @@
+# CPU ISA — 명령어 집합 아키텍처 완전 학습 노트
+
+CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 접하는 사람부터 펌웨어, Linux, SoC bring-up 및 post-silicon validation 업무를 준비하는 사람까지 사용할 수 있는 독립 학습 경로입니다. 공식 사양의 전체 명령어 색인을 복제하는 것이 아니라, 명령의 의미를 직접 해석하고 바이너리를 확인하고 사양을 검증 항목으로 바꾸는 능력을 목표로 합니다.
+
+[프로세서 구조 상위 목차](../README.md) · [Post-Silicon Validation](../../../PostSilicon검증_post-silicon-validation/README.md)
+
+## 학습 순서
+
+| 문서 | 핵심 내용 |
+|---|---|
+| [01. ISA 기초와 기계어](01-isa-fundamentals.md) | 비트, 레지스터, 상태 전이, fetch/decode/execute/retire, 명령어 형식, 주소 지정, 정수·부동소수점·분기, RISC/CISC, 명령 인코딩 직접 계산, C→ELF |
+| [02. Arm·x86·RISC-V 및 시스템 ISA](02-architectures-and-system.md) | Cortex-A9/M7, AArch64, x86-64, RV32/64, ABI, 스택, 예외, 인터럽트, 특권, MMU/MPU, 메모리 순서, 원자 연산, SIMD, 가상화 및 다른 ISA |
+| [03. Post-Silicon ISA 검증](03-validation.md) | 사양→시험→oracle→증거, 상태 비교, 차등 시험, 경계·예외·메모리 모델·PVT·PMU, 디버깅, 보드별 검증, 면접 문답 |
+| [04. 실제 교차 컴파일 실습 및 결과](04-lab.md) | 5종 ISA/실행 상태 대상 Clang 컴파일, ELF와 기계어 분석, host C assertion, atomic 매핑 |
+| [실습 C 소스](isa_lab.c) | 정수 wraparound, load sign/zero extension, rotate, 비교, C11 atomic |
+
+## ISA를 한 문장으로
+
+ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.
+
+~~~mermaid
+flowchart TD
+  C["C / Rust / OS"] --> CC["컴파일러·어셈블러"]
+  CC --> ELF["ELF / 기계어 바이트"]
+  ELF --> I["ISA 계약: 레지스터, 명령, 예외, 메모리 규칙"]
+  I --> U["마이크로아키텍처: 디코더, 파이프라인, 캐시"]
+  U --> R["RTL / 게이트 / 실리콘"]
+  R --> S["CPU / SoC / 보드"]
+  S --> V["검증: 결과, trap, trace, PMU, 온도"]
+  V --> I
+~~~
+
+## 무엇을 직접 확인했는가
+
+- 호스트: GCC 14.2.0, C11, UBSan, 10 assertion 그룹 PASS.
+- 컴파일 및 ELF 분석: Clang 17.0.0, x86-64, AArch64 Armv8-A, Cortex-A9 A32, Cortex-M7 T32, RV64IMAC 모두 성공.
+- 교차 생성된 명령어는 llvm-objdump로 확인했다. 다른 아키텍처에서의 런타임 실행, 멀티코어 메모리 모델 시험 및 실물 칩 검증은 수행하지 않았다.
+- 이 글은 교육용 독립 설명이며 특정 제조사의 정식 준수 인증이나 명령어 전체의 검증 보고서가 아니다. 구현·리비전·확장 및 OS ABI 차이는 각 대상의 원문 사양을 우선한다.
+
+## 공식 자료 읽는 순서
+
+| 자료 | 읽어야 할 범위 |
+|---|---|
+| [Arm A-profile Architecture Reference Manual (DDI0487)](https://developer.arm.com/documentation/ddi0487/latest) | A64 명령, 시스템 레지스터, 예외, 주소 변환, 메모리 순서 |
+| [Armv7-A/R Architecture Reference Manual (DDI0406)](https://developer.arm.com/documentation/ddi0406/latest) | A32/T32, Armv7-A 예외 모드, CP15, 메모리 시스템 |
+| [Armv7-M Architecture Reference Manual (DDI0403)](https://developer.arm.com/documentation/ddi0403/latest) | M-profile Thumb, 예외 모델, MPU, 시스템 제어 |
+| [Arm ABI (AAPCS32/64, ELF)](https://github.com/ARM-software/abi-aa) | 호출 규약, 데이터 표현 및 바이너리 인터페이스 |
+| [Intel SDM](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html) | Vol. 1 프로그래밍 환경, Vol. 2 명령, Vol. 3 시스템, Vol. 4 MSR |
+| [AMD technical documentation](https://www.amd.com/en/search/documentation/hub.html) | AMD64 아키텍처와 프로세서별 문서 |
+| [RISC-V unprivileged ISA](https://docs.riscv.org/reference/isa/unpriv/unpriv-index.html) | 기본 ISA, 확장, RVWMO |
+| [RISC-V privileged ISA](https://docs.riscv.org/reference/isa/priv/priv-index.html) | CSR, trap, 주소 변환, 권한 |
+| [RISC-V ELF psABI](https://github.com/riscv-non-isa/riscv-elf-psabi-doc) | 호출 규약, ELF, relocation |
+| [x86-64 System V psABI](https://gitlab.com/x86-psABIs/x86-64-ABI) | Linux 계열 사용자 공간 호출 규약 |
+| [QEMU](https://www.qemu.org/docs/master/) / [Spike](https://github.com/riscv-software-src/riscv-isa-sim) | 가상 실행 및 기능 참조 모델 |
+| [Linux kernel memory barriers](https://docs.kernel.org/core-api/wrappers/memory-barriers.html) | 커널 동시성·장치 메모리 ordering |
+| [Linux DMA API](https://docs.kernel.org/core-api/dma-api-howto.html) | CPU와 DMA의 주소/캐시/소유권 |
+
+사양 문서는 개정되므로 재현 로그에는 문서 ID, 버전, ISA 확장, 도구 버전을 고정한다. Arm A-profile 최신 문서를 Cortex-A9/M7에 그대로 적용하지 않는다.
+
+## English overview
+
+An ISA specifies architectural state, instruction encodings and semantics, exceptions, privileged behavior and memory ordering. These notes separate the architectural contract from microarchitectural choices, compare Arm A32/T32/A64, x86-64 and RISC-V, and turn requirements into validation experiments. Five compiler targets were successfully built and disassembled; only the native host assertions were executed. No physical target or complete conformance suite was tested.

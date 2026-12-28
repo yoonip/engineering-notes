@@ -44,6 +44,10 @@ Renode의 Cortex-M7과 Spike의 RV64IMAC에서 명령 단위로 실행했습니�
 
 Renode는 MCU와 주변장치 모델을 제공하고, Spike는 RISC-V ISA 시뮬레이터입니다. 이 실습의 Arm 경로는 Renode의 GDB 서버에 직접 연결하며, RISC-V 경로는 OpenOCD의 `remote_bitbang`으로 Spike의 가상 JTAG에 연결합니다. [Renode GDB 문서](https://renode.readthedocs.io/en/latest/debugging/gdb.html), [Spike 프로젝트](https://github.com/riscv-software-src/riscv-isa-sim)
 
+## CPU ISA 심화 학습 | Instruction Set Architecture
+
+[CPU ISA: 기계어부터 시스템·Post-Silicon 검증까지](CPU명령어집합_cpu-isa/README.md) — 명령 인코딩, Arm A32/T32/A64·x86-64·RISC-V, ABI·예외·메모리 모델·원자 연산, 검증 매트릭스, 5종 target 교차 빌드 및 실제 host C11 검사.
+
 ## 기초 해설
 
 - [RISC-V 메모리 접근: 주소·바이트 순서·부호와 정렬](해설_notes/명령어가보는메모리_isa-byte-order-load-store.md)
