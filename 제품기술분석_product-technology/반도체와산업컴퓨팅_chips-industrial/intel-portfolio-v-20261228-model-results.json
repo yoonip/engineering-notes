@@ -1,0 +1,145 @@
+{
+  "classification": "EDUCATIONAL_MODELS_NOT_INTEL_HARDWARE_MEASUREMENTS",
+  "selfTest": {
+    "status": "PASS",
+    "checks": 34,
+    "execution": "JavaScript execution environment; standalone Node.js not separately run"
+  },
+  "memory": {
+    "bandwidth": [
+      {
+        "mtps": 6400,
+        "eightChannelsGBps": 409.6,
+        "twelveChannelsGBps": 614.4
+      },
+      {
+        "mtps": 8000,
+        "eightChannelsGBps": 512,
+        "twelveChannelsGBps": 768
+      },
+      {
+        "mtps": 8800,
+        "eightChannelsGBps": 563.2,
+        "twelveChannelsGBps": 844.8
+      }
+    ],
+    "casExamples": [
+      {
+        "cl": 46,
+        "mtps": 6400,
+        "ns": 14.375
+      },
+      {
+        "cl": 64,
+        "mtps": 8800,
+        "ns": 14.545454545454545
+      }
+    ],
+    "tierLatencyAssumptions": {
+      "nearNs": 100,
+      "farNs": 250
+    },
+    "tierLatency": [
+      {
+        "nearFraction": 0.5,
+        "meanNs": 175,
+        "p99Ns": 250
+      },
+      {
+        "nearFraction": 0.9,
+        "meanNs": 115,
+        "p99Ns": 250
+      },
+      {
+        "nearFraction": 0.98,
+        "meanNs": 103,
+        "p99Ns": 250
+      },
+      {
+        "nearFraction": 1,
+        "meanNs": 100,
+        "p99Ns": 100
+      }
+    ],
+    "tierBWAssumptions": {
+      "nearGBps": 400,
+      "farGBps": 40
+    },
+    "tierBW": [
+      {
+        "farFraction": 0,
+        "GBps": 400
+      },
+      {
+        "farFraction": 0.1,
+        "GBps": 400
+      },
+      {
+        "farFraction": 0.5,
+        "GBps": 80
+      },
+      {
+        "farFraction": 1,
+        "GBps": 40
+      }
+    ]
+  },
+  "microarchitecture": {
+    "cpi": 0.85,
+    "amatCycles": 6
+  },
+  "media": {
+    "frame4KNV12Bytes": 12441600,
+    "frame4KP010Bytes": 24883200,
+    "streams1080p30NV12OnePassGBps": 1.492992,
+    "twoPassGBps": 2.985984,
+    "psnrDb": 38.1308036086791,
+    "pipeline": {
+      "serialLatencyMs": 19,
+      "idealPipelineFps": 100
+    }
+  },
+  "rack": {
+    "pue12": {
+      "itKwh": 2400,
+      "facilityKwh": 2880
+    },
+    "pue14": {
+      "itKwh": 2400,
+      "facilityKwh": 3360
+    },
+    "thermalRiseK": [
+      {
+        "seconds": 0,
+        "rise": 0
+      },
+      {
+        "seconds": 60,
+        "rise": 17.699375647199616
+      },
+      {
+        "seconds": 180,
+        "rise": 26.605962085699808
+      }
+    ],
+    "assumedWaterFlowLpm": 114.83253588516746,
+    "goodputPerJ": [
+      0.2,
+      0.225
+    ]
+  },
+  "industrial": {
+    "confusion": {
+      "tp": 95,
+      "fp": 99,
+      "tn": 9801,
+      "fn": 5,
+      "accuracy": 0.9896,
+      "precision": 0.4896907216494845,
+      "recall": 0.95,
+      "specificity": 0.99
+    },
+    "backlogFramesPerSecond": 20,
+    "deadlineMissPpm": 5
+  }
+}
