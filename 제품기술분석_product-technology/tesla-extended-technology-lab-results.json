@@ -1,0 +1,744 @@
+{
+  "schema": "tesla-extended-technology-lab-v1",
+  "date": "2026-12-28",
+  "status": "educational model only; no Tesla product qualification",
+  "limitations": [
+    "All tests are deterministic local calculations, not physical measurements, proprietary implementations or actual vehicle/device/network interaction.",
+    "The link model is generic serialization/BDP only, not Etherloop or TTPoE benchmarking.",
+    "Sensor model omits optics, ISP, quantization, motion estimation and real calibration.",
+    "Telemetry signals are fictional and no API is called.",
+    "COP and load/energy profiles are hypothetical.",
+    "V4 limits 1200kW cabinet, 8 posts, 500kW passenger post and 615A continuous current are public ratings; the equal-allocation policy is not Tesla's scheduler.",
+    "Solar uses an illustrative profile and fixed 98% efficiency, not a forecast or installation design.",
+    "Factory is a simplified deterministic queue with unlimited buffers and equal release times."
+  ],
+  "link": {
+    "serialization": [
+      {
+        "rate_Mbps": 100,
+        "payload_bytes": 64,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 8.16,
+        "payload_efficiency_pct": 62.745098,
+        "payload_rate_Mbps": 62.745098
+      },
+      {
+        "rate_Mbps": 100,
+        "payload_bytes": 256,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 23.52,
+        "payload_efficiency_pct": 87.07483,
+        "payload_rate_Mbps": 87.07483
+      },
+      {
+        "rate_Mbps": 100,
+        "payload_bytes": 1500,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 123.04,
+        "payload_efficiency_pct": 97.529259,
+        "payload_rate_Mbps": 97.529259
+      },
+      {
+        "rate_Mbps": 100,
+        "payload_bytes": 9000,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 723.04,
+        "payload_efficiency_pct": 99.579553,
+        "payload_rate_Mbps": 99.579553
+      },
+      {
+        "rate_Mbps": 1000,
+        "payload_bytes": 64,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 0.816,
+        "payload_efficiency_pct": 62.745098,
+        "payload_rate_Mbps": 627.45098
+      },
+      {
+        "rate_Mbps": 1000,
+        "payload_bytes": 256,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 2.352,
+        "payload_efficiency_pct": 87.07483,
+        "payload_rate_Mbps": 870.748299
+      },
+      {
+        "rate_Mbps": 1000,
+        "payload_bytes": 1500,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 12.304,
+        "payload_efficiency_pct": 97.529259,
+        "payload_rate_Mbps": 975.292588
+      },
+      {
+        "rate_Mbps": 1000,
+        "payload_bytes": 9000,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 72.304,
+        "payload_efficiency_pct": 99.579553,
+        "payload_rate_Mbps": 995.79553
+      },
+      {
+        "rate_Mbps": 100000,
+        "payload_bytes": 64,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 0.00816,
+        "payload_efficiency_pct": 62.745098,
+        "payload_rate_Mbps": 62745.098039
+      },
+      {
+        "rate_Mbps": 100000,
+        "payload_bytes": 256,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 0.02352,
+        "payload_efficiency_pct": 87.07483,
+        "payload_rate_Mbps": 87074.829932
+      },
+      {
+        "rate_Mbps": 100000,
+        "payload_bytes": 1500,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 0.12304,
+        "payload_efficiency_pct": 97.529259,
+        "payload_rate_Mbps": 97529.258778
+      },
+      {
+        "rate_Mbps": 100000,
+        "payload_bytes": 9000,
+        "assumed_overhead_bytes": 38,
+        "serialization_us": 0.72304,
+        "payload_efficiency_pct": 99.579553,
+        "payload_rate_Mbps": 99579.552998
+      }
+    ],
+    "bdp": [
+      {
+        "rate_Gbps": 1,
+        "rtt_us": 100,
+        "bandwidth_delay_product_bytes": 12500
+      },
+      {
+        "rate_Gbps": 100,
+        "rtt_us": 100,
+        "bandwidth_delay_product_bytes": 1250000
+      },
+      {
+        "rate_Gbps": 400,
+        "rtt_us": 20,
+        "bandwidth_delay_product_bytes": 1000000
+      }
+    ]
+  },
+  "camera": {
+    "sensor": [
+      {
+        "expected_electrons": 10,
+        "clipped_signal_electrons": 10,
+        "assumed_full_well_electrons": 12000,
+        "shot_noise_electrons": 3.162278,
+        "combined_noise_electrons": 4.358899,
+        "approx_snr_db": 7.212464,
+        "saturated": false
+      },
+      {
+        "expected_electrons": 100,
+        "clipped_signal_electrons": 100,
+        "assumed_full_well_electrons": 12000,
+        "shot_noise_electrons": 10,
+        "combined_noise_electrons": 10.440307,
+        "approx_snr_db": 19.625735,
+        "saturated": false
+      },
+      {
+        "expected_electrons": 1000,
+        "clipped_signal_electrons": 1000,
+        "assumed_full_well_electrons": 12000,
+        "shot_noise_electrons": 31.622777,
+        "combined_noise_electrons": 31.76476,
+        "approx_snr_db": 29.961088,
+        "saturated": false
+      },
+      {
+        "expected_electrons": 10000,
+        "clipped_signal_electrons": 10000,
+        "assumed_full_well_electrons": 12000,
+        "shot_noise_electrons": 100,
+        "combined_noise_electrons": 100.04499,
+        "approx_snr_db": 39.996093,
+        "saturated": false
+      },
+      {
+        "expected_electrons": 40000,
+        "clipped_signal_electrons": 12000,
+        "assumed_full_well_electrons": 12000,
+        "shot_noise_electrons": 109.544512,
+        "combined_noise_electrons": 109.585583,
+        "approx_snr_db": 40.788556,
+        "saturated": true
+      }
+    ],
+    "blur": [
+      {
+        "lateral_speed_mps": 5,
+        "exposure_ms": 1,
+        "assumed_focal_px": 900,
+        "assumed_depth_m": 20,
+        "image_motion_px": 0.225
+      },
+      {
+        "lateral_speed_mps": 5,
+        "exposure_ms": 5,
+        "assumed_focal_px": 900,
+        "assumed_depth_m": 20,
+        "image_motion_px": 1.125
+      },
+      {
+        "lateral_speed_mps": 5,
+        "exposure_ms": 15,
+        "assumed_focal_px": 900,
+        "assumed_depth_m": 20,
+        "image_motion_px": 3.375
+      },
+      {
+        "lateral_speed_mps": 15,
+        "exposure_ms": 1,
+        "assumed_focal_px": 900,
+        "assumed_depth_m": 20,
+        "image_motion_px": 0.675
+      },
+      {
+        "lateral_speed_mps": 15,
+        "exposure_ms": 5,
+        "assumed_focal_px": 900,
+        "assumed_depth_m": 20,
+        "image_motion_px": 3.375
+      },
+      {
+        "lateral_speed_mps": 15,
+        "exposure_ms": 15,
+        "assumed_focal_px": 900,
+        "assumed_depth_m": 20,
+        "image_motion_px": 10.125
+      },
+      {
+        "lateral_speed_mps": 30,
+        "exposure_ms": 1,
+        "assumed_focal_px": 900,
+        "assumed_depth_m": 20,
+        "image_motion_px": 1.35
+      },
+      {
+        "lateral_speed_mps": 30,
+        "exposure_ms": 5,
+        "assumed_focal_px": 900,
+        "assumed_depth_m": 20,
+        "image_motion_px": 6.75
+      },
+      {
+        "lateral_speed_mps": 30,
+        "exposure_ms": 15,
+        "assumed_focal_px": 900,
+        "assumed_depth_m": 20,
+        "image_motion_px": 20.25
+      }
+    ]
+  },
+  "telemetry": [
+    {
+      "nominal_interval_s": 0.5,
+      "slots": 1200,
+      "valid": 1150,
+      "unknown": 50,
+      "coverage_pct": 95.833333,
+      "mae_on_valid": 1.991994,
+      "p99_abs_error": 6.18034,
+      "p99_age_s": 0.4
+    },
+    {
+      "nominal_interval_s": 1,
+      "slots": 1200,
+      "valid": 1150,
+      "unknown": 50,
+      "coverage_pct": 95.833333,
+      "mae_on_valid": 4.480456,
+      "p99_abs_error": 12.988961,
+      "p99_age_s": 0.9
+    },
+    {
+      "nominal_interval_s": 2,
+      "slots": 1200,
+      "valid": 1140,
+      "unknown": 60,
+      "coverage_pct": 95,
+      "mae_on_valid": 10.146768,
+      "p99_abs_error": 49.02113,
+      "p99_age_s": 1.9
+    },
+    {
+      "nominal_interval_s": 5,
+      "slots": 1200,
+      "valid": 713,
+      "unknown": 487,
+      "coverage_pct": 59.416667,
+      "mae_on_valid": 17.604423,
+      "p99_abs_error": 41.013446,
+      "p99_age_s": 3
+    }
+  ],
+  "thermal": [
+    {
+      "ambient_C": -20,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 1,
+      "thermal_demand_kW": 6,
+      "electrical_demand_kW": 6.2,
+      "energy_for_2h_kWh": 12.4
+    },
+    {
+      "ambient_C": -20,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 2,
+      "thermal_demand_kW": 6,
+      "electrical_demand_kW": 3.2,
+      "energy_for_2h_kWh": 6.4
+    },
+    {
+      "ambient_C": -20,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 3,
+      "thermal_demand_kW": 6,
+      "electrical_demand_kW": 2.2,
+      "energy_for_2h_kWh": 4.4
+    },
+    {
+      "ambient_C": -10,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 1,
+      "thermal_demand_kW": 4.5,
+      "electrical_demand_kW": 4.7,
+      "energy_for_2h_kWh": 9.4
+    },
+    {
+      "ambient_C": -10,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 2,
+      "thermal_demand_kW": 4.5,
+      "electrical_demand_kW": 2.45,
+      "energy_for_2h_kWh": 4.9
+    },
+    {
+      "ambient_C": -10,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 3,
+      "thermal_demand_kW": 4.5,
+      "electrical_demand_kW": 1.7,
+      "energy_for_2h_kWh": 3.4
+    },
+    {
+      "ambient_C": 0,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 1,
+      "thermal_demand_kW": 3,
+      "electrical_demand_kW": 3.2,
+      "energy_for_2h_kWh": 6.4
+    },
+    {
+      "ambient_C": 0,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 2,
+      "thermal_demand_kW": 3,
+      "electrical_demand_kW": 1.7,
+      "energy_for_2h_kWh": 3.4
+    },
+    {
+      "ambient_C": 0,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 3,
+      "thermal_demand_kW": 3,
+      "electrical_demand_kW": 1.2,
+      "energy_for_2h_kWh": 2.4
+    },
+    {
+      "ambient_C": 10,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 1,
+      "thermal_demand_kW": 1.5,
+      "electrical_demand_kW": 1.7,
+      "energy_for_2h_kWh": 3.4
+    },
+    {
+      "ambient_C": 10,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 2,
+      "thermal_demand_kW": 1.5,
+      "electrical_demand_kW": 0.95,
+      "energy_for_2h_kWh": 1.9
+    },
+    {
+      "ambient_C": 10,
+      "cabin_C": 20,
+      "assumed_UA_kW_per_K": 0.15,
+      "assumed_COP": 3,
+      "thermal_demand_kW": 1.5,
+      "electrical_demand_kW": 0.7,
+      "energy_for_2h_kWh": 1.4
+    }
+  ],
+  "v4": [
+    {
+      "voltage_V": 400,
+      "active_equal_demand_posts": 1,
+      "post_rating_bound_kW": 246,
+      "equal_share_kW": 246,
+      "total_kW": 246,
+      "ideal_minutes_for_60kWh": 14.634146
+    },
+    {
+      "voltage_V": 400,
+      "active_equal_demand_posts": 2,
+      "post_rating_bound_kW": 246,
+      "equal_share_kW": 246,
+      "total_kW": 492,
+      "ideal_minutes_for_60kWh": 14.634146
+    },
+    {
+      "voltage_V": 400,
+      "active_equal_demand_posts": 4,
+      "post_rating_bound_kW": 246,
+      "equal_share_kW": 246,
+      "total_kW": 984,
+      "ideal_minutes_for_60kWh": 14.634146
+    },
+    {
+      "voltage_V": 400,
+      "active_equal_demand_posts": 8,
+      "post_rating_bound_kW": 246,
+      "equal_share_kW": 150,
+      "total_kW": 1200,
+      "ideal_minutes_for_60kWh": 24
+    },
+    {
+      "voltage_V": 600,
+      "active_equal_demand_posts": 1,
+      "post_rating_bound_kW": 369,
+      "equal_share_kW": 369,
+      "total_kW": 369,
+      "ideal_minutes_for_60kWh": 9.756098
+    },
+    {
+      "voltage_V": 600,
+      "active_equal_demand_posts": 2,
+      "post_rating_bound_kW": 369,
+      "equal_share_kW": 369,
+      "total_kW": 738,
+      "ideal_minutes_for_60kWh": 9.756098
+    },
+    {
+      "voltage_V": 600,
+      "active_equal_demand_posts": 4,
+      "post_rating_bound_kW": 369,
+      "equal_share_kW": 300,
+      "total_kW": 1200,
+      "ideal_minutes_for_60kWh": 12
+    },
+    {
+      "voltage_V": 600,
+      "active_equal_demand_posts": 8,
+      "post_rating_bound_kW": 369,
+      "equal_share_kW": 150,
+      "total_kW": 1200,
+      "ideal_minutes_for_60kWh": 24
+    },
+    {
+      "voltage_V": 800,
+      "active_equal_demand_posts": 1,
+      "post_rating_bound_kW": 492,
+      "equal_share_kW": 492,
+      "total_kW": 492,
+      "ideal_minutes_for_60kWh": 7.317073
+    },
+    {
+      "voltage_V": 800,
+      "active_equal_demand_posts": 2,
+      "post_rating_bound_kW": 492,
+      "equal_share_kW": 492,
+      "total_kW": 984,
+      "ideal_minutes_for_60kWh": 7.317073
+    },
+    {
+      "voltage_V": 800,
+      "active_equal_demand_posts": 4,
+      "post_rating_bound_kW": 492,
+      "equal_share_kW": 300,
+      "total_kW": 1200,
+      "ideal_minutes_for_60kWh": 12
+    },
+    {
+      "voltage_V": 800,
+      "active_equal_demand_posts": 8,
+      "post_rating_bound_kW": 492,
+      "equal_share_kW": 150,
+      "total_kW": 1200,
+      "ideal_minutes_for_60kWh": 24
+    },
+    {
+      "voltage_V": 1000,
+      "active_equal_demand_posts": 1,
+      "post_rating_bound_kW": 500,
+      "equal_share_kW": 500,
+      "total_kW": 500,
+      "ideal_minutes_for_60kWh": 7.2
+    },
+    {
+      "voltage_V": 1000,
+      "active_equal_demand_posts": 2,
+      "post_rating_bound_kW": 500,
+      "equal_share_kW": 500,
+      "total_kW": 1000,
+      "ideal_minutes_for_60kWh": 7.2
+    },
+    {
+      "voltage_V": 1000,
+      "active_equal_demand_posts": 4,
+      "post_rating_bound_kW": 500,
+      "equal_share_kW": 300,
+      "total_kW": 1200,
+      "ideal_minutes_for_60kWh": 12
+    },
+    {
+      "voltage_V": 1000,
+      "active_equal_demand_posts": 8,
+      "post_rating_bound_kW": 500,
+      "equal_share_kW": 150,
+      "total_kW": 1200,
+      "ideal_minutes_for_60kWh": 24
+    }
+  ],
+  "solar": [
+    {
+      "dc_nameplate_kW": 6,
+      "ac_limit_kW": 5,
+      "assumed_efficiency": 0.98,
+      "dc_energy_kWh": 45.82026,
+      "ac_unclipped_kWh": 44.903855,
+      "ac_delivered_kWh": 42.42887,
+      "clipped_kWh": 2.474985
+    },
+    {
+      "dc_nameplate_kW": 6,
+      "ac_limit_kW": 7.6,
+      "assumed_efficiency": 0.98,
+      "dc_energy_kWh": 45.82026,
+      "ac_unclipped_kWh": 44.903855,
+      "ac_delivered_kWh": 44.903855,
+      "clipped_kWh": 0
+    },
+    {
+      "dc_nameplate_kW": 9,
+      "ac_limit_kW": 5,
+      "assumed_efficiency": 0.98,
+      "dc_energy_kWh": 68.73039,
+      "ac_unclipped_kWh": 67.355782,
+      "ac_delivered_kWh": 48.826528,
+      "clipped_kWh": 18.529254
+    },
+    {
+      "dc_nameplate_kW": 9,
+      "ac_limit_kW": 7.6,
+      "assumed_efficiency": 0.98,
+      "dc_energy_kWh": 68.73039,
+      "ac_unclipped_kWh": 67.355782,
+      "ac_delivered_kWh": 64.068305,
+      "clipped_kWh": 3.287477
+    },
+    {
+      "dc_nameplate_kW": 12,
+      "ac_limit_kW": 5,
+      "assumed_efficiency": 0.98,
+      "dc_energy_kWh": 91.64052,
+      "ac_unclipped_kWh": 89.80771,
+      "ac_delivered_kWh": 51.711294,
+      "clipped_kWh": 38.096415
+    },
+    {
+      "dc_nameplate_kW": 12,
+      "ac_limit_kW": 7.6,
+      "assumed_efficiency": 0.98,
+      "dc_energy_kWh": 91.64052,
+      "ac_unclipped_kWh": 89.80771,
+      "ac_delivered_kWh": 71.648222,
+      "clipped_kWh": 18.159488
+    }
+  ],
+  "powershare": [
+    {
+      "available_dc_energy_kWh": 40,
+      "assumed_conversion_efficiency": 0.9,
+      "daily_load_kWh": 10,
+      "ideal_days": 3.6
+    },
+    {
+      "available_dc_energy_kWh": 40,
+      "assumed_conversion_efficiency": 0.9,
+      "daily_load_kWh": 20,
+      "ideal_days": 1.8
+    },
+    {
+      "available_dc_energy_kWh": 40,
+      "assumed_conversion_efficiency": 0.9,
+      "daily_load_kWh": 30,
+      "ideal_days": 1.2
+    },
+    {
+      "available_dc_energy_kWh": 70,
+      "assumed_conversion_efficiency": 0.9,
+      "daily_load_kWh": 10,
+      "ideal_days": 6.3
+    },
+    {
+      "available_dc_energy_kWh": 70,
+      "assumed_conversion_efficiency": 0.9,
+      "daily_load_kWh": 20,
+      "ideal_days": 3.15
+    },
+    {
+      "available_dc_energy_kWh": 70,
+      "assumed_conversion_efficiency": 0.9,
+      "daily_load_kWh": 30,
+      "ideal_days": 2.1
+    },
+    {
+      "available_dc_energy_kWh": 100,
+      "assumed_conversion_efficiency": 0.9,
+      "daily_load_kWh": 10,
+      "ideal_days": 9
+    },
+    {
+      "available_dc_energy_kWh": 100,
+      "assumed_conversion_efficiency": 0.9,
+      "daily_load_kWh": 20,
+      "ideal_days": 4.5
+    },
+    {
+      "available_dc_energy_kWh": 100,
+      "assumed_conversion_efficiency": 0.9,
+      "daily_load_kWh": 30,
+      "ideal_days": 3
+    }
+  ],
+  "manufacturing": [
+    {
+      "mode": "serial",
+      "units": 100,
+      "makespan_s": 6135,
+      "first_unit_s": 195,
+      "p95_lead_s": 1135,
+      "steady_interval_last_20_s": 60
+    },
+    {
+      "mode": "parallel",
+      "units": 100,
+      "makespan_s": 6040,
+      "first_unit_s": 100,
+      "p95_lead_s": 1040,
+      "steady_interval_last_20_s": 60
+    },
+    {
+      "mode": "parallel_slow_join",
+      "units": 100,
+      "makespan_s": 7560,
+      "first_unit_s": 135,
+      "p95_lead_s": 2485,
+      "steady_interval_last_20_s": 75
+    }
+  ],
+  "tests": {
+    "count": 72,
+    "passed": 72,
+    "labels": [
+      "wire payload less than line rate 100/64",
+      "wire payload less than line rate 100/256",
+      "wire payload less than line rate 100/1500",
+      "wire payload less than line rate 100/9000",
+      "wire payload less than line rate 1000/64",
+      "wire payload less than line rate 1000/256",
+      "wire payload less than line rate 1000/1500",
+      "wire payload less than line rate 1000/9000",
+      "wire payload less than line rate 100000/64",
+      "wire payload less than line rate 100000/256",
+      "wire payload less than line rate 100000/1500",
+      "wire payload less than line rate 100000/9000",
+      "100Gbps 100us BDP",
+      "ideal photon SNR rises with signal",
+      "full well saturation represented",
+      "motion blur calculation",
+      "telemetry coverage accounting 0.5",
+      "telemetry coverage accounting 1",
+      "telemetry coverage accounting 2",
+      "telemetry coverage accounting 5",
+      "slow sampling plus validity horizon reduces coverage",
+      "heating energy nonnegative -20/1",
+      "heating energy nonnegative -20/2",
+      "heating energy nonnegative -20/3",
+      "heating energy nonnegative -10/1",
+      "heating energy nonnegative -10/2",
+      "heating energy nonnegative -10/3",
+      "heating energy nonnegative 0/1",
+      "heating energy nonnegative 0/2",
+      "heating energy nonnegative 0/3",
+      "heating energy nonnegative 10/1",
+      "heating energy nonnegative 10/2",
+      "heating energy nonnegative 10/3",
+      "higher COP lowers modeled draw",
+      "cabinet/post/current constraints 400/1",
+      "cabinet/post/current constraints 400/2",
+      "cabinet/post/current constraints 400/4",
+      "cabinet/post/current constraints 400/8",
+      "cabinet/post/current constraints 600/1",
+      "cabinet/post/current constraints 600/2",
+      "cabinet/post/current constraints 600/4",
+      "cabinet/post/current constraints 600/8",
+      "cabinet/post/current constraints 800/1",
+      "cabinet/post/current constraints 800/2",
+      "cabinet/post/current constraints 800/4",
+      "cabinet/post/current constraints 800/8",
+      "cabinet/post/current constraints 1000/1",
+      "cabinet/post/current constraints 1000/2",
+      "cabinet/post/current constraints 1000/4",
+      "cabinet/post/current constraints 1000/8",
+      "eight equal-demand posts share cabinet",
+      "solar energy balance 6/5",
+      "solar energy balance 6/7.6",
+      "solar energy balance 9/5",
+      "solar energy balance 9/7.6",
+      "solar energy balance 12/5",
+      "solar energy balance 12/7.6",
+      "larger DC system causes more clipping in fixture",
+      "backup energy accounting 40/10",
+      "backup energy accounting 40/20",
+      "backup energy accounting 40/30",
+      "backup energy accounting 70/10",
+      "backup energy accounting 70/20",
+      "backup energy accounting 70/30",
+      "backup energy accounting 100/10",
+      "backup energy accounting 100/20",
+      "backup energy accounting 100/30",
+      "factory completion monotonic serial",
+      "factory completion monotonic parallel",
+      "factory completion monotonic parallel_slow_join",
+      "parallel lead reduction does not necessarily improve steady throughput",
+      "join bottleneck dominates fixture"
+    ]
+  }
+}
