@@ -15,6 +15,11 @@
 | AMD 기술 심화 5 | [DRAM·Firmware·Platform](AMD_심화_05_DRAM_Firmware_Platform.md) | DDR PHY, training, HBM, NUMA, openSIL, ACPI, CPPC |
 | AMD 기술 심화 6 | [DFT·제조·신뢰성·검증](AMD_심화_06_DFT_Manufacturing_Validation.md) | ATE, wafer sort, qualification, ILA/IBERT/XADC, HLS/DFX, DOE/8D |
 | AMD 심화 4–6 실습 | [Python 모델](amd_advanced_models.py) · [실행 기록](AMD_심화_04-06_검증기록.md) | 12개 단위 테스트, 수치·통계 모델 |
+| AMD 기술 심화 7 | [PCIe 6.0·CXL·UCIe](AMD_심화_07_PCIe6_CXL_UCIe.md) | Versal Premium Gen2, EPYC Embedded, FLIT/PAM4, HDM, ATE |
+| AMD 기술 심화 8 | [QDMA·XRT·AMDGPU](AMD_심화_08_QDMA_XRT_AMDGPU.md) | descriptor ring, buffer ownership, GPUVM, fence, memory domains |
+| AMD 기술 심화 9 | [FP8·MXFP4·ZenDNN](AMD_심화_09_Numerics_ZenDNN_MXFP.md) | MFMA, hipBLASLt, precision, DA8W4, CPU AI inference |
+| AMD 기술 심화 10 | [AMD64·SVM·uProf](AMD_심화_10_AMD64_SVM_uProf.md) | ISA/ABI, C11 atomics, NPT, PMU/IBS, profiling |
+| AMD 심화 7–10 실습 | [Python 모델](amd_platform_models.py) · [C11 코드](amd_atomic_publication.c) · [실행 기록](AMD_심화_07-10_검증기록.md) | 15 unit tests, 10000 FIFO operations, 101 C11 runs |
 | AI 추론 시스템 | [MLPerf Inference v6.1과 비교 조건](AI추론평가_2026-10.md) | 단일 모델 처리에서 RAG·도구 사용·전체 시스템 평가로 넓어지는 범위 |
 | 모델 배포 | [공급사와 실제 모델](../AI모델과수치실험_ai-models/PROVIDERS.md) | API, 공개 가중치, 연구 코드가 제공하는 접근 범위 |
 | 새 AI 모델 | [AI 모델 동향과 분석](../AI모델동향_ai-model-updates/README.md) | 날짜가 있는 출시·평가·배포 조건의 변화 |
