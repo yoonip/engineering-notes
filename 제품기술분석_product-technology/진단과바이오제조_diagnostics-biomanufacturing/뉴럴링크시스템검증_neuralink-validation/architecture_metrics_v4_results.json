@@ -1,0 +1,156 @@
+{
+  "scope": "Generic offline educational software models, no actual RTL simulation, implant, patient data, neural dataset, device control, or clinical validation.",
+  "checks": [
+    {
+      "name": "defined signed half-away rounding",
+      "status": "PASS"
+    },
+    {
+      "name": "symmetric saturation",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid scale rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "exact grid dot product",
+      "status": "PASS"
+    },
+    {
+      "name": "1024-term positive accumulator bound",
+      "status": "PASS"
+    },
+    {
+      "name": "1024-term negative accumulator bound",
+      "status": "PASS"
+    },
+    {
+      "name": "shape mismatch rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "layer MAC count",
+      "status": "PASS"
+    },
+    {
+      "name": "integer weight footprint",
+      "status": "PASS"
+    },
+    {
+      "name": "memory-limited roofline",
+      "status": "PASS"
+    },
+    {
+      "name": "R2 perfect",
+      "status": "PASS"
+    },
+    {
+      "name": "R2 mean baseline",
+      "status": "PASS"
+    },
+    {
+      "name": "R2 may be negative",
+      "status": "PASS"
+    },
+    {
+      "name": "R2 undefined for constant target",
+      "status": "PASS"
+    },
+    {
+      "name": "toy AND truth table",
+      "status": "PASS"
+    },
+    {
+      "name": "toy output fault observability",
+      "status": "PASS"
+    },
+    {
+      "name": "coverage denominator distinction",
+      "status": "PASS"
+    },
+    {
+      "name": "exhaustive trace cycle count",
+      "status": "PASS"
+    },
+    {
+      "name": "full empty stall and simultaneous cases covered",
+      "status": "PASS"
+    },
+    {
+      "name": "bounded FIFO ordering and conservation across all traces",
+      "status": "PASS"
+    },
+    {
+      "name": "published single case reduction arithmetic",
+      "status": "PASS"
+    }
+  ],
+  "passed": 21,
+  "quantization": {
+    "positive_tie": 3,
+    "negative_tie": -3,
+    "positive_clip": 127,
+    "negative_clip": -127,
+    "exact_dot": {
+      "accumulator": -4,
+      "value": -1
+    },
+    "max_dot": {
+      "accumulator": 16516096,
+      "value": 16516096
+    },
+    "min_dot": {
+      "accumulator": -16516096,
+      "value": -16516096
+    }
+  },
+  "layer": {
+    "input_features": 1024,
+    "outputs": 64,
+    "frames_per_sec": 40,
+    "mac_frame": 65536,
+    "mac_sec": 2621440,
+    "fp32_weight_bytes": 262144,
+    "int8_weight_bytes": 65536,
+    "streamed_int8_weight_bytes_sec": 2621440
+  },
+  "roofline": {
+    "peak_mmac_s": 100,
+    "bandwidth_mb_s": 2,
+    "intensity_mac_per_byte": 10,
+    "bound_mmac_s": 20
+  },
+  "metrics": {
+    "perfect": 1,
+    "mean_baseline": 0,
+    "reverse": -3,
+    "constant_target": null
+  },
+  "fault_models": {
+    "stuck0_detected": 1,
+    "stuck1_detected": 3,
+    "all_faults": 100,
+    "detected": 90,
+    "untestable": 5,
+    "all_model_fraction": 0.9,
+    "testable_fraction": 0.9473684210526315
+  },
+  "fifo": {
+    "depth": 4,
+    "steps": 8,
+    "traces": 65536,
+    "cycles": 524288,
+    "accepted": 260404,
+    "consumed": 159184,
+    "full": 8200,
+    "empty": 205920,
+    "stall": 159184,
+    "simultaneous": 79902
+  },
+  "published_study_arithmetic": {
+    "time_without_seconds": 20.9,
+    "time_with_seconds": 10.2,
+    "reduction_fraction": 0.5119617224880383
+  }
+}
