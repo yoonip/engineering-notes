@@ -14,6 +14,28 @@ CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 
 | [04. 실제 교차 컴파일 실습 및 결과](04-lab.md) | 5종 ISA/실행 상태 대상 Clang 컴파일, ELF와 기계어 분석, host C assertion, atomic 매핑 |
 | [실습 C 소스](isa_lab.c) | 정수 wraparound, load sign/zero extension, rotate, 비교, C11 atomic |
 
+## 심화 확장 — 비트·마이크로아키텍처·시스템과 시각 자료
+
+| 문서 | 자세한 내용 |
+|---|---|
+| [05. 명령어 인코딩 심화](05-instruction-encoding-deep-dive.md) | RISC-V R/I/S/B/U/J, A64 field, x86 REX/ModR/M/SIB, Thumb, endian, 실제 word 계산 |
+| [06. 파이프라인·성능](06-pipeline-and-performance.md) | data path, hazard, forwarding, OoO, NZCV, AMAT, IPC/CPI, 실제 코드 크기 그래프 |
+| [07. 레지스터·ABI·예외](07-registers-abi-exceptions.md) | GPR map, stack frame, Cortex-M exception, Arm EL, RISC-V CSR, x86 fault |
+| [08. 메모리 모델·주소 변환·DMA](08-memory-ordering-and-dma.md) | Sv39 page walk, coherence/ordering/atomicity, release-acquire, cache ownership |
+| [09. FP·벡터·ISA 검증](09-fp-vector-and-validation.md) | binary32, rounding, FMA, SIMD/RVV, feature/coverage matrix |
+| [10. 실행형 심화 실습 및 그림 모음](10-visual-labs.md) | 실제 15개 object 빌드, 1,060,864 immediate roundtrip, 65,536 산술 플래그 비교, 원본 CSV |
+| [추가 C 실습 소스](isa_encoding_lab.c) · [측정 CSV](text_sizes.csv) | 즉시값 encode/decode, NZCV model, 실제 .text section 크기 |
+
+### 시각적 학습
+
+![RISC-V instruction formats](figures/01-riscv-formats.svg)
+
+![Pipeline timing](figures/04-pipeline.svg)
+
+![Measured text size](figures/11-code-size.svg)
+
+[14개 SVG 전체 그림 목록](10-visual-labs.md#6-학습용-시각-자료-모음-자체-제작-svg) — GitHub에서 직접 보는 벡터 도식. 각 장의 Mermaid 관계도와 계산 예제도 함께 읽는다. 그림의 파이프라인, 레지스터, 예외, MMU, DMA는 교육용 도식이며 코드 크기 그래프는 실제 빌드 측정값이다.
+
 ## ISA를 한 문장으로
 
 ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.
