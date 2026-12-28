@@ -1,0 +1,66 @@
+{
+  "scope": "Generic synthetic offline examples only; no real neural signals, clinical data, devices or datarepo runtime.",
+  "checks": [
+    {
+      "name": "exact match",
+      "status": "PASS"
+    },
+    {
+      "name": "negation deletion",
+      "status": "PASS"
+    },
+    {
+      "name": "WER can exceed 100 percent",
+      "status": "PASS"
+    },
+    {
+      "name": "zero reference undefined",
+      "status": "PASS"
+    },
+    {
+      "name": "covariance zero",
+      "status": "PASS"
+    },
+    {
+      "name": "dominant variance not task information",
+      "status": "PASS"
+    },
+    {
+      "name": "image rate units",
+      "status": "PASS"
+    },
+    {
+      "name": "left join preserves denominator",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid is not zero",
+      "status": "PASS"
+    }
+  ],
+  "passed": 9,
+  "language": {
+    "exact": 0,
+    "delete_negation": 0.25,
+    "insertion_over_100": 2,
+    "empty_reference": null
+  },
+  "dimension": {
+    "variance_axis_1": 100,
+    "variance_axis_2": 1,
+    "first_axis_explained": 0.9900990099009901,
+    "constant_target_rmse": 1,
+    "second_axis_target_rmse": 0
+  },
+  "imaging": {
+    "raw_bps": 73728000,
+    "display_downsample_bps": 245760
+  },
+  "catalog": {
+    "joined_count": 4,
+    "valid_count": 3,
+    "invalid_count": 1,
+    "missing_count": 0,
+    "valid_mean": 1
+  }
+}
