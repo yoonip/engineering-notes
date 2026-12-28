@@ -29,6 +29,12 @@
 | [Intel Thunderbolt 5·Wi-Fi 7](인텔Thunderbolt와WiFi7_intel-client-connectivity-20261228.md) | PAM-3·USB4·디스플레이·MLO·RF·시스템 qualification (2026-12-28) |
 | [Intel oneAPI·SYCL·성능 계측](인텔oneAPI와성능계측_intel-oneapi-profiling-20261228.md) | 2026.2·VTune·Advisor·PCM·코드 예제 및 모델 (2026-12-28) |
 | [Intel IV 수치 모델](intel-portfolio-iv-20261228-model.mjs) · [실행 결과](intel-portfolio-iv-20261228-model-results.json) | 공정·FPGA·offload·connectivity·compiler 산술 검산 28개 PASS (실측 아님) |
+| [Intel 메모리 계층·CXL·UPI](인텔메모리계층과CXL_intel-memory-tiering-20261228.md) | MRDIMM·Flat Memory Mode·MLC 3.13·NUMA·tail latency (2026-12-28) |
+| [Intel 마이크로아키텍처·가상 검증](인텔마이크로아키텍처와가상검증_intel-microarchitecture-virtual-validation-20261228.md) | SDE 10.17·Simics·ISIM·ISA 및 pre/post-silicon 검증 (2026-12-28) |
+| [Intel 미디어 엔진·VPL](인텔미디어엔진과VPL_intel-media-engine-20261228.md) | Quick Sync·AV1·codec·surface·video pipeline (2026-12-28) |
+| [Intel 데이터센터 전력·냉각](인텔데이터센터전력냉각_intel-rack-power-thermal-20261228.md) | Xeon 6+ rack·PUE·열 저항·cooling qualification (2026-12-28) |
+| [Intel 산업용 Edge AI·실시간 제어](인텔산업용EdgeAI와실시간제어_intel-industrial-edge-20261228.md) | Open Edge Platform 2026.3·ViPPET·ECI·AOI·자동차 사업 범위 (2026-12-28) |
+| [Intel V 수치 모델](intel-portfolio-v-20261228-model.mjs) · [실행 결과](intel-portfolio-v-20261228-model-results.json) | 메모리·CPU·미디어·열·산업 검사 산술 검산 34개 PASS (실측 아님) |
 | [NVIDIA GTC 2026 — Vera Rubin과 AI Factory 설계 리뷰](엔비디아GTC2026과베라루빈_엔지니어링리뷰_nvidia-gtc-dec2026.md) | 2026-12-28 기준 Rubin·Vera·HBM4·NVLink·이종 추론·Kyber Galaxy·SLT와 제품화 검증, 벤치마크 및 계산 코드. |
 | [RTX 5090과 GPU 비교](그래픽처리장치의성능과전력_gpu.md) | 렌더링·생성 프레임·CPU 병목·전력과 다른 제품 급의 비교 조건 |
 | [M5와 Snapdragon SoC](통합시스템칩의지속성능_soc.md) | 통합 메모리·앱 호환성·가속기·완제품의 지속 성능과 배터리 |
