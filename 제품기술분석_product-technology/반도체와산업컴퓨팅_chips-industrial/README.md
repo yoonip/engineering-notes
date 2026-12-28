@@ -14,6 +14,7 @@
 
 | 글 | 구체적으로 살펴볼 내용 |
 | --- | --- |
+| [Tesla Dojo D1·Training Tile](테슬라DojoD1과트레이닝타일_tesla-dojo-d1-2026.md) | 역사적 D1, 분산 SRAM·2D mesh·BF16·고급 패키징·검증 |
 | [Tesla TTPoE·AI Fabric](테슬라TTPoE와AI패브릭_tesla-ttpoe2026.md) | Dojo 공개 transport, BDP·hardware offload·고속 링크 검증 |
 | [Tesla Code Foundations·OTA·Telemetry](테슬라코드기반과OTA텔레메트리_tesla-code-foundations2026.md) | Linux·부트·DMA·스케줄링·HIL·데이터 유효성 |
 | [Tesla Unboxed·Gigacasting](테슬라Unboxed와Gigacasting_tesla-unboxed-manufacturing2026.md) | 병렬 모듈 생산, takt·병목·공차·EOL |
