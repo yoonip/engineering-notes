@@ -1,8 +1,12 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-28 08:54 KST
+갱신: 2026-12-28 15:34 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
+
+## 김민석, '탄핵 철회' 요구에 징계 가능성 시사…기각 책임론엔 선 긋기
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008912346&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-28 15:31 KST · 작성·제공: chef@sbs.co.kr\(한성희\)
 
 ## 탄핵소추단 “대법관들 신성불가침 아냐…증언대 서야”
 
@@ -22,11 +26,39 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008911662&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-28 08:46 KST · 작성·제공: an.heejae@sbs.co.kr\(안희재\)
 
+## 줄어드는 치킨·피자집…숙박·음식점 5년 새 2만 9천 개 감소
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008912525&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-28 15:32 KST · 작성·제공: jiin@sbs.co.kr\(권란\)
+
+## 張, 국회서 190㎞도보행진 마침표…"학생들 뜻 이어 결과만들때"
+
+> 국민의힘 장동혁 대표는 조희대 대법원장 탄핵소추 반대 도보투쟁 닷새째인 28일 여의도에 당도해 190㎞...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261228111500001>) · 2026-12-28 15:30 KST · 작성·제공: 박수윤
+
+## 복직 하루 전 숨진 간호사…은평성모병원 '태움' 인정
+
+> 지난 10월 숨진 가톨릭대학교 은평성모병원 간호사가 이른바 '태움'이라 불리는 직장 내 괴롭힘을 당한 사실이 병원 내부 진상조사에…
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008912146&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-28 15:31 KST · 작성·제공: dan@sbs.co.kr\(정다은\)
+
 ## 보일러 '외출' 누르고 출근…난방비 아끼려다 폭탄으로?
 
 > 보일러 외출 버튼 누르시나요?
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008911585&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-28 08:46 KST · 작성·제공: jdono@sbs.co.kr\(조제행 기자\)
+
+## 울산대·UNIST, 29일 '曺탄핵소추' 규탄 결의 학생총회
+
+> 울산대와 울산과학기술원\(UNIST\) 등 울산 주요 대학 2곳의 총학생회가 조희대 대법원장 탄핵소추에 대한 규탄...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261228112200057>) · 2026-12-28 15:09 KST · 작성·제공: 김용태
+
+## 민주당 만난 대학생들…“청년·대학생에 대한 무시, 폄훼가 일상화”
+
+> 조희대 대법원장 탄핵소추를 규탄했던 대학생들이 28일 국회에서 토론회를 열고 더불어민주당을 향해 “국민 비판을 수용해 잘못된 결정을 바로잡는 행동으로 약속을 증명했으면 좋겠다”며 비판 수위를 높였다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261228/135276736/1>) · 2026-12-28 15:24 KST
 
 ## 曺 탄핵소추단 "대법관들 증언대에 서야…신성불가침 아니다"
 
@@ -40,6 +72,24 @@
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261228011000011>) · 2026-12-28 07:30 KST · 작성·제공: 성재은
 
+## 노종면 "李대통령 파기환송 당시 고법판사 탄핵 당내 주장도"
+
+> 더불어민주당 노종면 의원은 28일 지난해 대선 국면에서 "당내에서 파기환송심을 \(담당\)할 고등법원 판사들을 탄...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261228092400001>) · 2026-12-28 14:23 KST · 작성·제공: 오규진
+
+## 내년 수출도 반도체만 ‘맑음’ 전망…자동차·철강·석유화학 ‘먹구름’
+
+> 내년에도 올해와 마찬가지로 반도체가 한국의 수출을 이끌 것이라는 전망이 나왔다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Economy/article/all/20261228/135275241/1>) · 2026-12-28 14:46 KST
+
+## 산업장관, 통영 어업 현장 찾아 CPTPP 관련 의견 청취
+
+> 김정관 산업통상부 장관은 28일 경남 통영의 활어 수입 현장과 방어·참돔 양식장을 찾아 업계 간담회를 열고 포...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261228103800003>) · 2026-12-28 15:30 KST · 작성·제공: 장보인
+
 ## 한투증권 "CJ대한통운, 내년 두 자릿수 성장 기대"
 
 > 한국투자증권은 CJ대한통운\[000120\]에 대해 중동 전쟁으로 급감했던 실적이 정상화하면서 내년도 두 자릿수 ...
@@ -51,6 +101,10 @@
 > 오는 31일 밤 열리는 '2027 롯데월드타워 더 카운트다운'은 현장뿐 아니라 올림픽공원과 뚝섬한강공원, 남한...
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261228022400030>) · 2026-12-28 08:40 KST · 작성·제공: 조민정
+
+## \[게시판\] 대전성모병원, 의료 관련 감염병 관리사업 우수기관 선정
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261228113100063>) · 2026-12-28 15:11 KST · 작성·제공: 이주형
 
 ## 교통대 학생총회서 대법원장 탄핵소추 규탄결의 가결…반대 0표
 
