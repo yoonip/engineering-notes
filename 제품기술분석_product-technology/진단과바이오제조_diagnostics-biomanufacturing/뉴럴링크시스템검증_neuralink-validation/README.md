@@ -42,6 +42,19 @@
 
 공개 채용 직무, 실제 제품 사양, 규제 지침 및 독립적인 합성 실험을 구분한다. 실제 의료기기 또는 임상 자료를 시험하지 않았다.
 
+## 전문 기술 확장 자료 IV: 양방향 신경보철·Edge AI·DFT/ATE·공개 벤치마크·디지털 데이터 경로
+
+| 독립 기술 리뷰 | 주요 분석 |
+|---|---|
+| [양방향 BCI·감각운동 신경보철](bidirectional-bci-sensory-motor-interfaces.md) | 촉각, 고유수용감각, 독립 뇌–척수 및 FES 연구 |
+| [Edge AI·하드웨어 가속기·양자화](edge-ai-accelerators-quantization.md) | 공개 차세대 설계 직무, MAC, SRAM, tiling, roofline, INT8 |
+| [Silicon DFT·ATPG·ATE·수율 학습](silicon-dft-ate-yield-learning.md) | 제조 검사, MemoryBIST, fault model 및 coverage 분모 |
+| [공개 신경 디코딩 벤치마크](open-neural-benchmarks-evaluation.md) | NLB, FALCON, Brain-to-Text, held-out evaluation 및 재현성 |
+| [Architecture Metrics Lab IV](digital-architecture-metrics-lab.md) | 4-entry FIFO의 65,536개 제어 패턴·524,288개 모의 사이클, 정수 연산 및 지표 |
+| [실행 코드](architecture_metrics_v4.cjs) · [결과 JSON](architecture_metrics_v4_results.json) | 21개 고유 자동 검사, 일반 오프라인 참조 모델 |
+
+독립 연구 결과는 Neuralink의 임상 성과가 아니며 차세대 하드웨어 가속기 채용은 현재 N1의 구조를 입증하지 않는다. 소프트웨어 참조 모델을 실행했으며 실제 RTL simulator, 물리 칩, 환자 데이터, 공개 신경 데이터의 학습이나 의료기기를 시험하지 않았다.
+
 ## 1. 2026년 발표에서 도출하는 개발 게이트
 
 | 증거 | 해석 | 다음 판단에 필요한 정보 |
