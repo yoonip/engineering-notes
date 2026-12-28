@@ -35,6 +35,13 @@
 | [Intel 데이터센터 전력·냉각](인텔데이터센터전력냉각_intel-rack-power-thermal-20261228.md) | Xeon 6+ rack·PUE·열 저항·cooling qualification (2026-12-28) |
 | [Intel 산업용 Edge AI·실시간 제어](인텔산업용EdgeAI와실시간제어_intel-industrial-edge-20261228.md) | Open Edge Platform 2026.3·ViPPET·ECI·AOI·자동차 사업 범위 (2026-12-28) |
 | [Intel V 수치 모델](intel-portfolio-v-20261228-model.mjs) · [실행 결과](intel-portfolio-v-20261228-model-results.json) | 메모리·CPU·미디어·열·산업 검사 산술 검산 34개 PASS (실측 아님) |
+| [Intel 차세대 소자·배선 연구](인텔차세대소자와배선연구_intel-device-interconnect-research-20261228.md) | CFET·GaN/Si·Ru airgap·SRAM·18A-PT·소자/배선 qualification (2026-12-28) |
+| [Intel CPU 전력·클럭 관리](인텔CPU전력클럭관리_intel-dvfs-power-management-20261228.md) | DVFS·HWP·P/C-state·RAPL·clock/energy (2026-12-28) |
+| [Intel Xe GPU 드라이버·OMIX](인텔Xe드라이버와OMIX_intel-xe-omix-driver-stack-20261228.md) | OMIX 0.5.0·KMD/UMD·Level Zero·memory lifecycle·release (2026-12-28) |
+| [Intel NVMe·VMD·Optane](인텔NVMeVMD와Optane_intel-storage-vmd-optane-20261228.md) | VROC 지원 이전·RAID·IOPS·persistent storage·제품 검증 (2026-12-28) |
+| [Intel BMC·Redfish·서버 관리](인텔서버BMC와Redfish_intel-server-management-20261228.md) | DCM 단종·OpenBMC fork·telemetry·crash evidence (2026-12-28) |
+| [Intel 양자 풀스택·Classiq](인텔양자풀스택과Classiq_intel-quantum-stack-classiq-20261228.md) | 인수 계약·spin qubit·cryogenic control·quantum compiler (2026-12-28) |
+| [Intel VI 수치 모델](intel-portfolio-vi-20261228-model.mjs) · [실행 결과](intel-portfolio-vi-20261228-model-results.json) | 소자 RC·DVFS·GPU residency·storage·telemetry·quantum 산술 검산 40개 PASS (실측 아님) |
 | [NVIDIA GTC 2026 — Vera Rubin과 AI Factory 설계 리뷰](엔비디아GTC2026과베라루빈_엔지니어링리뷰_nvidia-gtc-dec2026.md) | 2026-12-28 기준 Rubin·Vera·HBM4·NVLink·이종 추론·Kyber Galaxy·SLT와 제품화 검증, 벤치마크 및 계산 코드. |
 | [RTX 5090과 GPU 비교](그래픽처리장치의성능과전력_gpu.md) | 렌더링·생성 프레임·CPU 병목·전력과 다른 제품 급의 비교 조건 |
 | [M5와 Snapdragon SoC](통합시스템칩의지속성능_soc.md) | 통합 메모리·앱 호환성·가속기·완제품의 지속 성능과 배터리 |
