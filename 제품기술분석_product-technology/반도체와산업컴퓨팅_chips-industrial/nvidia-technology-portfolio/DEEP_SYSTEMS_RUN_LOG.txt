@@ -1,0 +1,32 @@
+CPU-ONLY SYNTHETIC ENGINEERING MODELS
+32-lane 4B contiguous / 32B stride sectors: 4 32
+Simplified resident blocks: 4
+1024 x 4 KiB migration model: 2.310144 ms
+144 x 800 Gb/s one-direction sum: 14.400 TB/s
+Interval union: 8.0 ms
+Ideal batch waits: [[3, 2, 1, 0], [5]]
+10 batches, 4/6/8 ms stages: 90 ms
+64 x 224x224 RGB FP32 payload: 36.75 MiB
+Normal-CP nominal slot at mu=2: 0.250 ms
+Synthetic QPSK AWGN Eb/N0=0 dB, BER=0.079500
+Synthetic QPSK AWGN Eb/N0=3 dB, BER=0.023625
+Synthetic QPSK AWGN Eb/N0=6 dB, BER=0.002225
+test_batch_full (__main__.Tests.test_batch_full) ... ok
+test_batch_timeout (__main__.Tests.test_batch_timeout) ... ok
+test_coalesced (__main__.Tests.test_coalesced) ... ok
+test_crossing (__main__.Tests.test_crossing) ... ok
+test_intervals (__main__.Tests.test_intervals) ... ok
+test_invalid (__main__.Tests.test_invalid) ... ok
+test_migration (__main__.Tests.test_migration) ... ok
+test_payload (__main__.Tests.test_payload) ... ok
+test_pipeline (__main__.Tests.test_pipeline) ... ok
+test_ports (__main__.Tests.test_ports) ... ok
+test_qpsk (__main__.Tests.test_qpsk) ... ok
+test_resources (__main__.Tests.test_resources) ... ok
+test_slot (__main__.Tests.test_slot) ... ok
+test_strided (__main__.Tests.test_strided) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.052s
+
+OK
