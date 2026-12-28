@@ -1,0 +1,1358 @@
+{
+  "schema": "tesla-deep-systems-lab-v1",
+  "date": "2026-12-28",
+  "status": "offline education only; no Tesla product validation",
+  "limitations": [
+    "D1 nominal ratings are historical rounded public values; aggregate arithmetic is not measured performance and mesh experiments use generic square topologies.",
+    "Motor/inverter models use invented constants; no actual motor operation or design values.",
+    "Quarter-car is a linear steady harmonic passive model, not a road simulation, safety or handling verdict.",
+    "Energy and crash calculations are textbook point-mass/work-energy examples, not crash reconstruction or injury forecasts.",
+    "Rendering and thermal fixtures are fictional, not a recreation of recall 22V-296; no graphics hardware was benchmarked.",
+    "Material flows are hypothetical target-element accounting, not Tesla facility data.",
+    "Wireless efficiency and light-speed timing are illustrative arithmetic, not Tesla WPT measurements, RF configuration or charging advice."
+  ],
+  "dojo": {
+    "die": {
+      "nodes": 354,
+      "reported_sram_MB": 440,
+      "reported_low_precision_TFLOPS": 362
+    },
+    "hierarchy": [
+      {
+        "dies": 1,
+        "nodes": 354,
+        "nominal_sram_GB": 0.44,
+        "nominal_low_precision_PFLOPS": 0.362
+      },
+      {
+        "dies": 25,
+        "nodes": 8850,
+        "nominal_sram_GB": 11,
+        "nominal_low_precision_PFLOPS": 9.05
+      },
+      {
+        "dies": 150,
+        "nodes": 53100,
+        "nominal_sram_GB": 66,
+        "nominal_low_precision_PFLOPS": 54.3
+      },
+      {
+        "dies": 3000,
+        "nodes": 1062000,
+        "nominal_sram_GB": 1320,
+        "nominal_low_precision_PFLOPS": 1086
+      }
+    ],
+    "meshes": [
+      {
+        "width": 5,
+        "height": 5,
+        "nodes": 25,
+        "ordered_pairs": 600,
+        "mean_hops": 3.333333,
+        "p95_hops": 6,
+        "diameter": 8,
+        "straight_vertical_cut_links": 5,
+        "hop_histogram": {
+          "1": 80,
+          "2": 124,
+          "3": 136,
+          "4": 120,
+          "5": 80,
+          "6": 40,
+          "7": 16,
+          "8": 4
+        }
+      },
+      {
+        "width": 8,
+        "height": 8,
+        "nodes": 64,
+        "ordered_pairs": 4032,
+        "mean_hops": 5.333333,
+        "p95_hops": 10,
+        "diameter": 14,
+        "straight_vertical_cut_links": 8,
+        "hop_histogram": {
+          "1": 224,
+          "2": 388,
+          "3": 496,
+          "4": 552,
+          "5": 560,
+          "6": 524,
+          "7": 448,
+          "8": 336,
+          "9": 224,
+          "10": 140,
+          "11": 80,
+          "12": 40,
+          "13": 16,
+          "14": 4
+        }
+      },
+      {
+        "width": 16,
+        "height": 16,
+        "nodes": 256,
+        "ordered_pairs": 65280,
+        "mean_hops": 10.666667,
+        "p95_hops": 20,
+        "diameter": 30,
+        "straight_vertical_cut_links": 16,
+        "hop_histogram": {
+          "1": 960,
+          "2": 1796,
+          "3": 2512,
+          "4": 3112,
+          "5": 3600,
+          "6": 3980,
+          "7": 4256,
+          "8": 4432,
+          "9": 4512,
+          "10": 4500,
+          "11": 4400,
+          "12": 4216,
+          "13": 3952,
+          "14": 3612,
+          "15": 3200,
+          "16": 2720,
+          "17": 2240,
+          "18": 1820,
+          "19": 1456,
+          "20": 1144,
+          "21": 880,
+          "22": 660,
+          "23": 480,
+          "24": 336,
+          "25": 224,
+          "26": 140,
+          "27": 80,
+          "28": 40,
+          "29": 16,
+          "30": 4
+        }
+      }
+    ],
+    "yieldSensitivity": [
+      {
+        "independent_die_success": 0.8,
+        "all_25_success_pct": 0.377789,
+        "hypothetical_assembly_success_given_screened_dies_pct": 98
+      },
+      {
+        "independent_die_success": 0.9,
+        "all_25_success_pct": 7.17898,
+        "hypothetical_assembly_success_given_screened_dies_pct": 98
+      },
+      {
+        "independent_die_success": 0.95,
+        "all_25_success_pct": 27.738957,
+        "hypothetical_assembly_success_given_screened_dies_pct": 98
+      },
+      {
+        "independent_die_success": 0.99,
+        "all_25_success_pct": 77.782136,
+        "hypothetical_assembly_success_given_screened_dies_pct": 98
+      },
+      {
+        "independent_die_success": 0.999,
+        "all_25_success_pct": 97.529771,
+        "hypothetical_assembly_success_given_screened_dies_pct": 98
+      }
+    ],
+    "fpValues": [
+      {
+        "fp32": 0.000009999999747378752,
+        "bf16": 0.000010013580322265625,
+        "relative_error_pct": 0.135806
+      },
+      {
+        "fp32": 0.0010000000474974513,
+        "bf16": 0.00099945068359375,
+        "relative_error_pct": 0.054936
+      },
+      {
+        "fp32": 0.10000000149011612,
+        "bf16": 0.10009765625,
+        "relative_error_pct": 0.097655
+      },
+      {
+        "fp32": 1.003000020980835,
+        "bf16": 1,
+        "relative_error_pct": 0.299105
+      },
+      {
+        "fp32": 1.0049999952316284,
+        "bf16": 1.0078125,
+        "relative_error_pct": 0.279851
+      },
+      {
+        "fp32": 3.1415927410125732,
+        "bf16": 3.140625,
+        "relative_error_pct": 0.030804
+      },
+      {
+        "fp32": 100.0999984741211,
+        "bf16": 100,
+        "relative_error_pct": 0.099899
+      },
+      {
+        "fp32": 12345.669921875,
+        "bf16": 12352,
+        "relative_error_pct": 0.051274
+      }
+    ]
+  },
+  "drive": {
+    "motorRows": [
+      {
+        "rpm": 1000,
+        "shaft_torque_Nm": 100,
+        "shaft_kW": 10.471976,
+        "motor_efficiency_assumption": 0.94,
+        "inverter_efficiency_assumption": 0.97,
+        "dc_input_kW": 11.484948,
+        "loss_kW": 1.012972
+      },
+      {
+        "rpm": 1000,
+        "shaft_torque_Nm": 200,
+        "shaft_kW": 20.943951,
+        "motor_efficiency_assumption": 0.94,
+        "inverter_efficiency_assumption": 0.97,
+        "dc_input_kW": 22.969896,
+        "loss_kW": 2.025945
+      },
+      {
+        "rpm": 3000,
+        "shaft_torque_Nm": 100,
+        "shaft_kW": 31.415927,
+        "motor_efficiency_assumption": 0.94,
+        "inverter_efficiency_assumption": 0.97,
+        "dc_input_kW": 34.454844,
+        "loss_kW": 3.038917
+      },
+      {
+        "rpm": 3000,
+        "shaft_torque_Nm": 200,
+        "shaft_kW": 62.831853,
+        "motor_efficiency_assumption": 0.94,
+        "inverter_efficiency_assumption": 0.97,
+        "dc_input_kW": 68.909688,
+        "loss_kW": 6.077834
+      },
+      {
+        "rpm": 6000,
+        "shaft_torque_Nm": 100,
+        "shaft_kW": 62.831853,
+        "motor_efficiency_assumption": 0.94,
+        "inverter_efficiency_assumption": 0.97,
+        "dc_input_kW": 68.909688,
+        "loss_kW": 6.077834
+      },
+      {
+        "rpm": 6000,
+        "shaft_torque_Nm": 200,
+        "shaft_kW": 125.663706,
+        "motor_efficiency_assumption": 0.94,
+        "inverter_efficiency_assumption": 0.97,
+        "dc_input_kW": 137.819375,
+        "loss_kW": 12.155669
+      },
+      {
+        "rpm": 12000,
+        "shaft_torque_Nm": 100,
+        "shaft_kW": 125.663706,
+        "motor_efficiency_assumption": 0.94,
+        "inverter_efficiency_assumption": 0.97,
+        "dc_input_kW": 137.819375,
+        "loss_kW": 12.155669
+      },
+      {
+        "rpm": 12000,
+        "shaft_torque_Nm": 200,
+        "shaft_kW": 251.327412,
+        "motor_efficiency_assumption": 0.94,
+        "inverter_efficiency_assumption": 0.97,
+        "dc_input_kW": 275.63875,
+        "loss_kW": 24.311338
+      }
+    ],
+    "torqueRows": [
+      {
+        "id_A": 0,
+        "iq_A": 50,
+        "pole_pairs": 4,
+        "flux_Wb": 0.1,
+        "Ld_H": 0.0003,
+        "Lq_H": 0.0006,
+        "magnet_torque_Nm": 30,
+        "reluctance_torque_Nm": 0,
+        "total_Nm": 30
+      },
+      {
+        "id_A": 0,
+        "iq_A": 100,
+        "pole_pairs": 4,
+        "flux_Wb": 0.1,
+        "Ld_H": 0.0003,
+        "Lq_H": 0.0006,
+        "magnet_torque_Nm": 60,
+        "reluctance_torque_Nm": 0,
+        "total_Nm": 60
+      },
+      {
+        "id_A": 0,
+        "iq_A": 150,
+        "pole_pairs": 4,
+        "flux_Wb": 0.1,
+        "Ld_H": 0.0003,
+        "Lq_H": 0.0006,
+        "magnet_torque_Nm": 90,
+        "reluctance_torque_Nm": 0,
+        "total_Nm": 90
+      },
+      {
+        "id_A": -50,
+        "iq_A": 50,
+        "pole_pairs": 4,
+        "flux_Wb": 0.1,
+        "Ld_H": 0.0003,
+        "Lq_H": 0.0006,
+        "magnet_torque_Nm": 30,
+        "reluctance_torque_Nm": 4.5,
+        "total_Nm": 34.5
+      },
+      {
+        "id_A": -50,
+        "iq_A": 100,
+        "pole_pairs": 4,
+        "flux_Wb": 0.1,
+        "Ld_H": 0.0003,
+        "Lq_H": 0.0006,
+        "magnet_torque_Nm": 60,
+        "reluctance_torque_Nm": 9,
+        "total_Nm": 69
+      },
+      {
+        "id_A": -50,
+        "iq_A": 150,
+        "pole_pairs": 4,
+        "flux_Wb": 0.1,
+        "Ld_H": 0.0003,
+        "Lq_H": 0.0006,
+        "magnet_torque_Nm": 90,
+        "reluctance_torque_Nm": 13.5,
+        "total_Nm": 103.5
+      },
+      {
+        "id_A": -100,
+        "iq_A": 50,
+        "pole_pairs": 4,
+        "flux_Wb": 0.1,
+        "Ld_H": 0.0003,
+        "Lq_H": 0.0006,
+        "magnet_torque_Nm": 30,
+        "reluctance_torque_Nm": 9,
+        "total_Nm": 39
+      },
+      {
+        "id_A": -100,
+        "iq_A": 100,
+        "pole_pairs": 4,
+        "flux_Wb": 0.1,
+        "Ld_H": 0.0003,
+        "Lq_H": 0.0006,
+        "magnet_torque_Nm": 60,
+        "reluctance_torque_Nm": 18,
+        "total_Nm": 78
+      },
+      {
+        "id_A": -100,
+        "iq_A": 150,
+        "pole_pairs": 4,
+        "flux_Wb": 0.1,
+        "Ld_H": 0.0003,
+        "Lq_H": 0.0006,
+        "magnet_torque_Nm": 90,
+        "reluctance_torque_Nm": 27,
+        "total_Nm": 117
+      }
+    ],
+    "lossRows": [
+      {
+        "illustrative_switching_frequency_kHz": 5,
+        "assumed_combined_event_energy_mJ": 2,
+        "assumed_conduction_loss_W": 50,
+        "switching_loss_W": 10,
+        "sum_W": 60
+      },
+      {
+        "illustrative_switching_frequency_kHz": 5,
+        "assumed_combined_event_energy_mJ": 5,
+        "assumed_conduction_loss_W": 50,
+        "switching_loss_W": 25,
+        "sum_W": 75
+      },
+      {
+        "illustrative_switching_frequency_kHz": 10,
+        "assumed_combined_event_energy_mJ": 2,
+        "assumed_conduction_loss_W": 50,
+        "switching_loss_W": 20,
+        "sum_W": 70
+      },
+      {
+        "illustrative_switching_frequency_kHz": 10,
+        "assumed_combined_event_energy_mJ": 5,
+        "assumed_conduction_loss_W": 50,
+        "switching_loss_W": 50,
+        "sum_W": 100
+      },
+      {
+        "illustrative_switching_frequency_kHz": 20,
+        "assumed_combined_event_energy_mJ": 2,
+        "assumed_conduction_loss_W": 50,
+        "switching_loss_W": 40,
+        "sum_W": 90
+      },
+      {
+        "illustrative_switching_frequency_kHz": 20,
+        "assumed_combined_event_energy_mJ": 5,
+        "assumed_conduction_loss_W": 50,
+        "switching_loss_W": 100,
+        "sum_W": 150
+      },
+      {
+        "illustrative_switching_frequency_kHz": 40,
+        "assumed_combined_event_energy_mJ": 2,
+        "assumed_conduction_loss_W": 50,
+        "switching_loss_W": 80,
+        "sum_W": 130
+      },
+      {
+        "illustrative_switching_frequency_kHz": 40,
+        "assumed_combined_event_energy_mJ": 5,
+        "assumed_conduction_loss_W": 50,
+        "switching_loss_W": 200,
+        "sum_W": 250
+      }
+    ]
+  },
+  "chassis": {
+    "assumptions": {
+      "ms_kg": 350,
+      "mu_kg": 45,
+      "ks_N_per_m": 20000,
+      "kt_N_per_m": 180000,
+      "road_m": 0.005
+    },
+    "suspension": [
+      {
+        "frequency_Hz": 0,
+        "damping_Ns_per_m": 800,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 5,
+        "body_acceleration_amplitude_mps2": 0,
+        "relative_suspension_travel_mm": 0,
+        "dynamic_tire_force_amplitude_N": 0
+      },
+      {
+        "frequency_Hz": 0,
+        "damping_Ns_per_m": 1600,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 5,
+        "body_acceleration_amplitude_mps2": 0,
+        "relative_suspension_travel_mm": 0,
+        "dynamic_tire_force_amplitude_N": 0
+      },
+      {
+        "frequency_Hz": 0,
+        "damping_Ns_per_m": 3200,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 5,
+        "body_acceleration_amplitude_mps2": 0,
+        "relative_suspension_travel_mm": 0,
+        "dynamic_tire_force_amplitude_N": 0
+      },
+      {
+        "frequency_Hz": 0.5,
+        "damping_Ns_per_m": 800,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 6.180401,
+        "body_acceleration_amplitude_mps2": 0.060998,
+        "relative_suspension_travel_mm": 1.059137,
+        "dynamic_tire_force_amplitude_N": 23.6276
+      },
+      {
+        "frequency_Hz": 0.5,
+        "damping_Ns_per_m": 1600,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 6.117693,
+        "body_acceleration_amplitude_mps2": 0.060379,
+        "relative_suspension_travel_mm": 1.024767,
+        "dynamic_tire_force_amplitude_N": 23.408646
+      },
+      {
+        "frequency_Hz": 0.5,
+        "damping_Ns_per_m": 3200,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 5.926708,
+        "body_acceleration_amplitude_mps2": 0.058494,
+        "relative_suspension_travel_mm": 0.914607,
+        "dynamic_tire_force_amplitude_N": 22.743031
+      },
+      {
+        "frequency_Hz": 1,
+        "damping_Ns_per_m": 800,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 15.889064,
+        "body_acceleration_amplitude_mps2": 0.627275,
+        "relative_suspension_travel_mm": 10.646226,
+        "dynamic_tire_force_amplitude_N": 229.477097
+      },
+      {
+        "frequency_Hz": 1,
+        "damping_Ns_per_m": 1600,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 10.904556,
+        "body_acceleration_amplitude_mps2": 0.430495,
+        "relative_suspension_travel_mm": 6.731144,
+        "dynamic_tire_force_amplitude_N": 159.451593
+      },
+      {
+        "frequency_Hz": 1,
+        "damping_Ns_per_m": 3200,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 7.491266,
+        "body_acceleration_amplitude_mps2": 0.295743,
+        "relative_suspension_travel_mm": 3.649934,
+        "dynamic_tire_force_amplitude_N": 112.339845
+      },
+      {
+        "frequency_Hz": 1.2,
+        "damping_Ns_per_m": 800,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 18.372152,
+        "body_acceleration_amplitude_mps2": 1.044437,
+        "relative_suspension_travel_mm": 17.499121,
+        "dynamic_tire_force_amplitude_N": 369.919058
+      },
+      {
+        "frequency_Hz": 1.2,
+        "damping_Ns_per_m": 1600,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 10.846019,
+        "body_acceleration_amplitude_mps2": 0.616585,
+        "relative_suspension_travel_mm": 9.239534,
+        "dynamic_tire_force_amplitude_N": 223.644638
+      },
+      {
+        "frequency_Hz": 1.2,
+        "damping_Ns_per_m": 3200,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 7.38341,
+        "body_acceleration_amplitude_mps2": 0.419739,
+        "relative_suspension_travel_mm": 4.687725,
+        "dynamic_tire_force_amplitude_N": 158.412955
+      },
+      {
+        "frequency_Hz": 2,
+        "damping_Ns_per_m": 800,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 2.759829,
+        "body_acceleration_amplitude_mps2": 0.435815,
+        "relative_suspension_travel_mm": 6.814328,
+        "dynamic_tire_force_amplitude_N": 130.703599
+      },
+      {
+        "frequency_Hz": 2,
+        "damping_Ns_per_m": 1600,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 3.366498,
+        "body_acceleration_amplitude_mps2": 0.531616,
+        "relative_suspension_travel_mm": 6.560971,
+        "dynamic_tire_force_amplitude_N": 180.166451
+      },
+      {
+        "frequency_Hz": 2,
+        "damping_Ns_per_m": 3200,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 4.69052,
+        "body_acceleration_amplitude_mps2": 0.740697,
+        "relative_suspension_travel_mm": 5.772341,
+        "dynamic_tire_force_amplitude_N": 276.75661
+      },
+      {
+        "frequency_Hz": 4,
+        "damping_Ns_per_m": 800,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.730742,
+        "body_acceleration_amplitude_mps2": 0.461576,
+        "relative_suspension_travel_mm": 5.696574,
+        "dynamic_tire_force_amplitude_N": 133.493456
+      },
+      {
+        "frequency_Hz": 4,
+        "damping_Ns_per_m": 1600,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 1.15447,
+        "body_acceleration_amplitude_mps2": 0.729226,
+        "relative_suspension_travel_mm": 5.682945,
+        "dynamic_tire_force_amplitude_N": 260.042616
+      },
+      {
+        "frequency_Hz": 4,
+        "damping_Ns_per_m": 3200,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 2.110247,
+        "body_acceleration_amplitude_mps2": 1.332947,
+        "relative_suspension_travel_mm": 5.629391,
+        "dynamic_tire_force_amplitude_N": 512.013458
+      },
+      {
+        "frequency_Hz": 8,
+        "damping_Ns_per_m": 800,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.493595,
+        "body_acceleration_amplitude_mps2": 1.247127,
+        "relative_suspension_travel_mm": 9.719008,
+        "dynamic_tire_force_amplitude_N": 989.412179
+      },
+      {
+        "frequency_Hz": 8,
+        "damping_Ns_per_m": 1600,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.747665,
+        "body_acceleration_amplitude_mps2": 1.889064,
+        "relative_suspension_travel_mm": 7.978019,
+        "dynamic_tire_force_amplitude_N": 1026.108706
+      },
+      {
+        "frequency_Hz": 8,
+        "damping_Ns_per_m": 3200,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.963232,
+        "body_acceleration_amplitude_mps2": 2.43372,
+        "relative_suspension_travel_mm": 5.255177,
+        "dynamic_tire_force_amplitude_N": 1067.425166
+      },
+      {
+        "frequency_Hz": 10,
+        "damping_Ns_per_m": 800,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.641635,
+        "body_acceleration_amplitude_mps2": 2.533073,
+        "relative_suspension_travel_mm": 16.388254,
+        "dynamic_tire_force_amplitude_N": 2706.213555
+      },
+      {
+        "frequency_Hz": 10,
+        "damping_Ns_per_m": 1600,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.649389,
+        "body_acceleration_amplitude_mps2": 2.563684,
+        "relative_suspension_travel_mm": 8.75395,
+        "dynamic_tire_force_amplitude_N": 1682.093947
+      },
+      {
+        "frequency_Hz": 10,
+        "damping_Ns_per_m": 3200,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.651665,
+        "body_acceleration_amplitude_mps2": 2.572669,
+        "relative_suspension_travel_mm": 4.456398,
+        "dynamic_tire_force_amplitude_N": 1224.817829
+      },
+      {
+        "frequency_Hz": 12,
+        "damping_Ns_per_m": 800,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.344738,
+        "body_acceleration_amplitude_mps2": 1.959799,
+        "relative_suspension_travel_mm": 10.793908,
+        "dynamic_tire_force_amplitude_N": 2622.697794
+      },
+      {
+        "frequency_Hz": 12,
+        "damping_Ns_per_m": 1600,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.404321,
+        "body_acceleration_amplitude_mps2": 2.298522,
+        "relative_suspension_travel_mm": 6.578817,
+        "dynamic_tire_force_amplitude_N": 1776.781756
+      },
+      {
+        "frequency_Hz": 12,
+        "damping_Ns_per_m": 3200,
+        "road_amplitude_mm": 5,
+        "body_amplitude_mm": 0.427022,
+        "body_acceleration_amplitude_mps2": 2.427575,
+        "relative_suspension_travel_mm": 3.509478,
+        "dynamic_tire_force_amplitude_N": 1258.282244
+      }
+    ],
+    "regen": [
+      {
+        "initial_speed_kmh": 30,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.01929,
+        "assumed_regen_fraction": 0.25,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.003617,
+        "other_dissipated_energy_kWh": 0.015673
+      },
+      {
+        "initial_speed_kmh": 30,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.01929,
+        "assumed_regen_fraction": 0.5,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.007234,
+        "other_dissipated_energy_kWh": 0.012056
+      },
+      {
+        "initial_speed_kmh": 30,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.01929,
+        "assumed_regen_fraction": 0.8,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.011574,
+        "other_dissipated_energy_kWh": 0.007716
+      },
+      {
+        "initial_speed_kmh": 50,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.053584,
+        "assumed_regen_fraction": 0.25,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.010047,
+        "other_dissipated_energy_kWh": 0.043537
+      },
+      {
+        "initial_speed_kmh": 50,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.053584,
+        "assumed_regen_fraction": 0.5,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.020094,
+        "other_dissipated_energy_kWh": 0.03349
+      },
+      {
+        "initial_speed_kmh": 50,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.053584,
+        "assumed_regen_fraction": 0.8,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.03215,
+        "other_dissipated_energy_kWh": 0.021433
+      },
+      {
+        "initial_speed_kmh": 80,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.137174,
+        "assumed_regen_fraction": 0.25,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.02572,
+        "other_dissipated_energy_kWh": 0.111454
+      },
+      {
+        "initial_speed_kmh": 80,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.137174,
+        "assumed_regen_fraction": 0.5,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.05144,
+        "other_dissipated_energy_kWh": 0.085734
+      },
+      {
+        "initial_speed_kmh": 80,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.137174,
+        "assumed_regen_fraction": 0.8,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.082305,
+        "other_dissipated_energy_kWh": 0.05487
+      },
+      {
+        "initial_speed_kmh": 100,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.214335,
+        "assumed_regen_fraction": 0.25,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.040188,
+        "other_dissipated_energy_kWh": 0.174147
+      },
+      {
+        "initial_speed_kmh": 100,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.214335,
+        "assumed_regen_fraction": 0.5,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.080376,
+        "other_dissipated_energy_kWh": 0.133959
+      },
+      {
+        "initial_speed_kmh": 100,
+        "assumed_mass_kg": 2000,
+        "mechanical_energy_kWh": 0.214335,
+        "assumed_regen_fraction": 0.8,
+        "assumed_conversion_efficiency": 0.75,
+        "returned_energy_kWh": 0.128601,
+        "other_dissipated_energy_kWh": 0.085734
+      }
+    ]
+  },
+  "safety": {
+    "crush": [
+      {
+        "speed_kmh": 32,
+        "mass_kg": 1800,
+        "assumed_stopping_distance_m": 0.4,
+        "energy_kJ": 71.111111,
+        "constant_average_force_kN": 177.777778,
+        "constant_average_deceleration_g": 10.071271
+      },
+      {
+        "speed_kmh": 32,
+        "mass_kg": 1800,
+        "assumed_stopping_distance_m": 0.6,
+        "energy_kJ": 71.111111,
+        "constant_average_force_kN": 118.518519,
+        "constant_average_deceleration_g": 6.714181
+      },
+      {
+        "speed_kmh": 32,
+        "mass_kg": 1800,
+        "assumed_stopping_distance_m": 0.8,
+        "energy_kJ": 71.111111,
+        "constant_average_force_kN": 88.888889,
+        "constant_average_deceleration_g": 5.035636
+      },
+      {
+        "speed_kmh": 48,
+        "mass_kg": 1800,
+        "assumed_stopping_distance_m": 0.4,
+        "energy_kJ": 160,
+        "constant_average_force_kN": 400,
+        "constant_average_deceleration_g": 22.66036
+      },
+      {
+        "speed_kmh": 48,
+        "mass_kg": 1800,
+        "assumed_stopping_distance_m": 0.6,
+        "energy_kJ": 160,
+        "constant_average_force_kN": 266.666667,
+        "constant_average_deceleration_g": 15.106907
+      },
+      {
+        "speed_kmh": 48,
+        "mass_kg": 1800,
+        "assumed_stopping_distance_m": 0.8,
+        "energy_kJ": 160,
+        "constant_average_force_kN": 200,
+        "constant_average_deceleration_g": 11.33018
+      },
+      {
+        "speed_kmh": 64,
+        "mass_kg": 1800,
+        "assumed_stopping_distance_m": 0.4,
+        "energy_kJ": 284.444444,
+        "constant_average_force_kN": 711.111111,
+        "constant_average_deceleration_g": 40.285085
+      },
+      {
+        "speed_kmh": 64,
+        "mass_kg": 1800,
+        "assumed_stopping_distance_m": 0.6,
+        "energy_kJ": 284.444444,
+        "constant_average_force_kN": 474.074074,
+        "constant_average_deceleration_g": 26.856723
+      },
+      {
+        "speed_kmh": 64,
+        "mass_kg": 1800,
+        "assumed_stopping_distance_m": 0.8,
+        "energy_kJ": 284.444444,
+        "constant_average_force_kN": 355.555556,
+        "constant_average_deceleration_g": 20.142542
+      }
+    ]
+  },
+  "cockpit": {
+    "display": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh_Hz": 30,
+        "assumed_bytes_per_pixel": 4,
+        "one_frame_MB": 8.2944,
+        "triple_buffer_MB": 24.8832,
+        "one_scanout_read_GBps": 0.248832,
+        "two_writes_one_read_GBps": 0.746496
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh_Hz": 60,
+        "assumed_bytes_per_pixel": 4,
+        "one_frame_MB": 8.2944,
+        "triple_buffer_MB": 24.8832,
+        "one_scanout_read_GBps": 0.497664,
+        "two_writes_one_read_GBps": 1.492992
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh_Hz": 90,
+        "assumed_bytes_per_pixel": 4,
+        "one_frame_MB": 8.2944,
+        "triple_buffer_MB": 24.8832,
+        "one_scanout_read_GBps": 0.746496,
+        "two_writes_one_read_GBps": 2.239488
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "refresh_Hz": 30,
+        "assumed_bytes_per_pixel": 4,
+        "one_frame_MB": 14.7456,
+        "triple_buffer_MB": 44.2368,
+        "one_scanout_read_GBps": 0.442368,
+        "two_writes_one_read_GBps": 1.327104
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "refresh_Hz": 60,
+        "assumed_bytes_per_pixel": 4,
+        "one_frame_MB": 14.7456,
+        "triple_buffer_MB": 44.2368,
+        "one_scanout_read_GBps": 0.884736,
+        "two_writes_one_read_GBps": 2.654208
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "refresh_Hz": 90,
+        "assumed_bytes_per_pixel": 4,
+        "one_frame_MB": 14.7456,
+        "triple_buffer_MB": 44.2368,
+        "one_scanout_read_GBps": 1.327104,
+        "two_writes_one_read_GBps": 3.981312
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "refresh_Hz": 30,
+        "assumed_bytes_per_pixel": 4,
+        "one_frame_MB": 33.1776,
+        "triple_buffer_MB": 99.5328,
+        "one_scanout_read_GBps": 0.995328,
+        "two_writes_one_read_GBps": 2.985984
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "refresh_Hz": 60,
+        "assumed_bytes_per_pixel": 4,
+        "one_frame_MB": 33.1776,
+        "triple_buffer_MB": 99.5328,
+        "one_scanout_read_GBps": 1.990656,
+        "two_writes_one_read_GBps": 5.971968
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "refresh_Hz": 90,
+        "assumed_bytes_per_pixel": 4,
+        "one_frame_MB": 33.1776,
+        "triple_buffer_MB": 99.5328,
+        "one_scanout_read_GBps": 2.985984,
+        "two_writes_one_read_GBps": 8.957952
+      }
+    ],
+    "rendering": [
+      {
+        "mode": "baseline",
+        "frames": 1800,
+        "deadline_ms": 16.666667,
+        "response_ms": {
+          "n": 1800,
+          "p50": 8,
+          "p95": 13,
+          "p99": 13,
+          "max": 13
+        },
+        "missed_deadlines": 0,
+        "miss_pct": 0,
+        "total_late_slot_count": 0
+      },
+      {
+        "mode": "shared",
+        "frames": 1800,
+        "deadline_ms": 16.666667,
+        "response_ms": {
+          "n": 1800,
+          "p50": 10,
+          "p95": 86.666667,
+          "p99": 100,
+          "max": 100
+        },
+        "missed_deadlines": 658,
+        "miss_pct": 36.555556,
+        "total_late_slot_count": 1918
+      },
+      {
+        "mode": "bounded_work",
+        "frames": 1800,
+        "deadline_ms": 16.666667,
+        "response_ms": {
+          "n": 1800,
+          "p50": 10,
+          "p95": 15,
+          "p99": 15,
+          "max": 15
+        },
+        "missed_deadlines": 0,
+        "miss_pct": 0,
+        "total_late_slot_count": 0
+      }
+    ],
+    "thermal": [
+      {
+        "assumed_Rth_K_per_W": 0.5,
+        "assumed_Cth_J_per_K": 100,
+        "assumed_ambient_C": 35,
+        "modeled_peak_C": 52.499926,
+        "modeled_seconds_above_illustrative_75C": 0
+      },
+      {
+        "assumed_Rth_K_per_W": 1,
+        "assumed_Cth_J_per_K": 100,
+        "assumed_ambient_C": 35,
+        "modeled_peak_C": 69.93403,
+        "modeled_seconds_above_illustrative_75C": 0
+      },
+      {
+        "assumed_Rth_K_per_W": 1.5,
+        "assumed_Cth_J_per_K": 100,
+        "assumed_ambient_C": 35,
+        "modeled_peak_C": 86.719975,
+        "modeled_seconds_above_illustrative_75C": 481
+      }
+    ]
+  },
+  "circularity": [
+    {
+      "target_element_input_kg": 1000,
+      "collection_fraction": 0.6,
+      "process_recovery_fraction": 0.8,
+      "qualification_yield": 0.95,
+      "qualified_return_kg": 456,
+      "not_collected_kg": 400,
+      "process_loss_kg": 120,
+      "qualification_loss_kg": 24,
+      "closed_loop_return_pct": 45.6
+    },
+    {
+      "target_element_input_kg": 1000,
+      "collection_fraction": 0.6,
+      "process_recovery_fraction": 0.9,
+      "qualification_yield": 0.95,
+      "qualified_return_kg": 513,
+      "not_collected_kg": 400,
+      "process_loss_kg": 60,
+      "qualification_loss_kg": 27,
+      "closed_loop_return_pct": 51.3
+    },
+    {
+      "target_element_input_kg": 1000,
+      "collection_fraction": 0.6,
+      "process_recovery_fraction": 0.95,
+      "qualification_yield": 0.95,
+      "qualified_return_kg": 541.5,
+      "not_collected_kg": 400,
+      "process_loss_kg": 30,
+      "qualification_loss_kg": 28.5,
+      "closed_loop_return_pct": 54.15
+    },
+    {
+      "target_element_input_kg": 1000,
+      "collection_fraction": 0.8,
+      "process_recovery_fraction": 0.8,
+      "qualification_yield": 0.95,
+      "qualified_return_kg": 608,
+      "not_collected_kg": 200,
+      "process_loss_kg": 160,
+      "qualification_loss_kg": 32,
+      "closed_loop_return_pct": 60.8
+    },
+    {
+      "target_element_input_kg": 1000,
+      "collection_fraction": 0.8,
+      "process_recovery_fraction": 0.9,
+      "qualification_yield": 0.95,
+      "qualified_return_kg": 684,
+      "not_collected_kg": 200,
+      "process_loss_kg": 80,
+      "qualification_loss_kg": 36,
+      "closed_loop_return_pct": 68.4
+    },
+    {
+      "target_element_input_kg": 1000,
+      "collection_fraction": 0.8,
+      "process_recovery_fraction": 0.95,
+      "qualification_yield": 0.95,
+      "qualified_return_kg": 722,
+      "not_collected_kg": 200,
+      "process_loss_kg": 40,
+      "qualification_loss_kg": 38,
+      "closed_loop_return_pct": 72.2
+    },
+    {
+      "target_element_input_kg": 1000,
+      "collection_fraction": 0.95,
+      "process_recovery_fraction": 0.8,
+      "qualification_yield": 0.95,
+      "qualified_return_kg": 722,
+      "not_collected_kg": 50,
+      "process_loss_kg": 190,
+      "qualification_loss_kg": 38,
+      "closed_loop_return_pct": 72.2
+    },
+    {
+      "target_element_input_kg": 1000,
+      "collection_fraction": 0.95,
+      "process_recovery_fraction": 0.9,
+      "qualification_yield": 0.95,
+      "qualified_return_kg": 812.25,
+      "not_collected_kg": 50,
+      "process_loss_kg": 95,
+      "qualification_loss_kg": 42.75,
+      "closed_loop_return_pct": 81.225
+    },
+    {
+      "target_element_input_kg": 1000,
+      "collection_fraction": 0.95,
+      "process_recovery_fraction": 0.95,
+      "qualification_yield": 0.95,
+      "qualified_return_kg": 857.375,
+      "not_collected_kg": 50,
+      "process_loss_kg": 47.5,
+      "qualification_loss_kg": 45.125,
+      "closed_loop_return_pct": 85.7375
+    }
+  ],
+  "wireless": {
+    "energy": [
+      {
+        "delivered_energy_kWh": 20,
+        "assumed_system_efficiency": 0.8,
+        "source_energy_kWh": 25,
+        "loss_kWh": 5
+      },
+      {
+        "delivered_energy_kWh": 20,
+        "assumed_system_efficiency": 0.9,
+        "source_energy_kWh": 22.222222,
+        "loss_kWh": 2.222222
+      },
+      {
+        "delivered_energy_kWh": 20,
+        "assumed_system_efficiency": 0.95,
+        "source_energy_kWh": 21.052632,
+        "loss_kWh": 1.052632
+      },
+      {
+        "delivered_energy_kWh": 40,
+        "assumed_system_efficiency": 0.8,
+        "source_energy_kWh": 50,
+        "loss_kWh": 10
+      },
+      {
+        "delivered_energy_kWh": 40,
+        "assumed_system_efficiency": 0.9,
+        "source_energy_kWh": 44.444444,
+        "loss_kWh": 4.444444
+      },
+      {
+        "delivered_energy_kWh": 40,
+        "assumed_system_efficiency": 0.95,
+        "source_energy_kWh": 42.105263,
+        "loss_kWh": 2.105263
+      },
+      {
+        "delivered_energy_kWh": 60,
+        "assumed_system_efficiency": 0.8,
+        "source_energy_kWh": 75,
+        "loss_kWh": 15
+      },
+      {
+        "delivered_energy_kWh": 60,
+        "assumed_system_efficiency": 0.9,
+        "source_energy_kWh": 66.666667,
+        "loss_kWh": 6.666667
+      },
+      {
+        "delivered_energy_kWh": 60,
+        "assumed_system_efficiency": 0.95,
+        "source_energy_kWh": 63.157895,
+        "loss_kWh": 3.157895
+      }
+    ],
+    "timeOfFlight": [
+      {
+        "distance_m": 0.1,
+        "ideal_one_way_ns": 0.333564,
+        "ideal_round_trip_ns": 0.667128
+      },
+      {
+        "distance_m": 0.5,
+        "ideal_one_way_ns": 1.66782,
+        "ideal_round_trip_ns": 3.335641
+      },
+      {
+        "distance_m": 1,
+        "ideal_one_way_ns": 3.335641,
+        "ideal_round_trip_ns": 6.671282
+      },
+      {
+        "distance_m": 2,
+        "ideal_one_way_ns": 6.671282,
+        "ideal_round_trip_ns": 13.342564
+      }
+    ]
+  },
+  "tests": {
+    "count": 126,
+    "passed": 126,
+    "labels": [
+      "D1 25-die node count",
+      "D1 25-die rounded capacity arithmetic",
+      "historical 3000-die peak arithmetic",
+      "mesh ordered pair accounting 5x5",
+      "mesh diameter 5x5",
+      "mesh average agrees closed form 5x5",
+      "mesh ordered pair accounting 8x8",
+      "mesh diameter 8x8",
+      "mesh average agrees closed form 8x8",
+      "mesh ordered pair accounting 16x16",
+      "mesh diameter 16x16",
+      "mesh average agrees closed form 16x16",
+      "independent die product illustrates screening importance",
+      "BF16 exactly representable examples",
+      "BF16 halfway round to even",
+      "BF16 halfway odd rounds to even next",
+      "normal illustrative BF16 rounding examples",
+      "motor energy accounting 1000/100",
+      "motor energy accounting 1000/200",
+      "motor energy accounting 3000/100",
+      "motor energy accounting 3000/200",
+      "motor energy accounting 6000/100",
+      "motor energy accounting 6000/200",
+      "motor energy accounting 12000/100",
+      "motor energy accounting 12000/200",
+      "dq torque decomposition 0/50",
+      "dq torque decomposition 0/100",
+      "dq torque decomposition 0/150",
+      "dq torque decomposition -50/50",
+      "dq torque decomposition -50/100",
+      "dq torque decomposition -50/150",
+      "dq torque decomposition -100/50",
+      "dq torque decomposition -100/100",
+      "dq torque decomposition -100/150",
+      "switching loss units 5/2",
+      "switching loss units 5/5",
+      "switching loss units 10/2",
+      "switching loss units 10/5",
+      "switching loss units 20/2",
+      "switching loss units 20/5",
+      "switching loss units 40/2",
+      "switching loss units 40/5",
+      "quarter-car harmonic equilibrium 0/800",
+      "quarter-car harmonic equilibrium 0/1600",
+      "quarter-car harmonic equilibrium 0/3200",
+      "quarter-car harmonic equilibrium 0.5/800",
+      "quarter-car harmonic equilibrium 0.5/1600",
+      "quarter-car harmonic equilibrium 0.5/3200",
+      "quarter-car harmonic equilibrium 1/800",
+      "quarter-car harmonic equilibrium 1/1600",
+      "quarter-car harmonic equilibrium 1/3200",
+      "quarter-car harmonic equilibrium 1.2/800",
+      "quarter-car harmonic equilibrium 1.2/1600",
+      "quarter-car harmonic equilibrium 1.2/3200",
+      "quarter-car harmonic equilibrium 2/800",
+      "quarter-car harmonic equilibrium 2/1600",
+      "quarter-car harmonic equilibrium 2/3200",
+      "quarter-car harmonic equilibrium 4/800",
+      "quarter-car harmonic equilibrium 4/1600",
+      "quarter-car harmonic equilibrium 4/3200",
+      "quarter-car harmonic equilibrium 8/800",
+      "quarter-car harmonic equilibrium 8/1600",
+      "quarter-car harmonic equilibrium 8/3200",
+      "quarter-car harmonic equilibrium 10/800",
+      "quarter-car harmonic equilibrium 10/1600",
+      "quarter-car harmonic equilibrium 10/3200",
+      "quarter-car harmonic equilibrium 12/800",
+      "quarter-car harmonic equilibrium 12/1600",
+      "quarter-car harmonic equilibrium 12/3200",
+      "quarter-car static limit",
+      "regeneration conservation 30/0.25",
+      "regeneration conservation 30/0.5",
+      "regeneration conservation 30/0.8",
+      "regeneration conservation 50/0.25",
+      "regeneration conservation 50/0.5",
+      "regeneration conservation 50/0.8",
+      "regeneration conservation 80/0.25",
+      "regeneration conservation 80/0.5",
+      "regeneration conservation 80/0.8",
+      "regeneration conservation 100/0.25",
+      "regeneration conservation 100/0.5",
+      "regeneration conservation 100/0.8",
+      "ideal mechanical work balance 32/0.4",
+      "ideal mechanical work balance 32/0.6",
+      "ideal mechanical work balance 32/0.8",
+      "ideal mechanical work balance 48/0.4",
+      "ideal mechanical work balance 48/0.6",
+      "ideal mechanical work balance 48/0.8",
+      "ideal mechanical work balance 64/0.4",
+      "ideal mechanical work balance 64/0.6",
+      "ideal mechanical work balance 64/0.8",
+      "frame byte accounting 1920/1080/30",
+      "frame byte accounting 1920/1080/60",
+      "frame byte accounting 1920/1080/90",
+      "frame byte accounting 2560/1440/30",
+      "frame byte accounting 2560/1440/60",
+      "frame byte accounting 2560/1440/90",
+      "frame byte accounting 3840/2160/30",
+      "frame byte accounting 3840/2160/60",
+      "frame byte accounting 3840/2160/90",
+      "baseline meets invented display deadline",
+      "shared workload creates synthetic frame misses",
+      "bounded fixture meets invented display deadline",
+      "lumped thermal upper bound 0.5",
+      "lumped thermal upper bound 1",
+      "lumped thermal upper bound 1.5",
+      "material mass conservation 0.6/0.8",
+      "material mass conservation 0.6/0.9",
+      "material mass conservation 0.6/0.95",
+      "material mass conservation 0.8/0.8",
+      "material mass conservation 0.8/0.9",
+      "material mass conservation 0.8/0.95",
+      "material mass conservation 0.95/0.8",
+      "material mass conservation 0.95/0.9",
+      "material mass conservation 0.95/0.95",
+      "80% x 90% x 95% circularity",
+      "wireless energy conservation 20/0.8",
+      "wireless energy conservation 20/0.9",
+      "wireless energy conservation 20/0.95",
+      "wireless energy conservation 40/0.8",
+      "wireless energy conservation 40/0.9",
+      "wireless energy conservation 40/0.95",
+      "wireless energy conservation 60/0.8",
+      "wireless energy conservation 60/0.9",
+      "wireless energy conservation 60/0.95",
+      "ideal time-of-flight units"
+    ]
+  }
+}
