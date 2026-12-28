@@ -113,6 +113,57 @@ Python 3 표준 라이브러리만 사용하는 CPU-only code. 2026-12-28 로컬
 - CUDA 13.2.1 Unified/System Memory guide의 HMM·ATS 설명은 supported platform 기준이다. Windows/WSL 및 일부 Tegra 등의 제약을 분리한다.
 - Aerial release 26-2 문서는 공개 SDK 기술 자료이며 실제 상용 RAN의 성능을 검증한 것으로 보지 않는다.
 
+## 추가 심층 분석: 가속기 IP·알고리즘·수치 검증 31–40
+
+| 분야 | 보고서 | 주요 분석 대상 |
+|---|---|---|
+| 공개 accelerator RTL | [31 NVDLA](31-nvdla-open-accelerator-rtl.md) | CDMA, CBUF, CSC, CMAC, CACC, SDP/PDP, fusion, configuration, interrupts |
+| GPU tile programming | [32 CUDA Tile / cuTile](32-cuda-tile-cutile-ir.md) | Tile IR, GEMM tiling, tail correctness, memory reuse |
+| 저정밀 AI 학습 | [33 Transformer Engine / Model Optimizer](33-transformer-engine-model-optimizer.md) | FP8 E4M3/E5M2, current/delayed/MXFP8 scaling, PTQ/QAT/QAD |
+| 신경망 kernel | [34 cuDNN Graph API](34-cudnn-operation-graph-fusion.md) | operation graph, execution plans, fusion, softmax |
+| GPU 검색 | [35 cuVS](35-cuvs-vector-search-indexes.md) | exact kNN, CAGRA, IVF-PQ, index bytes and recall |
+| 문서 AI | [36 NeMo Retriever](36-nemo-retriever-multimodal-rag.md) | multimodal extraction, embedding, reranking, MRR and citations |
+| 압축/데이터 이동 | [37 nvCOMP and DE](37-nvcomp-hardware-decompression.md) | codecs, hardware decompression, throughput boundary, byte correctness |
+| 로봇 물리 | [38 Warp / Newton](38-warp-newton-dynamics.md) | solvers, integrators, energy, contact, differentiable simulation |
+| 과학 AI | [39 PhysicsNeMo](39-physicsnemo-pde-neural-operators.md) | PINN, PDE residual, finite difference, convergence |
+| 영상 전처리 | [40 nvImageCodec](40-nvimagecodec-image-data-validation.md) | codecs, RGB/BGR, row stride, pixel format, batch memory |
+
+### 실행한 독립 CPU 참조 실험 — 19/19 PASS
+
+[accelerator_models.py](accelerator_models.py) · [ACCELERATOR_MODEL_RUN_LOG.txt](ACCELERATOR_MODEL_RUN_LOG.txt)
+
+Python 3.13.5 표준 라이브러리로 실제 실행. GitHub에서 읽은 blob SHA가 로컬 실행 파일과 동일함을 확인했다.
+- Git blob SHA: c7c38ab8a7ecdaaeba3b1b561ad261e1c61b9953
+- SHA-256: 6d4ebbcc499ff9dba35856e589a2397e08348d23950fc76868be540497f6fcc8
+
+~~~bash
+python3 accelerator_models.py
+~~~
+
+| 실제 실행한 계산 | 결과 |
+|---|---|
+| CNN valid cross-correlation | [[-4,-4],[-4,-4]] |
+| Tiled GEMM, odd K | [[4,5],[10,11]] |
+| FP8 scale range ledger | delayed/current: 1/0 out-of-range inputs |
+| Stable softmax | [0.090031,0.244728,0.665241] |
+| Exact kNN | [0,2] |
+| Synthetic recall@4 | 0.5 |
+| Synthetic reciprocal rank | 1/3 |
+| CPU zlib repeated/random, 4,096 B | 31 B / 4,107 B; exact round-trip |
+| Unit oscillator energy, explicit/semi-implicit | 10479.577819 / 0.521321 (initial 0.5) |
+| PDE residual, h=.1/.05 | 0.08090766 / 0.02027688 |
+| RGB→BGR with padded rows | [3,2,1,6,5,4] |
+
+위 계산은 독립 교육 reference이다. CUDA Tile, NVDLA RTL/Cmodel/FPGA, Transformer Engine, cuDNN, cuVS, NeMo Retriever, nvCOMP, Newton, Warp, PhysicsNeMo, nvImageCodec 및 실제 GPU SDK/hardware는 NOT_RUN. FP8 range ledger는 bit-exact FP8 emulator가 아니고 CPU zlib는 nvCOMP benchmark가 아니다. 코드에는 full SDK implementation, production input coverage 및 empty-matrix/empty-image handling 등 모든 경계의 완전한 검증이 포함되어 있지 않다.
+
+### 추가로 확인한 설계 구분
+
+- NVDLA의 공개 nvdlav1 고정 구성과 현재 상용 Jetson DLA를 같은 silicon으로 취급하지 않는다.
+- CUDA Tile의 초기 공개는 2025-12-04 CUDA 13.1과 연결된다. 2026년 12월의 신규 발표로 부르지 않는다.
+- Transformer Engine 및 Model Optimizer 문서는 개발 버전이 포함될 수 있으므로 실제 SDK 설치 전 release/API compatibility를 확인한다.
+- Blackwell DE의 최대 600 GB/s는 공식 capability claim이며 end-to-end measured throughput이 아니다.
+- Newton의 solver 선택과 PhysicsNeMo의 PDE residual은 실물 로봇/공학적 safety 및 scientific validity의 충분조건이 아니다.
+
 ## 기술 발표의 evidence ledger
 
 | 시점 | 사건 | 공개 자료에서 확인한 단계 |
