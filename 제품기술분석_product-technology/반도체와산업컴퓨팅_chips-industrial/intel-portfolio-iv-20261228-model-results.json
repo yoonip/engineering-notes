@@ -1,0 +1,140 @@
+{
+  "classification": "EDUCATIONAL_MODEL_NOT_INTEL_HARDWARE_MEASUREMENT",
+  "selfTest": {
+    "status": "PASS",
+    "checks": 28,
+    "execution": "JavaScript isolate; Node.js execution not separately performed"
+  },
+  "assumptions": {
+    "rayleigh": {
+      "lambdaNm": 13.5,
+      "k1": 0.4,
+      "k2": 0.5
+    },
+    "offload": {
+      "cpuGBps": 20,
+      "accGBps": 40,
+      "overheadUs": 2
+    },
+    "wireless": {
+      "phyGbps": 5.8,
+      "efficiency": 0.6,
+      "backhaulGbps": 2.5
+    },
+    "vector": {
+      "elements": 10000000,
+      "bytesPerElement": 4,
+      "deviceGBps": 400,
+      "linkGBps": 25
+    }
+  },
+  "lithography": {
+    "nxe": {
+      "cdNm": 16.363636363636363,
+      "dofNm": 61.98347107438016
+    },
+    "exe": {
+      "cdNm": 9.818181818181818,
+      "dofNm": 22.314049586776857
+    },
+    "cdRatio": 0.6,
+    "dofRatio": 0.36,
+    "yields": [
+      {
+        "density": 0.1,
+        "yield": 0.8187307530779818
+      },
+      {
+        "density": 0.2,
+        "yield": 0.6703200460356393
+      }
+    ]
+  },
+  "fpga": {
+    "pipelineGBps": [
+      {
+        "ii": 1,
+        "gbps": 6.4
+      },
+      {
+        "ii": 2,
+        "gbps": 3.2
+      }
+    ],
+    "retiming": [
+      {
+        "stages": 1,
+        "periodNs": 9,
+        "clockMHz": 111.11111111111111,
+        "latencyNs": 9
+      },
+      {
+        "stages": 2,
+        "periodNs": 5,
+        "clockMHz": 200,
+        "latencyNs": 10
+      },
+      {
+        "stages": 4,
+        "periodNs": 3,
+        "clockMHz": 333.3333333333333,
+        "latencyNs": 12
+      }
+    ],
+    "nrz": {
+      "encodedPayloadGbps": 27.24848484848485,
+      "unitIntervalPs": 35.587188612099645
+    }
+  },
+  "accelerators": {
+    "breakEvenBytes": 80000,
+    "sizes": [
+      {
+        "bytes": 4096,
+        "cpuUs": 0.2048,
+        "accUs": 2.1024
+      },
+      {
+        "bytes": 65536,
+        "cpuUs": 3.2768,
+        "accUs": 3.6384
+      },
+      {
+        "bytes": 1048576,
+        "cpuUs": 52.4288,
+        "accUs": 28.2144
+      }
+    ],
+    "queue": [
+      {
+        "lambda": 80000,
+        "meanUs": 50
+      },
+      {
+        "lambda": 95000,
+        "meanUs": 200
+      },
+      {
+        "lambda": 99000,
+        "meanUs": 1000
+      },
+      {
+        "lambda": 100000,
+        "meanUs": null
+      }
+    ],
+    "availability": 0.998003992015968
+  },
+  "connectivity": {
+    "display4K60Gbps": 11.943936,
+    "display4K144Gbps": 35.831808,
+    "dual8K60Gbps": 119.43936,
+    "qamRatio": 1.2,
+    "wifiBackhaulBoundGbps": 2.5
+  },
+  "compiler": {
+    "minTrafficBytes": 120000000,
+    "idealKernelMs": 0.3,
+    "assumedTransferMs": 4.8
+  }
+}
