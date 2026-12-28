@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [Falcon 9](팰컨나인의회수와재비행_falcon9_2026.md) | 로켓 방정식, 귀환 추진제, 유도·항법·제어 | 회수와 재비행, 탑재량과 회수 방식, New Glenn |
 | [Starship](스타십의궤도비행과재사용_starship2026.md) | 단계식 연소, 궤도 에너지, 재진입 열보호 | Flight 14의 실제 결과, 완전 재사용 목표, 독립 모형 |
-| [Starship V3 Flight 16 — 완전 재사용 기술 리더 리뷰](스타십V3완전재사용기술리뷰_starship-v3-flight16-engineering-review.md) | 시스템 아키텍처, V3 변경, 회수·재비행·검증 | F1~16, TPS·추진·항전·시설, 위험·신뢰성·원가·HLS (2026-12-28) |
+| [Starship V3 Flight 16 — 완전 재사용 기술 리더 리뷰](스타십V3완전재사용기술리뷰_starship-v3-flight16-engineering-review.md) | 시스템 아키텍처, V3 변경, 회수·재비행·검증 | F1~16, V3 상세 항전·추진·TPS·FAA 조사·형상관리·운영·HLS 최신 증거 (32장 심화판, 2026-12-28) |
 | [Starlink](위성인터넷의용량과가입자속도_starlink2026.md) | 위상 배열, 저궤도 지연, PoP·DNS·CDN | V3 위성과 V5 단말, 사양과 독립 망 측정 |
 | [항공 터보팬](항공터보팬의추력과정비_turbofan-engines.md) | 운동량 추력, 바이패스 유동, 팬과 터빈의 회전수 | LEAP·PW1100G, 인증·인도·정비 지시, 수소·전기 추진 |
 
