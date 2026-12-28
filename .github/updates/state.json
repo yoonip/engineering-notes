@@ -27632,6 +27632,25 @@
           "update": false,
           "url": "https://www.lgbr.co.kr/report/view.do?idx=19748"
         }
+      ],
+      "2026-12-29": [
+        {
+          "acquired_at": "2026-12-28T22:53:53.135258+00:00",
+          "acquisition_method": "공식 목록·공개 소개문",
+          "date": "2026-12-23",
+          "date_label": "",
+          "first_seen": "2026-12-24T11:51:29.144532+00:00",
+          "group": "reports",
+          "homepage": "https://ifs.snu.ac.kr/",
+          "key": "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141",
+          "source_name": "서울대 국가미래전략원 이슈브리프",
+          "source_url": "https://ifs.snu.ac.kr/publication/issue-brief",
+          "summary_ko": "이번 이슈브리프는 중소도시의 생활권 구조를 분석하고 이를 협력제도의 참여 범위와 비교하여 광역적 사무에 대한 제도적…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "생활권은 하나인데, 행정은 나뉘어 있다: 중소도시·농촌의 광역적 사무와 제도적 대응",
+          "update": true,
+          "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141"
+        }
       ]
     },
     "technology": {
@@ -30791,7 +30810,7 @@
     "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141": {
       "canonical_url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141",
       "date": "2026-12-23",
-      "description": "",
+      "description": "이번 이슈브리프는 중소도시의 생활권 구조를 분석하고 이를 협력제도의 참여 범위와 비교하여 광역적 사무에 대한 제도적 대응 방향을 제안한다.",
       "pdf_url": "https://ifs.snu.ac.kr/clusterfile/648/67_생활권은 하나인데, 행정은 나뉘어 있다.pdf",
       "title": "생활권은 하나인데, 행정은 나뉘어 있다: 중소도시·농촌의 광역적 사무와 제도적 대응",
       "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141"
@@ -37500,10 +37519,10 @@
       "Last-Modified": "Fri, 25 Dec 2026 13:15:49 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"119e7004ed2a7a65eb034287948d69f26c36bae8430b93c378c40ab38e3ca64f\""
+      "ETag": "W/\"8c4448acd40583d94486599c8c1203a31e572699b7b4347e124504b75dfe0c94\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"01afe7c9726ad204b7597bd9af3d9a5a24b1af543f6942c20a8f751ea8f55ad6\""
+      "ETag": "W/\"b2fcb0aead66926099c2c65f376734f5dc1758ae6d6f2a477d1c161c39adf28e\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -37521,8 +37540,8 @@
       "Last-Modified": "Tue, 08 Dec 2026 16:11:28 GMT"
     },
     "https://blog.python.org/feeds/posts/default?alt=rss": {
-      "ETag": "\"6b3127dd-5e50\"",
-      "Last-Modified": "Sun, 27 Dec 2026 14:59:41 GMT"
+      "ETag": "\"6b3127da-5e50\"",
+      "Last-Modified": "Sun, 27 Dec 2026 14:59:38 GMT"
     },
     "https://blog.st.com/feed": {
       "Last-Modified": "Wed, 23 Dec 2026 14:08:48 GMT"
@@ -37549,6 +37568,9 @@
     "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {},
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
+    "https://deepmind.google/blog/rss.xml": {
+      "ETag": "\"Mh_Cvg\""
+    },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"aVoNQw\""
     },
@@ -37565,10 +37587,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"3446e-T+XjMCraChP8XHALNKZmupQx63o\""
+      "ETag": "W/\"3446e-fgYfbjZO6tmEQ+N8XvWcn63Kkm4\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"47c47-p3DgLfgU4h1gzGguonhXm5Hdfss\""
+      "ETag": "W/\"47c47-c3fpsRKzF25um9SrsenbFPvXpIA\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -37615,6 +37637,7 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": {},
+    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -37624,12 +37647,12 @@
       "Last-Modified": "Mon, 28 Dec 2026 02:53:26 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1798458819\"",
-      "Last-Modified": "Mon, 28 Dec 2026 11:53:39 GMT"
+      "ETag": "\"1798498469\"",
+      "Last-Modified": "Mon, 28 Dec 2026 22:54:29 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1798458696\"",
-      "Last-Modified": "Mon, 28 Dec 2026 11:51:36 GMT"
+      "ETag": "\"1798497126\"",
+      "Last-Modified": "Mon, 28 Dec 2026 22:32:06 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -37824,7 +37847,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"07bba692e21fccb44bb9650db58a52a03\""
+      "ETag": "\"0383e231f0d31bcb81c9a4a1853cc7aa2\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -37934,18 +37957,13 @@
     "https://www.lgbr.co.kr/business/list.do": {},
     "https://www.lgbr.co.kr/economy/list.do": {},
     "https://www.lgbr.co.kr/report/view.do?idx=19748": {},
-    "https://www.mcee.go.kr/home/web/board/rss.do?boardMasterId=939&menuId=10598": {},
     "https://www.mcee.go.kr/robots.txt": {
       "Last-Modified": "Fri, 27 Nov 2026 00:21:43 GMT"
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"8f0ccf6b96a4541017818ccf60c9ea30\"",
-      "Last-Modified": "Mon, 28 Dec 2026 11:05:56 GMT"
-    },
-    "https://www.ocw-openmatters.org/feed": {
-      "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
-      "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
+      "ETag": "\"3715cb14baffd4ab1c6e17def0cb658a\"",
+      "Last-Modified": "Mon, 28 Dec 2026 22:15:46 GMT"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
       "ETag": "\"065a733f5-0;;;\"",
@@ -58303,7 +58321,7 @@
       "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=139"
     },
     "reports:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141": {
-      "fingerprint": "c68790528877bdaf7acab4f4e4cfa1c51c541f3be7cd9b33fcf02bc9d7d75cfa",
+      "fingerprint": "52cc3919e590d277523e17203191060c56288b70e1ac53c84d31f777db762fd3",
       "first_seen": "2026-12-24T11:51:29.144532+00:00",
       "language": "ko",
       "url": "https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141"
@@ -58431,7 +58449,7 @@
       "status": "posted"
     },
     "snu-briefs:https://ifs.snu.ac.kr/publication/issue-brief?mode=view&pubidx=141": {
-      "list_fingerprint": "c68790528877bdaf7acab4f4e4cfa1c51c541f3be7cd9b33fcf02bc9d7d75cfa",
+      "list_fingerprint": "52cc3919e590d277523e17203191060c56288b70e1ac53c84d31f777db762fd3",
       "status": "posted"
     },
     "snu-reports:https://ifs.snu.ac.kr/publication/report?mode=view&pubidx=130": {
