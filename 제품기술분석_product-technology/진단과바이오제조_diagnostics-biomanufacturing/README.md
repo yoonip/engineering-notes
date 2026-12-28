@@ -7,6 +7,7 @@
 | 글 | 비교할 내용 |
 | --- | --- |
 | [BCI 장치](뇌컴퓨터인터페이스_bci-devices.md) | N1·Stentrode·Layer 7-T의 신호, 시험·허가 범위와 임상 근거의 분모를 비교합니다. |
+| [뉴럴링크 2026 LINK 및 BCI 시스템 엔지니어링](뉴럴링크2026LINK와BCI시스템검증_neuralink-link-engineering-review-20261228.md) | 2026-12-28 기준 최신 발표, 임상 설계, N1 혼합신호 ASIC, 디코더·로봇·음성·시각 연구와 32개 제안 검증 항목을 분석합니다. |
 | [da Vinci 5·Hugo 수술로봇](수술로봇의조작과임상근거_surgical-robots2026.md) | 기구별 허가·힘 피드백, 임상 사례군과 운영 비용을 구분합니다. |
 | [광자 계수 CT](광자계수CT의영상과선량_photon-counting-ct2026.md) | NAEOTOM·Photonova의 허가, 검출기·에너지 영상과 팬텀 계측 조건을 비교합니다. |
 
