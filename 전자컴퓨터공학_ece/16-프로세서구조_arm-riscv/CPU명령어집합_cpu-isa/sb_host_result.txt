@@ -1,0 +1,4 @@
+relaxed: 00=0 01=511 10=489 11=0 total=1000
+sc_fence: 00=0 01=268 10=732 11=0 total=1000
+seq_cst: 00=0 01=519 10=481 11=0 total=1000
+PASS: outcome totals and SC/fenced exclusion (host only)

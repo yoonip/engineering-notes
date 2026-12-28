@@ -90,6 +90,22 @@ CPU Instruction Set Architecture (ISA, 명령어 집합 아키텍처)를 처음 
 
 4차 확장에는 33~40번 SVG를 추가하였다. Native SSE2 실행과 CPUID/XCR0 probe는 host evidence이며 A64 및 RVV instruction 실행은 수행하지 않았다. 모델의 결과와 cross-compile 및 실제 실행의 범위를 구분한다.
 
+## 5차 심화 확장 — 실제 litmus, 넓은 벡터, Arm 주소 지정
+
+| 장 | 내용 |
+|---|---|
+| [24. Native Store Buffering](24-native-store-buffering.md) | 3,000 trials, relaxed/fenced/SC histogram, timeout 및 관측 한계 기록 |
+| [25. Native AVX2/AVX-512F](25-native-avx2-avx512-tail.md) | 실제 optional SIMD 실행, n=0..129, 16,770 active results와 17,290 guards |
+| [26. A64 addressing modes](26-arm-addressing-modes.md) | 12개 load/store form과 RET의 실제 machine words, pre/post-index, signed loads |
+
+![Observed SB histogram](figures/41-sb-host-histogram.svg)
+
+![AVX-512 tail](figures/43-avx512-tail.svg)
+
+![A64 addressing](figures/44-a64-index.svg)
+
+41~45번 SVG를 추가하였다. Native tests were run on the available x86 host, not the user's personal hardware. The initial long SB trial was incomplete; the smaller run completed. A64 is assembly/disassembly evidence only.
+
 ## ISA를 한 문장으로
 
 ISA는 프로그램이 CPU에 요청할 수 있는 동작과, 그 요청이 성공하거나 예외를 일으켰을 때 관찰할 수 있는 상태 변화에 대한 계약이다.

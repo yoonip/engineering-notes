@@ -1,0 +1,2 @@
+PASS AVX2: lengths=130 active_values=8385 guard_values=8645
+PASS AVX512F: lengths=130 active_values=8385 guard_values=8645

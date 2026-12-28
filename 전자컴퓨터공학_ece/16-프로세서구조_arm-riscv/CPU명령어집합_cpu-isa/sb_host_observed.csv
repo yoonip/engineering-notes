@@ -1,0 +1,4 @@
+mode,outcome_00,outcome_01,outcome_10,outcome_11,total
+relaxed,0,511,489,0,1000
+sc_fence,0,268,732,0,1000
+seq_cst,0,519,481,0,1000
