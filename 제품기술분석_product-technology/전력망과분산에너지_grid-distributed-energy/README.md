@@ -4,6 +4,7 @@
 
 | 분석 글 | 원리와 비교 대상 |
 |---|---|
+| [Tesla Megapack·Megablock·Powerwall·Autobidder](테슬라메가팩과전력망운영_tesla-energy-systems2026.md) | BESS·전력 변환·SOC·전력 피크·저장/운영 검증 (2026-12-28) |
 | [가상발전소의 배터리와 정산](가상발전소의배터리와정산_virtual-power-plants.md) | 가정 배터리의 예비량·참여율·추가 공급과 보상 조건 |
 | [전력망 형성 인버터의 응답과 한계](전력망형성인버터의응답과한계_grid-forming-inverters.md) | Hornsdale의 실제 운영, 전압·주파수 응답과 전류 여유 |
 
