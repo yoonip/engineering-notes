@@ -15,6 +15,20 @@
 
 위 자료는 공개 기술 및 독립적인 분석이다. 실제 의료기기 구현이나 임상 시험 결과를 주장하지 않는다.
 
+## 전문 기술 확장 자료 II: 미세가공·3DIC·전기생리·임베디드·영상·통계
+
+| 독립 기술 리뷰 | 주요 분석 |
+|---|---|
+| [박막 미세가공·전기화학·계측·수율](microfabrication-metrology-yield.md) | 실제 공개 제조 직무, PVD/PECVD/ALD, SEM/FIB, SPC, DOE, MES |
+| [차세대 실리콘·3DIC·저전력·Signoff](advanced-silicon-3dic-signoff.md) | 다이 집적, UPF, UVM, STA, IR/EM 및 다중 물리 검증 |
+| [신경생리학·전기생리 신호처리](neurophysiology-electrophysiology-signal.md) | 기록 신호, 검출·분류·품질 지표·공개 연구 도구 |
+| [실시간 임베디드 펌웨어](embedded-realtime-firmware.md) | C/Rust, bare metal, 메모리·DMA·시간 및 HW/SW 검증 |
+| [신뢰성 통계 및 정량 검증 실습](reliability-statistics-engineering-lab.md) | Kaplan–Meier, 공정능력, 큐, 샘플링, 전력 산술 |
+| [의료영상·조직학·생체적합성](medical-imaging-histology-biocompatibility.md) | MRI/fMRI/CT, DICOM/NIfTI, 조직학, 표본 분모, EMC와 MR 안전의 구분 |
+| [Engineering Metrics 실행 코드](engineering_metrics_v2.cjs) · [결과 JSON](engineering_metrics_v2_results.json) | 18개 고유 assertion, 일반 산업·합성 데이터 기반 |
+
+공식 직무의 역량과 현재 제품 사양은 구분한다. 신규 3DIC 공고는 기존 임상용 N1이 3DIC라는 근거가 아니다. 모든 정량 예제는 독립적인 오프라인 계산이며 실제 의료기기 또는 임상 데이터의 검증을 주장하지 않는다.
+
 ## 1. 2026년 발표에서 도출하는 개발 게이트
 
 | 증거 | 해석 | 다음 판단에 필요한 정보 |
