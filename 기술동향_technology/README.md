@@ -11,6 +11,10 @@
 | AMD 기술 심화 2 | [Adaptive SoC·FPGA·PCIe·DMA](AMD_심화_02_AdaptiveSoC_PCIe.md) | Zynq, Versal, AXI, XDMA, RFSoC, Alveo, CDC |
 | AMD 기술 심화 3 | [DPU·RAS·기밀 컴퓨팅·물리 검증](AMD_심화_03_DPU_RAS_Confidential_Computing.md) | Pensando, RDMA, SEV, ECC, SI/PI, firmware |
 | AMD 심화 공통 실습 | [Python 모델 및 unit test](amd_core_models.py) · [검증 기록](AMD_심화_검증기록.md) | AMAT, PCIe, DMA, Ethernet, 가용성, SECDED |
+| AMD 기술 심화 4 | [ROCm·Compiler·GPU Runtime](AMD_심화_04_ROCm_Compiler_GPU_Runtime.md) | HSA/AQL, LLVM, wavefront, LDS, HIP graphs, AOCL, profiling |
+| AMD 기술 심화 5 | [DRAM·Firmware·Platform](AMD_심화_05_DRAM_Firmware_Platform.md) | DDR PHY, training, HBM, NUMA, openSIL, ACPI, CPPC |
+| AMD 기술 심화 6 | [DFT·제조·신뢰성·검증](AMD_심화_06_DFT_Manufacturing_Validation.md) | ATE, wafer sort, qualification, ILA/IBERT/XADC, HLS/DFX, DOE/8D |
+| AMD 심화 4–6 실습 | [Python 모델](amd_advanced_models.py) · [실행 기록](AMD_심화_04-06_검증기록.md) | 12개 단위 테스트, 수치·통계 모델 |
 | AI 추론 시스템 | [MLPerf Inference v6.1과 비교 조건](AI추론평가_2026-10.md) | 단일 모델 처리에서 RAG·도구 사용·전체 시스템 평가로 넓어지는 범위 |
 | 모델 배포 | [공급사와 실제 모델](../AI모델과수치실험_ai-models/PROVIDERS.md) | API, 공개 가중치, 연구 코드가 제공하는 접근 범위 |
 | 새 AI 모델 | [AI 모델 동향과 분석](../AI모델동향_ai-model-updates/README.md) | 날짜가 있는 출시·평가·배포 조건의 변화 |
