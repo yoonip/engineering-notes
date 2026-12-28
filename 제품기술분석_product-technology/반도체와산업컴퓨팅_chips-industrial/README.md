@@ -14,6 +14,8 @@
 
 | 글 | 구체적으로 살펴볼 내용 |
 | --- | --- |
+| [Tesla AI4·AI4.5·AI5·AI6](테슬라AI실리콘과메모리시스템_tesla-ai-silicon2026.md) | 메모리 병목·Roofline·타일링·양자화·post-silicon 검증 (2026-12-28) |
+| [Tesla Cortex·Dojo 3·Terafab](테슬라CortexDojo반도체공장_tesla-compute-infrastructure2026.md) | 분산 학습, 고속 링크, 전력·냉각 및 fab qualification (2026-12-28) |
 | [Intel 2026년 말 기술 발표 심층 리뷰](인텔2026년말기술발표_intel-engineering-review-20261228.md) | D270, Diamond Rapids, 18A-P, EMIB, AI·HPC·vRAN 및 post-silicon qualification (2026-12-28) |
 | [Intel 클라이언트·서버 CPU 기술 심층 리뷰](인텔클라이언트서버CPU_intel-client-server-20261228.md) | Panther Lake·Wildcat Lake·200S Plus·Arc G3·XeSS 3·Clearwater Forest·Xeon 600 (2026-12-28) |
 | [Intel 광통신·네트워크·패키징 심층 리뷰](인텔광통신네트워크패키징_intel-interconnect-packaging-20261228.md) | OCI·E830·IPU·EMIB-T/M·Foveros 및 SI/PI·시스템 검증 (2026-12-28) |
