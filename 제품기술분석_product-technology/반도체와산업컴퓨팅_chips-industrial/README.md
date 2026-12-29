@@ -2,6 +2,16 @@
 
 메모리·연산기·공정·패키지·저장 장치와 양자컴퓨터, 공장 운영 기술을 다룹니다. 공개 자료를 확인한 기준일은 2026년 10월 20일이며 각 글의 시험 날짜와 제품 판은 따로 적었습니다. 작성자가 장비를 직접 사용한 벤치마크가 아니라 공식 사양, 연구기관의 원측정, 독립 리뷰어의 시험·방문 자료를 대조한 문헌 분석입니다.
 
+## SK하이닉스 AI 메모리 Engineering Review (2026-12-29)
+
+| 글 | 구체적으로 살펴볼 내용 |
+| --- | --- |
+| [HBM4E 통합 기술 리뷰](skhynix-hbm4e-engineering-review-20261229.md) | 12월 27일 8-Hi 양산, 1c DRAM, 12nm base die, 16Gbps 이상, 대역폭·효율·생산성 |
+| [차세대 소자·DTCO·STCO](skhynix-device-stco-20261229.md) | IEDM 12개 발표, wafer bonding, 3D DRAM/FeRAM, device-to-LLM 연구 |
+| [패키징·품질·시스템 검증](skhynix-qualification-20261229.md) | MR-MUF, TSV, SI/PI, 열·기계 신뢰성, post-silicon qualification |
+| [AI 메모리 시스템](skhynix-memory-systems-20261229.md) | MARS, CXL, custom HBM, PIM/PNM, DDR·LPDDR, NAND·SSD |
+| [실행 모델](skhynix-hbm-model-20261229.mjs) · [결과](skhynix-hbm-model-results-20261229.json) · [60-case DVP&R](skhynix-dvpr-20261229.csv) | 독립 산술 검산 44/44 PASS; 물리 검증은 미실행, 60개 시험 계획 PLANNED |
+
 ## 메모리와 저장 장치
 
 | 글 | 구체적으로 살펴볼 내용 |
