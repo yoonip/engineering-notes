@@ -34,12 +34,22 @@
 | AMD 기술 심화 19 | [Alveo·NVMe·TSN](AMD_심화_19_Alveo_NVMe_TSN.md) | V80/U45N, storage queues, IOPS, PTP, scheduled traffic |
 | AMD 기술 심화 20 | [FSR Redstone·Neural Rendering](AMD_심화_20_FSR_Redstone_Neural_Rendering.md) | upscaling, ray regeneration, radiance cache, frame pacing |
 | AMD 심화 16–20 실습 | [Python 모델](amd_system_models.py) · [실행 기록](AMD_심화_16-20_검증기록.md) | 23 unit tests, 264 shard cases, 12,800 stream beats, 64 KiB file integrity |
+| AMD 기술 혁신 21 | [양자·고전 컴퓨팅과 Pelagos](AMD_심화_21_Quantum_Classical_Pelagos.md) | 오류 내성 양자컴퓨팅, 과학 연구 인프라와 실용화의 조건 |
+| AMD 기술 혁신 22 | [Instella-MoE와 공개 AI](AMD_심화_22_Instella_MoE_Open_AI.md) | Gated MLA, FarSkip-Collective, 모델 공동 설계와 연구 접근성 |
+| AMD 기술 혁신 23 | [FastFlow와 개인용 AI](AMD_심화_23_FastFlow_Personal_AI.md) | 로컬 추론, 통합 메모리, HIP EP, 개인정보 및 AI 접근성 |
+| AMD 기술 혁신 24 | [AI for Science와 HPC Assistant](AMD_심화_24_AI_for_Science_HPC_Assistant.md) | 과학적 발견, physics-aware AI, 소재·에너지·생명과학 |
+| AMD 기술 혁신 25 | [휴대형 의료 영상과 Adaptive SoC](AMD_심화_25_Adaptive_Healthcare_Ultrasound.md) | Beamforming, 이종 엣지 AI, 의료 접근성과 안전성 |
+| AMD 기술 혁신 26 | [AI 에너지 효율과 지속가능성](AMD_심화_26_Energy_Efficient_AI_Sustainability.md) | 20x30, 데이터 이동, 냉각·전력망, rebound와 사회적 비용 |
 | AI 추론 시스템 | [MLPerf Inference v6.1과 비교 조건](AI추론평가_2026-10.md) | 단일 모델 처리에서 RAG·도구 사용·전체 시스템 평가로 넓어지는 범위 |
 | 모델 배포 | [공급사와 실제 모델](../AI모델과수치실험_ai-models/PROVIDERS.md) | API, 공개 가중치, 연구 코드가 제공하는 접근 범위 |
 | 새 AI 모델 | [AI 모델 동향과 분석](../AI모델동향_ai-model-updates/README.md) | 날짜가 있는 출시·평가·배포 조건의 변화 |
 | 중장기 전망 | [미래·경제 보고서](../미래경제보고서_future-economic-reports/README.md) | 경기 전망의 전제, 산업·기술 로드맵과 정책 시나리오 |
 | 메모리와 연산 | [차세대 소자·컴퓨팅](../전자컴퓨터공학_ece/54-차세대소자컴퓨팅_research-frontiers/README.md) | PIM의 데이터 이동 이점과 변환·교정 비용 |
 | 공개 하드웨어 | [EDA와 공개 하드웨어](../전자컴퓨터공학_ece/35-EDA오픈하드웨어_eda-open-hardware/README.md) | ISA·CPU 구현·PDK·설계 도구의 서로 다른 역할 |
+
+## AMD 기술 혁신 해설 (21편부터)
+
+새 기술의 등장 배경, 공학적 작동 원리, 기존 대안과의 차이, 실제 적용, 산업·경제적 가치, 인류와 환경에 대한 잠재적 영향, 남은 한계와 미래 조건을 중심으로 설명합니다. 제품 발표·연구 성과·기업 목표·독립 분석을 구분합니다. 이 해설은 코드 구현이나 신규 검증 프로젝트가 아니라 공개 근거를 바탕으로 한 깊이 있는 기술 소개입니다.
 
 ## 발표를 해석하는 기준
 
