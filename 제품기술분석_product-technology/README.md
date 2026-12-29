@@ -14,6 +14,10 @@
 
 2026-12-29 추가 확장: HW3 NNA, BEV/Occupancy, eMMC 21V-035 RCA, 운전자 모니터링/안전 통계, BMS 용량 추정 특허, 공력·NVH. [통합 연구 목차](테슬라핵심기술통합연구_tesla-systems-engineering2026.md) · [실험 코드](tesla-reliability-perception-lab.js) · [실행 결과](tesla-reliability-perception-lab-results.json) · [60-case DVP&R](tesla-reliability-perception-dvpr.csv). 신규 6편 및 교육용 assertion 74개 PASS. 실제 제품 시험 NOT RUN.
 
+## Meta 2026 기술 통합 연구 (2026-12-29)
+
+[통합 기술 연구 목차](meta-systems-engineering-2026/README.md) — Muse Network·Wonder·Image/Video, MTIA 300/400/450/500, HCCL·MetaRoCE·FPF·OCP, Prometheus, ASEA, AI Glasses·Muse Charm 및 전력 검증을 연결합니다. [교육용 실행 코드](meta-systems-engineering-2026/lab.js) · [44개 assertion 결과](meta-systems-engineering-2026/lab-results.json) · [64-case DVP&R](meta-systems-engineering-2026/dvpr.csv). 공개 근거 기반 독립 리뷰 및 합성 계산 44/44 PASS; 실제 Meta 제품·서비스 시험은 NOT_RUN.
+
 ## 분야별 목록
 
 | 분야 | 다루는 대상 |
