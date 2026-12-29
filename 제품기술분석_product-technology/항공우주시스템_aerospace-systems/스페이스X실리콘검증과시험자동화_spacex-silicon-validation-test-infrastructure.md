@@ -1,4 +1,6 @@
 # SpaceX 실리콘 검증·시스템 소프트웨어·계측·공장 자동화 기술 리더 리뷰
+
+> **제조·소재 심화 자료 (2026-12-29):** [SpaceX 소재·정밀 제조·광학 계측·태양전지·SPC·DOE](스페이스X소재정밀제조와광학계측_spacex-materials-precision-manufacturing-metrology.md)를 별도의 보고서로 추가했습니다.
 ## ASIC validation / Linux platform / Lab instrumentation / HIL evidence / PCBA & MES / Test data integrity
 
 조사일: **2026-12-29 KST**. SpaceX의 공개 ASIC Validation, OS/Platform, Embedded Software, Hardware Test Automation, PCBA Manufacturing Software 직무 설명과 일반 기술 표준을 조사한 독립 기술 분석이다. 내부 직원의 보고서, 실제 제품 구현, 실물 장비 시험 및 비행 자격 증명이 아니다. 직무 설명은 해당 업무의 공개 근거이지 모든 제품에 동일한 기술이 적용되었다는 증거가 아니다. 표준의 공식 HTML 개요 및 카탈로그를 활용했으며 전문 조항별 적합성 심사는 수행하지 않았다.
