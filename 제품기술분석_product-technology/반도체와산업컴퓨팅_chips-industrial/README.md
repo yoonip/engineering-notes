@@ -43,6 +43,12 @@
 | [Intel BMC·Redfish·서버 관리](인텔서버BMC와Redfish_intel-server-management-20261228.md) | DCM 단종·OpenBMC fork·telemetry·crash evidence (2026-12-28) |
 | [Intel 양자 풀스택·Classiq](인텔양자풀스택과Classiq_intel-quantum-stack-classiq-20261228.md) | 인수 계약·spin qubit·cryogenic control·quantum compiler (2026-12-28) |
 | [Intel VI 수치 모델](intel-portfolio-vi-20261228-model.mjs) · [실행 결과](intel-portfolio-vi-20261228-model-results.json) | 소자 RC·DVFS·GPU residency·storage·telemetry·quantum 산술 검산 40개 PASS (실측 아님) |
+| [Intel RDT·공유자원 QoS](인텔RDT와공유자원검증_intel-rdt-resource-qos-20261229.md) | CAT·CMT·MBA·MBM·CDP·resctrl·서비스 지연 검증 (2026-12-29) |
+| [Intel APX·AVX10.2·FRED](인텔APXAVX10FRED_차세대ISA_intel-next-isa-20261229.md) | register pressure·SIMD·컴파일러·ABI·OS event semantics (2026-12-29) |
+| [Intel DPDK·Ethernet dataplane](인텔DPDK와패킷처리_intel-dpdk-ethernet-dataplane-20261229.md) | 26.11 LTS·ICE PMD·DDP·ADQ·packet/cycle budget (2026-12-29) |
+| [Intel oneDNN·수치 연산 라이브러리](인텔oneDNN수치연산라이브러리_intel-numerical-libraries-20261229.md) | 3.15·oneMKL·IPP·oneTBB·GEMM·quantization·FFT (2026-12-29) |
+| [Intel 특화 파운드리 공정](인텔특화파운드리공정_intel-specialty-foundry-20261229.md) | Intel 3-E/T/PT·Intel 16·UMC 12nm·RF/analog·TSV·비용 모델 (2026-12-29) |
+| [Intel VII 수치·소프트웨어 모델](intel-portfolio-vii-20261229-model.mjs) · [실행 결과](intel-portfolio-vii-20261229-model-results.json) | 62개 자체 검산 PASS, 실제 Intel hardware/library 측정 아님 (2026-12-29) |
 | [NVIDIA GTC 2026 — Vera Rubin과 AI Factory 설계 리뷰](엔비디아GTC2026과베라루빈_엔지니어링리뷰_nvidia-gtc-dec2026.md) | 2026-12-28 기준 Rubin·Vera·HBM4·NVLink·이종 추론·Kyber Galaxy·SLT와 제품화 검증, 벤치마크 및 계산 코드. |
 | [RTX 5090과 GPU 비교](그래픽처리장치의성능과전력_gpu.md) | 렌더링·생성 프레임·CPU 병목·전력과 다른 제품 급의 비교 조건 |
 | [M5와 Snapdragon SoC](통합시스템칩의지속성능_soc.md) | 통합 메모리·앱 호환성·가속기·완제품의 지속 성능과 배터리 |
