@@ -164,6 +164,59 @@ python3 accelerator_models.py
 - Blackwell DE의 최대 600 GB/s는 공식 capability claim이며 end-to-end measured throughput이 아니다.
 - Newton의 solver 선택과 PhysicsNeMo의 PDE residual은 실물 로봇/공학적 safety 및 scientific validity의 충분조건이 아니다.
 
+## 추가 심층 분석: 수치 라이브러리·병렬 처리·신뢰성 41–50
+
+| 분야 | 보고서 | 주요 분석 대상 |
+|---|---|---|
+| 행렬 계산 | [41 cuBLAS and cuBLASLt](41-cublas-cublaslt-matrix-layout.md) | BLAS levels, GEMM/GEMV, leading dimension, layout, algorithm choice |
+| 신호 처리 | [42 cuFFT](42-cufft-frequency-domain-dsp.md) | C2C/R2C/C2R, normalization, sampling, convolution, FFT plans |
+| 희소 행렬 | [43 cuSPARSE and cuSPARSELt](43-cusparse-structured-sparsity.md) | CSR, SpMV, 2:4 structure, pruning vs numerical error |
+| 수치해석 | [44 cuSOLVER and cuDSS](44-cusolver-cudss-linear-solvers.md) | linear systems, conditioning, factorization, fill-in, iterative refinement |
+| 그래프 | [45 cuGraph](45-cugraph-graph-analytics.md) | BFS, PageRank, CSR, ID mapping, traversal and convergence |
+| 병렬 알고리즘 | [46 CCCL, Thrust and CUB](46-cccl-thrust-cub-parallel-primitives.md) | prefix scan, reduction, compaction, reproducibility |
+| GPU 신뢰성 | [47 GPU Memory RAS](47-gpu-memory-ras-ecc-repair.md) | ECC, containment, page offlining, row remap, Blackwell channel/L2 repair |
+| 인터페이스 | [48 GPUDirect RDMA](48-gpudirect-rdma-dmabuf-pcie.md) | PCIe, DMA-BUF, direct/staging paths, visibility and lifetime |
+| 그래픽스 | [49 CUDA–Vulkan interoperability](49-cuda-vulkan-external-resource-interop.md) | external resources, semaphore, frame handoff, layout |
+| 텐서 계산 | [50 cuTENSOR and cuTENSORMp](50-cutensor-tensor-contraction.md) | modes, extents, strides, contraction order, plan cache |
+
+### 독립 CPU reference 실험 — 24/24 PASS
+
+[numerical_reference.py](numerical_reference.py) · [NUMERICAL_REFERENCE_RUN_LOG.txt](NUMERICAL_REFERENCE_RUN_LOG.txt).
+
+2026-12-29 Python 3.13.5 표준 라이브러리에서 실제 실행한 결과이다.
+- Git blob SHA: 09341d48cd1a36f39424c4c223ff578348dc2a96
+- SHA-256: 98a57f779184407f926c5ff15c8f5e94ba7df786349abfe445ecdb9a02e049e5
+- GitHub 업로드 코드의 Git blob hash와 실행 파일이 일치함을 확인했다.
+
+~~~bash
+python3 numerical_reference.py
+~~~
+
+| CPU 참조 모델 | 실제 실행 결과 |
+|---|---|
+| padded column-major GEMV | [17,39] |
+| normalized DFT round-trip | maximum absolute error 1.137e−15 |
+| CSR SpMV (empty row 포함) | [11,0,8] |
+| 2:4 group check | valid=True, invalid=False |
+| 2×2 linear system | x=[1/11,7/11], residual∞=0 |
+| BFS | {0:0,1:1,2:1,3:2,4:None} |
+| PageRank, dangling node | {0:0.350877,1:0.649123} |
+| exclusive scan / compaction | [0,1,1,2] / [4,8] |
+| 교육용 extended Hamming(8,4) | 592 cases: 16 clean + 128 single + 448 double |
+| 가상 1 GB @ 400 Gb/s, 80% payload efficiency | 25 ms |
+| 추상 graphics/CUDA ownership handoff | graphics → cuda → graphics |
+| tensor offset | index [1,2,3], extents [2,3,4], strides [1,2,6] → 23 |
+
+실제 NVIDIA SDK, GPU, NIC, graphics API, ECC hardware 및 상용 장비는 NOT_RUN이다. 이 CPU model은 production implementation 또는 특정 GPU의 bit-exact emulator가 아니다. 작은 deterministic reference의 정상/선택된 잘못된 입력을 검증한다. 실제 API의 shape/dtype/version, full validation 및 performance는 별도 실물 검증이 필요하다.
+
+### 새롭게 확인한 기술적 구분
+
+- NVIDIA GPU Memory Error Management 문서의 RAS repair는 select Blackwell products의 spare DRAM channel/L2 slice replacement 기능이다. Xid 160은 repair 표시와 관련되며 실제 적용/후속 조치는 product 및 event context에 따라 공식 정책을 확인한다.
+- cuSPARSE는 일부 duplicate index 조건에서 correctness를 보장하지 않으므로 sparse input canonicalization과 reference 비교가 중요하다.
+- cuFFT 13.5 공개 guide의 minimum SM75(CUDA 13.0부터) 조건은 과거 GPU 및 toolkit support와 분리한다.
+- CCCL unstable 문서의 scan/reduction determinism 조건을 전체 release의 동일 계약으로 확대 해석하지 않는다.
+- cuTENSORMp는 공식 user guide의 beta 범위로 분류한다.
+
 ## 기술 발표의 evidence ledger
 
 | 시점 | 사건 | 공개 자료에서 확인한 단계 |
