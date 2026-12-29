@@ -1,0 +1,429 @@
+{
+  "scope": "Independent illustrative arithmetic only; no hardware, vendor product measurements, IEDM simulator reproduction or qualification.",
+  "assumptions": [
+    "HBM4E 2048-bit interface assumed from HBM4; 16 Gb/s is a reference rate, not exact measured max.",
+    "All yield, energy, thermal, PDN, compute and transfer values not cited as disclosures are hypothetical.",
+    "Decimal GB/TB and binary GiB explicitly separated.",
+    "Zero-error confidence bound assumes independent checked bits or Poisson approximation."
+  ],
+  "results": {
+    "bwScenarios": [
+      {
+        "name": "HBM3E illustration",
+        "width_bits": 1024,
+        "pin_Gbps": 9.6,
+        "peak_TBps": 1.2288,
+        "UI_ps": 104.16666666666667
+      },
+      {
+        "name": "HBM4 illustration",
+        "width_bits": 2048,
+        "pin_Gbps": 10,
+        "peak_TBps": 2.56,
+        "UI_ps": 100
+      },
+      {
+        "name": "HBM4E illustration",
+        "width_bits": 2048,
+        "pin_Gbps": 16,
+        "peak_TBps": 4.096,
+        "UI_ps": 62.5
+      }
+    ],
+    "configs": [
+      {
+        "layers": 8,
+        "capacity_per_cube_GB": 32,
+        "eight_cubes_GB": 256,
+        "peak_per_cube_TBps": 4.096,
+        "eight_cubes_TBps": 32.768
+      },
+      {
+        "layers": 12,
+        "capacity_per_cube_GB": 48,
+        "eight_cubes_GB": 384,
+        "peak_per_cube_TBps": 4.096,
+        "eight_cubes_TBps": 32.768
+      }
+    ],
+    "y": [
+      {
+        "layers": 8,
+        "illustrative_yield": 0.8010574073867753,
+        "capacity_GB": 32
+      },
+      {
+        "layers": 12,
+        "illustrative_yield": 0.7242029114715022,
+        "capacity_GB": 48
+      },
+      {
+        "layers": 16,
+        "illustrative_yield": 0.6547219364648732,
+        "capacity_GB": 64
+      }
+    ],
+    "thermal": {
+      "matrix_K_per_W": [
+        [
+          2,
+          0.5
+        ],
+        [
+          0.5,
+          3
+        ]
+      ],
+      "power_W": [
+        10,
+        20
+      ],
+      "rise_K": [
+        30,
+        65
+      ]
+    },
+    "bwSweep": [
+      {
+        "eta": 0.5,
+        "TBps": 2.048
+      },
+      {
+        "eta": 0.6,
+        "TBps": 2.4576
+      },
+      {
+        "eta": 0.7,
+        "TBps": 2.8672
+      },
+      {
+        "eta": 0.8,
+        "TBps": 3.2768
+      },
+      {
+        "eta": 0.9,
+        "TBps": 3.6864000000000003
+      },
+      {
+        "eta": 1,
+        "TBps": 4.096
+      }
+    ],
+    "efficiency": {
+      "throughput_per_W_ratio": 1.2,
+      "energy_per_bit_ratio": 0.8333333333333334,
+      "power_at_1p6_throughput_ratio": 1.3333333333333335
+    },
+    "llm": {
+      "KV_bytes_per_token": 327680,
+      "KV_GiB_per_sequence": 2.5,
+      "KV_GiB_batch32": 80,
+      "weights_70B_BF16_GB": 140,
+      "offload_ms_at_64GBps": 41.94304,
+      "ridge_peak_FLOP_per_B": 30.517578125,
+      "ridge_sustained_FLOP_per_B": 43.59654017857143
+    },
+    "timing": {
+      "UI_ps": 62.5,
+      "assumed_penalties_ps": [
+        12,
+        8,
+        7,
+        10,
+        9
+      ],
+      "residual_ps": 16.5
+    },
+    "pdn": {
+      "target_milliohm": 6
+    },
+    "statistics": {
+      "zero_error_bits_for_95_upper_1e_12": 2995732273554,
+      "upper_95_for_3e12_bits": 9.98577424517997e-13
+    },
+    "device_stco": {
+      "silicon_charge_sharing_ns": 0.9,
+      "AOS_DRAM_ns": 1.728,
+      "AOS_FeRAM_ns": 2.043
+    },
+    "energy": {
+      "one_TB_at_10pJ_bit_J": 80,
+      "one_TB_at_1pJ_bit_J": 8
+    },
+    "nand": {
+      "QLC_states": 16,
+      "PLC_states": 32
+    }
+  },
+  "tests": [
+    {
+      "name": "HBM3E peak",
+      "actual": 1.2288,
+      "expected": 1.2288,
+      "pass": true
+    },
+    {
+      "name": "HBM4 example peak",
+      "actual": 2.56,
+      "expected": 2.56,
+      "pass": true
+    },
+    {
+      "name": "HBM4E example peak",
+      "actual": 4.096,
+      "expected": 4.096,
+      "pass": true
+    },
+    {
+      "name": "HBM4 standard example peak",
+      "actual": 2.048,
+      "expected": 2.048,
+      "pass": true
+    },
+    {
+      "name": "8-high 32Gb capacity",
+      "actual": 32,
+      "expected": 32,
+      "pass": true
+    },
+    {
+      "name": "12-high 32Gb capacity",
+      "actual": 48,
+      "expected": 48,
+      "pass": true
+    },
+    {
+      "name": "16-high 32Gb capacity",
+      "actual": 64,
+      "expected": 64,
+      "pass": true
+    },
+    {
+      "name": "8-high 24Gb capacity",
+      "actual": 24,
+      "expected": 24,
+      "pass": true
+    },
+    {
+      "name": "12-high 24Gb capacity",
+      "actual": 36,
+      "expected": 36,
+      "pass": true
+    },
+    {
+      "name": "8-cube BW",
+      "actual": 32.768,
+      "expected": 32.768,
+      "pass": true
+    },
+    {
+      "name": "8-cube 8-high capacity",
+      "actual": 256,
+      "expected": 256,
+      "pass": true
+    },
+    {
+      "name": "8-cube 12-high capacity",
+      "actual": 384,
+      "expected": 384,
+      "pass": true
+    },
+    {
+      "name": "equal bus speed equal BW for 8/12",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "70 percent efficiency",
+      "actual": 2.8672,
+      "expected": 2.8672,
+      "pass": true
+    },
+    {
+      "name": "16Gbps UI",
+      "actual": 62.5,
+      "expected": 62.5,
+      "pass": true
+    },
+    {
+      "name": "10Gbps UI",
+      "actual": 100,
+      "expected": 100,
+      "pass": true
+    },
+    {
+      "name": "illustrative residual",
+      "actual": 16.5,
+      "expected": 16.5,
+      "pass": true
+    },
+    {
+      "name": "Amdahl at p=0",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "Amdahl at p=1",
+      "actual": 1.6,
+      "expected": 1.6,
+      "pass": true
+    },
+    {
+      "name": "Amdahl at p=.7",
+      "actual": 1.3559322033898304,
+      "expected": 1.3559322033898304,
+      "pass": true
+    },
+    {
+      "name": "energy ratio",
+      "actual": 0.8333333333333334,
+      "expected": 0.8333333333333334,
+      "pass": true
+    },
+    {
+      "name": "power ratio",
+      "actual": 1.3333333333333335,
+      "expected": 1.3333333333333333,
+      "pass": true
+    },
+    {
+      "name": "perfect yield limit",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "monotone yield",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "zero die yield",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "KV per token",
+      "actual": 327680,
+      "expected": 327680,
+      "pass": true
+    },
+    {
+      "name": "KV sequence GiB",
+      "actual": 2.5,
+      "expected": 2.5,
+      "pass": true
+    },
+    {
+      "name": "KV batch32",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "name": "KV zero tokens",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "offload ms",
+      "actual": 41.94304,
+      "expected": 41.94304,
+      "pass": true
+    },
+    {
+      "name": "4KB transfer ns",
+      "actual": 64.00000000000001,
+      "expected": 64,
+      "pass": true
+    },
+    {
+      "name": "peak ridge",
+      "actual": 30.517578125,
+      "expected": 30.517578125,
+      "pass": true
+    },
+    {
+      "name": "sustained ridge",
+      "actual": 43.59654017857143,
+      "expected": 43.59654017857143,
+      "pass": true
+    },
+    {
+      "name": "thermal first rise",
+      "actual": 30,
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "name": "thermal second rise",
+      "actual": 65,
+      "expected": 65,
+      "pass": true
+    },
+    {
+      "name": "PDN target mOhm",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "name": "zero errors confidence threshold",
+      "actual": 2995732273553.9907,
+      "expected": 2995732273553.991,
+      "pass": true
+    },
+    {
+      "name": "95% upper BER below target at 3e12 bits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "AOS DRAM tcs",
+      "actual": 1.728,
+      "expected": 1.728,
+      "pass": true
+    },
+    {
+      "name": "AOS FeRAM tcs",
+      "actual": 2.043,
+      "expected": 2.043,
+      "pass": true
+    },
+    {
+      "name": "1TB 10pJ energy",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "name": "1TB 1pJ energy",
+      "actual": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "name": "QLC state count",
+      "actual": 16,
+      "expected": 16,
+      "pass": true
+    },
+    {
+      "name": "PLC state count",
+      "actual": 32,
+      "expected": 32,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 44,
+    "passed": 44,
+    "failed": 0
+  }
+}
