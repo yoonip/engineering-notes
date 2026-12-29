@@ -1,0 +1,716 @@
+{
+  "schema": "tesla-reliability-perception-lab-v1",
+  "date": "2026-12-29",
+  "status": "synthetic local models only; no Tesla product validation",
+  "limitations": [
+    "Historical HW3 ratings are rounded public disclosures; GEMM is local JS and tile utilization assumes padding, not actual NNA cycles.",
+    "Occupancy uses a small invented grid, not vehicle imagery, neural inference or planning.",
+    "NAND endurance assumes uniform wear and illustrative workload; no actual eMMC life prediction.",
+    "Driver monitoring and crash-rate strata are fictional aggregate counts; no detector or vehicle control is implemented.",
+    "Battery calculations use invented read-only current and OCV sensitivities; not actual BMS algorithms.",
+    "Aerodynamics and noise use hypothetical constant road-load parameters and independent sources; not Tesla measurements."
+  ],
+  "hw3": {
+    "public_historical": {
+      "arrayRows": 96,
+      "arrayCols": 96,
+      "clock_GHz": 2,
+      "arraysPerDie": 2,
+      "localSRAM_MB_per_array": 32,
+      "reportedLPDDR4_peak_GBps": 68,
+      "macs_per_array": 9216,
+      "arithmetic_peak_TOPS_per_array": 36.864,
+      "arithmetic_peak_TOPS_per_die": 73.728
+    },
+    "tiles": [
+      {
+        "M": 48,
+        "N": 48,
+        "K": 64,
+        "padded_M": 96,
+        "padded_N": 96,
+        "useful_MACs": 147456,
+        "ideal_array_slots": 589824,
+        "shape_utilization_pct": 25
+      },
+      {
+        "M": 96,
+        "N": 96,
+        "K": 64,
+        "padded_M": 96,
+        "padded_N": 96,
+        "useful_MACs": 589824,
+        "ideal_array_slots": 589824,
+        "shape_utilization_pct": 100
+      },
+      {
+        "M": 97,
+        "N": 97,
+        "K": 64,
+        "padded_M": 192,
+        "padded_N": 192,
+        "useful_MACs": 602176,
+        "ideal_array_slots": 2359296,
+        "shape_utilization_pct": 25.523546
+      },
+      {
+        "M": 192,
+        "N": 96,
+        "K": 256,
+        "padded_M": 192,
+        "padded_N": 96,
+        "useful_MACs": 4718592,
+        "ideal_array_slots": 4718592,
+        "shape_utilization_pct": 100
+      },
+      {
+        "M": 192,
+        "N": 193,
+        "K": 256,
+        "padded_M": 192,
+        "padded_N": 288,
+        "useful_MACs": 9486336,
+        "ideal_array_slots": 14155776,
+        "shape_utilization_pct": 67.013889
+      },
+      {
+        "M": 256,
+        "N": 256,
+        "K": 512,
+        "padded_M": 288,
+        "padded_N": 288,
+        "useful_MACs": 33554432,
+        "ideal_array_slots": 42467328,
+        "shape_utilization_pct": 79.012346
+      }
+    ],
+    "tileGolden": [
+      {
+        "tile": 4,
+        "outputs": 667,
+        "mismatches": 0
+      },
+      {
+        "tile": 8,
+        "outputs": 667,
+        "mismatches": 0
+      },
+      {
+        "tile": 16,
+        "outputs": 667,
+        "mismatches": 0
+      }
+    ],
+    "overflow": [
+      {
+        "label": "signed_int8_absolute_product",
+        "assumed_signed_accumulator_bits": 30,
+        "max_positive_product": 16384,
+        "conservative_positive_terms_before_overflow": 32767
+      },
+      {
+        "label": "unsigned_int8_max_product",
+        "assumed_signed_accumulator_bits": 30,
+        "max_positive_product": 65025,
+        "conservative_positive_terms_before_overflow": 8256
+      }
+    ]
+  },
+  "perception": {
+    "occupancy": [
+      {
+        "name": "perfect_reference",
+        "total": 400,
+        "tp": 49,
+        "tn": 351,
+        "fp": 0,
+        "fn": 0,
+        "unknown_positive": 0,
+        "unknown_negative": 0,
+        "coverage_pct": 100,
+        "conditional_iou_pct": 100,
+        "all_positive_recall_pct": 100,
+        "conditional_recall_pct": 100
+      },
+      {
+        "name": "one_cell_shift",
+        "total": 400,
+        "tp": 31,
+        "tn": 333,
+        "fp": 18,
+        "fn": 18,
+        "unknown_positive": 0,
+        "unknown_negative": 0,
+        "coverage_pct": 100,
+        "conditional_iou_pct": 46.268657,
+        "all_positive_recall_pct": 63.265306,
+        "conditional_recall_pct": 63.265306
+      },
+      {
+        "name": "declared_unknown_region",
+        "total": 400,
+        "tp": 21,
+        "tn": 299,
+        "fp": 0,
+        "fn": 0,
+        "unknown_positive": 28,
+        "unknown_negative": 52,
+        "coverage_pct": 80,
+        "conditional_iou_pct": 100,
+        "all_positive_recall_pct": 42.857143,
+        "conditional_recall_pct": 100
+      },
+      {
+        "name": "unknown_incorrectly_counted_empty",
+        "total": 400,
+        "tp": 21,
+        "tn": 351,
+        "fp": 0,
+        "fn": 28,
+        "unknown_positive": 0,
+        "unknown_negative": 0,
+        "coverage_pct": 100,
+        "conditional_iou_pct": 42.857143,
+        "all_positive_recall_pct": 42.857143,
+        "conditional_recall_pct": 42.857143
+      }
+    ],
+    "voxels": [
+      {
+        "cube_edge_m": 1,
+        "nx": 80,
+        "ny": 80,
+        "nz": 6,
+        "cells": 38400,
+        "one_scalar_fp16_MB": 0.0768,
+        "sixteen_channels_fp16_MB": 1.2288
+      },
+      {
+        "cube_edge_m": 0.5,
+        "nx": 160,
+        "ny": 160,
+        "nz": 12,
+        "cells": 307200,
+        "one_scalar_fp16_MB": 0.6144,
+        "sixteen_channels_fp16_MB": 9.8304
+      },
+      {
+        "cube_edge_m": 0.25,
+        "nx": 320,
+        "ny": 320,
+        "nz": 24,
+        "cells": 2457600,
+        "one_scalar_fp16_MB": 4.9152,
+        "sixteen_channels_fp16_MB": 78.6432
+      },
+      {
+        "cube_edge_m": 0.2,
+        "nx": 400,
+        "ny": 400,
+        "nz": 30,
+        "cells": 4800000,
+        "one_scalar_fp16_MB": 9.6,
+        "sixteen_channels_fp16_MB": 153.6
+      }
+    ]
+  },
+  "emmc": {
+    "endurance": [
+      {
+        "nominal_GB": 8,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 2,
+        "assumed_write_amplification": 1.5,
+        "ideal_host_write_budget_GB": 12800,
+        "ideal_years": 17.522245
+      },
+      {
+        "nominal_GB": 8,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 2,
+        "assumed_write_amplification": 3,
+        "ideal_host_write_budget_GB": 6400,
+        "ideal_years": 8.761123
+      },
+      {
+        "nominal_GB": 8,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 8,
+        "assumed_write_amplification": 1.5,
+        "ideal_host_write_budget_GB": 12800,
+        "ideal_years": 4.380561
+      },
+      {
+        "nominal_GB": 8,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 8,
+        "assumed_write_amplification": 3,
+        "ideal_host_write_budget_GB": 6400,
+        "ideal_years": 2.190281
+      },
+      {
+        "nominal_GB": 8,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 20,
+        "assumed_write_amplification": 1.5,
+        "ideal_host_write_budget_GB": 12800,
+        "ideal_years": 1.752225
+      },
+      {
+        "nominal_GB": 8,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 20,
+        "assumed_write_amplification": 3,
+        "ideal_host_write_budget_GB": 6400,
+        "ideal_years": 0.876112
+      },
+      {
+        "nominal_GB": 64,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 2,
+        "assumed_write_amplification": 1.5,
+        "ideal_host_write_budget_GB": 102400,
+        "ideal_years": 140.17796
+      },
+      {
+        "nominal_GB": 64,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 2,
+        "assumed_write_amplification": 3,
+        "ideal_host_write_budget_GB": 51200,
+        "ideal_years": 70.08898
+      },
+      {
+        "nominal_GB": 64,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 8,
+        "assumed_write_amplification": 1.5,
+        "ideal_host_write_budget_GB": 102400,
+        "ideal_years": 35.04449
+      },
+      {
+        "nominal_GB": 64,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 8,
+        "assumed_write_amplification": 3,
+        "ideal_host_write_budget_GB": 51200,
+        "ideal_years": 17.522245
+      },
+      {
+        "nominal_GB": 64,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 20,
+        "assumed_write_amplification": 1.5,
+        "ideal_host_write_budget_GB": 102400,
+        "ideal_years": 14.017796
+      },
+      {
+        "nominal_GB": 64,
+        "assumed_PE_cycles": 3000,
+        "assumed_effective_fraction": 0.8,
+        "assumed_host_GB_per_day": 20,
+        "assumed_write_amplification": 3,
+        "ideal_host_write_budget_GB": 51200,
+        "ideal_years": 7.008898
+      }
+    ]
+  },
+  "humanFactors": {
+    "monitoring": [
+      {
+        "name": "fixture_A",
+        "total": 1000,
+        "tp": 180,
+        "fn": 20,
+        "fp": 40,
+        "tn": 760,
+        "unknown_positive": 0,
+        "unknown_negative": 0,
+        "coverage_pct": 100,
+        "conditional_recall_pct": 90,
+        "overall_positive_recall_pct": 90,
+        "false_positive_pct_on_valid_negative": 5,
+        "precision_pct": 81.818182
+      },
+      {
+        "name": "fixture_B",
+        "total": 1000,
+        "tp": 140,
+        "fn": 10,
+        "fp": 25,
+        "tn": 675,
+        "unknown_positive": 50,
+        "unknown_negative": 100,
+        "coverage_pct": 85,
+        "conditional_recall_pct": 93.333333,
+        "overall_positive_recall_pct": 70,
+        "false_positive_pct_on_valid_negative": 3.571429,
+        "precision_pct": 84.848485
+      },
+      {
+        "name": "fixture_C",
+        "total": 1000,
+        "tp": 180,
+        "fn": 20,
+        "fp": 120,
+        "tn": 680,
+        "unknown_positive": 0,
+        "unknown_negative": 0,
+        "coverage_pct": 100,
+        "conditional_recall_pct": 90,
+        "overall_positive_recall_pct": 90,
+        "false_positive_pct_on_valid_negative": 15,
+        "precision_pct": 60
+      }
+    ],
+    "safetyRates": [
+      {
+        "name": "A",
+        "strata": [
+          {
+            "label": "stratum1",
+            "exposure": 900000,
+            "events": 9
+          },
+          {
+            "label": "stratum2",
+            "exposure": 100000,
+            "events": 10
+          }
+        ],
+        "crude_events_per_million": 19,
+        "standardized_events_per_million": 55
+      },
+      {
+        "name": "B",
+        "strata": [
+          {
+            "label": "stratum1",
+            "exposure": 100000,
+            "events": 1
+          },
+          {
+            "label": "stratum2",
+            "exposure": 900000,
+            "events": 90
+          }
+        ],
+        "crude_events_per_million": 91,
+        "standardized_events_per_million": 55
+      }
+    ]
+  },
+  "bms": {
+    "battery": [
+      {
+        "assumed_capacity_Ah": 60,
+        "current_sensor_bias_A": 0,
+        "duration_s": 3600,
+        "reference_soc_pct": 65,
+        "estimated_soc_pct": 65,
+        "error_percentage_points": 0
+      },
+      {
+        "assumed_capacity_Ah": 60,
+        "current_sensor_bias_A": 0.1,
+        "duration_s": 3600,
+        "reference_soc_pct": 65,
+        "estimated_soc_pct": 64.833333,
+        "error_percentage_points": -0.166667
+      },
+      {
+        "assumed_capacity_Ah": 60,
+        "current_sensor_bias_A": 0.5,
+        "duration_s": 3600,
+        "reference_soc_pct": 65,
+        "estimated_soc_pct": 64.166667,
+        "error_percentage_points": -0.833333
+      }
+    ],
+    "slopes": [
+      {
+        "assumed_OCV_slope_V_per_SOC_fraction": 0.05,
+        "assumed_voltage_error_mV": 2,
+        "linearized_soc_uncertainty_percentage_points": 4
+      },
+      {
+        "assumed_OCV_slope_V_per_SOC_fraction": 0.05,
+        "assumed_voltage_error_mV": 5,
+        "linearized_soc_uncertainty_percentage_points": 10
+      },
+      {
+        "assumed_OCV_slope_V_per_SOC_fraction": 0.05,
+        "assumed_voltage_error_mV": 10,
+        "linearized_soc_uncertainty_percentage_points": 20
+      },
+      {
+        "assumed_OCV_slope_V_per_SOC_fraction": 0.2,
+        "assumed_voltage_error_mV": 2,
+        "linearized_soc_uncertainty_percentage_points": 1
+      },
+      {
+        "assumed_OCV_slope_V_per_SOC_fraction": 0.2,
+        "assumed_voltage_error_mV": 5,
+        "linearized_soc_uncertainty_percentage_points": 2.5
+      },
+      {
+        "assumed_OCV_slope_V_per_SOC_fraction": 0.2,
+        "assumed_voltage_error_mV": 10,
+        "linearized_soc_uncertainty_percentage_points": 5
+      },
+      {
+        "assumed_OCV_slope_V_per_SOC_fraction": 1,
+        "assumed_voltage_error_mV": 2,
+        "linearized_soc_uncertainty_percentage_points": 0.2
+      },
+      {
+        "assumed_OCV_slope_V_per_SOC_fraction": 1,
+        "assumed_voltage_error_mV": 5,
+        "linearized_soc_uncertainty_percentage_points": 0.5
+      },
+      {
+        "assumed_OCV_slope_V_per_SOC_fraction": 1,
+        "assumed_voltage_error_mV": 10,
+        "linearized_soc_uncertainty_percentage_points": 1
+      }
+    ],
+    "capacity": [
+      {
+        "true_capacity_Ah": 60,
+        "true_soc_span": 0.2,
+        "observed_charge_Ah": 12,
+        "assumed_span_error_abs": 0.02,
+        "estimated_min_Ah": 54.545455,
+        "estimated_max_Ah": 66.666667
+      },
+      {
+        "true_capacity_Ah": 60,
+        "true_soc_span": 0.5,
+        "observed_charge_Ah": 30,
+        "assumed_span_error_abs": 0.02,
+        "estimated_min_Ah": 57.692308,
+        "estimated_max_Ah": 62.5
+      },
+      {
+        "true_capacity_Ah": 60,
+        "true_soc_span": 0.8,
+        "observed_charge_Ah": 48,
+        "assumed_span_error_abs": 0.02,
+        "estimated_min_Ah": 58.536585,
+        "estimated_max_Ah": 61.538462
+      }
+    ]
+  },
+  "aero": {
+    "aero": [
+      {
+        "speed_kmh": 40,
+        "CdA_m2": 0.5,
+        "aero_force_N": 37.808642,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 2.381426,
+        "battery_kW_assumption": 3.346029,
+        "Wh_per_km": 83.650723
+      },
+      {
+        "speed_kmh": 40,
+        "CdA_m2": 0.475,
+        "aero_force_N": 35.91821,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 2.360421,
+        "battery_kW_assumption": 3.32269,
+        "Wh_per_km": 83.067256
+      },
+      {
+        "speed_kmh": 60,
+        "CdA_m2": 0.5,
+        "aero_force_N": 85.069444,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 4.359819,
+        "battery_kW_assumption": 5.544243,
+        "Wh_per_km": 92.404057
+      },
+      {
+        "speed_kmh": 60,
+        "CdA_m2": 0.475,
+        "aero_force_N": 80.815972,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 4.288928,
+        "battery_kW_assumption": 5.465475,
+        "Wh_per_km": 91.091257
+      },
+      {
+        "speed_kmh": 80,
+        "CdA_m2": 0.5,
+        "aero_force_N": 151.234568,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 7.283428,
+        "battery_kW_assumption": 8.792698,
+        "Wh_per_km": 109.908725
+      },
+      {
+        "speed_kmh": 80,
+        "CdA_m2": 0.475,
+        "aero_force_N": 143.67284,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 7.11539,
+        "battery_kW_assumption": 8.605989,
+        "Wh_per_km": 107.574858
+      },
+      {
+        "speed_kmh": 100,
+        "CdA_m2": 0.5,
+        "aero_force_N": 236.304012,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 11.467325,
+        "battery_kW_assumption": 13.441473,
+        "Wh_per_km": 134.414726
+      },
+      {
+        "speed_kmh": 100,
+        "CdA_m2": 0.475,
+        "aero_force_N": 224.488812,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 11.139125,
+        "battery_kW_assumption": 13.076806,
+        "Wh_per_km": 130.768059
+      },
+      {
+        "speed_kmh": 120,
+        "CdA_m2": 0.5,
+        "aero_force_N": 340.277778,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 17.226583,
+        "battery_kW_assumption": 19.840647,
+        "Wh_per_km": 165.338728
+      },
+      {
+        "speed_kmh": 120,
+        "CdA_m2": 0.475,
+        "aero_force_N": 323.263889,
+        "rolling_force_N": 176.5197,
+        "mechanical_kW": 16.659453,
+        "battery_kW_assumption": 19.210503,
+        "Wh_per_km": 160.087527
+      }
+    ],
+    "noise": [
+      {
+        "independent_source1_dB": 60,
+        "independent_source2_dB": 60,
+        "combined_dB": 63.0103
+      },
+      {
+        "independent_source1_dB": 65,
+        "independent_source2_dB": 65,
+        "combined_dB": 68.0103
+      },
+      {
+        "independent_source1_dB": 65,
+        "independent_source2_dB": 60,
+        "combined_dB": 66.19331
+      },
+      {
+        "independent_source1_dB": 70,
+        "independent_source2_dB": 60,
+        "combined_dB": 70.413927
+      },
+      {
+        "independent_source1_dB": 70,
+        "independent_source2_dB": 55,
+        "combined_dB": 70.135209
+      }
+    ]
+  },
+  "tests": {
+    "count": 74,
+    "passed": 74,
+    "labels": [
+      "historical HW3 array count",
+      "2 ops/MAC peak arithmetic, differs from rounded reported 72",
+      "tile occupancy bound 48/48/64",
+      "tile occupancy bound 96/96/64",
+      "tile occupancy bound 97/97/64",
+      "tile occupancy bound 192/96/256",
+      "tile occupancy bound 192/193/256",
+      "tile occupancy bound 256/256/512",
+      "alignment and tail tile example",
+      "local integer GEMM golden tile 4",
+      "local integer GEMM golden tile 8",
+      "local integer GEMM golden tile 16",
+      "hypothetical accumulator bound signed_int8_absolute_product",
+      "hypothetical accumulator bound unsigned_int8_max_product",
+      "occupancy accounting perfect_reference",
+      "occupancy accounting one_cell_shift",
+      "occupancy accounting declared_unknown_region",
+      "occupancy accounting unknown_incorrectly_counted_empty",
+      "unknown can inflate conditional recall",
+      "unknown handling does not create true positives",
+      "voxel accounting 1",
+      "voxel accounting 0.5",
+      "voxel accounting 0.25",
+      "voxel accounting 0.2",
+      "NAND modeled physical write budget 8/2/1.5",
+      "NAND modeled physical write budget 8/2/3",
+      "NAND modeled physical write budget 8/8/1.5",
+      "NAND modeled physical write budget 8/8/3",
+      "NAND modeled physical write budget 8/20/1.5",
+      "NAND modeled physical write budget 8/20/3",
+      "NAND modeled physical write budget 64/2/1.5",
+      "NAND modeled physical write budget 64/2/3",
+      "NAND modeled physical write budget 64/8/1.5",
+      "NAND modeled physical write budget 64/8/3",
+      "NAND modeled physical write budget 64/20/1.5",
+      "NAND modeled physical write budget 64/20/3",
+      "same hypothetical NAND parameters capacity scaling",
+      "monitoring fixture denominator fixture_A",
+      "monitoring fixture denominator fixture_B",
+      "monitoring fixture denominator fixture_C",
+      "availability reverses conditional ranking",
+      "exposure mix counterexample",
+      "coulomb bias integral 0",
+      "coulomb bias integral 0.1",
+      "coulomb bias integral 0.5",
+      "OCV sensitivity 0.05/2",
+      "OCV sensitivity 0.05/5",
+      "OCV sensitivity 0.05/10",
+      "OCV sensitivity 0.2/2",
+      "OCV sensitivity 0.2/5",
+      "OCV sensitivity 0.2/10",
+      "OCV sensitivity 1/2",
+      "OCV sensitivity 1/5",
+      "OCV sensitivity 1/10",
+      "capacity estimate interval 0.2",
+      "capacity estimate interval 0.5",
+      "capacity estimate interval 0.8",
+      "aero energy accounting 40/0.5",
+      "aero energy accounting 40/0.475",
+      "aero energy accounting 60/0.5",
+      "aero energy accounting 60/0.475",
+      "aero energy accounting 80/0.5",
+      "aero energy accounting 80/0.475",
+      "aero energy accounting 100/0.5",
+      "aero energy accounting 100/0.475",
+      "aero energy accounting 120/0.5",
+      "aero energy accounting 120/0.475",
+      "drag increases with speed",
+      "incoherent noise sum 60/60",
+      "incoherent noise sum 65/65",
+      "incoherent noise sum 65/60",
+      "incoherent noise sum 70/60",
+      "incoherent noise sum 70/55",
+      "equal independent source sum"
+    ]
+  }
+}
