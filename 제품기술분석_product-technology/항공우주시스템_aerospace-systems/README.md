@@ -17,6 +17,8 @@
 | [산업용 통신 서비스 품질 실습](spacex-industrial-service-quality-lab.mjs) | 공개 설치 대수·가상 가용성·시간 구간·결측 검증 | V8 자체 시험 31 PASS; 실제 SLA 판정 아님 |
 | [SpaceX Starfall·우주 제조와 민간 과학](스페이스X스타폴과우주제조_spacex-starfall-microgravity-research.md) | Starfall·COSMOS·BentoBox·Varda·ZBLAN·Fram2·SOMA·Haven-1·과학 데이터 | 41장 독립 리뷰, 2026-12-28 |
 | [연구 데이터와 재료 품질 실습](spacex-research-evidence-lab.mjs) | 가상 쌍 비교·독립 표본·수율·결측·광학 손실 | V8 자체 시험 28 PASS; 실제 우주 또는 의료 연구 아님 |
+| [SpaceX 실리콘 검증·OS·시험 자동화·제조 소프트웨어](스페이스X실리콘검증과시험자동화_spacex-silicon-validation-test-infrastructure.md) | ASIC validation·Linux·U-Boot·Buildroot·계측·HIL·SMT·MES·IPC-CFX | 39장 독립 기술 리뷰, 2026-12-29 |
+| [오프라인 검증 증거 및 제조 기록 실습](spacex-test-evidence-lab.mjs) | 가상 측정 불확실성·검증 커버리지·중복/충돌·OEE | V8 자체 시험 35 PASS; 실제 회사 장비 검증 아님 |
 | [항공 터보팬](항공터보팬의추력과정비_turbofan-engines.md) | 운동량 추력, 바이패스 유동, 팬과 터빈의 회전수 | LEAP·PW1100G, 인증·인도·정비 지시, 수소·전기 추진 |
 
 각 글에 원자료 링크, 기초 용어, 자체 계산과 확인 문제 세 개를 넣었습니다. SpaceX 등 제조사의 제품·임무 설명과 NASA 자료, DLR의 독립 분석, 대학 연구진의 망 측정, 전문 해설·직접 인터뷰의 역할을 구분합니다. 영상을 모두 시청하거나 실물을 시험한 것처럼 쓰지 않았으며 확인한 자료 형태를 본문에 밝힙니다.
