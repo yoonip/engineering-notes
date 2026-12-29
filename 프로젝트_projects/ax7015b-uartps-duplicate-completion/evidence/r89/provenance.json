@@ -1,0 +1,11 @@
+{
+  "vendor_tag": "xilinx_v2025.2",
+  "driver": "UARTPS 3.17",
+  "vendor_source": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c",
+  "vendor_sha256": "53faf73a8e57ad865268edf7bbc00b13d9d34afe1e240a39cf15677f6af8578a",
+  "functional_diff_sha256": "0889168850c3755968ed2cdb323c1722f2567d1743b13bdeb5d61451745b7eab",
+  "candidate_source_sha256": "36e67e9bcb0e9fd0d0d888d3a6514fe7f5d72044a9f99308de89f8b60bf0d8a2",
+  "change": "Retain v3 same-IRQ suppression; RemainingBytes==0 entry returns in receive-data/timeout helpers.",
+  "aliases": "Guarded_* names for side-by-side linking are excluded from the functional diff.",
+  "scope": "Ten physical internal-loopback trials. Candidate, not vendor-approved patch. No executable or launcher."
+}

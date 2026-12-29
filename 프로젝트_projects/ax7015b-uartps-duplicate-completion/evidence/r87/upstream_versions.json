@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-29 KST",
+  "scope": "Xilinx/embeddedsw public search, no state filter, max 100 results per issue/PR query, selected issue comments. SHA is git blob unless explicitly a commit.",
+  "sources_7_git_hash_object_no_filters_R86_vitis": [
+    {
+      "file": "xuartps_intr.c",
+      "blob": "1f371435ea4fe8d2ba0996b36322b85727c98bb8",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c"
+    },
+    {
+      "file": "xuartps_intr_example.c",
+      "blob": "b4f3a083f3abf234d38a5ee14e113f38a297260b",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/examples/xuartps_intr_example.c"
+    },
+    {
+      "file": "xuartps.h",
+      "blob": "89ed5fd50f7a0d53f147b5c2678eeda90e5d9312",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps.h"
+    },
+    {
+      "file": "xuartps.c",
+      "blob": "a5ec87703fe8acddc2cfcc896251755ef6381439",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps.c"
+    },
+    {
+      "file": "xuartps_hw.h",
+      "blob": "3cab6402116eeb0ab3dec39077f0e297ee3115f6",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps_hw.h"
+    },
+    {
+      "file": "xuartps_options.c",
+      "blob": "9cf2da63b5c37783ba1d6d0e290385e774c5e34f",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps_options.c"
+    },
+    {
+      "file": "xuartps_selftest.c",
+      "blob": "b1913d16104e445470732b0f60e04b802f034e7d",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps_selftest.c"
+    }
+  ],
+  "source_refs": [
+    {
+      "ref": "xilinx_v2025.2",
+      "file": "xuartps_intr.c",
+      "blob": "1f371435ea4fe8d2ba0996b36322b85727c98bb8",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c",
+      "lex_tokens": 872,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xilinx_v2025.2",
+      "file": "xuartps_intr_example.c",
+      "blob": "b4f3a083f3abf234d38a5ee14e113f38a297260b",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2025.2/XilinxProcessorIPLib/drivers/uartps/examples/xuartps_intr_example.c",
+      "lex_tokens": 1015,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xlnx_rel_v2025.2",
+      "file": "xuartps_intr.c",
+      "blob": "1f371435ea4fe8d2ba0996b36322b85727c98bb8",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xlnx_rel_v2025.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c",
+      "lex_tokens": 872,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xlnx_rel_v2025.2",
+      "file": "xuartps_intr_example.c",
+      "blob": "b4f3a083f3abf234d38a5ee14e113f38a297260b",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xlnx_rel_v2025.2/XilinxProcessorIPLib/drivers/uartps/examples/xuartps_intr_example.c",
+      "lex_tokens": 1015,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xilinx_v2026.1",
+      "file": "xuartps_intr.c",
+      "blob": "1f371435ea4fe8d2ba0996b36322b85727c98bb8",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2026.1/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c",
+      "lex_tokens": 872,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xilinx_v2026.1",
+      "file": "xuartps_intr_example.c",
+      "blob": "27a1bdb8b64853333c85318409d5fc81ddb49ce2",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2026.1/XilinxProcessorIPLib/drivers/uartps/examples/xuartps_intr_example.c",
+      "lex_tokens": 1015,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xlnx_rel_v2026.1",
+      "file": "xuartps_intr.c",
+      "blob": "1f371435ea4fe8d2ba0996b36322b85727c98bb8",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xlnx_rel_v2026.1/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c",
+      "lex_tokens": 872,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xlnx_rel_v2026.1",
+      "file": "xuartps_intr_example.c",
+      "blob": "27a1bdb8b64853333c85318409d5fc81ddb49ce2",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xlnx_rel_v2026.1/XilinxProcessorIPLib/drivers/uartps/examples/xuartps_intr_example.c",
+      "lex_tokens": 1015,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xilinx_v2026.2",
+      "file": "xuartps_intr.c",
+      "blob": "6fb260374d5b5dcb8f64277c0537917972e02ff6",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2026.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c",
+      "lex_tokens": 872,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xilinx_v2026.2",
+      "file": "xuartps_intr_example.c",
+      "blob": "59396b8f20208c06534461730e443d8ad57d5e63",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xilinx_v2026.2/XilinxProcessorIPLib/drivers/uartps/examples/xuartps_intr_example.c",
+      "lex_tokens": 1015,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xlnx_rel_v2026.2",
+      "file": "xuartps_intr.c",
+      "blob": "6fb260374d5b5dcb8f64277c0537917972e02ff6",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xlnx_rel_v2026.2/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c",
+      "lex_tokens": 872,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "xlnx_rel_v2026.2",
+      "file": "xuartps_intr_example.c",
+      "blob": "59396b8f20208c06534461730e443d8ad57d5e63",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/xlnx_rel_v2026.2/XilinxProcessorIPLib/drivers/uartps/examples/xuartps_intr_example.c",
+      "lex_tokens": 1015,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "master",
+      "file": "xuartps_intr.c",
+      "blob": "6fb260374d5b5dcb8f64277c0537917972e02ff6",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/master/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c",
+      "lex_tokens": 872,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "master",
+      "file": "xuartps_intr_example.c",
+      "blob": "59396b8f20208c06534461730e443d8ad57d5e63",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/master/XilinxProcessorIPLib/drivers/uartps/examples/xuartps_intr_example.c",
+      "lex_tokens": 1015,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "5aebf0defbccabe8ba3b46ed937a045a7059decb",
+      "file": "xuartps_intr.c",
+      "blob": "6fb260374d5b5dcb8f64277c0537917972e02ff6",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/5aebf0defbccabe8ba3b46ed937a045a7059decb/XilinxProcessorIPLib/drivers/uartps/src/xuartps_intr.c",
+      "lex_tokens": 872,
+      "lex_matches_2025_2": true
+    },
+    {
+      "ref": "5aebf0defbccabe8ba3b46ed937a045a7059decb",
+      "file": "xuartps_intr_example.c",
+      "blob": "59396b8f20208c06534461730e443d8ad57d5e63",
+      "url": "https://github.com/Xilinx/embeddedsw/blob/5aebf0defbccabe8ba3b46ed937a045a7059decb/XilinxProcessorIPLib/drivers/uartps/examples/xuartps_intr_example.c",
+      "lex_tokens": 1015,
+      "lex_matches_2025_2": true
+    }
+  ],
+  "unique_commit_count": 64,
+  "amd_web_terms": [
+    "site:adaptivesupport.amd.com \"XUARTPS_EVENT_RECV_DATA\" twice interrupt callback receive timeout duplicate zynq",
+    "site:adaptivesupport.amd.com \"XUartPs\" \"twice\" timeout trigger",
+    "site:adaptivesupport.amd.com \"ReceiveTimeoutHandler\" \"XUartPs\"",
+    "site:adaptivesupport.amd.com \"xuartps_intr.c\" twice timeout interrupt",
+    "site:amd.com XUartPs duplicate receive data interrupt timeout trigger repeated callback"
+  ],
+  "limits": "Not all commits, private AMD support tickets, unindexed or differently worded reports. Token comparison excludes compilation and execution."
+}

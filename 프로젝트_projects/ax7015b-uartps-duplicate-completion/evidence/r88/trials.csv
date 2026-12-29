@@ -1,0 +1,7 @@
+trial,handler,rearm,B_remaining_delivery,A_completion_count,B_completion_count,B_data_match,B_remaining,guards_match,event_sequence,raw_sha256
+1,stock,inside_A_completion_callback,two_together,1,2,1,0,1,IRQ1:R1:DATA(8); IRQ1:R2:TOUT(2); IRQ2:R2:DATA(4); IRQ3:R2:DATA(4),01294ef2d79a88b1ab6baf890db2f10bfd90c0ec0dde9dd91522d51d4117ac58
+2,candidate_v3,inside_A_completion_callback,two_together,1,2,1,0,1,IRQ1:R1:DATA(8); IRQ2:R2:DATA(4); IRQ3:R2:DATA(4),45f76cdf04bf02c4ad1b6d51e16fc056f7ee8023e8b9c0d51c4da676a9703e9d
+3,stock,after_GIC_handler_before_IRQ_return,two_together,2,2,1,0,1,IRQ1:R1:DATA(8); IRQ1:R1:DATA(8); IRQ2:R2:DATA(4); IRQ3:R2:DATA(4),93d2093a575bbd62d85dfd412a43bbd6ecb055a2a6f4cf4f83f3e90693ccca86
+4,candidate_v3,after_GIC_handler_before_IRQ_return,two_together,1,2,1,0,1,IRQ1:R1:DATA(8); IRQ2:R2:DATA(4); IRQ3:R2:DATA(4),e88e9a084b8e568f9032431f56b6557c5ff86e8d1b12d38c972f4e062c495088
+5,stock,inside_A_completion_callback,one_then_one,1,1,1,0,1,IRQ1:R1:DATA(8); IRQ1:R2:TOUT(2); IRQ2:R2:TOUT(3); IRQ3:R2:DATA(4),19c17577f78e09935d89ec6338ae7d1beb3caec38032785b0daeda1aa32c7987
+6,candidate_v3,inside_A_completion_callback,one_then_one,1,1,1,0,1,IRQ1:R1:DATA(8); IRQ2:R2:TOUT(3); IRQ3:R2:DATA(4),dad3bd9409d1764ba32b9f7901a80be0144a432f80dca1921f9c378808cb18b9

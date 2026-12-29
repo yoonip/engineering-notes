@@ -1,0 +1,10 @@
+--- xuartps_intr_example.c
++++ bounded_example.inc
+@@ -321,6 +321,7 @@
+ 	 * up in this loop if the interrupts are not working correctly.
+ 	 */
+ 	while (1) {
++		if (interrupted()) return WAIT_LIMIT; /* AX7015B measurement guard */
+ 		if ((TotalSentCount == TEST_BUFFER_SIZE) &&
+ 		    (TotalReceivedCount == TEST_BUFFER_SIZE)) {
+ 			break;

@@ -1,0 +1,3 @@
+trial,handler,cancel_return,cancel_remaining,cancel_requested,cancel_DATA0_callbacks,C_sync_return,C_data_callbacks,A_data_match,B_partial_preserved,C_data_match,guards_match,restored,raw_sha256,sequence
+1,candidate_v3,0,0,0,1,1,2,1,1,1,1,1,a71220dab9179b5f036054a516fb2cc5f6488a69b5a7ddc4638b594fd14db02d,IRQ1:R1:RECV_DATA(8); IRQ2:R2:RECV_DATA(0); IRQ3:R3:RECV_TOUT(2); IRQ4:R3:RECV_DATA(4); IRQ5:R3:RECV_DATA(4)
+2,candidate_v4,0,0,0,0,1,1,1,1,1,1,1,2bf3f39518e3c4f0590ce8a847848c34ff2c8397ea1040735b9d171c5a50f1be,IRQ1:R1:RECV_DATA(8); IRQ3:R3:RECV_TOUT(2); IRQ4:R3:RECV_DATA(4)

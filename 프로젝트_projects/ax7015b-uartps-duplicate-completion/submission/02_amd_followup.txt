@@ -1,0 +1,21 @@
+Follow-up hardware observations: receive re-arming and a later timeout IRQ
+
+I ran six additional internal-loopback trials using a small instrumented standalone harness with the same UARTPS 3.17 stock handler and local candidate. These are separate from the official 100-byte example results above.
+
+Request A was 8 bytes and request B was 4 bytes. A8+B2 was queued before the first interrupt service. B was posted either inside A's completion callback or after the GIC handler returned, before IRQ exception return. In every trial B immediately returned 2 bytes, with 2 still outstanding. All final A/B bytes and buffer sentinels matched.
+
+The new trials expose an important limit of the candidate:
+
+- When the remaining B bytes were sent together, both handlers reported RECV_DATA(4) on a receive-trigger IRQ (observed IMR & ISR = 0x001), then reported RECV_DATA(4) again on a separate timeout-only IRQ (0x100). RemainingBytes was already zero when the later IRQ entered. This occurred in all four stock/candidate and re-arming-timing combinations.
+- When the remaining bytes were sent one at a time, both handlers progressed through RECV_TOUT(3), then RECV_DATA(4). These two trials used callback-time re-arming. The counts are cumulative for B, not additional bytes.
+
+The local candidate therefore suppresses the duplicate within one saved interrupt snapshot, but does not provide an across-IRQ exactly-once guarantee. Its local RxReported flag starts at zero on each ISR invocation; a later timeout still reaches ReceiveTimeoutHandler with RemainingBytes == 0. The observed limitation is present in stock and candidate, not a new data-corruption result.
+
+The same clock-metadata and internal-loopback limitations described in the original report apply. The traces distinguish separate IRQ invocations; pre-handler MMIO observations are not an atomic trace of the driver's internal reads. I would appreciate clarification of the intended completion semantics and whether request-level state or a different interrupt policy is appropriate.
+
+The attached ZIP contains the two-page follow-up report and the six-trial callback and IRQ data.
+
+Thank you,
+Yoon Il Pyung
+dlfvud777@naver.com
+https://github.com/yoonip

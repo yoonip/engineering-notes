@@ -1,0 +1,134 @@
+{
+  "package": "UARTPS R87 public maintainer review",
+  "author": "Yoon Il Pyung",
+  "contact": "dlfvud777@naver.com",
+  "github": "https://github.com/yoonip",
+  "scope": "Selected source and sanitized stored-measurement extracts; no turnkey hardware runner",
+  "files": [
+    {
+      "path": "CONTACT.txt",
+      "bytes": 302,
+      "sha256": "7125c56184fc431152c42278c12800cde96807f58e5688f6c69da8ebf19d6c02"
+    },
+    {
+      "path": "data/main_callbacks.csv",
+      "bytes": 815,
+      "sha256": "14bf7c12977cd57a1cf7cd930fc19ffef19588f7c80cb7c94f0de10f4bb0223f"
+    },
+    {
+      "path": "data/selected_irq.csv",
+      "bytes": 507,
+      "sha256": "09a1161b93b5daa8d4199026a91a3bbec72dfc5da21d17c3f47c6a5182387f11"
+    },
+    {
+      "path": "data/summary.csv",
+      "bytes": 1409,
+      "sha256": "2f7c5576bcd5f9f23e3846742568e0c9f56a262700e4899b3aa9564d4141a2e1"
+    },
+    {
+      "path": "diffs/candidate_v3_functional.diff",
+      "bytes": 2244,
+      "sha256": "c7aae9829371f338eca5f8e855f27a9c6887f01c42ec4ca867f041775426201c"
+    },
+    {
+      "path": "diffs/example_wait_guard.diff",
+      "bytes": 339,
+      "sha256": "17c5be8fbc6252e86ed4ecf93cfd538cb214c6f07af0cae4795d7fa6acdf1b99"
+    },
+    {
+      "path": "LICENSE_MIT_VENDOR.txt",
+      "bytes": 1396,
+      "sha256": "624b7ff4fbbdca12d502602c44765b1866329390bbb77fde6efa983931615c95"
+    },
+    {
+      "path": "POST_BODY.txt",
+      "bytes": 2926,
+      "sha256": "d0611a1b44647b3283bec8be0495ec1f7cc9aaa7536c9969c0c431af6e0d16ab"
+    },
+    {
+      "path": "POST_TEXT.md",
+      "bytes": 3069,
+      "sha256": "4b005fab3beea28b88479468816e96a01ae392340ca608da0114ede38f4f61f5"
+    },
+    {
+      "path": "POST_TITLE.txt",
+      "bytes": 104,
+      "sha256": "eac15b88e64156d147a4aaa2cb1ccedda6e99c01dbe8252aa5c41db6780ad9ac"
+    },
+    {
+      "path": "PRIOR_ART.md",
+      "bytes": 2009,
+      "sha256": "ce0266185ecf24a9e39fd7ee0005d2ced5d915914b40151af7df14cc790fe5a4"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 3873,
+      "sha256": "d1952e72fbdede9528b003bdcaf0f98acb84d2f886b6c42df8fbec136705f7f2"
+    },
+    {
+      "path": "PUBLIC_PACKAGE_CHECKS.txt",
+      "bytes": 775,
+      "sha256": "db65aa02cc480a399a5e4c459a6637a287406d056b4c46916ebecc8490a2a3dd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3548,
+      "sha256": "7d57f5f9aeb7fd412abaf3549f7a4f34de1ec0edee089c4370e516ce7dcae9a6"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 18649,
+      "sha256": "ba865692258d317e339544e88ec4fb515a712ddaefadbf8cac61a601317ba2d5"
+    },
+    {
+      "path": "REPORT.pdf",
+      "bytes": 140005,
+      "sha256": "913f3aecee6863c0294827fe748a68ff51cdfd16728f5f27bf8b6ac7422820f8"
+    },
+    {
+      "path": "source/bounded_example.inc",
+      "bytes": 15852,
+      "sha256": "9a9057496f6a95edb7c2267e172471fa4a171b71e6911d2a6a4901b3ba5f9613"
+    },
+    {
+      "path": "source/entry.S",
+      "bytes": 949,
+      "sha256": "ab008a5d312bebef292d330568a15165707fd9d97f4f0a0919567f9d86178d54"
+    },
+    {
+      "path": "source/example86.c",
+      "bytes": 7180,
+      "sha256": "302b5ff150f9fc0fd46e3e86819b7a8933b5386ef30979777a39dd080826b35a"
+    },
+    {
+      "path": "source/local.ld",
+      "bytes": 413,
+      "sha256": "67d23c97d382bcc7012a34c53051f68d88c4a71231276c54123355b801d399cd"
+    },
+    {
+      "path": "source/once.c",
+      "bytes": 13556,
+      "sha256": "ecbdea3c661f2a42179ba83b6ff1491ff5d6926a277664a371e4ac2b1503b518"
+    },
+    {
+      "path": "upstream_versions.json",
+      "bytes": 8125,
+      "sha256": "58bd94084941673c049b9b54ba465d06ed3906242c06c88f9b5ea43dbda54b9e"
+    },
+    {
+      "path": "vendor/xuartps_hw.h",
+      "bytes": 18550,
+      "sha256": "9dd19dadb648c7e37564b1367ca6f3642d66371a0cfed42ccce43093574913df"
+    },
+    {
+      "path": "vendor/xuartps_intr.c",
+      "bytes": 13097,
+      "sha256": "53faf73a8e57ad865268edf7bbc00b13d9d34afe1e240a39cf15677f6af8578a"
+    },
+    {
+      "path": "vendor/xuartps_intr_example.c",
+      "bytes": 15780,
+      "sha256": "c02089e3edd83e40e8699f11bdc6a3ba9546086b23f2650eea68cd9cb3aeac24"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+--- vendor/xuartps_intr.c
++++ candidate_v4_functional.c
+@@ -38,7 +38,7 @@
+ 
+ /************************** Function Prototypes *****************************/
+ 
+-static void ReceiveDataHandler(XUartPs *InstancePtr);
++static u32 ReceiveDataHandler(XUartPs *InstancePtr);
+ static void SendDataHandler(XUartPs *InstancePtr, u32 IsrStatus);
+ static void ReceiveErrorHandler(XUartPs *InstancePtr, u32 IsrStatus);
+ static void ReceiveTimeoutHandler(XUartPs *InstancePtr);
+@@ -160,6 +160,7 @@
+ void XUartPs_InterruptHandler(XUartPs *InstancePtr)
+ {
+ 	u32 IsrStatus;
++	u32 RxReported = 0U;
+ 
+ 	Xil_AssertVoid(InstancePtr != NULL);
+ 	Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+@@ -178,7 +179,7 @@
+ 	if((IsrStatus & ((u32)XUARTPS_IXR_RXOVR | (u32)XUARTPS_IXR_RXEMPTY |
+ 			(u32)XUARTPS_IXR_RXFULL)) != (u32)0) {
+ 		/* Received data interrupt */
+-		ReceiveDataHandler(InstancePtr);
++		RxReported = ReceiveDataHandler(InstancePtr);
+ 	}
+ 
+ 	if((IsrStatus & ((u32)XUARTPS_IXR_TXEMPTY | (u32)XUARTPS_IXR_TXFULL))
+@@ -194,7 +195,9 @@
+ 		ReceiveErrorHandler(InstancePtr, IsrStatus);
+ 	}
+ 
+-	if((IsrStatus & ((u32)XUARTPS_IXR_TOUT)) != (u32)0) {
++	/* A callback can already have posted a new receive. Use the event
++	 * delivered for this snapshot, not the current receive state. */
++	if ((RxReported == 0U) && ((IsrStatus & XUARTPS_IXR_TOUT) != 0U)) {
+ 		/* Received Timeout interrupt */
+ 		ReceiveTimeoutHandler(InstancePtr);
+ 	}
+@@ -278,6 +281,11 @@
+ {
+ 	u32 Event;
+ 
++	/* Do not report a completed or inactive receive again. */
++	if (InstancePtr->ReceiveBuffer.RemainingBytes == 0U) {
++		return;
++	}
++
+ 	/*
+ 	 * If there are bytes still to be received in the specified buffer
+ 	 * go ahead and receive them. Removing bytes from the RX FIFO will
+@@ -316,13 +324,18 @@
+ *
+ * @param	InstancePtr is a pointer to the XUartPs instance
+ *
+-* @return	None.
+-*
+-* @note		None.
+-*
+-*****************************************************************************/
+-static void ReceiveDataHandler(XUartPs *InstancePtr)
+-{
++* @return	1 if receive completion was reported, otherwise 0.
++*
++* @note		None.
++*
++*****************************************************************************/
++static u32 ReceiveDataHandler(XUartPs *InstancePtr)
++{
++	/* Completion requires an outstanding receive on entry. */
++	if (InstancePtr->ReceiveBuffer.RemainingBytes == 0U) {
++		return 0U;
++	}
++
+ 	/*
+ 	 * If there are bytes still to be received in the specified buffer
+ 	 * go ahead and receive them. Removing bytes from the RX FIFO will
+@@ -342,8 +355,9 @@
+ 				XUARTPS_EVENT_RECV_DATA,
+ 				(InstancePtr->ReceiveBuffer.RequestedBytes -
+ 				InstancePtr->ReceiveBuffer.RemainingBytes));
+-	}
+-
++		return 1U;
++	}
++	return 0U;
+ }
+ 
+ /****************************************************************************/
