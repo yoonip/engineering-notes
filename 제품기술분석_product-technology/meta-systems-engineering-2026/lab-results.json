@@ -1,0 +1,317 @@
+{
+  "scope": "Independent educational mathematical and in-memory mock checks; no Meta hardware/API, workload replay, or production tests.",
+  "execution": "JavaScript function executed in the ChatGPT tool runtime; standalone Node.js entry provided but Node CLI not executed here.",
+  "total": 44,
+  "passed": 44,
+  "failed": 0,
+  "cases": [
+    {
+      "id": "NIC_12x800_GBps",
+      "actual": 1200,
+      "expected": 1200,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "NIC_8x100_GBps",
+      "actual": 100,
+      "expected": 100,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "switch_128x800_Tbps",
+      "actual": 102.4,
+      "expected": 102.4,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "preview_216x400_Tbps",
+      "actual": 86.4,
+      "expected": 86.4,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "MTIA400_bandwidth_index",
+      "actual": 1.51,
+      "expected": 1.51,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "MTIA450_bandwidth_index",
+      "actual": 3.02,
+      "expected": 3.02,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "MTIA500_bandwidth_index",
+      "actual": 4.53,
+      "expected": 4.53,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "roofline_low_intensity",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "roofline_ridge_intensity",
+      "actual": 50,
+      "expected": 50,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "roofline_high_intensity",
+      "actual": 100,
+      "expected": 100,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "decode_weight_only_GB",
+      "actual": 35,
+      "expected": 35,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "decode_token_per_sec",
+      "actual": 57.142857142857146,
+      "expected": 57.142857142857,
+      "tolerance": 1e-8,
+      "pass": true
+    },
+    {
+      "id": "amdahl_40pct_3p9x",
+      "actual": 1.4233576642335768,
+      "expected": 1.4233576642335766,
+      "tolerance": 1e-8,
+      "pass": true
+    },
+    {
+      "id": "amdahl_no_communication",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "amdahl_all_communication",
+      "actual": 3.8999999999999995,
+      "expected": 3.9,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "zero_error_95pct_bound",
+      "actual": 6.241108903237481e-14,
+      "expected": 6.241108903237481e-14,
+      "tolerance": 1e-20,
+      "pass": true
+    },
+    {
+      "id": "ring_8rank_bytes_per_rank_GB",
+      "actual": 1.75,
+      "expected": 1.75,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "ring_8rank_ms",
+      "actual": 17.528000000000002,
+      "expected": 17.528,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "FPF_single_plane_upper_fraction",
+      "actual": 0.875,
+      "expected": 0.875,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "FPF_two_planes_upper_fraction",
+      "actual": 0.75,
+      "expected": 0.75,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "goodput_example",
+      "actual": 0.85,
+      "expected": 0.85,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "aggregate_MTBI_minutes_independence",
+      "actual": 32.400000000000006,
+      "expected": 32.4,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "facility_energy_MWh",
+      "actual": 1051200,
+      "expected": 1051200,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "coolant_water_kg_s",
+      "actual": 2.388915432393693,
+      "expected": 2.388915432393693,
+      "tolerance": 1e-8,
+      "pass": true
+    },
+    {
+      "id": "MM1_80pct_ms",
+      "actual": 50,
+      "expected": 50,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "MM1_95pct_ms",
+      "actual": 200,
+      "expected": 200,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "MM1_latency_ratio",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "AUC_corpus_A",
+      "actual": 0.5,
+      "expected": 0.5,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "AUC_corpus_B",
+      "actual": 0.5,
+      "expected": 0.5,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "AUC_pooled_shortcut",
+      "actual": 0.9,
+      "expected": 0.9,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "AUC_perfect_rank",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "AUC_reversed_rank",
+      "actual": 0,
+      "expected": 0,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "battery_Wh_nominal",
+      "actual": 1.14,
+      "expected": 1.14,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "battery_Wh_usable",
+      "actual": 0.9119999999999999,
+      "expected": 0.912,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "battery_24h_average_mW",
+      "actual": 38,
+      "expected": 38,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "wearable_weighted_mW",
+      "actual": 58,
+      "expected": 58,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "wearable_runtime_h",
+      "actual": 15.724137931034482,
+      "expected": 15.724137931034482,
+      "tolerance": 1e-8,
+      "pass": true
+    },
+    {
+      "id": "battery_droop_voltage",
+      "actual": 3.4,
+      "expected": 3.4,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "trace_energy_J",
+      "actual": 2.4000000000000004,
+      "expected": 2.4,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "trace_average_mW",
+      "actual": 160,
+      "expected": 160,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "mock_no_consent",
+      "actual": 0,
+      "expected": 0,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "mock_duplicate_dedup",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "mock_revocation",
+      "actual": 0,
+      "expected": 0,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    {
+      "id": "mock_distinct_jobs",
+      "actual": 2,
+      "expected": 2,
+      "tolerance": 1e-9,
+      "pass": true
+    }
+  ]
+}
