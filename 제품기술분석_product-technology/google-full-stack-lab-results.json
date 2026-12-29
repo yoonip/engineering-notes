@@ -1,0 +1,1240 @@
+{
+  "scope": "Independent educational calculations and synthetic checks; no Google products or physical devices tested.",
+  "engine": "JavaScript V8; reproduce with Node.js",
+  "summary": {
+    "total": 130,
+    "passed": 130,
+    "failed": 0
+  },
+  "roofline": [
+    {
+      "intensity": 10,
+      "values": [
+        {
+          "name": "8t",
+          "pflops": 0.06528
+        },
+        {
+          "name": "8i",
+          "pflops": 0.08601
+        }
+      ]
+    },
+    {
+      "intensity": 100,
+      "values": [
+        {
+          "name": "8t",
+          "pflops": 0.6528
+        },
+        {
+          "name": "8i",
+          "pflops": 0.8601
+        }
+      ]
+    },
+    {
+      "intensity": 1000,
+      "values": [
+        {
+          "name": "8t",
+          "pflops": 6.528
+        },
+        {
+          "name": "8i",
+          "pflops": 8.601
+        }
+      ]
+    },
+    {
+      "intensity": 2000,
+      "values": [
+        {
+          "name": "8t",
+          "pflops": 12.6
+        },
+        {
+          "name": "8i",
+          "pflops": 10.1
+        }
+      ]
+    }
+  ],
+  "kvRows": [
+    {
+      "seq": 1024,
+      "batch": 1,
+      "bytes": 335544320,
+      "gib": 0.3125
+    },
+    {
+      "seq": 1024,
+      "batch": 2,
+      "bytes": 671088640,
+      "gib": 0.625
+    },
+    {
+      "seq": 1024,
+      "batch": 8,
+      "bytes": 2684354560,
+      "gib": 2.5
+    },
+    {
+      "seq": 16384,
+      "batch": 1,
+      "bytes": 5368709120,
+      "gib": 5
+    },
+    {
+      "seq": 16384,
+      "batch": 2,
+      "bytes": 10737418240,
+      "gib": 10
+    },
+    {
+      "seq": 16384,
+      "batch": 8,
+      "bytes": 42949672960,
+      "gib": 40
+    },
+    {
+      "seq": 131072,
+      "batch": 1,
+      "bytes": 42949672960,
+      "gib": 40
+    },
+    {
+      "seq": 131072,
+      "batch": 2,
+      "bytes": 85899345920,
+      "gib": 80
+    },
+    {
+      "seq": 131072,
+      "batch": 8,
+      "bytes": 343597383680,
+      "gib": 320
+    },
+    {
+      "seq": 1048576,
+      "batch": 1,
+      "bytes": 343597383680,
+      "gib": 320
+    },
+    {
+      "seq": 1048576,
+      "batch": 2,
+      "bytes": 687194767360,
+      "gib": 640
+    },
+    {
+      "seq": 1048576,
+      "batch": 8,
+      "bytes": 2748779069440,
+      "gib": 2560
+    }
+  ],
+  "scaling": [
+    {
+      "chips": 2048,
+      "tokens_per_second_per_chip": 4997,
+      "aggregate": 10233856,
+      "relative_per_chip_throughput": 1,
+      "emfu_percent": 57
+    },
+    {
+      "chips": 4096,
+      "tokens_per_second_per_chip": 4790,
+      "aggregate": 19619840,
+      "relative_per_chip_throughput": 0.9585751450870522,
+      "emfu_percent": 55
+    },
+    {
+      "chips": 8192,
+      "tokens_per_second_per_chip": 3689,
+      "aggregate": 30220288,
+      "relative_per_chip_throughput": 0.7382429457674605,
+      "emfu_percent": 45
+    }
+  ],
+  "checks": [
+    {
+      "id": "ROOF-8T-RIDGE",
+      "pass": true,
+      "actual": 1930.1470588235295,
+      "expected": 1930.1470588235295,
+      "tolerance": 1e-8
+    },
+    {
+      "id": "ROOF-8I-RIDGE",
+      "pass": true,
+      "actual": 1174.2820602255551,
+      "expected": 1174.28206,
+      "tolerance": 0.000001
+    },
+    {
+      "id": "ROOF-8t-10",
+      "pass": true,
+      "actual": 0.06528,
+      "expected": 0.06528,
+      "tolerance": 1e-10
+    },
+    {
+      "id": "ROOF-8i-10",
+      "pass": true,
+      "actual": 0.08601,
+      "expected": 0.08601,
+      "tolerance": 1e-10
+    },
+    {
+      "id": "ROOF-8t-100",
+      "pass": true,
+      "actual": 0.6528,
+      "expected": 0.6528,
+      "tolerance": 1e-10
+    },
+    {
+      "id": "ROOF-8i-100",
+      "pass": true,
+      "actual": 0.8601,
+      "expected": 0.8601,
+      "tolerance": 1e-10
+    },
+    {
+      "id": "ROOF-8t-1000",
+      "pass": true,
+      "actual": 6.528,
+      "expected": 6.528,
+      "tolerance": 1e-10
+    },
+    {
+      "id": "ROOF-8i-1000",
+      "pass": true,
+      "actual": 8.601,
+      "expected": 8.601,
+      "tolerance": 1e-10
+    },
+    {
+      "id": "ROOF-8t-2000",
+      "pass": true,
+      "actual": 12.6,
+      "expected": 12.6,
+      "tolerance": 1e-10
+    },
+    {
+      "id": "ROOF-8i-2000",
+      "pass": true,
+      "actual": 10.1,
+      "expected": 10.1,
+      "tolerance": 1e-10
+    },
+    {
+      "id": "ROOF-LOW-8I",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "ROOF-HIGH-8T",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-1024-1",
+      "pass": true,
+      "actual": 0.3125,
+      "expected": 0.3125,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-1024-2",
+      "pass": true,
+      "actual": 0.625,
+      "expected": 0.625,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-1024-8",
+      "pass": true,
+      "actual": 2.5,
+      "expected": 2.5,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-16384-1",
+      "pass": true,
+      "actual": 5,
+      "expected": 5,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-16384-2",
+      "pass": true,
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-16384-8",
+      "pass": true,
+      "actual": 40,
+      "expected": 40,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-131072-1",
+      "pass": true,
+      "actual": 40,
+      "expected": 40,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-131072-2",
+      "pass": true,
+      "actual": 80,
+      "expected": 80,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-131072-8",
+      "pass": true,
+      "actual": 320,
+      "expected": 320,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-1048576-1",
+      "pass": true,
+      "actual": 320,
+      "expected": 320,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-1048576-2",
+      "pass": true,
+      "actual": 640,
+      "expected": 640,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-1048576-8",
+      "pass": true,
+      "actual": 2560,
+      "expected": 2560,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-FIT-1M-288GB",
+      "pass": true,
+      "actual": false,
+      "expected": false,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-FIT-128K-288GB",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "KV-FP8-HALF",
+      "pass": true,
+      "actual": 21474836480,
+      "expected": 21474836480,
+      "tolerance": 0
+    },
+    {
+      "id": "TORUS-8x8x16",
+      "pass": true,
+      "actual": 16,
+      "expected": 16,
+      "tolerance": 0
+    },
+    {
+      "id": "TORUS-4x4x4",
+      "pass": true,
+      "actual": 6,
+      "expected": 6,
+      "tolerance": 0
+    },
+    {
+      "id": "TORUS-3x5x7",
+      "pass": true,
+      "actual": 6,
+      "expected": 6,
+      "tolerance": 0
+    },
+    {
+      "id": "TORUS-1x1x1",
+      "pass": true,
+      "actual": 0,
+      "expected": 0,
+      "tolerance": 0
+    },
+    {
+      "id": "TORUS-2x2x2",
+      "pass": true,
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0
+    },
+    {
+      "id": "TORUS-BOARD-FLY-DIAMETER-REDUCTION",
+      "pass": true,
+      "actual": 0.5625,
+      "expected": 0.5625,
+      "tolerance": 0
+    },
+    {
+      "id": "RING-1",
+      "pass": true,
+      "actual": 0,
+      "expected": 0,
+      "tolerance": 0
+    },
+    {
+      "id": "RING-2",
+      "pass": true,
+      "actual": 1024,
+      "expected": 1024,
+      "tolerance": 0
+    },
+    {
+      "id": "RING-4",
+      "pass": true,
+      "actual": 1536,
+      "expected": 1536,
+      "tolerance": 0
+    },
+    {
+      "id": "RING-8",
+      "pass": true,
+      "actual": 1792,
+      "expected": 1792,
+      "tolerance": 0
+    },
+    {
+      "id": "RING-16",
+      "pass": true,
+      "actual": 1920,
+      "expected": 1920,
+      "tolerance": 0
+    },
+    {
+      "id": "LINK-UNIT-19.2-TBPS-TO-TBPS",
+      "pass": true,
+      "actual": 2.4,
+      "expected": 2.4,
+      "tolerance": 0
+    },
+    {
+      "id": "MOE-AGG-2048",
+      "pass": true,
+      "actual": 10233856,
+      "expected": 10233856,
+      "tolerance": 0
+    },
+    {
+      "id": "MOE-REL-2048",
+      "pass": true,
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 1e-9
+    },
+    {
+      "id": "MOE-AGG-4096",
+      "pass": true,
+      "actual": 19619840,
+      "expected": 19619840,
+      "tolerance": 0
+    },
+    {
+      "id": "MOE-REL-4096",
+      "pass": true,
+      "actual": 0.9585751450870522,
+      "expected": 0.9585751450870522,
+      "tolerance": 1e-9
+    },
+    {
+      "id": "MOE-AGG-8192",
+      "pass": true,
+      "actual": 30220288,
+      "expected": 30220288,
+      "tolerance": 0
+    },
+    {
+      "id": "MOE-REL-8192",
+      "pass": true,
+      "actual": 0.7382429457674605,
+      "expected": 0.7382429457674605,
+      "tolerance": 1e-9
+    },
+    {
+      "id": "MOE-AGGREGATE-GAIN",
+      "pass": true,
+      "actual": 2.952971783069842,
+      "expected": 2.952971783069842,
+      "tolerance": 1e-8
+    },
+    {
+      "id": "BER-6G25-600S",
+      "pass": true,
+      "actual": 7.988619396143975e-13,
+      "expected": 7.988619396143975e-13,
+      "tolerance": 1e-24
+    },
+    {
+      "id": "BER-DOUBLE-TIME",
+      "pass": true,
+      "actual": 3.9943096980719877e-13,
+      "expected": 3.9943096980719877e-13,
+      "tolerance": 1e-24
+    },
+    {
+      "id": "BER-TARGET-1E-12-SECS",
+      "pass": true,
+      "actual": 479.3171637686386,
+      "expected": 479.3171637686386,
+      "tolerance": 1e-9
+    },
+    {
+      "id": "COST-A",
+      "pass": true,
+      "actual": 0.15,
+      "expected": 0.15,
+      "tolerance": 1e-12
+    },
+    {
+      "id": "COST-B",
+      "pass": true,
+      "actual": 0.13333333333333333,
+      "expected": 0.13333333333333333,
+      "tolerance": 1e-12
+    },
+    {
+      "id": "COST-CHEAPER-ATTEMPT-MORE-EXPENSIVE",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "COST-CERTAIN",
+      "pass": true,
+      "actual": 0.12,
+      "expected": 0.12,
+      "tolerance": 0
+    },
+    {
+      "id": "AVAIL-BASE",
+      "pass": true,
+      "actual": 0.994475138121547,
+      "expected": 0.9944751381215469,
+      "tolerance": 1e-12
+    },
+    {
+      "id": "AVAIL-ILLUSTRATIVE-LOWER-REPAIR",
+      "pass": true,
+      "actual": 0.9959663363378317,
+      "expected": 0.995966336,
+      "tolerance": 1e-8
+    },
+    {
+      "id": "AVAIL-MONOTONIC",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "CKPT-OPTIMUM",
+      "pass": true,
+      "actual": 4553.679830642466,
+      "expected": 4553.679830642466,
+      "tolerance": 1e-8
+    },
+    {
+      "id": "CKPT-MINUTES",
+      "pass": true,
+      "actual": 75.8946638440411,
+      "expected": 75.8946638440411,
+      "tolerance": 1e-8
+    },
+    {
+      "id": "CKPT-LOCAL-MIN-LEFT",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "CKPT-LOCAL-MIN-RIGHT",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-0-1-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 0
+      },
+      "expected": {
+        "tokens": 0
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-0-1-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-0-1-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 0
+      },
+      "expected": {
+        "tokens": 0
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-0-1-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-0-4-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 0
+      },
+      "expected": {
+        "tokens": 0
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-0-4-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-0-4-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 0
+      },
+      "expected": {
+        "tokens": 0
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-0-4-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-0-16-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 0
+      },
+      "expected": {
+        "tokens": 0
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-0-16-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-0-16-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 0
+      },
+      "expected": {
+        "tokens": 0
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-0-16-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-1-1-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 1
+      },
+      "expected": {
+        "tokens": 1
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-1-1-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-1-1-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 1
+      },
+      "expected": {
+        "tokens": 1
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-1-1-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-1-4-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 1
+      },
+      "expected": {
+        "tokens": 1
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-1-4-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-1-4-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 1
+      },
+      "expected": {
+        "tokens": 1
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-1-4-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-1-16-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 1
+      },
+      "expected": {
+        "tokens": 1
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-1-16-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-1-16-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 1
+      },
+      "expected": {
+        "tokens": 1
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-1-16-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-7-1-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 7
+      },
+      "expected": {
+        "tokens": 7
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-7-1-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-7-1-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 7
+      },
+      "expected": {
+        "tokens": 7
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-7-1-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-7-4-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 7
+      },
+      "expected": {
+        "tokens": 7
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-7-4-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-7-4-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 7
+      },
+      "expected": {
+        "tokens": 7
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-7-4-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-7-16-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 7
+      },
+      "expected": {
+        "tokens": 7
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-7-16-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-7-16-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 7
+      },
+      "expected": {
+        "tokens": 7
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-7-16-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-64-1-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 64
+      },
+      "expected": {
+        "tokens": 64
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-64-1-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-64-1-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 64
+      },
+      "expected": {
+        "tokens": 64
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-64-1-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-64-4-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 64
+      },
+      "expected": {
+        "tokens": 64
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-64-4-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-64-4-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 64
+      },
+      "expected": {
+        "tokens": 64
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-64-4-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-64-16-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 64
+      },
+      "expected": {
+        "tokens": 64
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-64-16-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-64-16-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 64
+      },
+      "expected": {
+        "tokens": 64
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-64-16-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-257-1-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 257
+      },
+      "expected": {
+        "tokens": 257
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-257-1-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-257-1-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 257
+      },
+      "expected": {
+        "tokens": 257
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-257-1-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-257-4-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 257
+      },
+      "expected": {
+        "tokens": 257
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-257-4-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-257-4-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 257
+      },
+      "expected": {
+        "tokens": 257
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-257-4-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-257-16-false-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 257
+      },
+      "expected": {
+        "tokens": 257
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-257-16-false-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "DROPLESS-257-16-true-restore",
+      "pass": true,
+      "actual": {
+        "tokens": 257
+      },
+      "expected": {
+        "tokens": 257
+      },
+      "tolerance": 0,
+      "comparison": "full ordered token records before summarization"
+    },
+    {
+      "id": "DROPLESS-257-16-true-capacity",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "MOE-INVALID-EXPERT",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "FRAME-NORMAL",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "tolerance": 0
+    },
+    {
+      "id": "FRAME-STALE-EPOCH",
+      "pass": true,
+      "actual": false,
+      "expected": false,
+      "tolerance": 0
+    },
+    {
+      "id": "FRAME-DUPLICATE",
+      "pass": true,
+      "actual": false,
+      "expected": false,
+      "tolerance": 0
+    },
+    {
+      "id": "FRAME-BAD-LENGTH",
+      "pass": true,
+      "actual": false,
+      "expected": false,
+      "tolerance": 0
+    },
+    {
+      "id": "FRAME-BAD-DATA",
+      "pass": true,
+      "actual": false,
+      "expected": false,
+      "tolerance": 0
+    },
+    {
+      "id": "TOPOLOGY-SAME-BRANCH",
+      "pass": true,
+      "actual": [
+        "SW_A",
+        "HOST"
+      ],
+      "expected": [
+        "SW_A",
+        "HOST"
+      ],
+      "tolerance": 0
+    },
+    {
+      "id": "TOPOLOGY-DIFFERENT-BRANCH",
+      "pass": true,
+      "actual": [
+        "HOST"
+      ],
+      "expected": [
+        "HOST"
+      ],
+      "tolerance": 0
+    },
+    {
+      "id": "TOPOLOGY-SINGLE-AMBIGUOUS",
+      "pass": true,
+      "actual": [
+        "GPU0",
+        "SW_A",
+        "HOST"
+      ],
+      "expected": [
+        "GPU0",
+        "SW_A",
+        "HOST"
+      ],
+      "tolerance": 0
+    },
+    {
+      "id": "RL-BURST-LOWER-BOUND",
+      "pass": true,
+      "actual": 35714.28571428572,
+      "expected": 35714.28571428572,
+      "tolerance": 1e-9
+    }
+  ]
+}
