@@ -326,3 +326,81 @@ node tesla-deep-systems-lab.js
 | 신규 DVP&R | 30766c2311d3935a8b7f23dade97a0fdf76324c4 |
 
 **Engineering conclusion:** 반도체의 높은 peak 연산량, 차량의 높은 출력, 높은 회수율과 우수한 안전 등급을 각각 검증 경계에 맞게 해석해야 한다. 제품 책임자는 물리적인 데이터와 공정·소프트웨어의 변경 이력, 계측 불확실성, 사용자의 안전 및 제품별 검증 증거를 연결해야 한다.
+
+---
+
+## 12. 신뢰성·인지·상태 추정 심화 — 2026-12-29 개정
+
+기존 23개 독립 보고서를 보존하고 6편을 추가한다. 역사적 발표와 현재 기능·특허를 구분하고, 공개 규제 기록을 바탕으로 field failure와 제품 수명·검증을 연결했다.
+
+| 신규 기술 연구 | 검토 내용 |
+| --- | --- |
+| [HW3·NNA 마이크로아키텍처](반도체와산업컴퓨팅_chips-industrial/테슬라HW3NNA마이크로아키텍처_tesla-hw3-nna2026.md) | 96×96 MAC, 32MB SRAM/NNA, integer GEMM, padding, PVT |
+| [BEV·Occupancy·Data Engine](AI와로봇_ai-robotics/테슬라BEV공간인식과데이터엔진_tesla-occupancy-data2026.md) | 2021/2022 AI Day, 공간/시간 융합, voxel, UNKNOWN, labeling |
+| [eMMC·NAND 수명·21V-035 RCA](반도체와산업컴퓨팅_chips-industrial/테슬라eMMC수명과리콜RCA_tesla-emmc-endurance2026.md) | 실제 리콜, FTL, wear, WAF, filesystem, product lifetime |
+| [Driver Monitoring·Human Factors](AI와로봇_ai-robotics/테슬라운전자모니터링과안전통계_tesla-human-factors2026.md) | 23V-838, IIHS historical evaluation, coverage, exposure statistics |
+| [BMS 상태 추정·용량 특허](기기와모빌리티_devices-mobility/테슬라BMS상태추정과특허_tesla-bms-estimation2026.md) | 2026 특허, SOC/SOH, OCV, Coulomb counting, sensor error |
+| [Aerodynamics·NVH·Acoustic Glass](기기와모빌리티_devices-mobility/테슬라공력과NVH설계_tesla-aerodynamics-nvh2026.md) | 공력/전비, CFD, dB, transfer paths, acoustic validation |
+
+[실험 소스](tesla-reliability-perception-lab.js) · [실행 JSON](tesla-reliability-perception-lab-results.json) · [60-case 추가 DVP&R](tesla-reliability-perception-dvpr.csv).
+
+### 12.1 공개 근거와 시점
+| 근거 | 공개 사실 | 제한 |
+| --- | --- | --- |
+| [2019 Autonomy Day](https://stockanalysis.com/stocks/tsla/transcripts/24777-autonomy-investor-day-2019/) 및 [2020 IEEE Micro DOI](https://doi.org/10.1109/MM.2020.2975764) | HW3의 역사적 2 NNA, 96×96 MAC, 32MB SRAM/NNA, 72TOPS/chip | DOI 직접 페이지 조회 실패, 공개 전재와 발표 대조. AI4/5 사양 아님 |
+| [2021 AI Day](https://www.youtube.com/watch?v=j0z4FweCy4M) 및 [2022 AI Day transcript](https://stockanalysis.com/stocks/tsla/transcripts/32847-ai-day-2022/) | 당시 vector-space, occupancy, temporal context 및 data engine | 현재 V15의 전체 network와 동일하지 않음 |
+| [NHTSA 21V-035](https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V035-4682.PDF) | 2021-01-29, 잠재 대상 134,951대, 8GB eMMC 마모와 OTA/64GB 교체 | 실제 고장 대수와 다름. pp.1,2,4 이미지 확인 |
+| [NHTSA 23V-838](https://static.nhtsa.gov/odi/rcl/2023/RCAK-23V838-3395.pdf) · [IIHS safeguard ratings](https://www.iihs.org/ratings/partial-automation-safeguards) | 과거 Autosteer recall, IIHS software 2023.7.10 평가 | 현재 V15 평가·recall closure 아님. NHTSA p.1 이미지 확인 |
+| [US12686296B2](https://patents.google.com/patent/US12686296B2/en) | 2026-07-21 등록, battery capacity estimation and management | 실제 deployed BMS 구현 확정 아님 |
+| [Tesla Model 3 Performance](https://www.tesla.com/blog/introducing-new-model-3-performance) | 제조사의 aero/NVH 개선 설명 | 실제 독립 CdA, dB, 전비 계측 미확보 |
+
+### 12.2 이번 실행 결과 (가상 모델)
+| Lab | 결과 |
+| --- | --- |
+| HW3 arithmetic | 96×96×2GHz×2 ops/MAC = 36.864 TOPS/array. 공개 약 36TOPS와 구분 |
+| Integer matrix | 세 타일 크기 4/8/16, 각 667개 출력 golden 일치 |
+| Padded tile | 96×96→97×97 차이에서 단순 가상 shape occupancy 100%→25.52% |
+| Occupancy | UNKNOWN 처리한 fixture의 conditional IoU 100%, all-positive recall 42.86% |
+| Flash endurance | 8GB/64GB, 동일 가상 조건에서 capacity scaling 8x. 실제 부품 수명 아님 |
+| Human factors | 동일 strata rates의 가상 집단에서 crude events/million 19/91, standardized 55/55 |
+| BMS | 60Ah 가상 reference, 0.5A bias ×1h: SOC 오차 −0.8333 percentage points |
+| Aero | 가상 100km/h에서 CdA 5% 감소, energy 134.41→130.77Wh/km |
+| NVH | 독립 60dB source 2개 → 63.01dB |
+
+~~~mermaid
+flowchart LR
+  A[Public architecture and incident evidence] --> B[Quantified engineering hypothesis]
+  B --> C[Independent offline reference]
+  C --> D[Versioned acceptance plan]
+  D --> E[Authorized silicon / device / system measurements - NOT RUN]
+  E --> F[Independent release evidence - NOT RUN]
+~~~
+**74/74 교육용 assertion PASS.** 커밋된 소스를 JavaScript 실행 환경에서 다시 평가하여 저장 JSON과 완전히 일치하였다. Node.js CLI 바이너리 자체나 Tesla 하드웨어를 실행한 것은 아니다.
+
+~~~bash
+node tesla-reliability-perception-lab.js
+~~~
+
+### 12.3 누적 연구 현황
+| 항목 | 이전 | 이번 | 누적 |
+| --- | ---: | ---: | ---: |
+| 전문 보고서 (Reality View 포함, 목차 제외) | 23 | 6 | 29 |
+| 교육용 assertion | 351 | 74 | 425 |
+| 실제 제품 시험 계획 (NOT RUN) | 262 | 60 | 322 |
+
+기존 누적 수치는 이전 커밋의 기록에 근거하고, 이번 74개 assertion의 소스 및 결과는 실제 재조회/재실행하였다. 이전 4개의 DVP&R과 신규 60-case 파일은 각 증거의 출처를 보존하기 위해 그대로 유지한다.
+
+### 12.4 검증된 파일의 Git blob manifest
+| 보고서 | SHA |
+| --- | --- |
+| HW3·NNA 마이크로아키텍처 | 650607b8ccf6ebcdb2a52749b9a880f23d9a4e89 |
+| BEV·Occupancy·Data Engine | 39c3eb2e28d3549dba9fddb293f9a06e34f3ab6a |
+| eMMC·NAND 수명·21V-035 RCA | 9302f92522c1ffba489f2ee8eb7e9818092b6c03 |
+| Driver Monitoring·Human Factors | 0bbbfb2bbcfe24238313f9c26dea9cbc7349dd20 |
+| BMS 상태 추정·용량 특허 | 4cfa309dfc04f7b99034e2722c96cb8610be3c54 |
+| Aerodynamics·NVH·Acoustic Glass | 710019ed3a82c6f03c4fac7a0ecaae48f833de44 |
+| 공통 코드 | 981865714087d9cc7b7b344b461657bef99f5ea3 |
+| 실행 결과 | 28df938ba42e60381946c9c83c611489a7bb3ce1 |
+| 추가 DVP&R | 559ffce9b67d11965aada06ba4bab5dac766de84 |
+
+**Engineering takeaway:** 고성능 inference hardware, 정확한 공간 표현, 장기 storage reliability, 인간과 기계의 감독 계약, battery state estimation, 차량의 물리 효율은 서로 다른 측정 경계와 실패 모드를 가진다. 최고 사양·특허·합성 PASS를 실제 제품 성능 및 안전 승인으로 치환하지 않는다.
