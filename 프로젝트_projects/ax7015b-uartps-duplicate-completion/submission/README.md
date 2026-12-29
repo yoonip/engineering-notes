@@ -16,3 +16,15 @@ The posted words and attachment bytes are preserved. Later experiments do not re
 | 02_amd_followup.txt | Posted follow-up answer body |
 | 03_uartps_followup_report_and_data.zip | Actual combined follow-up attachment |
 | 04_uartps_followup_report.pdf | Identical two-page PDF extracted for reading |
+
+## Immediate-return application compatibility follow-up
+
+The next follow-up was verified after reload at the page-displayed 10:47 AM on 29 December 2026. It includes later-timeout, cancellation and the new consumer compatibility evidence. The report explicitly retains v4 as a candidate because callback-only consumers can stall when Recv immediately returns the entire request. AMD's intended API contract remains unresolved.
+
+| File | Role |
+| --- | --- |
+| 05_amd_api_compatibility_followup.txt | Exact posted follow-up text |
+| 05_uartps_api_compatibility_report_and_data.zip | Exact submitted combined reports and selected evidence |
+| 05_publication_receipt.json | Reload confirmation, displayed time and submitted artifact hashes |
+
+[Actual posted page](../images/amd-api-compatibility-followup.png). Earlier attachments remain byte-for-byte unchanged.

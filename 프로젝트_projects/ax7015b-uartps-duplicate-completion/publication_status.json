@@ -5,7 +5,13 @@
   "amd_thread": "https://adaptivesupport.amd.com/s/question/0D5Pd00002FXGElKAP/zynq7000-uartps-317-duplicate-recvdata-for-one-completed-request-with-rx-trigger-and-timeout-pending",
   "original_and_first_followup": "Posted and reloaded verification on 2026-12-29; original attachments preserved.",
   "amd_uart_response": "None observed at the recorded submission verification.",
-  "R89": "Ten new physical conditions; 36 IRQs and 32 callbacks. Not posted to AMD in this publication.",
-  "R90": "Two cancellation-boundary conditions; 10 IRQs and 8 callbacks. Not posted to AMD in this publication.",
-  "candidate_status": "Local v4 candidate; no vendor approval or universal exactly-once guarantee."
+  "R89": "Ten conditions, 36 IRQs and 32 callbacks; included in the combined API-compatibility AMD follow-up attachment.",
+  "R90": "Two cancellation conditions, 10 IRQs and 8 callbacks; included in the combined API-compatibility AMD follow-up attachment.",
+  "candidate_status": "Local v4 candidate is not a demonstrated drop-in replacement: observed callback-only compatibility regression. Intended immediate-full-return callback contract unresolved; no vendor approval.",
+  "R91": "Four physical consumer conditions, 15 IRQs and 10 callbacks; v4 callback-only regression measured; API-compatibility follow-up posted and verified after reload.",
+  "R91_publication": {
+    "displayed_time": "Dec 29, 2026, 10:47 AM",
+    "receipt": "submission/05_publication_receipt.json",
+    "amd_api_confirmation": false
+  }
 }

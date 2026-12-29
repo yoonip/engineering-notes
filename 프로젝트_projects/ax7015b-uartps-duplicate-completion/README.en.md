@@ -1,6 +1,6 @@
 # UARTPS duplicate receive-completion notifications
 
-[V4 ten-trial report PDF](reports/r89/REPORT_EN.pdf) · [Markdown](reports/r89/REPORT_EN.md) · [Two-trial cancellation addendum](reports/r90/ADDENDUM_EN.md)
+[Immediate-return compatibility report PDF](reports/r91/REPORT_EN.pdf) · [V4 ten-trial report PDF](reports/r89/REPORT_EN.pdf) · [Markdown](reports/r89/REPORT_EN.md) · [Two-trial cancellation addendum](reports/r90/ADDENDUM_EN.md)
 
 Yoon Il Pyung · [GitHub](https://github.com/yoonip) · [dlfvud777@naver.com](mailto:dlfvud777@naver.com)
 
@@ -39,7 +39,7 @@ Four A8→B4 trials covered callback-time/deferred re-arming and together/split 
 
 The ten trials recorded 36 IRQs and 32 callbacks. Full synchronous completion is a contract boundary: callback-only applications may depend on behavior v4 removes. This is not a vendor-approved universal exactly-once fix. [Trials](evidence/r89/trials.csv), [source diff](evidence/r89/candidate_v4_functional.diff), [scope](evidence/r89/README.md).
 
-This evidence was collected after the archived AMD question and R88 follow-up. Historical attachments are unchanged; this page does not imply R89 was already submitted to AMD.
+This evidence was collected after the archived AMD question and R88 follow-up. Historical attachments remain unchanged. R89 and R90 were subsequently included in the combined R91 AMD follow-up attachment.
 <!-- R89 END -->
 
 <!-- R90 START -->
@@ -49,6 +49,34 @@ Two later trials canceled B after its first two bytes, received one byte below t
 
 R89 plus R90 comprise twelve new physical conditions, 46 IRQs and 40 callbacks. Arbitrary FIFO accumulation without an active receive, all cancellation timing and general application compatibility remain outside this experiment.
 <!-- R90 END -->
+
+
+<!-- R91 START -->
+## Immediate full receive: measured application compatibility boundary
+
+V4 is not a demonstrated drop-in replacement for existing consumers. With four bytes already in the FIFO, stock allowed a callback-only consumer to advance, but v4 returned the same correct bytes without a callback and that consumer did not post its next request. A return-aware consumer progressed with v4. This is a completion-accounting compatibility regression in the tested consumer, not UART data loss.
+
+| Public trial | Driver / consumer / prefill | Immediate return | A callbacks | Application result |
+| --- | --- | --- | --- | --- |
+| 1 | Stock / callback-only / 4 | 4 | DATA(4), DATA(4) | A accepted once; B completed |
+| 2 | v4 / callback-only / 4 | 4 | None | A bytes correct; bounded wait expired; B not posted |
+| 3 | v4 / return-aware / 4 | 4 | None | A accepted from return; B completed |
+| 4 | v4 / return-aware / 2 | 2 | TOUT(2), DATA(4) | A and B completed |
+
+Every posted B returned zero initially, then reported TOUT(1) and DATA(4), with B1 B2 B3 B4 in its buffer. The four trials recorded 15 IRQs and 10 callbacks; actual A/B buffers, guards and restoration records were independently checked. Consumers use cumulative callback counts, not return-plus-callback addition. A completion latch counts application advancement separately from callbacks. CPU IRQ masking excludes the initial-accounting race. This is a separate instrumented consumer harness, not an unchanged run of the official example.
+
+The API describes the immediate count and an interrupt-mode completion callback without explicitly excluding an immediately full receive. The example ignores the return only because it posts receive before sending and expects zero. The intended callback contract for an immediately full return remains unresolved. RemainingBytes==0 conflates an already-reported completion and a synchronous completion not yet reported. No universal fix or vendor approval is claimed.
+
+[Report PDF](reports/r91/REPORT_EN.pdf) · [Markdown](reports/r91/REPORT_EN.md) · [Selected evidence and definitions](evidence/r91/README.md) · [Trials](evidence/r91/trials.csv) · [Callbacks](evidence/r91/callbacks.csv) · [Pinned API source](https://github.com/Xilinx/embeddedsw/blob/145cea8fcf98268c8b163f732c181f008e887e53/XilinxProcessorIPLib/drivers/uartps/src/xuartps.c#L270)
+<!-- R91 END -->
+
+## API-compatibility follow-up submitted
+
+The new follow-up was posted on 29 December 2026 at the page-displayed 10:47 AM. Its author, body and attachment were verified after reload. The combined ZIP includes the ten R89 conditions, two R90 cancellation conditions and four R91 consumer conditions. This is the author's submission, not AMD confirmation of the API contract or approval of the candidate.
+
+![Actual AMD follow-up and attachment](images/amd-api-compatibility-followup.png)
+
+[Exact posted text](submission/05_amd_api_compatibility_followup.txt) · [Exact attachment](submission/05_uartps_api_compatibility_report_and_data.zip) · [Publication receipt](submission/05_publication_receipt.json)
 
 ## Files
 

@@ -1,0 +1,5 @@
+trial,driver,consumer,prefill,recv_return,A_data_callbacks,A_timeout_callbacks,app_A_count,app_A_accepted,B_posted,app_B_count,app_B_accepted,B_data_callbacks,B_timeout_callbacks,bounded_stall,actual_A_match,actual_B_match,guards_match,restored,raw_sha256,events
+trial1,stock,callback-only,4,4,2,0,4,1,1,4,1,1,1,0,1,1,1,1,88295422aa2dced0c3f0228cce34b5f77fdf62428fab15c3e7695747790b6ce3,R1:RECV_DATA(4); R1:RECV_DATA(4); R2:RECV_TOUT(1); R2:RECV_DATA(4)
+trial2,v4,callback-only,4,4,0,0,0,0,0,0,0,0,0,1,1,,1,1,87e107222911b1f6d5ade14846cd35783f407af8a62676d6d25ef6cc26b78d78,
+trial3,v4,return-aware,4,4,0,0,4,1,1,4,1,1,1,0,1,1,1,1,4f1e76e198cab5e49d69116034af859a9c0342625b1c2d2331ac4a22ff3ed2a6,R2:RECV_TOUT(1); R2:RECV_DATA(4)
+trial4,v4,return-aware,2,2,1,1,4,1,1,4,1,1,1,0,1,1,1,1,5ebd99b5134465541783be7482c3cacd248792fecaea2bb330c457de8692124c,R1:RECV_TOUT(2); R1:RECV_DATA(4); R2:RECV_TOUT(1); R2:RECV_DATA(4)

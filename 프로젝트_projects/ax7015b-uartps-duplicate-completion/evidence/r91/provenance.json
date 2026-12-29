@@ -1,0 +1,25 @@
+{
+  "author": "Yoon Il Pyung",
+  "email": "dlfvud777@naver.com",
+  "github": "https://github.com/yoonip",
+  "hardware": "ALINX AX7015B, Zynq-7000 UART0 internal loopback",
+  "tested_release": "xilinx_v2025.2",
+  "release_commit": "145cea8fcf98268c8b163f732c181f008e887e53",
+  "local_candidate": "v4, unchanged from R89/R90",
+  "candidate_c_sha256": "36e67e9bcb0e9fd0d0d888d3a6514fe7f5d72044a9f99308de89f8b60bf0d8a2",
+  "harness_c_sha256": "f647e65e473a022a73e275d765fb9c103c11e447ad82e570eb0a42fa43eef4f3",
+  "arm_stage_sha256": "007dc081480e42cc73dfa99e723d99366f0a0dec174788b51bbc9d9a9a1a8b3b",
+  "selected_rows": {
+    "trials": 4,
+    "callbacks": 10,
+    "irqs": 15,
+    "snapshots": 18
+  },
+  "independent_raw_field_audit": true,
+  "negative_controls_rejected": [
+    "return count",
+    "callback count",
+    "buffer guard"
+  ],
+  "scope": "Application compatibility observations; not an unchanged vendor-example run or AMD-approved patch."
+}
