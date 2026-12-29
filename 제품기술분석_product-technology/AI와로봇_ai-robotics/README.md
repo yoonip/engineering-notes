@@ -17,6 +17,8 @@
 
 | 글 | 살펴보는 차이 |
 | --- | --- |
+| [Tesla BEV·Occupancy·Data Engine](테슬라BEV공간인식과데이터엔진_tesla-occupancy-data2026.md) | 역사적 AI Day 공간/시간 융합·voxel·UNKNOWN·labeling |
+| [Tesla 운전자 모니터링·안전 통계](테슬라운전자모니터링과안전통계_tesla-human-factors2026.md) | Human factors·IIHS 역사적 평가·coverage·exposure 통계 |
 | [Tesla Vision·카메라·ISP](테슬라비전카메라ISP검증_tesla-vision-isp2026.md) | 광학·센서 SNR·노출·모션 블러·보정·실리콘 검증 |
 | [Tesla FSD·Robotaxi·Cybercab](테슬라FSD와로보택시시스템_tesla-autonomy2026.md) | E2E 모델, ODD, 서비스 운영, 규제와 fleet queue (2026-12-28) |
 | [Tesla Optimus 통합 설계](테슬라옵티머스의통합설계와검증_tesla-optimus-engineering2026.md) | 동역학·actuator·열·작업 신뢰도·초기 생산 및 검증 (2026-12-28) |
