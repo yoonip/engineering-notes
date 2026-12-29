@@ -21,6 +21,7 @@
 | [오프라인 검증 증거 및 제조 기록 실습](spacex-test-evidence-lab.mjs) | 가상 측정 불확실성·검증 커버리지·중복/충돌·OEE | V8 자체 시험 35 PASS; 실제 회사 장비 검증 아님 |
 | [SpaceX 소재·정밀 제조·광학 계측](스페이스X소재정밀제조와광학계측_spacex-materials-precision-manufacturing-metrology.md) | 소재·접합·NDE·AM·광학 가공·태양전지·공급 품질·MSA·SPC·DOE | 37장 독립 기술 리뷰, 2026-12-29 |
 | [제조 통계 및 계측 실습](spacex-manufacturing-metrology-lab.mjs) | 가상 Cp/Cpk·DOE·영상 분류·지상 교육용 PV | V8 자체 시험 36 PASS; 실제 장비나 생산 공정 검증 아님 |
+| [Kyber Galaxy — 우주 AI 데이터센터의 미래](스페이스X와엔비디아_KyberGalaxy_우주AI데이터센터의미래.md) | SpaceX×NVIDIA 2026-12-01 신기술, AI 아키텍처·에너지·열·통신·경제성 | 28장 심층 기술 소개, 응용·산업·인류 영향·환경·한계 (2026-12-29) |
 | [항공 터보팬](항공터보팬의추력과정비_turbofan-engines.md) | 운동량 추력, 바이패스 유동, 팬과 터빈의 회전수 | LEAP·PW1100G, 인증·인도·정비 지시, 수소·전기 추진 |
 
 각 글에 원자료 링크, 기초 용어, 자체 계산과 확인 문제 세 개를 넣었습니다. SpaceX 등 제조사의 제품·임무 설명과 NASA 자료, DLR의 독립 분석, 대학 연구진의 망 측정, 전문 해설·직접 인터뷰의 역할을 구분합니다. 영상을 모두 시청하거나 실물을 시험한 것처럼 쓰지 않았으며 확인한 자료 형태를 본문에 밝힙니다.
