@@ -1,0 +1,19 @@
+{
+  "port": "COM5",
+  "baud_hz": 921600,
+  "total_transactions": 2000,
+  "passed_transactions": 2000,
+  "crc_errors": 0,
+  "invariant_errors": 0,
+  "yield_percent": 100.00,
+  "wall_time_s": 63.96,
+  "tx_per_sec": 31.27,
+  "rtt_us": {
+    "min": 28494.00,
+    "p50": 30418.10,
+    "p95": 45476.20,
+    "p99": 46200.50,
+    "p999": 46763.40,
+    "max": 76363.70
+  }
+}

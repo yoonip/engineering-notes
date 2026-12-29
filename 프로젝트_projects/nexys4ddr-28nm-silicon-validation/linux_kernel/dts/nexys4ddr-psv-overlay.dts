@@ -1,0 +1,26 @@
+/dts-v1/;
+/plugin/;
+
+/*
+ * Device Tree Overlay binding Nexys 4 DDR 28nm Artix-7 Post-Silicon Bench
+ * to the Linux 6.x Serdev UART subsystem at 921,600 bps.
+ */
+/ {
+    compatible = "brcm,bcm2711", "linux,generic-soc";
+
+    fragment@0 {
+        target = <&uart2>;
+        __overlay__ {
+            status = "okay";
+
+            nexys_psv0: silicon-bench@0 {
+                compatible = "digilent,nexys4ddr-28nm-psv";
+                current-speed = <921600>;
+                xlnx,target-part = "xc7a100tcsg324-1";
+                xlnx,mmcm-fine-ps-fs = <14881>;
+                xlnx,idelaye2-tap-fs = <78125>;
+                status = "okay";
+            };
+        };
+    };
+};

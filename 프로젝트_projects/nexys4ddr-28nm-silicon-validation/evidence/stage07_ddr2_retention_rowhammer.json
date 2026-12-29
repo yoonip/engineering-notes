@@ -1,0 +1,72 @@
+{
+  "retention_sweep": [
+    {
+      "hold_time_ms": 10,
+      "tested_dram_bits": 131072,
+      "auto_refreshes_during_hold": 0,
+      "charge_leakage_bit_flips": 0,
+      "bit_error_rate": 0.0
+    },
+    {
+      "hold_time_ms": 64,
+      "tested_dram_bits": 131072,
+      "auto_refreshes_during_hold": 0,
+      "charge_leakage_bit_flips": 0,
+      "bit_error_rate": 0.0
+    },
+    {
+      "hold_time_ms": 250,
+      "tested_dram_bits": 131072,
+      "auto_refreshes_during_hold": 0,
+      "charge_leakage_bit_flips": 0,
+      "bit_error_rate": 0.0
+    },
+    {
+      "hold_time_ms": 1000,
+      "tested_dram_bits": 131072,
+      "auto_refreshes_during_hold": 0,
+      "charge_leakage_bit_flips": 0,
+      "bit_error_rate": 0.0
+    },
+    {
+      "hold_time_ms": 2500,
+      "tested_dram_bits": 131072,
+      "auto_refreshes_during_hold": 0,
+      "charge_leakage_bit_flips": 0,
+      "bit_error_rate": 0.0
+    },
+    {
+      "hold_time_ms": 5000,
+      "tested_dram_bits": 131072,
+      "auto_refreshes_during_hold": 0,
+      "charge_leakage_bit_flips": 0,
+      "bit_error_rate": 0.0
+    }
+  ],
+  "double_sided_rowhammer": [
+    {
+      "aggressor_hammer_pairs": 0,
+      "total_act_commands": 0,
+      "window_duration_ms": 64.32,
+      "victim_row_bit_flips": 0
+    },
+    {
+      "aggressor_hammer_pairs": 50000,
+      "total_act_commands": 100000,
+      "window_duration_ms": 47.92,
+      "victim_row_bit_flips": 0
+    },
+    {
+      "aggressor_hammer_pairs": 250000,
+      "total_act_commands": 500000,
+      "window_duration_ms": 63.89,
+      "victim_row_bit_flips": 0
+    },
+    {
+      "aggressor_hammer_pairs": 1000000,
+      "total_act_commands": 2000000,
+      "window_duration_ms": 144.36,
+      "victim_row_bit_flips": 0
+    }
+  ]
+}

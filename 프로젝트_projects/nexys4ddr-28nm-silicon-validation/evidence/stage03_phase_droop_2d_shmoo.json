@@ -1,0 +1,26 @@
+{
+  "cone_rough_cliff_steps": {
+    "0": -22,
+    "1": -6,
+    "2": 36,
+    "3": 36
+  },
+  "vccint_quiet_mv": 1001.5,
+  "vccint_full_virus_min_mv": 992.66,
+  "quiet_critical_path_delay_ns": 4.8809,
+  "loaded_critical_path_delay_ns": 5.3571,
+  "cliff_shift_full_virus_ps": 476.19,
+  "cliff_period_ps_by_banks": {
+    "0": 4880.95,
+    "1": 4910.71,
+    "2": 5297.62,
+    "3": 4910.71,
+    "4": 5238.1,
+    "5": 5178.57,
+    "6": 5208.33,
+    "7": 5119.05,
+    "8": 5357.14
+  },
+  "grid_points_tested": 252,
+  "total_200mhz_cycles_tested": 16515072
+}

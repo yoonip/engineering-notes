@@ -1,0 +1,47 @@
+{
+  "lan8720a_100m_rmii": {
+    "mdio_phy_addr": 1,
+    "phy_id1_hex": "0x0007",
+    "phy_id2_hex": "0xC0F1",
+    "valid_burst_1000_tx": 1000,
+    "valid_burst_1000_rx_ok": 1000,
+    "valid_burst_1000_fcs_err": 0,
+    "valid_crc32_residue_hex": "0xDEBB20E3",
+    "fault_inj_100_rx_ok": 0,
+    "fault_inj_100_fcs_err_caught": 100,
+    "fault_inj_residue_hex": "0x7E898FDD"
+  },
+  "adt7420_i2c_thermal": {
+    "device_id_hex": "0xCB",
+    "pcb_ambient_temp_c": 31.7578
+  },
+  "adxl362_spi_mems": {
+    "ids_packed_hex": "0x02F21DAD",
+    "baseline_xyz_lsb": [
+      97,
+      -488,
+      1068
+    ],
+    "electrostatic_selftest_xyz_lsb": [
+      1692,
+      -2034,
+      2047
+    ],
+    "selftest_delta_xyz_lsb": [
+      1595,
+      -1546,
+      979
+    ]
+  },
+  "admp421_pdm_cic3": {
+    "ones_per_4096_bits": 2126,
+    "ones_density_pct": 51.904,
+    "cic3_pcm16_sample": 628,
+    "cic3_acoustic_p2p_span": 14
+  },
+  "s25fl128s_qspi_startupe2": {
+    "jedec_id_hex": "0x4D182001",
+    "sfdp_signature_hex": "0x02595251",
+    "sfdp_ascii_valid": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "silicon_target": "Xilinx Artix-7 XC7A100T-1CSG324C (28nm HPL CMOS)",
+  "die_fuse_dna_hex": "0x3A0D8750718A181F",
+  "dna_jtag_vs_fabric_exact_match": true,
+  "carry4_tdc_physics": {
+    "mmcm_fine_ps_quantum_ps": 14.88095,
+    "calibrated_ps_per_carry_tap": 1.509,
+    "calibrated_ps_per_carry4_tile": 6.038,
+    "linear_calibration_r2": 0.92859,
+    "active_linear_points": 14
+  },
+  "cmos_28nm_droop_timing_model": {
+    "vccint_quiet_mv": 1001.5,
+    "vccint_virus_min_droop_mv": 992.66,
+    "measured_vccint_droop_mv": 8.84,
+    "measured_fmax_cliff_pushout_ps": 476.19,
+    "sakurai_alpha_power_predicted_pushout_ps": 80.9,
+    "delay_droop_sensitivity_ps_per_mv": 53.868
+  },
+  "spatial_wafer_and_thermal_physics": {
+    "ro_5region_mean_mhz": 125.873,
+    "intra_die_ro_p2p_variation_pct": 49.522,
+    "xadc_tj_minus_adt7420_ta_quiet_c": 23.67,
+    "xadc_tj_minus_adt7420_ta_loaded_c": 25.03
+  },
+  "fdre_metastability_physics": {
+    "setup_hold_10_90_aperture_ps": 119.05,
+    "extracted_rms_aperture_sigma_ps": 46.45,
+    "peak_late_disagreement_events": 250000
+  },
+  "ddr2_400_phy_eye_correlation": {
+    "unit_interval_ps": 2500.0,
+    "idelaye2_tap_quantum_ps": 78.125,
+    "mean_16lane_open_eye_ps": 2280.27,
+    "worst_lane_open_eye_ps": 2265.62,
+    "eye_opening_pct_of_ui": 91.21,
+    "byte0_vs_byte1_center_skew_ps": -4.88
+  },
+  "iso26262_seu_safety_correlation": {
+    "icap_in_fabric_idcode_hex": "0x13631093",
+    "frame_ecce2_syndromes_evaluated": 20,
+    "tmr_1lane_seu_heal_time_ns": 10.0,
+    "tmr_1lane_zero_corrupted_outputs": true,
+    "tmr_2lane_mbu_100pct_alarm_detection": true
+  }
+}

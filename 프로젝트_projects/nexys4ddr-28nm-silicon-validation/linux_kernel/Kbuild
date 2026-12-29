@@ -1,0 +1,3 @@
+# SPDX-License-Identifier: GPL-2.0
+obj-$(CONFIG_NEXYS_PSV_KMOD) += drivers/misc/nexys_psv_kmod.o
+ccflags-y += -I$(src)/include

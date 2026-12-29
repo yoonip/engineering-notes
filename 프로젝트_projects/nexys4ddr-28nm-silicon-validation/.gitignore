@@ -1,0 +1,16 @@
+build/
+.Xil/
+__pycache__/
+.pytest_cache/
+*.jou
+*.log
+*.str
+clockInfo.txt
+tight_setup_hold_pins.txt
+docs/*.html
+rtl/constraints/Nexys-4-DDR-Master-Reference.xdc
+rtl/constraints/nexys4_ddr_mig_ref.prj
+
+*.exe
+*.o
+!evidence/*.log

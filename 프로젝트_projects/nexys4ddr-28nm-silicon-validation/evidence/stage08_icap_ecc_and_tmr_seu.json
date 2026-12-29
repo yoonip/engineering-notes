@@ -1,0 +1,41 @@
+{
+  "icap_idcode_hex": "0x13631093",
+  "icap_idcode_valid": true,
+  "icap_stat_hex": "0xFFFFFFD9",
+  "icap_wbstar_roundtrips": [
+    {
+      "wrote": "0x00A55A00",
+      "readback": "0x00A55A00",
+      "match": true
+    },
+    {
+      "wrote": "0x013579BD",
+      "readback": "0x013579BD",
+      "match": true
+    }
+  ],
+  "icap_fdro_sample_word_hex": "0x00000000",
+  "fecc_syndrome_valid_count": 20,
+  "fecc_last_syndrome_hex": "0x0000",
+  "fecc_crc_error": false,
+  "fecc_ecc_error": false,
+  "fecc_last_far_hex": "0x00000000",
+  "tmr_1lane_seu_injected": 90,
+  "tmr_1lane_seu_healed": 90,
+  "tmr_1lane_heal_ns": 10.0,
+  "tmr_1lane_golden_preserved": true,
+  "tmr_2lane_mbu_injected": 15,
+  "tmr_2lane_mbu_alarms": 15,
+  "tmr_2lane_mbu_detected": true,
+  "onchip_trace_la_total_events": 6836,
+  "onchip_trace_la_first8_64b": [
+    "0x2C6A554000000524",
+    "0x2C6B554000000524",
+    "0x90EC555000000520",
+    "0x90ED555000000520",
+    "0x7864556000000524",
+    "0x7865556000000524",
+    "0x4A0C555000000520",
+    "0x4A0D555000000520"
+  ]
+}

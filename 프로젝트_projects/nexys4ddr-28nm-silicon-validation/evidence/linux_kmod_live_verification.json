@@ -1,0 +1,23 @@
+{
+  "offline_fuzz": {
+    "kmod_offline_fuzz_tests": "PASS",
+    "tests_passed": 8
+  },
+  "live_hardware": {
+    "kmod_live_hardware": "PASS",
+    "port": "COM5",
+    "magic": "0x4E583741",
+    "dna_57b": "0x018518E0AE1B05C",
+    "vccint_mv": 1000,
+    "die_temp_mc": 54876,
+    "icap_idcode": "0x13631093",
+    "icap_wbstar_rb": "0x005A3C00",
+    "tmr_seu_healed": 1,
+    "tmr_golden_ok": 1,
+    "lan8720_id2": "0xC0F1",
+    "eth_rx_ok": 64,
+    "adt7420_id": "0xCB",
+    "adxl362_ids": "0x02F21DAD",
+    "qspi_sfdp": "0x02595251"
+  }
+}

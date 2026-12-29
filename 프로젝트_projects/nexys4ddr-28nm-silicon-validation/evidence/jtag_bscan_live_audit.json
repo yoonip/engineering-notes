@@ -1,0 +1,14 @@
+{
+  "jtag_target": "localhost:3121/xilinx_tcf/Digilent/210292646115A",
+  "idcode_hex": "0x13631093",
+  "jtag_efuse_dna_hex": "0x3A0D8750718A181F",
+  "done_pin": 1,
+  "jtag_sysmon": {"temp_c": 53.0, "vccint_v": 0.999, "vccaux_v": 1.778},
+  "bscan_user1_user2_raw_audit": {
+    "rsp_arch_magic_64b": "0xA55A00024E583741",
+    "rsp_sys_status_64b": "0xA55A0004000F8000",
+    "rsp_dna_lo_64b": "0xA55A00060AE1B05C",
+    "rsp_dna_hi_64b": "0xA55A00080018518E",
+    "rsp_scratch_poke_readback_64b": "0xA55A000C55AA7100"
+  }
+}

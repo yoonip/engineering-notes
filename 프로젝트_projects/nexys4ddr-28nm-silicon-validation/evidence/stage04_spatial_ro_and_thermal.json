@@ -1,0 +1,50 @@
+{
+  "regions": [
+    {
+      "ro_index": 0,
+      "clock_region": "",
+      "anchor_slice": "SLICE_X39Y54",
+      "quiet_freq_mhz": 120.6676,
+      "loaded_freq_mhz": 119.3094,
+      "droop_thermal_slowdown_pct": -1.1256
+    },
+    {
+      "ro_index": 1,
+      "clock_region": "",
+      "anchor_slice": "SLICE_X54Y85",
+      "quiet_freq_mhz": 86.677,
+      "loaded_freq_mhz": 85.4666,
+      "droop_thermal_slowdown_pct": -1.3964
+    },
+    {
+      "ro_index": 2,
+      "clock_region": "",
+      "anchor_slice": "SLICE_X41Y99",
+      "quiet_freq_mhz": 138.5228,
+      "loaded_freq_mhz": 136.5226,
+      "droop_thermal_slowdown_pct": -1.444
+    },
+    {
+      "ro_index": 3,
+      "clock_region": "",
+      "anchor_slice": "SLICE_X34Y152",
+      "quiet_freq_mhz": 149.0114,
+      "loaded_freq_mhz": 146.9984,
+      "droop_thermal_slowdown_pct": -1.3509
+    },
+    {
+      "ro_index": 4,
+      "clock_region": "",
+      "anchor_slice": "SLICE_X49Y59",
+      "quiet_freq_mhz": 134.4876,
+      "loaded_freq_mhz": 133.0454,
+      "droop_thermal_slowdown_pct": -1.0724
+    }
+  ],
+  "tj_quiet_c": 55.446,
+  "ta_quiet_c": 31.773,
+  "tj_loaded_c": 56.799,
+  "ta_loaded_c": 31.773,
+  "tj_minus_ta_quiet_c": 23.672,
+  "tj_minus_ta_loaded_c": 25.026
+}

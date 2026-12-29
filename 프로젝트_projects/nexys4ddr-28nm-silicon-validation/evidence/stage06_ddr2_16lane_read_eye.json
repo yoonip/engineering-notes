@@ -1,0 +1,189 @@
+{
+  "ui_coarse_probe": [
+    {
+      "ui_sel": 0,
+      "errors": 2107
+    },
+    {
+      "ui_sel": 1,
+      "errors": 2494
+    },
+    {
+      "ui_sel": 2,
+      "errors": 2621
+    },
+    {
+      "ui_sel": 3,
+      "errors": 0
+    },
+    {
+      "ui_sel": 4,
+      "errors": 3072
+    },
+    {
+      "ui_sel": 5,
+      "errors": 2048
+    },
+    {
+      "ui_sel": 6,
+      "errors": 2048
+    },
+    {
+      "ui_sel": 7,
+      "errors": 2048
+    }
+  ],
+  "optimal_phy_setting": {
+    "ui_sel": 3,
+    "idelay_tap": 31,
+    "min_total_errors": 0
+  },
+  "bits_tested_per_lane_per_tap": 512,
+  "byte0_vs_byte1_skew_ps": -4.88,
+  "per_lane_metrics": [
+    {
+      "dq_lane": 0,
+      "byte_group": 0,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 1,
+      "byte_group": 0,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 2,
+      "byte_group": 0,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 3,
+      "byte_group": 0,
+      "zero_ber_taps": 30,
+      "open_eye_width_ps": 2343.75,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4765.62,
+      "eye_center_ps": 3632.81
+    },
+    {
+      "dq_lane": 4,
+      "byte_group": 0,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 5,
+      "byte_group": 0,
+      "zero_ber_taps": 30,
+      "open_eye_width_ps": 2343.75,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4765.62,
+      "eye_center_ps": 3632.81
+    },
+    {
+      "dq_lane": 6,
+      "byte_group": 0,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 7,
+      "byte_group": 0,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 8,
+      "byte_group": 1,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 9,
+      "byte_group": 1,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 10,
+      "byte_group": 1,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 11,
+      "byte_group": 1,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 12,
+      "byte_group": 1,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 13,
+      "byte_group": 1,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 14,
+      "byte_group": 1,
+      "zero_ber_taps": 29,
+      "open_eye_width_ps": 2265.62,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4687.5,
+      "eye_center_ps": 3593.75
+    },
+    {
+      "dq_lane": 15,
+      "byte_group": 1,
+      "zero_ber_taps": 30,
+      "open_eye_width_ps": 2343.75,
+      "eye_left_ps": 2500.0,
+      "eye_right_ps": 4765.62,
+      "eye_center_ps": 3632.81
+    }
+  ]
+}

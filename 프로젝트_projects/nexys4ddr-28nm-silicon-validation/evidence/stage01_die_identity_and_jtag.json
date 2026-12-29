@@ -1,0 +1,30 @@
+{
+  "arch_magic_hex": "0x4E583741",
+  "arch_version_hex": "0x00020001",
+  "sys_status_hex": "0x000F8000",
+  "mmcm_locked": true,
+  "dna_done": true,
+  "idelayctrl_rdy": true,
+  "ddr2_init_done": true,
+  "qspi_probe_done": true,
+  "fabric_dna_57b_hex": "0x018518E0AE1B05C",
+  "jtag_bitrev64_57b_hex": "0x018518E0AE1B05C",
+  "jtag_efuse_dna_hex": "0x3A0D8750718A181F",
+  "dna_cross_check_match": true,
+  "jtag_bscan_scratch_coherence_hex": "0x55AA7100",
+  "jtag_bscan_coherence_pass": true,
+  "xadc_baseline": {
+    "temp_c": 53.95389099121098,
+    "vccint_mv": 999.298095703125,
+    "vccaux_mv": 1777.03857421875,
+    "vccbram_mv": 999.847412109375,
+    "vccint_min_mv": 991.69921875,
+    "vccint_max_mv": 1005.2032470703125
+  },
+  "ping": {
+    "magic": 1314404161,
+    "uptime_cycles": 3971447105,
+    "rx_ok": 3891,
+    "crc_err": 0
+  }
+}

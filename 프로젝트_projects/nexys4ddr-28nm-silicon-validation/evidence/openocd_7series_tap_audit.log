@@ -1,0 +1,7 @@
+xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:44)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+shutdown command invoked
+=== OpenOCD 0.12.0 IEEE 1149.1 7-Series Artix-7 (XC7A100T) TAP FSM Audit ===
+OPENOCD_7SERIES_BSCAN_TAP_AUDIT=PASS (16/16 states reset invariant, 6-bit IR USER1=0x02 USER2=0x03 verified)
