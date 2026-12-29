@@ -6,6 +6,7 @@
 
 | 주제 | 읽을 글 | 관찰할 변화 |
 | --- | --- | --- |
+| Apple 2026 기술 발표 | [기술 리더십 리뷰](Apple_2026-12-29_기술리더십리뷰.md) · [Python 모델](apple_2026_models.py) · [검산 기록](Apple_2026-12-29_검증기록.md) | 모뎀 LPDDR5X, M6 2 nm, M5 Ultra, A20 Pro, PCC, 제조·post-silicon 검증 |
 | 삼성전자 2026년 12월 기술 발표 | [반도체·AI 인프라 기술 분석](Samsung_2026-12-29_기술리더십리뷰.md) · [실리콘·시스템 검증 전략](Samsung_2026-12-29_검증전략_validation.md) | Exynos 2700, HBM4/4E, zHBM, SOCAMM2, UFS 5.0, 2nm GAA, AI RAN 및 냉각 |
 | AMD 2026년 12월 기술 발표 | [Engineering leadership 심층 리뷰](AMD_2026-12-28_기술리더십리뷰.md) · [수치 검산 코드](AMD_2026-12-28_calculations.py) | Lux, Hyperloom, CDNA5, Helios, Zen 6, Kria 및 post-silicon 검증 |
 | AMD 기술 심화 1 | [CPU·칩렛·캐시·GPU·NPU](AMD_심화_01_CPU_Chiplet_GPU_NPU.md) | Zen, 3D V-Cache, Infinity Fabric, MI300A, RDNA, XDNA |
