@@ -4,6 +4,8 @@
 
 | 글 | 비교할 내용 |
 | --- | --- |
+| [Tesla BMS 상태 추정·특허](테슬라BMS상태추정과특허_tesla-bms-estimation2026.md) | 2026 용량 추정 특허·SOC/SOH·OCV·전류 계측 오차 |
+| [Tesla 공기역학·NVH](테슬라공력과NVH설계_tesla-aerodynamics-nvh2026.md) | drag·전비·CFD·acoustic glass·소음 전달 경로 |
 | [Tesla 구동모터·SiC 인버터](테슬라구동모터와SiC인버터_tesla-drive-unit2026.md) | PMSM·유도기·dq torque·전력 손실·Plaid carbon-wrapped rotor |
 | [Tesla 섀시·서스펜션·회생제동](테슬라섀시와서스펜션회생제동_tesla-chassis2026.md) | quarter-car 동역학·감쇠·회생 에너지·brake blending |
 | [Tesla Infotainment·CPU 과열 RCA](테슬라인포테인먼트와CPU과열RCA_tesla-cockpit-rca2026.md) | 실제 22V-296 리콜 조사·GPU/display timing·thermal sensitivity |
