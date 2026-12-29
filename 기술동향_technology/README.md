@@ -26,6 +26,12 @@
 | AMD 기술 심화 14 | [RPU·OpenAMP·Zephyr](AMD_심화_14_RPU_OpenAMP_Zephyr.md) | Cortex-R52, TCM, RPMsg, VirtIO, real-time, lockstep |
 | AMD 기술 심화 15 | [Advanced Packaging·PDN·Thermal](AMD_심화_15_AdvancedPackaging_PDN_Thermal.md) | MI300 3.5D, hybrid bonding, EDA, thermal, GPU partitioning |
 | AMD 심화 11–15 실습 | [Python 모델](amd_edge_models.py) · [C11 영상 모델](amd_edge_pipeline.c) · [실행 기록](AMD_심화_11-15_검증기록.md) | 17 unit tests, 256 toy-channel sequences, 100 frames, 25,600 pixel comparisons |
+| AMD 기술 심화 16 | [Distributed AI·RCCL·rocSHMEM](AMD_심화_16_DistributedAI_RCCL_rocSHMEM.md) | DP/FSDP/TP/PP/EP, collective, checkpoint, Ray Serve |
+| AMD 기술 심화 17 | [RVS·TransferBench·Fleet](AMD_심화_17_RVS_TransferBench_Fleet.md) | GPU acceptance, memory/compute, Optiq, telemetry, Kubernetes |
+| AMD 기술 심화 18 | [Vivado STA·XDC·Timing Closure](AMD_심화_18_Vivado_STA_XDC_TimingClosure.md) | UG903/UG906, setup/hold, clock relation, CDC, sign-off |
+| AMD 기술 심화 19 | [Alveo·NVMe·TSN](AMD_심화_19_Alveo_NVMe_TSN.md) | V80/U45N, storage queues, IOPS, PTP, scheduled traffic |
+| AMD 기술 심화 20 | [FSR Redstone·Neural Rendering](AMD_심화_20_FSR_Redstone_Neural_Rendering.md) | upscaling, ray regeneration, radiance cache, frame pacing |
+| AMD 심화 16–20 실습 | [Python 모델](amd_system_models.py) · [실행 기록](AMD_심화_16-20_검증기록.md) | 23 unit tests, 264 shard cases, 12,800 stream beats, 64 KiB file integrity |
 | AI 추론 시스템 | [MLPerf Inference v6.1과 비교 조건](AI추론평가_2026-10.md) | 단일 모델 처리에서 RAG·도구 사용·전체 시스템 평가로 넓어지는 범위 |
 | 모델 배포 | [공급사와 실제 모델](../AI모델과수치실험_ai-models/PROVIDERS.md) | API, 공개 가중치, 연구 코드가 제공하는 접근 범위 |
 | 새 AI 모델 | [AI 모델 동향과 분석](../AI모델동향_ai-model-updates/README.md) | 날짜가 있는 출시·평가·배포 조건의 변화 |
