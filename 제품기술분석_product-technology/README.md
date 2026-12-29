@@ -18,6 +18,8 @@
 
 [통합 기술 연구 목차](meta-systems-engineering-2026/README.md) — Muse Network·Wonder·Image/Video, MTIA 300/400/450/500, HCCL·MetaRoCE·FPF·OCP, Prometheus, ASEA, AI Glasses·Muse Charm 및 전력 검증을 연결합니다. [교육용 실행 코드](meta-systems-engineering-2026/lab.js) · [44개 assertion 결과](meta-systems-engineering-2026/lab-results.json) · [64-case DVP&R](meta-systems-engineering-2026/dvpr.csv). 공개 근거 기반 독립 리뷰 및 합성 계산 44/44 PASS; 실제 Meta 제품·서비스 시험은 NOT_RUN.
 
+[**Tesla Technology Insights — 기술의 원리·응용·인류에 미치는 영향 (2026-12-29)**](테슬라미래기술의원리와사회적영향_tesla-technology-insights-20261229.md) — Optimus 촉각·LVCS·Adaptive Driving Beam·PPR·Trip Planner·HEPA/양압을 공학적 원리부터 제조·산업적 가치·사회적 영향 및 미래 전망까지 해설합니다. 이후 기술 소개는 코드나 자체 검증이 아닌 깊이 있는 기술 해설 중심으로 작성합니다.
+
 ## 분야별 목록
 
 | 분야 | 다루는 대상 |
