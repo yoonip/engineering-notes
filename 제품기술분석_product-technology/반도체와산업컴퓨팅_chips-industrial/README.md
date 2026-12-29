@@ -14,6 +14,8 @@
 
 | 글 | 구체적으로 살펴볼 내용 |
 | --- | --- |
+| [Tesla HW3·NNA 마이크로아키텍처](테슬라HW3NNA마이크로아키텍처_tesla-hw3-nna2026.md) | 96×96 MAC, local SRAM, numerical golden, 역사적 SoC와 PVT |
+| [Tesla eMMC 수명·21V-035 RCA](테슬라eMMC수명과리콜RCA_tesla-emmc-endurance2026.md) | NAND/FTL, 쓰기 증폭, 파일시스템·제품 신뢰성 및 실제 리콜 |
 | [Tesla Dojo D1·Training Tile](테슬라DojoD1과트레이닝타일_tesla-dojo-d1-2026.md) | 역사적 D1, 분산 SRAM·2D mesh·BF16·고급 패키징·검증 |
 | [Tesla TTPoE·AI Fabric](테슬라TTPoE와AI패브릭_tesla-ttpoe2026.md) | Dojo 공개 transport, BDP·hardware offload·고속 링크 검증 |
 | [Tesla Code Foundations·OTA·Telemetry](테슬라코드기반과OTA텔레메트리_tesla-code-foundations2026.md) | Linux·부트·DMA·스케줄링·HIL·데이터 유효성 |
