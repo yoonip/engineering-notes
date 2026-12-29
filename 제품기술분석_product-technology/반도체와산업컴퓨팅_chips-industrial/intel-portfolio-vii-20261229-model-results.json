@@ -1,0 +1,252 @@
+{
+  "classification": "EDUCATIONAL_SOFTWARE_AND_ARITHMETIC_NOT_INTEL_HARDWARE_OR_LIBRARY_MEASUREMENT",
+  "selfTest": {
+    "status": "PASS",
+    "checks": 62,
+    "names": [
+      "RDT 12 ways",
+      "RDT 4 ways",
+      "RDT zero allocation model",
+      "RDT oversubscribed demand",
+      "RDT bounded demand",
+      "queue 80 percent",
+      "queue 95 percent",
+      "queue 99 percent",
+      "queue saturation undefined",
+      "nearest-rank p99",
+      "nearest-rank p50",
+      "APX baseline pressure",
+      "APX enlarged pressure",
+      "SIMD 128",
+      "SIMD 256",
+      "SIMD 512",
+      "instruction count speedup",
+      "wire 100G minimum",
+      "wire 200G large",
+      "cycles per packet",
+      "batch one",
+      "batch eight",
+      "batch thirty-two",
+      "GEMM fixed oracle",
+      "blocked GEMM fixed oracle",
+      "rectangular GEMM tile 1",
+      "rectangular GEMM tile 2",
+      "rectangular GEMM tile 3",
+      "rectangular GEMM tile 4",
+      "rectangular GEMM tile 8",
+      "GEMM operation convention",
+      "GEMM minimum bytes",
+      "quant saturation positive",
+      "quant saturation negative",
+      "quant tie away from zero",
+      "quant error bound",
+      "int8 dot bound",
+      "softmax finite",
+      "softmax normalized",
+      "softmax shift invariant",
+      "softmax order",
+      "CSR storage",
+      "DFT impulse",
+      "FFT equals independent DFT",
+      "FFT known cosine bins",
+      "FFT inverse round trip",
+      "FFT singleton",
+      "Amdahl law",
+      "mixed area",
+      "independent assembly yield",
+      "Poisson 100mm2",
+      "Poisson 80mm2",
+      "good die cost X",
+      "good die cost Y",
+      "NRE break-even",
+      "no break-even under model",
+      "reject invalid ways",
+      "reject short frame",
+      "reject malformed matrix",
+      "reject unsupported FFT size",
+      "reject nonfinite softmax",
+      "zero yield undefined cost"
+    ],
+    "execution": "JavaScript execution environment; standalone Node.js not separately run"
+  },
+  "rdt": {
+    "wayCapacityMiB": [
+      24,
+      8
+    ],
+    "shared": {
+      "offered": 120,
+      "excess": 20,
+      "unused": 0
+    },
+    "bounded": {
+      "offered": 90,
+      "excess": 0,
+      "unused": 10
+    },
+    "queue": [
+      {
+        "lambda": 80000,
+        "meanUs": 50
+      },
+      {
+        "lambda": 95000,
+        "meanUs": 200
+      },
+      {
+        "lambda": 99000,
+        "meanUs": 1000
+      }
+    ]
+  },
+  "isa": {
+    "pressure": [
+      12,
+      0
+    ],
+    "lanes": [
+      {
+        "bits": 128,
+        "lanes32bit": 4
+      },
+      {
+        "bits": 256,
+        "lanes32bit": 8
+      },
+      {
+        "bits": 512,
+        "lanes32bit": 16
+      }
+    ],
+    "sameCpiClockSpeedup": 1.1111111111111112
+  },
+  "network": {
+    "wireRates": [
+      {
+        "gbps": 25,
+        "minFrameMpps": 37.20238095238095,
+        "largeFrameMpps": 2.03185955786736
+      },
+      {
+        "gbps": 100,
+        "minFrameMpps": 148.8095238095238,
+        "largeFrameMpps": 8.12743823146944
+      },
+      {
+        "gbps": 200,
+        "minFrameMpps": 297.6190476190476,
+        "largeFrameMpps": 16.25487646293888
+      }
+    ],
+    "assumed16CoreCyclesPerPacket": 322.56,
+    "batch": [
+      {
+        "size": 1,
+        "cycles": 260
+      },
+      {
+        "size": 8,
+        "cycles": 120
+      },
+      {
+        "size": 32,
+        "cycles": 105
+      }
+    ]
+  },
+  "numerical": {
+    "gemmOracle": [
+      [
+        58,
+        64
+      ],
+      [
+        139,
+        154
+      ]
+    ],
+    "gemm1024": {
+      "flopConvention": 2147483648,
+      "minimumBytes": 12582912,
+      "idealFlopsPerByte": 170.66666666666666
+    },
+    "quant": {
+      "values": [
+        -1,
+        -0.5,
+        0,
+        0.5,
+        1
+      ],
+      "scale": 0.007874015748031496,
+      "encoded": [
+        -127,
+        -64,
+        0,
+        64,
+        127
+      ],
+      "maxError": 0.003937007874015741
+    },
+    "softmax": [
+      0.09003057317038046,
+      0.24472847105479764,
+      0.6652409557748218
+    ],
+    "csrBytes": 124004,
+    "fftCosine": [
+      [
+        -3.445092848397666e-16,
+        0
+      ],
+      [
+        4,
+        -4.66973964754502e-16
+      ],
+      [
+        1.224646799147353e-16,
+        0
+      ],
+      [
+        0,
+        -1.9915985002059197e-16
+      ],
+      [
+        9.957992501029601e-17,
+        0
+      ],
+      [
+        0,
+        -2.2884754904439333e-17
+      ],
+      [
+        1.224646799147353e-16,
+        0
+      ],
+      [
+        4,
+        6.890185696795333e-16
+      ]
+    ],
+    "amdahl16": 6.4
+  },
+  "foundry": {
+    "mixedAreaMm2": 80,
+    "independentAssemblyProbability": 0.8379,
+    "poisson": [
+      {
+        "areaMm2": 100,
+        "yield": 0.8187307530779818
+      },
+      {
+        "areaMm2": 80,
+        "yield": 0.8521437889662113
+      }
+    ],
+    "assumedGoodDieCost": [
+      16.666666666666668,
+      16.608996539792386
+    ],
+    "assumedNreBreakEvenUnits": 1500000
+  }
+}
