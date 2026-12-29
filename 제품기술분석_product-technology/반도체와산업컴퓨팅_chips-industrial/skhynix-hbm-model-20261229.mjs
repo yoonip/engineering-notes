@@ -1,0 +1,72 @@
+// Run: node skhynix-hbm-model-20261229.mjs
+// No dependencies, no hardware access. Educational arithmetic model.
+function runModel(){
+  const tests=[];
+  function check(name,actual,expected,tolerance=1e-9){
+    const pass=typeof expected==="number"?Number.isFinite(actual)&&Math.abs(actual-expected)<=tolerance*Math.max(1,Math.abs(expected)):actual===expected;
+    tests.push({name,actual,expected,pass});if(!pass)throw new Error(name+" failed");
+  }
+  const bw=(width,rate)=>width*rate/8000;
+  const cap=(dieGb,n)=>dieGb*n/8;
+  const ui=(rate)=>1000/rate;
+  const speedup=(p,r)=>1/((1-p)+p/r);
+  const stackYield=(base,die,bond,other,n)=>base*other*Math.pow(die*bond,n);
+  const kvBytes=(layers,heads,dim,bpe,tokens,batch)=>layers*2*heads*dim*bpe*tokens*batch;
+  const transferMs=(bytes,gbps)=>bytes/(gbps*1e9)*1e3;
+  const bwScenarios=[["HBM3E illustration",1024,9.6],["HBM4 illustration",2048,10],["HBM4E illustration",2048,16]].map(([name,width,rate])=>({name,width_bits:width,pin_Gbps:rate,peak_TBps:bw(width,rate),UI_ps:ui(rate)}));
+  const y=[8,12,16].map(n=>({layers:n,illustrative_yield:stackYield(.99,.98,.995,.99,n),capacity_GB:cap(32,n)}));
+  const configs=[8,12].map(n=>({layers:n,capacity_per_cube_GB:cap(32,n),eight_cubes_GB:cap(32,n)*8,peak_per_cube_TBps:bw(2048,16),eight_cubes_TBps:8*bw(2048,16)}));
+  const kv=kvBytes(80,8,128,2,8192,1);
+  const thermalMatrix=[[2,.5],[.5,3]], power=[10,20];
+  const rises=thermalMatrix.map(row=>row.reduce((a,v,i)=>a+v*power[i],0));
+  const zeroErrorBits=-Math.log(.05)/1e-12;
+  const thermal={matrix_K_per_W:thermalMatrix,power_W:power,rise_K:rises};
+  const bwSweep=[.5,.6,.7,.8,.9,1].map(eta=>({eta,TBps:eta*bw(2048,16)}));
+  const results={bwScenarios,configs,y,thermal,bwSweep,efficiency:{throughput_per_W_ratio:1.2,energy_per_bit_ratio:1/1.2,power_at_1p6_throughput_ratio:1.6/1.2},llm:{KV_bytes_per_token:kvBytes(80,8,128,2,1,1),KV_GiB_per_sequence:kv/2**30,KV_GiB_batch32:32*kv/2**30,weights_70B_BF16_GB:140,offload_ms_at_64GBps:transferMs(kv,64),ridge_peak_FLOP_per_B:1e15/(32.768e12),ridge_sustained_FLOP_per_B:1e15/(32.768e12*.7)},timing:{UI_ps:ui(16),assumed_penalties_ps:[12,8,7,10,9],residual_ps:ui(16)-46},pdn:{target_milliohm:30/5},statistics:{zero_error_bits_for_95_upper_1e_12:Math.ceil(zeroErrorBits),upper_95_for_3e12_bits:-Math.log(.05)/3e12},device_stco:{silicon_charge_sharing_ns:.9,AOS_DRAM_ns:.9*1.92,AOS_FeRAM_ns:.9*2.27},energy:{one_TB_at_10pJ_bit_J:1e12*8*10e-12,one_TB_at_1pJ_bit_J:1e12*8*1e-12},nand:{QLC_states:2**4,PLC_states:2**5}};
+  check("HBM3E peak",bw(1024,9.6),1.2288);
+  check("HBM4 example peak",bw(2048,10),2.56);
+  check("HBM4E example peak",bw(2048,16),4.096);
+  check("HBM4 standard example peak",bw(2048,8),2.048);
+  check("8-high 32Gb capacity",cap(32,8),32);
+  check("12-high 32Gb capacity",cap(32,12),48);
+  check("16-high 32Gb capacity",cap(32,16),64);
+  check("8-high 24Gb capacity",cap(24,8),24);
+  check("12-high 24Gb capacity",cap(24,12),36);
+  check("8-cube BW",configs[0].eight_cubes_TBps,32.768);
+  check("8-cube 8-high capacity",configs[0].eight_cubes_GB,256);
+  check("8-cube 12-high capacity",configs[1].eight_cubes_GB,384);
+  check("equal bus speed equal BW for 8/12",configs[0].peak_per_cube_TBps===configs[1].peak_per_cube_TBps,true);
+  check("70 percent efficiency",bwSweep[2].TBps,2.8672);
+  check("16Gbps UI",ui(16),62.5);
+  check("10Gbps UI",ui(10),100);
+  check("illustrative residual",results.timing.residual_ps,16.5);
+  check("Amdahl at p=0",speedup(0,1.6),1);
+  check("Amdahl at p=1",speedup(1,1.6),1.6);
+  check("Amdahl at p=.7",speedup(.7,1.6),1.3559322033898304);
+  check("energy ratio",results.efficiency.energy_per_bit_ratio,.8333333333333334);
+  check("power ratio",results.efficiency.power_at_1p6_throughput_ratio,1.3333333333333333);
+  check("perfect yield limit",stackYield(1,1,1,1,12),1);
+  check("monotone yield",y[0].illustrative_yield>y[1].illustrative_yield&&y[1].illustrative_yield>y[2].illustrative_yield,true);
+  check("zero die yield",stackYield(.99,0,.995,.99,8),0);
+  check("KV per token",results.llm.KV_bytes_per_token,327680);
+  check("KV sequence GiB",results.llm.KV_GiB_per_sequence,2.5);
+  check("KV batch32",results.llm.KV_GiB_batch32,80);
+  check("KV zero tokens",kvBytes(80,8,128,2,0,1),0);
+  check("offload ms",results.llm.offload_ms_at_64GBps,41.94304);
+  check("4KB transfer ns",transferMs(4096,64)*1e6,64);
+  check("peak ridge",results.llm.ridge_peak_FLOP_per_B,30.517578125);
+  check("sustained ridge",results.llm.ridge_sustained_FLOP_per_B,43.59654017857143);
+  check("thermal first rise",rises[0],30);
+  check("thermal second rise",rises[1],65);
+  check("PDN target mOhm",results.pdn.target_milliohm,6);
+  check("zero errors confidence threshold",zeroErrorBits,2995732273553.991,1e-12);
+  check("95% upper BER below target at 3e12 bits",results.statistics.upper_95_for_3e12_bits<1e-12,true);
+  check("AOS DRAM tcs",results.device_stco.AOS_DRAM_ns,1.728);
+  check("AOS FeRAM tcs",results.device_stco.AOS_FeRAM_ns,2.043);
+  check("1TB 10pJ energy",results.energy.one_TB_at_10pJ_bit_J,80);
+  check("1TB 1pJ energy",results.energy.one_TB_at_1pJ_bit_J,8);
+  check("QLC state count",results.nand.QLC_states,16);
+  check("PLC state count",results.nand.PLC_states,32);
+  return {scope:"Independent illustrative arithmetic only; no hardware, vendor product measurements, IEDM simulator reproduction or qualification.",assumptions:["HBM4E 2048-bit interface assumed from HBM4; 16 Gb/s is a reference rate, not exact measured max.","All yield, energy, thermal, PDN, compute and transfer values not cited as disclosures are hypothetical.","Decimal GB/TB and binary GiB explicitly separated.","Zero-error confidence bound assumes independent checked bits or Poisson approximation."],results,tests,summary:{total:tests.length,passed:tests.filter(t=>t.pass).length,failed:tests.filter(t=>!t.pass).length}};
+}
+console.log(JSON.stringify(runModel(), null, 2));
