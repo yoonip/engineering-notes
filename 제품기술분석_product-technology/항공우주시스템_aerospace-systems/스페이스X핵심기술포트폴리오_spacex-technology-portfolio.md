@@ -1,5 +1,7 @@
 # SpaceX 핵심 기술 포트폴리오 — 독립 기술 리더 리뷰
 
+> **실무 검증 심화 자료 (2026-12-29):** [SpaceX ASIC 검증·Linux OS/Platform·계측·시험 자동화·PCBA/MES](스페이스X실리콘검증과시험자동화_spacex-silicon-validation-test-infrastructure.md)를 추가했습니다.
+
 > **우주 연구 심화 자료 (2026-12-28):** [Starfall·COSMOS·우주 제조·민간 과학 및 연구 데이터](스페이스X스타폴과우주제조_spacex-starfall-microgravity-research.md)를 추가했습니다.
 
 > **산업 응용 심화 자료 (2026-12-28):** [Starlink Aviation·Maritime·지상 전자장비·기업 통신·USDV 및 과학 인프라](스페이스X지상통신과우주인프라_spacex-industrial-connectivity-and-space-infrastructure.md)를 별도로 추가했습니다.
