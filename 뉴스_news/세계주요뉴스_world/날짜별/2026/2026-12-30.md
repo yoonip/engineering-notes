@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-30 03:01 KST
+갱신: 2026-12-30 08:39 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -16,11 +16,35 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230004000072>) · 2026-12-30 02:55 KST · 작성·제공: 김연숙
 
+## \[美 쿠바 공격\] 美 에너지수출 '길목' 플로리다 해협 긴장 고조
+
+> 미국의 쿠바 군사공격으로 미국의 에너지 수출과 역내 연료 공급에 핵심적인 해상 운송로의 안보 위험이 커지고...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230010900071>) · 2026-12-30 06:47 KST · 작성·제공: 이유미
+
+## 후티 "사우디 에너지시설 3곳 공격…아브하 공항 운항중단" 주장
+
+> 예멘의 친이란 반군 후티는 29일\(현지시간\) 사우디아라비아 전역의 에너지 시설 3곳과 아브하 공항을 타격했다고...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230020600009>) · 2026-12-30 08:05 KST · 작성·제공: 이신영
+
 ## \[美 쿠바 공격\] 침묵하는 젤렌스키…우크라 지원 뒷전으로 밀리나\(종합\)
 
 > 미국의 쿠바 공격으로 유엔 안전보장이사회가 긴급 소집되는 등 국제사회의 관심이 집중되면서 러시아·우크라이나 ...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261229163251109>) · 2026-12-30 01:43 KST · 작성·제공: 민경락
+
+## 아모데이·올트먼·머스크 등 내년 2월 美의회 증언
+
+> 미국의 주요 인공지능\(AI\) 기업 수장이 내년 2월 미 하원 청문회에 출석할 것으로 전해졌다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230026900009>) · 2026-12-30 08:37 KST · 작성·제공: 황정우
+
+## 미국, 유엔서 쿠바 ‘대북 불법 무기 거래’ 지적…“대북제재 위반 정권 훈계 안 받아”
+
+> 미군의 쿠바 군사시설 정밀 타격을 다루기 위해 열린 유엔 안전보장이사회 긴급회의에서 미국이 쿠바의 대북 제재 위반 전력을 비판했습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8241503.html>) · 2026-12-30 05:44 KST · 작성·제공: voadigital@voanews.com \(조상진\)
 
 ## 호르무즈 해협·페르시아만 ‘유조선 4척’ 잇단 피격…미군, 이란 해상 드론 타격
 
@@ -28,11 +52,41 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-iran/8241354.html>) · 2026-12-30 01:10 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 안보리 쿠바 긴급회의…미 "카리브해의 후티 반군 되도록 허용 않을 것"
+
+> 유엔 안전보장이사회가 29일 뉴욕 유엔 본부에서 미국의 쿠바 군사시설 공습을 다루는 긴급 공개 회의를 열었습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8241411.html>) · 2026-12-30 02:59 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 미국과 쿠바 ‘긴장 고조’…국제사회 ‘자제·외교적 해결 촉구”
+
+> 미국의 쿠바 공격이후 양국의 군사적 긴장 고조를 두고 국제사회와 미국 내에서 엇갈린 반응이 이어지고 있습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8241502.html>) · 2026-12-30 05:37 KST
+
+## \[2026 북한\] ②시진핑 손 잡고 푸틴에 대표단…김정은 ‘양다리 외교’
+
+> 2026년 북한은 중국과 러시아를 모두 끌어안았다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/29/north-korea-china-russia-diplomacy-2026/>) · 2026-12-30 06:47 KST · 작성·제공: 워싱턴 - 김경수 kimk@rfa.org
+
 ## 추억이 경제가 되다
 
 > 한겨울 여의도 한강변에 새해의 소망을 담은 연이 날아올랐다.
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/29/traditional-play-economy/>) · 2026-12-30 01:06 KST · 작성·제공: 서울-이애리 nk@rfa.org
+
+## \[단독\]‘차세대 MAGA’ 매켄티 “트럼프 외교는 신선한 바람…적대국과도 직접 대화해야”
+
+> 이란 전쟁을 강도 높게 비판하며 미국 젊은 보수층 사이에서 빠르게 지지세를 넓히고 있는 존 매켄티 전 백악관 인사국장\(36\)이 동아일보에 도널드 트럼프 미국 대통령의 외교 노선과…
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261230/135288382/1>) · 2026-12-30 07:49 KST
+
+## 라울 카스트로 “생포 위기땐 나를 죽여달라” 가족에 지시
+
+> 쿠바 정권 실질적 일인자로 꼽히는 라울 카스트로 전 국가평의회 의장\(95\)이 미군의 침공으로 생포될 위기에 놓이면 차라리 죽여달라고 가족과 최측근에 요청한 것으로 전해졌다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261230/135288355/1>) · 2026-12-30 07:06 KST
 
 ## ‘엄마 대신 인형’ 안던 아기 원숭이 펀치…日 동물원, 동상 세운다
 
@@ -49,6 +103,7 @@
 ## 다른 매체의 원문
 
 - [Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism](<https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism>) · NPR
+- [UN Condemns U.S. Strikes while Miami cheers](<https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers>) · NPR
 - [Ivory Coast starts sending 750 troops to fight gangs in Haiti](<https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313>) · ABC News 미국
 - [Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike](<https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104>) · ABC News 미국
 
