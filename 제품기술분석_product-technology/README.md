@@ -12,6 +12,8 @@
 
 세 번째 심화 확장: Dojo D1, 구동모터·SiC, 섀시·회생제동, 인포테인먼트 22V-296 RCA, 충돌 안전, 배터리 소재 순환, NACS·UWB 무선충전. [통합 연구 목차](테슬라핵심기술통합연구_tesla-systems-engineering2026.md) · [추가 실험](tesla-deep-systems-lab.js) · [실행 결과](tesla-deep-systems-lab-results.json) · [70-case DVP&R](tesla-deep-systems-dvpr.csv). 신규 7편, 126개 교육용 assertion PASS. 실제 Tesla 제품 시험은 미실행.
 
+2026-12-29 추가 확장: HW3 NNA, BEV/Occupancy, eMMC 21V-035 RCA, 운전자 모니터링/안전 통계, BMS 용량 추정 특허, 공력·NVH. [통합 연구 목차](테슬라핵심기술통합연구_tesla-systems-engineering2026.md) · [실험 코드](tesla-reliability-perception-lab.js) · [실행 결과](tesla-reliability-perception-lab-results.json) · [60-case DVP&R](tesla-reliability-perception-dvpr.csv). 신규 6편 및 교육용 assertion 74개 PASS. 실제 제품 시험 NOT RUN.
+
 ## 분야별 목록
 
 | 분야 | 다루는 대상 |
