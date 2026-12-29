@@ -1,8 +1,26 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-29 10:54 KST
+갱신: 2026-12-29 18:37 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
+
+## \[美 쿠바 공격\] 침묵하는 젤렌스키…우크라전 종전 논의 또 밀리나
+
+> 미국의 쿠바 공격으로 유엔 안전보장이사회가 긴급 소집되는 등 국제사회의 관심이 집중되면서 러시아·우크라이나 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261229163200109>) · 2026-12-29 18:09 KST · 작성·제공: 민경락
+
+## 日, 늘어나는 사슴에 골머리…구급차 충돌로 이송지연·환자사망
+
+> 일본에서 지구온난화로 인해 사슴의 개체수와 활동량이 늘어나는 가운데 환자를 싣고가던 구급차가 사슴과 충돌하는 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261229153100009>) · 2026-12-29 17:00 KST · 작성·제공: 김병규
+
+## \[美 쿠바 공격\] "트럼프 전쟁 안돼"…세계 곳곳 규탄 시위\(종합2보\)
+
+> 전세계 곳곳에서 28일\(현지시간\) 도널드 트럼프 미국 행정부의 쿠바 공습을 규탄하는...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261229005652085>) · 2026-12-29 16:27 KST · 작성·제공: 오수진
 
 ## "전쟁은 부담" 'MAGA' 반대에도…공습 감행한 이유?
 
@@ -16,6 +34,12 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8240498.html>) · 2026-12-28 22:55 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 북한 달러환율 10만원 넘어섰다…연초의 2.5배 급등
+
+> 최근 북한의 미 달러환율이 평양을 비롯해 지방 도시에서도 연초에 비해 2.5배가량 오른 10만원선을 넘어선 것으로 알려졌다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/29/north-korea-dollar-exchange-rate-surge/>) · 2026-12-29 17:35 KST · 작성·제공: 서울-김지은 nk@rfa.org
+
 ## 북한, 중국서 엑스레이 수입 2년 새 9배…혈압계도 3배 급증
 
 > 북한의 중국산 엑스레이와 혈압계 수입량이 2년 새 각각 9배 이상, 3배 가까이 늘었다.
@@ -27,6 +51,12 @@
 > 미국 당국은 1996년 마이애미 기반 비정부기구\(NGO\)인 '구조를 위한 형제들\(Brothers to the Rescue\)'이 운용하던 민간 항공기 2대가 격추된 사건과 관련하여, 올해 주 및 연방 차원에서 라울…
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8240363.html>) · 2026-12-28 22:38 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 영국 옥스퍼드대 “북 IT 노동자 강제노동…처벌 위협·자발성 결여”
+
+> 노동 거부로 인한 ‘처벌의 위협’이 있고 해당 노동에 대한 ‘자발성’이 결여된 북한 IT 노동자들은 국제노동기구\(ILO\)의 강제노동 판단 기준에 부합할 여지가 충분하다는 것이다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/29/it-ilo-north-korea-hacking/>) · 2026-12-29 17:05 KST · 작성·제공: 서울-목용재 moky@rfa.org
 
 ## 미 쿠바 공습에 국제사회 "긴장 완화" 촉구...중·러 규탄
 
@@ -88,6 +118,12 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261229/135280543/1>) · 2026-12-29 00:11 KST
 
+## 30분 공연에 4억?…화사, 대만 기업 송년회 ‘고액 출연’ 논란
+
+> 걸그룹 마마무 멤버 가수 화사가 대만의 IT\(정보기술\) 기업 ‘기가바이트’ 송년회 무대에 올라 약 30분간 6곡을 부르고 약 4억 원의 출연료를 받았다는 현지 보도가 나왔다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261229/135285057/2>) · 2026-12-29 16:49 KST
+
 ## ‘정상국가’ 이미지로 국격 과시?…김정은, 2년 연속 헌법절 행사 참석
 
 > 이는 김정일 국방위원장 집권 시절에는 찾아볼 수 없었던 행보라는 점에서 차별화된다.
@@ -97,7 +133,11 @@
 ## 다른 매체의 원문
 
 - [Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election](<https://abcnews.com/International/wireStory/thailands-supreme-court-suspends-25-senators-alleged-vote-139214072>) · ABC News 미국
+- [Palestinian death toll from the Israel-Hamas war has reached 75,000](<https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza>) · NPR
+- [Putin admits Russian missile crossed into Finland in an 'unintentional' incident](<https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile>) · NPR
+- [Nigeria: Economists Seek Food Import Waiver Sustenance, Local Manufacturing to Curb Inflation](<https://allafrica.com/stories/202612290163.html>) · AllAfrica · allAfrica.com
 - [How Berlin is trying to get ahead of New Year's Eve fireworks accidents](<https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents>) · NPR
+- [Mongolia enthrones an 11-year-old boy as its new spiritual leader](<https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708>) · ABC News 미국
 - [Cubans in Florida rejoice, see glimmer of hope in US strike](<https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike>) · NPR
 - [Putin confirms Russian missile crossed into Finland, calls it 'unintentional'](<https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568>) · ABC News 미국
 - [Cuba vows defiance after U.S. military strikes](<https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes>) · NPR

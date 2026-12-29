@@ -1,6 +1,6 @@
 # 국내 주요뉴스
 
-갱신: 2026-12-29 10:54 KST
+갱신: 2026-12-29 18:37 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
 
@@ -10,17 +10,35 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008913496&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-29 09:33 KST · 작성·제공: hkk@sbs.co.kr\(고희경 기자\)
 
+## "전라도 친구들 좋다" 고백…"우덜도 징하게 좋다" 화답
+
+> 조희대 대법원장 탄핵소추안 가결에 대응하는 대학생들의 학생총회가 전국으로 확산하는 가운데, 지역갈등의 고리를 자신들의 세대에서 끊어내자는 목소리가 잇따라 나오고 있습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008913939&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-29 16:22 KST · 작성·제공: leehy@sbs.co.kr\(이현영\)
+
 ## 겨울방학에도 학교로…41개 대학서 학생총회 소집
 
 > 대법원장 탄핵 소추를 둘러싼 대학가 반발은 겨울방학에도 수그러들지 않았습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008913173&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-28 22:18 KST · 작성·제공: ship@sbs.co.kr\(배성재\)
 
+## "오늘만 날이었나\!"…국토장관에 터져 나온 유가족 절규
+
+> 오늘 전남 무안공항에서 열린 '12·29 제주항공 여객기 참사 2주기 기억식'이 열렸습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008914603&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-29 16:22 KST · 작성·제공: leehy@sbs.co.kr\(이현영 기자\)
+
 ## 스틸 주한 미 대사, 한국 외교장관 면담 “정상회담 합의 이행 논의”
 
 > 미셸 스틸 주한 미국대사가 28일 임웅순 한국 외교부 장관과 첫 공식 만남을 갖고 미한 정상회담 합의 사항의 신속한 이행과 미한 동맹 강화 방안을 논의했습니다.
 
 출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/ambassador-michelle-park-steel-meets-sk-foreign-minister/8240933.html>) · 2026-12-29 02:09 KST · 작성·제공: voadigital@voanews.com \(조진우\)
+
+## 헌재, 국회에 “曺탄핵 6개사유 보완”…曺측엔 “李사건 신속심리 이유 밝혀라”
+
+> 헌법재판소가 조희대 대법원장 탄핵심판의 첫 변론준비기일에서 국회 측에 6개 탄핵소추사유를 구체적으로 보완하라고 요구했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Politics/article/all/20261229/135285493/1>) · 2026-12-29 17:09 KST
 
 ## 고물가에 지갑 닫고…"돈 아껴야지" 중고에 빠진 MZ
 
@@ -33,6 +51,12 @@
 > 더불어민주당 김민석 대표는 29일 자당 주도로 처리된 조희대 대법원장 탄핵소추안과 관련, "결과적으로 탄핵 결...
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261229024500001>) · 2026-12-29 09:02 KST · 작성·제공: 김정진
+
+## 與김영배 "曺탄핵, 책임 회피하는듯한 자세 안돼"…의총 쓴소리
+
+> 더불어민주당 김민석 대표가 자당 주도의 조희대 대법원장 탄핵심판이 헌법재판소에서 기각돼도 자신의 거취 ...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261229140900001>) · 2026-12-29 16:43 KST · 작성·제공: 이보배
 
 ## 대학가 '曺탄핵 규탄' 지속…세종대·광운대 등 채택\(종합\)
 
@@ -49,6 +73,10 @@
 ## 서울대 수시 합격하고도 "안 간다"…대부분 자연계, 왜
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008913936&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-29 10:08 KST · 작성·제공: newsservice@sbs.co.kr\(김은진\)
+
+## 보수 야권, 이 대통령 '한준호에 가짜뉴스 대응 주문'에 "트루먼 쇼인가"
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008915067&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-29 17:38 KST · 작성·제공: ms@sbs.co.kr\(장민성\)
 
 ## 조희대 측 "재판관 기피 신청 계획 없어…공정한 재판 기대"
 
@@ -80,6 +108,30 @@
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261228168700004>) · 2026-12-28 21:48 KST · 작성·제공: 이영섭
 
+## 연세대 미래캠 ‘한준호 사과요구’ 총회, 정족수 채우려 이틀째 대기
+
+> 연세대 미래캠퍼스가 조희대 대법원장 탄핵 규탄 결의를 논의하기 위해 학생총회를 소집했지만 29일 이틀 째 개회 정족수가 모이지 않아 학생들이 기다리고 있다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20261229/135285655/2>) · 2026-12-29 17:37 KST
+
+## 한병도 "국힘, 필리버스터 악용…반복 시 제도 개선 검토"
+
+> 더불어민주당 한병도 원내대표는 29일 국민의힘이 조희대 대법원장 탄핵 추진에 반발해 본회의에서 필리버스...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261229154900001>) · 2026-12-29 17:06 KST · 작성·제공: 박경준
+
+## 방미통위, 올림픽·월드컵 보편적 시청권 보장 방안 논의
+
+> 방송미디어통신위원회가 온라인동영상서비스\(OTT\)의 국제 스포츠 행사 독점 중계 등에 대응해 올림픽·월드컵 등 ...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261229149400017>) · 2026-12-29 16:50 KST · 작성·제공: 유현민
+
+## 曺탄핵심판 첫 변론준비기일에 '찬반 맞불' 기자회견\(종합\)
+
+> 조희대 대법원장에 대한 헌법재판소의 탄핵심판 첫 변론준비기일이 열린 29일 전국 곳곳에서 시민단체 등의 찬반 ...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261229096751004>) · 2026-12-29 15:19 KST · 작성·제공: 이민영
+
 ## \[한국은 지금\] 한국 정부, 쿠바 여행 자국민 출국 권고
 
 > 한국 내 주요 뉴스를 전해 드리는 \`한국은 지금’ 시간입니다.
@@ -91,6 +143,12 @@
 > 한국철도공사\(코레일\)는 국내 12개 철도기업이 필리핀 도시철도 '마닐라 메트로 7호선'\(MRT-7\) 사업시행사...
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261229071200063>) · 2026-12-29 10:46 KST · 작성·제공: 김준호
+
+## 가천대, '조희대 탄핵 규탄' 학생총회 소집…정족수 2천225명
+
+> 국회의 조희대 대법원장 탄핵소추안 가결에 반발한 대학가의 집단행동이 이어지는 가운데 가천대가 29일 양 캠퍼스...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261229156300061>) · 2026-12-29 17:14 KST · 작성·제공: 권준우
 
 ## 김의준, 부라보콘 전국 어린이 바둑대회 최강부 우승
 
