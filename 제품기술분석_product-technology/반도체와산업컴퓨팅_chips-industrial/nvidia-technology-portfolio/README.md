@@ -217,6 +217,62 @@ python3 numerical_reference.py
 - CCCL unstable 문서의 scan/reduction determinism 조건을 전체 release의 동일 계약으로 확대 해석하지 않는다.
 - cuTENSORMp는 공식 user guide의 beta 범위로 분류한다.
 
+## 추가 심층 분석: 수치·컴파일러·분산 응용 엔지니어링 51–60
+
+**확인일: 2026-12-29.** 기존 1–50번 보고서와 구분하여 device-side mathematics, multigrid, GPU ML, GIS lifecycle, 의료영상, ray tracing, memory resources, quantum tensor networks, federated learning 및 runtime compiler를 분석한다.
+
+| 분야 | 보고서 | 주요 분석 대상 |
+|---|---|---|
+| Device-side 수치 연산 | [51 MathDx](51-mathdx-device-side-numerics.md) | cuBLASDx/cuFFTDx/cuSolverDx/cuRANDDx, kernel fusion, DFT reference |
+| HPC 선형 솔버 | [52 AmgX](52-amgx-algebraic-multigrid.md) | AMG, geometric V-cycle reference, residual, conditioning |
+| GPU 머신러닝 | [53 cuML](53-cuml-machine-learning-fallback.md) | K-means, PCA, DBSCAN, cuml.accel CPU fallback |
+| 공간 데이터 | [54 cuSpatial](54-cuspatial-gis-lifecycle.md) | point-in-polygon, Haversine, CRS, 25.06 publishing pause |
+| 의료영상 연구 | [55 MONAI and cuCIM](55-monai-cucim-medical-imaging.md) | volume/tile I/O, spacing, patch coverage, Dice |
+| 그래픽스 엔진 | [56 OptiX](56-optix-ray-tracing-pipeline.md) | ray-AABB, GAS/IAS, transforms, SBT, traversal |
+| GPU allocator | [57 RMM](57-rmm-gpu-memory-resource.md) | resource/pool, fragmentation, lifetime, stream ordering |
+| 양자 시뮬레이션 | [58 cuTensorNet](58-cutensornet-quantum-network.md) | contraction path, slicing, MPS, Bell marginal |
+| 연합학습 | [59 NVIDIA FLARE](59-nvidia-flare-federated-learning.md) | FedAvg, non-IID, round accounting, governance |
+| 런타임 컴파일 | [60 NVRTC and nvJitLink](60-nvrtc-nvjitlink-runtime-compilation.md) | device code, LTO, compile/link/load, cache identity |
+
+### 실제 실행한 독립 CPU 참조 실험
+
+[JavaScript reference lab](numerics_reference_lab.mjs) · [실제 실행 결과 JSON](NUMERICS_REFERENCE_RUN.json)
+
+- 30/30 assertions PASS. 실행 환경: CPU 기반 JavaScript isolate. Node.js용 실행 wrapper는 제공하되 Node.js에서 별도로 실행하지 않았다.
+- 실행한 reference function을 그대로 source file에 포함했고, GitHub에서 다시 읽은 전체 source와 업로드한 내용의 exact match를 확인했다.
+- 코드 Git blob SHA: b1b5f942da2b99cbf50039068a8141f474e0f9b3.
+- 결과 JSON Git blob SHA: fffa831c595c67f12d76ff14e4be9766b33c0bbf.
+
+~~~bash
+node numerics_reference_lab.mjs
+~~~
+
+| 독립 교육 모델 | 실행 결과 |
+|---|---|
+| 4-point DFT, real input [1,2,3,4] | [(10,0),(-2,2),(-2,0),(-2,-2)] |
+| 15-variable Poisson, weighted Jacobi 12회 | relative residual 0.7972629624 |
+| 같은 Poisson, geometric V-cycle 3회 | relative residual 0.0009013142 |
+| K-means 1D | centroids [1,9], inertia 4 |
+| rectangle spatial predicate | inside/outside/boundary |
+| sphere distance, equator one degree | 111.1949266446 km (R=6371 km) |
+| binary Dice and patch coverage | 0.5, all 11 indices covered |
+| unit cube ray | t in [2,3] |
+| first-fit pool fragmentation | 60 B total free, 30 B largest block; 50 B request blocked |
+| matrix-chain MAC costs | 900 vs 25,000; distinct contraction orders |
+| ideal Bell marginal | [0.5,0.5] within tolerance |
+| weighted FedAvg | [5,7] vs unweighted [4,6] |
+| synthetic JIT cache identity | object-key canonicalization; target/flags/header changes separated |
+
+**범위 제한:** 모든 결과는 독립 합성 수치 모델이며 NVIDIA 제품/SDK benchmark가 아니다. 실제 MathDx, AmgX, cuML, cuSpatial, MONAI/cuCIM, OptiX, RMM, cuTensorNet, FLARE, NVRTC/nvJitLink 및 GPU/QPU 실행은 NOT_RUN이다. V-cycle은 geometric multigrid reference이고 실제 AmgX AMG가 아니다. RMM reference는 first-fit 고정 pool이며 실제 RMM allocator가 아니다. JIT reference는 metadata serialization이고 실제 compile/link나 cryptographic verification이 아니다. 의료영상은 환자 데이터나 임상 검증을 수행하지 않았다.
+
+### 공식 문서의 중요한 설계/수명 주기 확인
+
+- MathDx device extension libraries는 같은 release를 사용하는 요구사항을 확인한다. [공식 MathDx](https://docs.nvidia.com/cuda/mathdx/index.html)
+- cuML 26.12의 cuml.accel은 지원되지 않는 연산을 CPU로 fallback할 수 있으므로 profiler 및 logs로 실행 경로를 확인한다. [공식 guide](https://docs.nvidia.com/cuml/26.12/cuml-accel/usage/index.html)
+- cuSpatial 신규 패키지 publishing은 RAPIDS 25.06부터 중단되었다. 공개 25.04 documentation은 역사적 설계 참고이며 새 release를 보장하지 않는다. [RSN 45](https://docs.nvidia.com/datascience/notices/rsn0045/)
+- NV-Segment-CT 공개 model card는 연구 목적이며 clinical use를 지원한다고 주장하지 않는다. [모델 카드](https://huggingface.co/nvidia/NV-Segment-CT)
+- cuTensorNet의 slicing은 workspace를 줄일 수 있지만 추가 FLOPs를 발생시킬 수 있다. [공식 26.09 overview](https://docs.nvidia.com/cuda/cuquantum/26.09.0/cutensornet/overview.html)
+
 ## 기술 발표의 evidence ledger
 
 | 시점 | 사건 | 공개 자료에서 확인한 단계 |

@@ -1,0 +1,230 @@
+{
+  "scope": "CPU-only JavaScript reference models; no GPU, SDK, private data, hardware or external system",
+  "passed": 30,
+  "total": 30,
+  "tests": [
+    {
+      "name": "MathDx DFT impulse",
+      "pass": true
+    },
+    {
+      "name": "MathDx DFT roundtrip",
+      "pass": true
+    },
+    {
+      "name": "MathDx DFT DC",
+      "pass": true
+    },
+    {
+      "name": "AmgX Jacobi decreases residual",
+      "pass": true
+    },
+    {
+      "name": "AmgX illustrative V-cycle residual",
+      "pass": true
+    },
+    {
+      "name": "AmgX prolong/restrict size",
+      "pass": true
+    },
+    {
+      "name": "cuML centroid reference",
+      "pass": true
+    },
+    {
+      "name": "cuML objective",
+      "pass": true
+    },
+    {
+      "name": "cuSpatial point classes",
+      "pass": true
+    },
+    {
+      "name": "cuSpatial one-degree equator",
+      "pass": true
+    },
+    {
+      "name": "cuSpatial zero distance",
+      "pass": true
+    },
+    {
+      "name": "MONAI Dice reference",
+      "pass": true
+    },
+    {
+      "name": "MONAI empty masks documented convention",
+      "pass": true
+    },
+    {
+      "name": "MONAI shape rejection",
+      "pass": true
+    },
+    {
+      "name": "MONAI window coverage",
+      "pass": true
+    },
+    {
+      "name": "OptiX reference ray box hit",
+      "pass": true
+    },
+    {
+      "name": "OptiX reference parallel miss",
+      "pass": true
+    },
+    {
+      "name": "OptiX reference ray inside",
+      "pass": true
+    },
+    {
+      "name": "RMM fragmentation model",
+      "pass": true
+    },
+    {
+      "name": "RMM coalescing",
+      "pass": true
+    },
+    {
+      "name": "RMM double-release rejection",
+      "pass": true
+    },
+    {
+      "name": "cuTensorNet chain path equivalence",
+      "pass": true
+    },
+    {
+      "name": "cuTensorNet path cost",
+      "pass": true
+    },
+    {
+      "name": "cuTensorNet Bell marginal",
+      "pass": true
+    },
+    {
+      "name": "FLARE weighted aggregation",
+      "pass": true
+    },
+    {
+      "name": "FLARE reject shape mismatch",
+      "pass": true
+    },
+    {
+      "name": "NVRTC cache canonical object order",
+      "pass": true
+    },
+    {
+      "name": "NVRTC cache target change",
+      "pass": true
+    },
+    {
+      "name": "NVRTC cache flag order retained",
+      "pass": true
+    },
+    {
+      "name": "NVRTC cache header change",
+      "pass": true
+    }
+  ],
+  "results": {
+    "dft": [
+      [
+        10,
+        0
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        -2
+      ]
+    ],
+    "poisson": {
+      "n": 15,
+      "jacobi12": 0.7972629624079037,
+      "vcycle3": 0.0009013141668318675
+    },
+    "kmeans": {
+      "centers": [
+        1,
+        9
+      ],
+      "inertia": 4
+    },
+    "gis": {
+      "points": [
+        "inside",
+        "outside",
+        "boundary"
+      ],
+      "equatorialDegreeKm": 111.19492664455873
+    },
+    "imaging": {
+      "dice": 0.5,
+      "coverage": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    "ray": [
+      2,
+      3
+    ],
+    "memory": {
+      "fragmented": [
+        [
+          0,
+          30
+        ],
+        [
+          70,
+          30
+        ]
+      ],
+      "freeBytes": 60,
+      "largestFree": 30,
+      "afterCoalesce": [
+        [
+          0,
+          100
+        ]
+      ]
+    },
+    "tensor": {
+      "macCosts": {
+        "left": 900,
+        "right": 25000
+      },
+      "marginal": [
+        0.4999999999999999,
+        0.4999999999999999
+      ]
+    },
+    "federated": {
+      "weighted": [
+        5,
+        7
+      ],
+      "unweighted": [
+        4,
+        6
+      ]
+    },
+    "jit": {
+      "canonicalKeyExample": "{\"arch\":\"sm_90\",\"compiler\":\"example-1\",\"flags\":[\"-O2\",\"-DTEST=1\"],\"headers\":[\"sha-example\"],\"source\":\"synthetic kernel A\"}"
+    }
+  }
+}
