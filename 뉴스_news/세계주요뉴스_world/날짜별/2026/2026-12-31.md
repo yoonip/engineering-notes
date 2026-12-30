@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-31 00:11 KST
+갱신: 2026-12-31 06:24 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -16,17 +16,53 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230176700083>) · 2026-12-30 20:43 KST · 작성·제공: 김현정
 
+## 스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단
+
+> 일론 머스크의 우주기업 스페이스X가 앤트로픽의 인공지능\(AI\) 모델을 몰래 도용한 사실이 드러나 양사...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231005500091>) · 2026-12-31 05:05 KST · 작성·제공: 권영전
+
 ## 러, 새해 휴전 직전 우크라 공습…젤렌스키 "北 미사일도 사용"\(종합\)
 
 > 러시아가 새해 휴전을 앞두고 우크라이나 곳곳을 공습해 광부 수백명이 정전으로 지하에 고...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230128051009>) · 2026-12-30 22:49 KST · 작성·제공: 류미나
 
+## 러·우크라, 새해 휴전 앞두고 포로 350명 맞교환
+
+> 러시아와 우크라이나가 새해 휴전을 앞둔 30일\(현지시간\) 벨라루스를 거쳐 전쟁포로 350명씩을 교환했다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231002100108>) · 2026-12-31 01:37 KST · 작성·제공: 류미나
+
+## 국제유가, 중동긴장에도 美재고 급증에 3%안팎 급락
+
+> 30일\(현지시간\) 국제유가가 급락했다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231008000072>) · 2026-12-31 06:02 KST · 작성·제공: 김연숙
+
+## 러·우크라 포로 700명 맞교환…트럼프 “푸틴, 평화 바라는 강한 느낌”
+
+> 러시아와 우크라이나가 새해 휴전을 몇 시간 앞둔 30일 포로를 교환했습니다.
+
+출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/us-russia-ukraine/8241869.html>) · 2026-12-31 02:30 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
 ## \[단독\] 한국인 문전박대하더니…반전 맞은 '옥류관' 근황
 
 > 북한 당국의 지침에 따라 몇 년째 한국인 손님을 받지 않던 베이징의 북한 식당 일부가 다시 한국인 손님을 받고 있습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008917067&plink=RSSLINK&cooper=RSSREADER>) · 2026-12-30 23:40 KST · 작성·제공: gowoon@sbs.co.kr\(최고운 기자\)
+
+## \[2026 북한\] ③ 사이버 범죄에 ‘올인’… 가상자산 탈취∙위장취업 확대
+
+> 올해 가상자산 탈취, IT 노동자들의 위장취업 등 북한의 사이버 범죄는 국제사회의 대북 제재를 우회하며 핵∙미사일 개발 자금을 조달하는 핵심 외화벌이 수단으로 자리잡았다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/30/north-korea-cyber-hacker-it-workers-crime-sanctions/>) · 2026-12-31 05:42 KST · 작성·제공: 워싱턴-노정민 nohj@rfa.org
+
+## 미국인 58% “쿠바 공습 반대”… 민주 “돈줄 막아 트럼프 전쟁 제동”
+
+> 도널드 트럼프 미국 대통령의 쿠바 공습 결정에 미국인 10명 중 6명이 반대한다는 여론조사 결과가 나왔다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261231/135294454/2>) · 2026-12-31 04:30 KST
 
 ## “당신에겐 선택권 있다” 호소에도 “가수 비, 버마 양곤 도착” 보도
 
@@ -49,8 +85,12 @@
 ## 다른 매체의 원문
 
 - [Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire](<https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185>) · ABC News 미국
+- [Western Sahara: U.S. Should Call for End to Moroccan Occupation](<https://allafrica.com/stories/202612300363.html>) · AllAfrica · allAfrica.com
 - [A Rio de Janeiro school turns trauma into hope, winning a World’s Best School award](<https://abcnews.com/International/wireStory/rio-de-janeiro-school-turns-trauma-hope-winning-139261169>) · ABC News 미국
+- [Cholera outbreak kills at least 9, infects over 700 in northern Mozambique](<https://abcnews.com/International/wireStory/cholera-outbreak-kills-9-infects-700-northern-mozambique-139266654>) · ABC News 미국
 - [K-pop star Rain faces calls to cancel planned New Year performance in Myanmar](<https://abcnews.com/International/wireStory/pop-star-rain-faces-calls-cancel-planned-new-139257291>) · ABC News 미국
+- [Anglo American establishes $100M fund for those affected by Chile toxic spills](<https://abcnews.com/International/wireStory/anglo-american-establishes-100-million-fund-directly-affected-139266479>) · ABC News 미국
+- [Somali pirates hijack a fishing vessel as piracy resurges](<https://abcnews.com/International/wireStory/somali-pirates-hijack-fishing-vessel-piracy-resurges-139267281>) · ABC News 미국
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
