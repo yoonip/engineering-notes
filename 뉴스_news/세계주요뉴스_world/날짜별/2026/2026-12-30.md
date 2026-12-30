@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-30 08:39 KST
+갱신: 2026-12-30 15:28 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -34,11 +34,29 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261229163251109>) · 2026-12-30 01:43 KST · 작성·제공: 민경락
 
+## 파키스탄서 올해 무장세력 공격에 5천500여명 사망…14년만 최다
+
+> 파키스탄에서 올해 무장단체의 테러 등 공격으로 인한 사망자 수가 14년 만에 최다로 집계되는 등 안보 불안...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230107400084>) · 2026-12-30 13:59 KST · 작성·제공: 박진형
+
 ## 아모데이·올트먼·머스크 등 내년 2월 美의회 증언
 
 > 미국의 주요 인공지능\(AI\) 기업 수장이 내년 2월 미 하원 청문회에 출석할 것으로 전해졌다.
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230026900009>) · 2026-12-30 08:37 KST · 작성·제공: 황정우
+
+## 中, 대만 동부해역 단속 비판에 "주권 수호 위한 정당한 조치"
+
+> 중국 정부가 최근 대만 동부 해역에서 실시한 해상 교통 단속에 대한 대만의 비판을 일축하며 국가 주권과 해...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230129100083>) · 2026-12-30 15:22 KST · 작성·제공: 한종구
+
+## 이란, 파병연장안 가결에 "한국, 근시안적 결정 책임져야"\(종합\)
+
+> 이란 정부가 청해부대 작전구역을 이란에 가까운 해역으로 넓히기로 한 한국 국회의 청해부대 파견연장 수정...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230011751009>) · 2026-12-30 15:13 KST · 작성·제공: 민선희
 
 ## 미국, 유엔서 쿠바 ‘대북 불법 무기 거래’ 지적…“대북제재 위반 정권 훈계 안 받아”
 
@@ -63,6 +81,18 @@
 > 미국의 쿠바 공격이후 양국의 군사적 긴장 고조를 두고 국제사회와 미국 내에서 엇갈린 반응이 이어지고 있습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8241502.html>) · 2026-12-30 05:37 KST
+
+## 북한 의료기기 기술 어디까지 왔나…묘향산의료기구공장 영상으로 본 현주소
+
+> 자유아시아방송\(RFA\)이 한반도보건사회연구소 전문가들과 함께 묘향산 의료기구공장 영상을 분석하고 이를 토대로 북한의 보건의료 현황을 짚어봤다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/30/north-korea-medical-device-technology-healthcare-analysis/>) · 2026-12-30 14:39 KST · 작성·제공: 서울-김지수 kimjis@rfa.org
+
+## 움막 살며 시멘트 줍는 가족들… 북한 시멘트공장 주변의 시린 겨울
+
+> 지방 현대화 공사와 농촌 주택 건설 등에 필요한 시멘트 생산을 담당하는 북한 지방 시멘트공장 주변에 시멘트 운반과 상하차 등 각종 허드렛일로 생계를 유지하는 영세 주민들이…
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/30/north-korea-cement-factory-wint/>) · 2026-12-30 14:35 KST · 작성·제공: 서울-안창규 nk@rfa.org
 
 ## \[2026 북한\] ②시진핑 손 잡고 푸틴에 대표단…김정은 ‘양다리 외교’
 
@@ -100,9 +130,24 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261230/135288227/1>) · 2026-12-30 02:20 KST
 
+## 트럼프 ‘유료 SNS’ 제동 건 美법원…“정책으로 돈벌이 위헌 소지”
+
+> 도널드 트럼프 미국 대통령의 소셜미디어 게시물을 일반인보다 먼저 볼 수 있게 해주는 유료 서비스에 대해 미국 법원이 위헌 소지가 있다고 29일\(현지 시간\) 판단했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261230/135290375/1>) · 2026-12-30 14:12 KST
+
+## “루비오 美국무, 쿠바 공습 직후 카스트로 손자와 통화”
+
+> 마코 루비오 미국 국무장관이 지난 28일\(현지시간\) 밤 미군의 쿠바 아바나 공습 직후 라울 카스트로 전 국가평의회 의장의 손자와 통화를 한 것으로 파악됐다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261230/135290463/1>) · 2026-12-30 13:43 KST
+
 ## 다른 매체의 원문
 
+- [Africa: All of Africa Today - December 30, 2026](<https://allafrica.com/stories/202612300102.html>) · AllAfrica · allAfrica.com
 - [Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism](<https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism>) · NPR
+- [Nigeria: Nigerian Opposition Party Appeals Ruling Against Presidential Candidate](<https://allafrica.com/stories/202612300103.html>) · AllAfrica · allAfrica.com
+- [South Africa: South Africa Struggles to Solve Its Murder Cases - South African News Briefs - December 30, 2026](<https://allafrica.com/stories/202612300101.html>) · AllAfrica · allAfrica.com
 - [UN Condemns U.S. Strikes while Miami cheers](<https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers>) · NPR
 - [Ivory Coast starts sending 750 troops to fight gangs in Haiti](<https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313>) · ABC News 미국
 - [Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike](<https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104>) · ABC News 미국
