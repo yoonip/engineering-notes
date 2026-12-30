@@ -1,20 +1,20 @@
 # 기술 동향 새 자료
 
-반영: 2026-12-22 18:26 KST
+반영: 2026-12-30 18:46 KST
 
 [카테고리 목차](../README.md) · [날짜별 소식](날짜별/README.md)
 
 검토와 해설 작성에 참고할 공식 새 자료를 모읍니다.
 
-## 국가 첨단기술 보호 동향과 대응 전략
+## 실험하는 AI, 바이오 R&amp;D의 전환과 자율실험실\(SDL\) 동향 및 주요 시사점
 
-> 미·중 기술패권 경쟁이 심해지면서 반도체, 인공지능\(AI\), 양자, 첨단소재처럼 민간과 군사 분야에서 함께 쓰이는 이중용도 기술이 늘고 있습니다. 기술은 도면,…
+> AI가 가설 수립부터 실험 설계·수행·검증까지 연구 전 과정에 들어오면서 바이오 R&amp;D의 속도와 비용 구조가 바뀌고…
 
-출처: [KISTEP 기술동향브리프](<https://www.kistep.re.kr/>) · [원문](<https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&list_no=94971&act=view>) · 공식 페이지 표기일: 2026-12-22
+출처: [KISTEP 기술동향브리프](<https://www.kistep.re.kr/>) · [원문](<https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&list_no=94996&act=view>) · 공식 페이지 표기일: 2026-12-30
 
-[발행 기관의 PDF](<https://www.kistep.re.kr/boardDownload.es?bid=0031&list_no=94971&seq=1>)
+[발행 기관의 PDF](<https://www.kistep.re.kr/boardDownload.es?bid=0031&list_no=94996&seq=1>)
 
-가져온 시각: 2026-12-22 18:26:32 KST
+가져온 시각: 2026-12-30 18:45:51 KST
 
 수집 경로: [공식 목록·피드](<https://www.kistep.re.kr/board.es?mid=a10306040000&bid=0031&cg_code=C03>) · 방법: 공식 기술동향브리프 목록·소개문
 
