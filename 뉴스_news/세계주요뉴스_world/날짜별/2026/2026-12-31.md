@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-31 11:43 KST
+갱신: 2026-12-31 19:56 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -22,6 +22,12 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230176700083>) · 2026-12-30 20:43 KST · 작성·제공: 김현정
 
+## 이란 외무 "미국 재공격 땐 중동 전체 위협…만반 준비"
+
+> 미국이 이란을 다시 공격할 경우 전쟁 종식을 위한 노력이 훼손되고 중동 전역이 위험에 빠질 것이라고 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231152300099>) · 2026-12-31 18:47 KST · 작성·제공: 나확진
+
 ## 스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단
 
 > 일론 머스크의 우주기업 스페이스X가 앤트로픽의 인공지능\(AI\) 모델을 몰래 도용한 사실이 드러나 양사...
@@ -34,6 +40,12 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231062100009>) · 2026-12-31 10:48 KST · 작성·제공: 이신영
 
+## 트럼프 '이란 재공습 검토 보도'에 유가 5%대 급등
+
+> 도널드 트럼프 미국 대통령이 이란을 상대로 대규모 공습 재개를 심각하게 검토하고 있다는 외신 보도가 나온 가운...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231151100009>) · 2026-12-31 18:41 KST · 작성·제공: 곽민서
+
 ## 블룸버그 "中, 美 반도체통제법에 단계적 보복"
 
 > 중국이 미국의 대\(對\)중국 반도체 수출통제법에 맞서 당장 전면전보다는 단계적 보복에 나설 것이라고 블룸버그 통...
@@ -45,6 +57,12 @@
 > 러시아가 새해 휴전을 앞두고 우크라이나 곳곳을 공습해 광부 수백명이 정전으로 지하에 고...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230128051009>) · 2026-12-30 22:49 KST · 작성·제공: 류미나
+
+## 튀르키예서 새해맞이 관광버스 빙판길 추락…23명 사망·26명 부상
+
+> 튀르키예 북동부에서 새해를 맞아 조지아로 향하던 관광버스가 빙판길에 미끄러져 절벽 아래로 추락하는 사고가...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231150000108>) · 2026-12-31 18:25 KST · 작성·제공: 류미나
 
 ## 러·우크라, 새해 휴전 앞두고 포로 350명 맞교환
 
@@ -82,17 +100,35 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261231/135294454/2>) · 2026-12-31 04:30 KST
 
+## 2027년 북한 달력에도 시진핑 선물 없어…김정은 받은 선물은 6차례 소개
+
+> 북한이 제작한 2027년 ‘국제친선전람관’ 달력에도 시진핑 중국 국가주석의 선물은 2026년 달력에 이어 싣지 않은 것으로 확인됐다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/31/north-korea-calendar-omits-xi-gifts-kim-jong-un-gift-calendar-propaganda/>) · 2026-12-31 14:50 KST · 작성·제공: 서울-김지은 nk@rfa.org
+
 ## 미 국무부 “조건 없는 미북대화 열려 있어”
 
 > 미 국무부 대변인은 30일 RFA에 보낸 답변에서 “미국은 북한의 완전한 비핵화에 계속 전념하고 있다”면서 “북한과 전제조건 없이 대화하는 데 열려 있다”고 밝혔다.
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/30/us-remains-open-dialogue-north-korea/>) · 2026-12-31 06:30 KST · 작성·제공: 워싱턴-노정민 nohj@rfa.org
 
+## \[인터뷰\] 띤 테이 아웅 버마 인권운동가 “예술·문화, 자유·인권 지지하는 힘이 돼야”
+
+> 띤 테이 아웅 버마 군부독재 타도위원회 공동대표는 가수 비의 미얀마 공연이 군부의 선전에 활용될 가능성을 우려하며 한국 문화예술인들의 신중한 판단을 당부했다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/31/rain-myanmar-concert-democracy-activist-interview/>) · 2026-12-31 13:59 KST · 작성·제공: 서울-김태이 kimt@rfa.org
+
 ## “당신에겐 선택권 있다” 호소에도 “가수 비, 버마 양곤 도착” 보도
 
 > 가수 비의 버마 새해맞이 공연을 앞두고 군부의 정치적 선전에 활용될 수 있다는 우려가 제기되고 있다.
 
 출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/30/k-pop-star-rain-myanmar-new-year-concert/>) · 2026-12-30 17:33 KST · 작성·제공: 버마 데스크, 서울-김태이 kimt@rfa.org
+
+## 선글라스 쓰고 고향 가는 꿈… 탈북 가수 전향진의 노래
+
+> 12월 15일 서울시청 공연장에는 북한 출신 가수 전향진 씨의 노래가 울려 퍼졌다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/listen/2026/12/31/north-korean-singer-separated-families-concert/>) · 2026-12-31 13:20 KST · 작성·제공: 서울-이애리 nk@rfa.org
 
 ## \[인터뷰\] 나현필 국제민주연대 사무국장 “비 공연, 버마 군부에 정당성 부여”
 
@@ -108,10 +144,14 @@
 
 ## 다른 매체의 원문
 
+- [Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners](<https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire>) · NPR
 - [Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire](<https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185>) · ABC News 미국
 - [Western Sahara: U.S. Should Call for End to Moroccan Occupation](<https://allafrica.com/stories/202612300363.html>) · AllAfrica · allAfrica.com
 - [A Rio de Janeiro school turns trauma into hope, winning a World’s Best School award](<https://abcnews.com/International/wireStory/rio-de-janeiro-school-turns-trauma-hope-winning-139261169>) · ABC News 미국
+- [Africa: Floods, Fires and Record Heat Mark a Year of Extremes From Africa to Europe](<https://allafrica.com/stories/202612310263.html>) · AllAfrica · allAfrica.com
+- [Nigeria: Tinubu Begs Nigerians for Re-Election, Urges Rejection of Opposition Narrative](<https://allafrica.com/stories/202612310242.html>) · AllAfrica · allAfrica.com
 - [Cholera outbreak kills at least 9, infects over 700 in northern Mozambique](<https://abcnews.com/International/wireStory/cholera-outbreak-kills-9-infects-700-northern-mozambique-139266654>) · ABC News 미국
+- [Rwanda: Rwanda Knows How to Deal With Its Enemies - Kagame](<https://allafrica.com/stories/202612310252.html>) · AllAfrica · allAfrica.com
 - [K-pop star Rain faces calls to cancel planned New Year performance in Myanmar](<https://abcnews.com/International/wireStory/pop-star-rain-faces-calls-cancel-planned-new-139257291>) · ABC News 미국
 - [Anglo American establishes $100M fund for those affected by Chile toxic spills](<https://abcnews.com/International/wireStory/anglo-american-establishes-100-million-fund-directly-affected-139266479>) · ABC News 미국
 - [Somali pirates hijack a fishing vessel as piracy resurges](<https://abcnews.com/International/wireStory/somali-pirates-hijack-fishing-vessel-piracy-resurges-139267281>) · ABC News 미국
