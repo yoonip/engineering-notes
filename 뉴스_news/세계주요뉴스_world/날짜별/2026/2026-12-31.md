@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2026-12-31 06:24 KST
+갱신: 2026-12-31 11:43 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -9,6 +9,12 @@
 > 도널드 트럼프 미국 대통령은 30일\(현지시간\) 블라디미르 푸틴 러시아 대통령과 전화로 전쟁포로 교환을 논의...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261230182400071>) · 2026-12-30 23:25 KST · 작성·제공: 백나리
+
+## 인도네시아 블리타르 남남서쪽 바다서 규모 6.1 지진 발생
+
+> \(서울=연합뉴스\) 31일 오전 11시 17분\(한국시간\) 인도네시아 블리타르 남남서쪽 153km 해역에서 규모 6.1의 지진이 발생했다고 기상청이...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231077400530>) · 2026-12-31 11:37 KST · 작성·제공: 기상뉴스
 
 ## 中자동차 수출, 무역장벽에 발목…"내년 증가율 10% 안팎"
 
@@ -21,6 +27,18 @@
 > 일론 머스크의 우주기업 스페이스X가 앤트로픽의 인공지능\(AI\) 모델을 몰래 도용한 사실이 드러나 양사...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231005500091>) · 2026-12-31 05:05 KST · 작성·제공: 권영전
+
+## 목숨 건 바닷길…올해 해상 이주민 4천400명 사망·실종
+
+> 올해 지중해와 서아프리카 대서양 항로를 이용한 이주민과 난민은 줄었지만, 바닷길에서 목숨을 잃거나 실종된 사람...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231062100009>) · 2026-12-31 10:48 KST · 작성·제공: 이신영
+
+## 블룸버그 "中, 美 반도체통제법에 단계적 보복"
+
+> 중국이 미국의 대\(對\)중국 반도체 수출통제법에 맞서 당장 전면전보다는 단계적 보복에 나설 것이라고 블룸버그 통...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20261231024900009>) · 2026-12-31 08:57 KST · 작성·제공: 박상돈
 
 ## 러, 새해 휴전 직전 우크라 공습…젤렌스키 "北 미사일도 사용"\(종합\)
 
@@ -64,6 +82,12 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20261231/135294454/2>) · 2026-12-31 04:30 KST
 
+## 미 국무부 “조건 없는 미북대화 열려 있어”
+
+> 미 국무부 대변인은 30일 RFA에 보낸 답변에서 “미국은 북한의 완전한 비핵화에 계속 전념하고 있다”면서 “북한과 전제조건 없이 대화하는 데 열려 있다”고 밝혔다.
+
+출처: [RFA 뉴스 헤드라인](<https://rfa.org/>) · [원문](<https://rfa.org/korean/in-focus/2026/12/30/us-remains-open-dialogue-north-korea/>) · 2026-12-31 06:30 KST · 작성·제공: 워싱턴-노정민 nohj@rfa.org
+
 ## “당신에겐 선택권 있다” 호소에도 “가수 비, 버마 양곤 도착” 보도
 
 > 가수 비의 버마 새해맞이 공연을 앞두고 군부의 정치적 선전에 활용될 수 있다는 우려가 제기되고 있다.
@@ -91,6 +115,11 @@
 - [K-pop star Rain faces calls to cancel planned New Year performance in Myanmar](<https://abcnews.com/International/wireStory/pop-star-rain-faces-calls-cancel-planned-new-139257291>) · ABC News 미국
 - [Anglo American establishes $100M fund for those affected by Chile toxic spills](<https://abcnews.com/International/wireStory/anglo-american-establishes-100-million-fund-directly-affected-139266479>) · ABC News 미국
 - [Somali pirates hijack a fishing vessel as piracy resurges](<https://abcnews.com/International/wireStory/somali-pirates-hijack-fishing-vessel-piracy-resurges-139267281>) · ABC News 미국
+- [Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats](<https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268>) · ABC News 미국
+- [Rio de Janeiro residents face scorching heat and power cuts in lead up to New Year's Eve festivities](<https://abcnews.com/International/wireStory/rio-de-janeiro-residents-face-scorching-heat-power-139270183>) · ABC News 미국
+- [Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva](<https://abcnews.com/International/wireStory/brazils-lula-taps-jorge-viana-environment-minister-snubbing-139270264>) · ABC News 미국
+- [Tanzania: China's Lygend to Acquire Tanzania Nickel Project in $831m Deal](<https://allafrica.com/stories/202612300410.html>) · AllAfrica · allAfrica.com
+- [Namibia: Swapo Condemns US Aggression Against Cuba](<https://allafrica.com/stories/202612300436.html>) · AllAfrica · allAfrica.com
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
 
