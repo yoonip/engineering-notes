@@ -31,6 +31,7 @@
     "learning:https://www.kmooc.kr/view/course/detail/14760": "learning:https://www.kmooc.kr/view/course/detail/14760",
     "learning:https://www.kmooc.kr/view/course/detail/15940": "learning:https://www.kmooc.kr/view/course/detail/15940",
     "learning:https://www.kmooc.kr/view/course/detail/16143": "learning:https://www.kmooc.kr/view/course/detail/16143",
+    "learning:https://www.kmooc.kr/view/course/detail/19643": "learning:https://www.kmooc.kr/view/course/detail/19643",
     "learning:https://www.kmooc.kr/view/course/detail/20133": "learning:https://www.kmooc.kr/view/course/detail/20133",
     "learning:https://www.kmooc.kr/view/course/detail/20221": "learning:https://www.kmooc.kr/view/course/detail/20221",
     "learning:https://www.kmooc.kr/view/course/detail/20261": "learning:https://www.kmooc.kr/view/course/detail/20261",
@@ -51,6 +52,7 @@
     "learning:https://www.kmooc.kr/view/course/detail/21091": "learning:https://www.kmooc.kr/view/course/detail/21091",
     "learning:https://www.kmooc.kr/view/course/detail/21144": "learning:https://www.kmooc.kr/view/course/detail/21144",
     "learning:https://www.kmooc.kr/view/course/detail/21179": "learning:https://www.kmooc.kr/view/course/detail/21179",
+    "learning:https://www.kmooc.kr/view/course/detail/21281": "learning:https://www.kmooc.kr/view/course/detail/21281",
     "learning:https://www.kmooc.kr/view/course/detail/21284": "learning:https://www.kmooc.kr/view/course/detail/21284",
     "learning:https://www.kmooc.kr/view/course/detail/21288": "learning:https://www.kmooc.kr/view/course/detail/21288",
     "learning:https://www.kmooc.kr/view/course/detail/21310": "learning:https://www.kmooc.kr/view/course/detail/21310",
@@ -60,7 +62,10 @@
     "learning:https://www.kmooc.kr/view/course/detail/21396": "learning:https://www.kmooc.kr/view/course/detail/21396",
     "learning:https://www.kmooc.kr/view/course/detail/21415": "learning:https://www.kmooc.kr/view/course/detail/21415",
     "learning:https://www.kmooc.kr/view/course/detail/21456": "learning:https://www.kmooc.kr/view/course/detail/21456",
+    "learning:https://www.kmooc.kr/view/course/detail/21497": "learning:https://www.kmooc.kr/view/course/detail/21497",
     "learning:https://www.kmooc.kr/view/course/detail/21517": "learning:https://www.kmooc.kr/view/course/detail/21517",
+    "learning:https://www.kmooc.kr/view/course/detail/21736": "learning:https://www.kmooc.kr/view/course/detail/21736",
+    "learning:https://www.kmooc.kr/view/course/detail/21805": "learning:https://www.kmooc.kr/view/course/detail/21805",
     "models:google-announcement:gemini-4-argon-for-robotics": "models:https://developers.googleblog.com/gemini-4-argon-for-robotics",
     "models:google-announcement:gemini-4-argon-our-next-era-of-frontier-intelligence": "models:google-announcement:gemini-4-argon",
     "models:google-announcement:gemini-4-carbon-is-now-available": "models:google-announcement:gemini-4-carbon-now-available",
@@ -1058,6 +1063,7 @@
     "papers:https://arxiv.org/abs/2612.48776": "papers:https://arxiv.org/abs/2612.48776",
     "papers:https://arxiv.org/abs/2612.48917": "papers:https://arxiv.org/abs/2612.48917",
     "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119": "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
+    "papers:https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": "papers:https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
     "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103": "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103",
     "papers:https://news.mit.edu/2026/children-ai-and-chatbots-1201": "papers:https://news.mit.edu/2026/children-ai-and-chatbots-1201",
     "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": "papers:https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
@@ -2207,6 +2213,108 @@
           "title": "세계로 통하는 한국어 : 초급Ⅱ",
           "update": false,
           "url": "https://www.kmooc.kr/view/course/detail/21517"
+        }
+      ],
+      "2027-01-01": [
+        {
+          "acquired_at": "2026-12-31T22:05:38.145491+00:00",
+          "acquisition_method": "K-MOOC 홈페이지의 공개 강좌카드·강좌 소개문",
+          "course_period": "2026.03.01 ~ 2027.02.28",
+          "date": "",
+          "date_label": "",
+          "first_seen": "2026-12-31T22:04:32.763514+00:00",
+          "group": "learning",
+          "homepage": "https://www.kmooc.kr/",
+          "institution": "성균관대학교",
+          "key": "learning:https://www.kmooc.kr/view/course/detail/19643",
+          "kind": "강좌 안내",
+          "source_name": "K-MOOC 공개 강좌",
+          "source_url": "https://www.kmooc.kr/",
+          "summary_ko": "K-MOOC 공개 강좌에서 공개한 강의·학습 안내입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "현대 딥러닝 구조의 이해와 응용",
+          "update": false,
+          "url": "https://www.kmooc.kr/view/course/detail/19643"
+        },
+        {
+          "acquired_at": "2026-12-31T22:05:36.062529+00:00",
+          "acquisition_method": "K-MOOC 홈페이지의 공개 강좌카드·강좌 소개문",
+          "course_period": "2026.12.30 ~ 2027.02.12",
+          "date": "",
+          "date_label": "",
+          "first_seen": "2026-12-31T22:04:32.763514+00:00",
+          "group": "learning",
+          "homepage": "https://www.kmooc.kr/",
+          "institution": "건국대학교(글로컬)",
+          "key": "learning:https://www.kmooc.kr/view/course/detail/21281",
+          "kind": "강좌 안내",
+          "source_name": "K-MOOC 공개 강좌",
+          "source_url": "https://www.kmooc.kr/",
+          "summary_ko": "배터리 관리시스템(BMS) 설계를 위한 전자회로의 기초와 대표적 회로들에 대한 학습을 통한 기초 이론 습득할 수 있는 강좌 배터리의 종류별 특징과 성능…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "배터리 관리시스템 설계 기초",
+          "update": false,
+          "url": "https://www.kmooc.kr/view/course/detail/21281"
+        },
+        {
+          "acquired_at": "2026-12-31T22:05:43.264895+00:00",
+          "acquisition_method": "K-MOOC 홈페이지의 공개 강좌카드·강좌 소개문",
+          "course_period": "2027.01.01 ~ 2027.01.31",
+          "date": "",
+          "date_label": "",
+          "first_seen": "2026-12-31T22:04:32.763514+00:00",
+          "group": "learning",
+          "homepage": "https://www.kmooc.kr/",
+          "institution": "중앙대학교",
+          "key": "learning:https://www.kmooc.kr/view/course/detail/21497",
+          "kind": "강좌 안내",
+          "source_name": "K-MOOC 공개 강좌",
+          "source_url": "https://www.kmooc.kr/",
+          "summary_ko": "본 강좌는 급변하는 디지털 금융 환경 속에서 고도화되고 있는 가상자산 범죄의 최신 양상과 대응 전략을 심층적으로 다룹니다. 특히…",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "가상자산 추적과 분석 심화: 포렌식 및 수사",
+          "update": false,
+          "url": "https://www.kmooc.kr/view/course/detail/21497"
+        },
+        {
+          "acquired_at": "2026-12-31T22:05:40.540714+00:00",
+          "acquisition_method": "K-MOOC 홈페이지의 공개 강좌카드·강좌 소개문",
+          "course_period": "2026.12.16 ~ 2034.12.31",
+          "date": "",
+          "date_label": "",
+          "first_seen": "2026-12-31T22:04:32.763514+00:00",
+          "group": "learning",
+          "homepage": "https://www.kmooc.kr/",
+          "institution": "EBS",
+          "key": "learning:https://www.kmooc.kr/view/course/detail/21736",
+          "kind": "강좌 안내",
+          "source_name": "K-MOOC 공개 강좌",
+          "source_url": "https://www.kmooc.kr/",
+          "summary_ko": "K-MOOC 공개 강좌에서 공개한 강의·학습 안내입니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "(MOOC) 위대한 수업6(GREAT MINDS) - 나노 혁명",
+          "update": false,
+          "url": "https://www.kmooc.kr/view/course/detail/21736"
+        },
+        {
+          "acquired_at": "2026-12-31T22:05:45.831985+00:00",
+          "acquisition_method": "K-MOOC 홈페이지의 공개 강좌카드·강좌 소개문",
+          "course_period": "2027.01.01 ~ 2027.12.31",
+          "date": "",
+          "date_label": "",
+          "first_seen": "2026-12-31T22:04:32.763514+00:00",
+          "group": "learning",
+          "homepage": "https://www.kmooc.kr/",
+          "institution": "성균관대학교 K학술확산연구센터",
+          "key": "learning:https://www.kmooc.kr/view/course/detail/21805",
+          "kind": "강좌 안내",
+          "source_name": "K-MOOC 공개 강좌",
+          "source_url": "https://www.kmooc.kr/",
+          "summary_ko": "한국철학의 전통과 현대적 전환을 종합적으로 조명하고 유·불·도 사상의 융합과 전개, 그리고 한국철학의 고유한 사유방식을 오늘날의 철학적·사회적 맥락 속에서 재해석하는 강좌",
+          "summary_mode": "공식 한국어 소개 발췌",
+          "title": "한국철학의 소통과 확산",
+          "update": false,
+          "url": "https://www.kmooc.kr/view/course/detail/21805"
         }
       ]
     },
@@ -25593,6 +25701,28 @@
           "url": "https://arxiv.org/abs/2612.48917",
           "version": "1"
         }
+      ],
+      "2027-01-01": [
+        {
+          "acquired_at": "2026-12-31T22:05:30.221057+00:00",
+          "acquisition_method": "MIT News 공식 연구 소개 RSS",
+          "author": "Zach Winn | MIT News",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2026-12-31T16:00:00+00:00",
+          "date_label": "RSS·Atom 발행 시각",
+          "first_seen": "2026-12-31T22:04:32.763514+00:00",
+          "group": "papers",
+          "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+          "key": "papers:https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+          "kind": "대학 연구 소개",
+          "source_name": "MIT News AI 연구 소개",
+          "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+          "summary_ko": "MIT News AI 연구 소개에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에너지·전력 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+          "update": false,
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
       ]
     },
     "products": {
@@ -33972,6 +34102,12 @@
       "kind": "강좌 안내",
       "title": "(MOOC) 위대한 수업4(GREAT MINDS) - 일본은 왜 가난해졌나"
     },
+    "https://www.kmooc.kr/view/course/detail/19643": {
+      "date": "",
+      "description": "",
+      "kind": "강좌 안내",
+      "title": "현대 딥러닝 구조의 이해와 응용"
+    },
     "https://www.kmooc.kr/view/course/detail/20133": {
       "date": "",
       "description": "",
@@ -34092,6 +34228,12 @@
       "kind": "강좌 안내",
       "title": "일본 음식문화의 이해"
     },
+    "https://www.kmooc.kr/view/course/detail/21281": {
+      "date": "",
+      "description": "배터리 관리시스템(BMS) 설계를 위한 전자회로의 기초와 대표적 회로들에 대한 학습을 통한 기초 이론 습득할 수 있는 강좌 배터리의 종류별 특징과 성능 지표의 이해 및 도체 직접회로(IC)를 이용하여 배터리 관리시스템(BMS)의 실제 적용회로에 대한 동작을 이해하고 분석할 수 있는 강좌",
+      "kind": "강좌 안내",
+      "title": "배터리 관리시스템 설계 기초"
+    },
     "https://www.kmooc.kr/view/course/detail/21284": {
       "date": "",
       "description": "",
@@ -34146,11 +34288,29 @@
       "kind": "강좌 안내",
       "title": "디지털 시대 로컬문화 큐레이팅"
     },
+    "https://www.kmooc.kr/view/course/detail/21497": {
+      "date": "",
+      "description": "본 강좌는 급변하는 디지털 금융 환경 속에서 고도화되고 있는 가상자산 범죄의 최신 양상과 대응 전략을 심층적으로 다룹니다. 특히 최근 국제 사회의 핵심 안보·금융 현안으로 떠오른 중국어 기반의 지하 자금세탁 네트워크, 조직화·상업화된 서비스형 피싱(PaaS), 국가 주도의 국제 제재 회피 기법, 그리고 북한의 가상자산 탈취 및 세탁 경로 등 구체적이고 시의성 높은 쟁점들을 집중적으로 분석합니다. 이를 통해 이론적 이해를 넘어, 수사기관·금융권·법률 분야의 현업 실무자와 관련 전공 학습자에게 실제 사건 분석 및 규제 대응에 즉각 활용할 수 있는 실무 밀착형 전문 지식을 제공합니다.",
+      "kind": "강좌 안내",
+      "title": "가상자산 추적과 분석 심화: 포렌식 및 수사"
+    },
     "https://www.kmooc.kr/view/course/detail/21517": {
       "date": "",
       "description": "",
       "kind": "강좌 안내",
       "title": "세계로 통하는 한국어 : 초급Ⅱ"
+    },
+    "https://www.kmooc.kr/view/course/detail/21736": {
+      "date": "",
+      "description": "",
+      "kind": "강좌 안내",
+      "title": "(MOOC) 위대한 수업6(GREAT MINDS) - 나노 혁명"
+    },
+    "https://www.kmooc.kr/view/course/detail/21805": {
+      "date": "",
+      "description": "한국철학의 전통과 현대적 전환을 종합적으로 조명하고 유·불·도 사상의 융합과 전개, 그리고 한국철학의 고유한 사유방식을 오늘날의 철학적·사회적 맥락 속에서 재해석하는 강좌",
+      "kind": "강좌 안내",
+      "title": "한국철학의 소통과 확산"
     },
     "https://www.lgbr.co.kr/report/view.do?idx=19748": {
       "date": "2026-12-28",
@@ -38957,6 +39117,10 @@
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119"
     },
+    "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": {
+      "group": "papers",
+      "key": "papers:https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+    },
     "https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103": {
       "group": "papers",
       "key": "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103"
@@ -39685,6 +39849,10 @@
       "group": "technology",
       "key": "technology:https://www.kistep.re.kr/board.es?act=view&bid=0031&list_no=94996&mid=a10306040000"
     },
+    "https://www.kmooc.kr/view/course/detail/19643": {
+      "group": "learning",
+      "key": "learning:https://www.kmooc.kr/view/course/detail/19643"
+    },
     "https://www.kmooc.kr/view/course/detail/20221": {
       "group": "learning",
       "key": "learning:https://www.kmooc.kr/view/course/detail/20221"
@@ -39700,6 +39868,10 @@
     "https://www.kmooc.kr/view/course/detail/20973": {
       "group": "learning",
       "key": "learning:https://www.kmooc.kr/view/course/detail/20973"
+    },
+    "https://www.kmooc.kr/view/course/detail/21281": {
+      "group": "learning",
+      "key": "learning:https://www.kmooc.kr/view/course/detail/21281"
     },
     "https://www.kmooc.kr/view/course/detail/21313": {
       "group": "learning",
@@ -39721,9 +39893,21 @@
       "group": "learning",
       "key": "learning:https://www.kmooc.kr/view/course/detail/21456"
     },
+    "https://www.kmooc.kr/view/course/detail/21497": {
+      "group": "learning",
+      "key": "learning:https://www.kmooc.kr/view/course/detail/21497"
+    },
     "https://www.kmooc.kr/view/course/detail/21517": {
       "group": "learning",
       "key": "learning:https://www.kmooc.kr/view/course/detail/21517"
+    },
+    "https://www.kmooc.kr/view/course/detail/21736": {
+      "group": "learning",
+      "key": "learning:https://www.kmooc.kr/view/course/detail/21736"
+    },
+    "https://www.kmooc.kr/view/course/detail/21805": {
+      "group": "learning",
+      "key": "learning:https://www.kmooc.kr/view/course/detail/21805"
     },
     "https://www.lgbr.co.kr/report/view.do?idx=19748": {
       "group": "reports",
@@ -39844,7 +40028,7 @@
       "Last-Modified": "Tue, 29 Dec 2026 06:06:19 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"b3c9b0f1f5744b9504d59a11c86e91a29ba43e91e80d702c0aa7d15caaad4ba9\""
+      "ETag": "W/\"a164b9fe76f40556ce9129b781394c59ec3ac0a63832fdc5464985e7634717f8\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
       "ETag": "W/\"010767c67310109215c44968db07864770e477137f943fbade834c989f4f08bb\""
@@ -39865,8 +40049,8 @@
       "Last-Modified": "Tue, 08 Dec 2026 16:11:28 GMT"
     },
     "https://blog.python.org/feeds/posts/default?alt=rss": {
-      "ETag": "\"6b3127da-5e50\"",
-      "Last-Modified": "Sun, 27 Dec 2026 14:59:38 GMT"
+      "ETag": "\"6b3127dd-5e50\"",
+      "Last-Modified": "Sun, 27 Dec 2026 14:59:41 GMT"
     },
     "https://blog.st.com/feed": {
       "Last-Modified": "Wed, 23 Dec 2026 14:08:48 GMT"
@@ -39909,10 +40093,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"34470-iwAML7MibTTfKSAcQDV2uGPJ9hY\""
+      "ETag": "W/\"34470-cwcGjECZ3tisZxWSeA4ugsyenfw\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"47c8f-RyC2YiKSrUBYL9QEWc+GkG7R20k\""
+      "ETag": "W/\"47c8f-0KLjgKn/jr3BPhN0Uqk8aAFThCc\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -39969,12 +40153,12 @@
       "Last-Modified": "Thu, 31 Dec 2026 07:08:20 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1798731554\"",
-      "Last-Modified": "Thu, 31 Dec 2026 15:39:14 GMT"
+      "ETag": "\"1798754082\"",
+      "Last-Modified": "Thu, 31 Dec 2026 21:54:42 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1798731594\"",
-      "Last-Modified": "Thu, 31 Dec 2026 15:39:54 GMT"
+      "ETag": "\"1798753998\"",
+      "Last-Modified": "Thu, 31 Dec 2026 21:53:18 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -40133,6 +40317,8 @@
       "ETag": "W/\"243-1794382637620\"",
       "Last-Modified": "Wed, 11 Nov 2026 07:37:17 GMT"
     },
+    "https://www.kari.re.kr/kor/134/pblc/AEROPLCYRSCH": {},
+    "https://www.kari.re.kr/kor/89/pblc/RSCHRPTP": {},
     "https://www.kari.re.kr/robots.txt": {
       "Last-Modified": "Wed, 16 Sep 2026 04:30:16 GMT"
     },
@@ -40176,7 +40362,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0d0bb3c640eb8815e77c55e0653d55c1b\""
+      "ETag": "\"03c98869932a2af6a51f2bd2cbc385a39\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -40192,6 +40378,9 @@
     },
     "https://www.kmooc.kr/view/course/detail/16143": {
       "ETag": "\"079f141d1328e56e8e92ef5ef88a94b8f\""
+    },
+    "https://www.kmooc.kr/view/course/detail/19643": {
+      "ETag": "\"076a4b2fcafe50c673f60122cd0563151\""
     },
     "https://www.kmooc.kr/view/course/detail/20133": {
       "ETag": "\"05a16b116dd43e6291cf4e20bb2f376f2\""
@@ -40253,6 +40442,9 @@
     "https://www.kmooc.kr/view/course/detail/21179": {
       "ETag": "\"08eab302597ccd5d071610fb623c4eb6e\""
     },
+    "https://www.kmooc.kr/view/course/detail/21281": {
+      "ETag": "\"0dc121e67dc3a4cb2fb90d67d0d5c79cf\""
+    },
     "https://www.kmooc.kr/view/course/detail/21284": {
       "ETag": "\"0e49c872b5f03eed866691fcccacb7eff\""
     },
@@ -40280,8 +40472,17 @@
     "https://www.kmooc.kr/view/course/detail/21456": {
       "ETag": "\"0512b64fcf6b302ef6f171b401ce4887b\""
     },
+    "https://www.kmooc.kr/view/course/detail/21497": {
+      "ETag": "\"0c8964c3463ea53ba8467119190251ab7\""
+    },
     "https://www.kmooc.kr/view/course/detail/21517": {
       "ETag": "\"0c0c501038a9ecc606b08c9faa2ec493a\""
+    },
+    "https://www.kmooc.kr/view/course/detail/21736": {
+      "ETag": "\"03e6417f582cadaace26be7db98eca65f\""
+    },
+    "https://www.kmooc.kr/view/course/detail/21805": {
+      "ETag": "\"09af631fb07ca9c40c7b694017cffc88b\""
     },
     "https://www.lgbr.co.kr/business/list.do": {},
     "https://www.lgbr.co.kr/economy/list.do": {},
@@ -40292,8 +40493,8 @@
     },
     "https://www.nasa.gov/robots.txt": {},
     "https://www.nasa.gov/technology/feed": {
-      "ETag": "\"d494a9ae11ca5b0449b45a9565a42cfb\"",
-      "Last-Modified": "Thu, 31 Dec 2026 15:13:40 GMT"
+      "ETag": "\"af32d0ac3167cbe0c6a033726567808a\"",
+      "Last-Modified": "Thu, 31 Dec 2026 21:40:19 GMT"
     },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
@@ -52685,6 +52886,10 @@
       "list_fingerprint": "4a81c6936cb35079982bb0513ab3abf3135b0159495dc88f429e1710cc3f0668",
       "status": "older_material"
     },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/19643": {
+      "list_fingerprint": "52ff61ff008c51bfcc916ca261614022da2d59e60f909648c27981bc53eaa28e",
+      "status": "posted"
+    },
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/20133": {
       "list_fingerprint": "9f8c8d048f80df070d560922e742aefc7f5de3de96c8d189d406c925f5ac56ae",
       "status": "older_material"
@@ -52723,6 +52928,10 @@
     },
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/20688": {
       "list_fingerprint": "0fe2c124cc6b88eccf252371b6a237b2b6118a19fc0f2dde0da957b90e0ec86a",
+      "status": "selection_limit"
+    },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/20736": {
+      "list_fingerprint": "a913c3c91d5ccbf7c0b7b3acab3f459cd1ccbf6923970d7f2be9d3238d1bf90c",
       "status": "selection_limit"
     },
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/20794": {
@@ -52777,6 +52986,10 @@
       "list_fingerprint": "768f194c42a5ec8b83064b4853e69c10f6697361c509d999247101bf3432aa67",
       "status": "older_material"
     },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/21281": {
+      "list_fingerprint": "44435fcdc9b21531ca973425e880b8e93a4613ef90db1ec69fe4b26ad498e877",
+      "status": "posted"
+    },
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/21284": {
       "list_fingerprint": "22842ea23238e78117996f5be42fb8e115ec369b00013c13f4ba72fb77de29a1",
       "status": "older_material"
@@ -52789,6 +53002,10 @@
       "list_fingerprint": "caf164df2f6beba4d908109dbc3428276c57a27f23d244e4f126e7832111db42",
       "status": "older_material"
     },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/21312": {
+      "list_fingerprint": "3f9610d76fecd6c4d872f6b0d7ca79e1dbfc2634696edaae3b562fdc483a5764",
+      "status": "selection_limit"
+    },
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/21313": {
       "list_fingerprint": "d661e41c53d8e167f4a66fb2f3fbb40c846a874188d600b7ab1263714027ecaa",
       "status": "posted"
@@ -52796,6 +53013,10 @@
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/21316": {
       "list_fingerprint": "35f083cba2659ab49f8a14726dadaa8019ebc10089266a9513bebd7bd4facd76",
       "status": "older_material"
+    },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/21330": {
+      "list_fingerprint": "c791aeb09016e7d649e4836a07b93f6a1519deaf4537f3d45d627a1d12cdbff1",
+      "status": "selection_limit"
     },
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/21351": {
       "list_fingerprint": "1d8e6a1975449985b1c520b489de905f545d4651c52a125bb1aa99a14ba32b2b",
@@ -52821,6 +53042,10 @@
       "list_fingerprint": "6223d4264ef1e68a23b6cd6a63be150bb33c381198e0732178f87c4288ec4fc1",
       "status": "selection_limit"
     },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/21445": {
+      "list_fingerprint": "6bf6520b76c35be49874c0b686bd861822a188945bcfa46de34bf70bd7a398a0",
+      "status": "selection_limit"
+    },
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/21456": {
       "list_fingerprint": "da18cc3b6690ec3e1f738f95d581a1705346b11fddc673a5bcb3b5d3c0dbf8d6",
       "status": "posted"
@@ -52828,6 +53053,10 @@
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/21460": {
       "list_fingerprint": "c948793465f2eb89ac10c90dfa327464fcdc64b5b28cb7de1934eb9d1e8b2080",
       "status": "selection_limit"
+    },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/21497": {
+      "list_fingerprint": "8d832a2fd008dac82be32a4b3022070d2c6796207e0605a8321289e3ff043c63",
+      "status": "posted"
     },
     "kmooc-courses:https://www.kmooc.kr/view/course/detail/21498": {
       "list_fingerprint": "236550d9287904569d81f37a21909cd4b6eeb6a2581a6b62c9ab5842a953ba4a",
@@ -52837,11 +53066,33 @@
       "list_fingerprint": "62d67b85c4978ae31d2cab7b0db6d204427467b63eef222fbd44b79e2fb901f8",
       "status": "posted"
     },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/21668": {
+      "list_fingerprint": "17a5273883e1d66292363d021e13aaf915704fa1103d2c95870dfd176019dd78",
+      "status": "selection_limit"
+    },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/21736": {
+      "list_fingerprint": "b27401cd95d7260ec38095ef14aad6c6e60eecc39c4b2b5873628f0deee41dd0",
+      "status": "posted"
+    },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/21758": {
+      "list_fingerprint": "a8c30f9eb702ac7c1dcc5650bccb20fef6b8117c4d3b3b2898b322bba87022b5",
+      "status": "selection_limit"
+    },
+    "kmooc-courses:https://www.kmooc.kr/view/course/detail/21805": {
+      "list_fingerprint": "e09f82f3018977e2940084d7f9f60d4dcc109749ead63ad3f7d7cab39df3dd41",
+      "status": "posted"
+    },
     "learning:https://news.mit.edu/2026/learner-prabha-jha-collaborates-with-mit-peers-to-develop-book-of-ai-insights-1027": {
       "fingerprint": "008f526abce7a6d78488f0e939578b43b55d6afece244def83bf6859deb79d85",
       "first_seen": "2026-10-29T04:12:29.166428+00:00",
       "language": "en",
       "url": "https://news.mit.edu/2026/learner-prabha-jha-collaborates-with-mit-peers-to-develop-book-of-ai-insights-1027"
+    },
+    "learning:https://www.kmooc.kr/view/course/detail/19643": {
+      "fingerprint": "52ff61ff008c51bfcc916ca261614022da2d59e60f909648c27981bc53eaa28e",
+      "first_seen": "2026-12-31T22:04:32.763514+00:00",
+      "language": "ko",
+      "url": "https://www.kmooc.kr/view/course/detail/19643"
     },
     "learning:https://www.kmooc.kr/view/course/detail/20221": {
       "fingerprint": "b0b17515fb9636e6dc47860907b965b4aa2711acb7ac63c62edb10342b494700",
@@ -52866,6 +53117,12 @@
       "first_seen": "2026-11-30T23:36:02.946266+00:00",
       "language": "ko",
       "url": "https://www.kmooc.kr/view/course/detail/20973"
+    },
+    "learning:https://www.kmooc.kr/view/course/detail/21281": {
+      "fingerprint": "1aa960ac23012b32be860b08df989ba7fceb0d6f5bb4160b91141f3638096161",
+      "first_seen": "2026-12-31T22:04:32.763514+00:00",
+      "language": "ko",
+      "url": "https://www.kmooc.kr/view/course/detail/21281"
     },
     "learning:https://www.kmooc.kr/view/course/detail/21313": {
       "fingerprint": "d661e41c53d8e167f4a66fb2f3fbb40c846a874188d600b7ab1263714027ecaa",
@@ -52897,11 +53154,29 @@
       "language": "ko",
       "url": "https://www.kmooc.kr/view/course/detail/21456"
     },
+    "learning:https://www.kmooc.kr/view/course/detail/21497": {
+      "fingerprint": "605ebecccc2ea68b69b14349016e81e7997d550ce14386874478cf0bddec138a",
+      "first_seen": "2026-12-31T22:04:32.763514+00:00",
+      "language": "ko",
+      "url": "https://www.kmooc.kr/view/course/detail/21497"
+    },
     "learning:https://www.kmooc.kr/view/course/detail/21517": {
       "fingerprint": "62d67b85c4978ae31d2cab7b0db6d204427467b63eef222fbd44b79e2fb901f8",
       "first_seen": "2026-11-30T23:36:02.946266+00:00",
       "language": "ko",
       "url": "https://www.kmooc.kr/view/course/detail/21517"
+    },
+    "learning:https://www.kmooc.kr/view/course/detail/21736": {
+      "fingerprint": "b27401cd95d7260ec38095ef14aad6c6e60eecc39c4b2b5873628f0deee41dd0",
+      "first_seen": "2026-12-31T22:04:32.763514+00:00",
+      "language": "ko",
+      "url": "https://www.kmooc.kr/view/course/detail/21736"
+    },
+    "learning:https://www.kmooc.kr/view/course/detail/21805": {
+      "fingerprint": "59a041db178b8aa23de1277f760347ac31ad33daf1ea4e81a0a31560ecf91c7b",
+      "first_seen": "2026-12-31T22:04:32.763514+00:00",
+      "language": "ko",
+      "url": "https://www.kmooc.kr/view/course/detail/21805"
     },
     "lg-business:https://www.lgbr.co.kr/report/view.do?idx=19732": {
       "list_fingerprint": "c3710ff71ff2d7f3a6d43df43bee3b99f7f2d127ca4fb1d83a2533b66c65fcaf",
@@ -53149,6 +53424,10 @@
     },
     "mit-ai-research:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119": {
       "list_fingerprint": "553e2e56a332dee3b1852bc7f06e3da24fddc11f760e1488924633a4218d1440",
+      "status": "posted"
+    },
+    "mit-ai-research:https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": {
+      "list_fingerprint": "77d4d8754ca0e72504d1f274f724e632ecbe71671c006258ba5e3f24dbc612db",
       "status": "posted"
     },
     "mit-ai-research:https://news.mit.edu/2026/algorithmic-monoculture-effects-depend-on-details-0929": {
@@ -60606,6 +60885,12 @@
       "first_seen": "2026-11-19T22:23:24.342361+00:00",
       "language": "en",
       "url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119"
+    },
+    "papers:https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": {
+      "fingerprint": "77d4d8754ca0e72504d1f274f724e632ecbe71671c006258ba5e3f24dbc612db",
+      "first_seen": "2026-12-31T22:04:32.763514+00:00",
+      "language": "en",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
     },
     "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103": {
       "fingerprint": "cf26516008a9b3fc4164f6013a5acbf1e8a48b99a84d64fc6640f47441353519",
