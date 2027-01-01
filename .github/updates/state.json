@@ -98,6 +98,7 @@
     "papers:https://arxiv.org/abs/1607.02174": "papers:https://arxiv.org/abs/1607.02174",
     "papers:https://arxiv.org/abs/2209.07689": "papers:https://arxiv.org/abs/2209.07689",
     "papers:https://arxiv.org/abs/2308.07266": "papers:https://arxiv.org/abs/2308.07266",
+    "papers:https://arxiv.org/abs/2504.19221": "papers:https://arxiv.org/abs/2504.19221",
     "papers:https://arxiv.org/abs/2509.12748": "papers:https://arxiv.org/abs/2509.12748",
     "papers:https://arxiv.org/abs/2509.23792": "papers:https://arxiv.org/abs/2509.23792",
     "papers:https://arxiv.org/abs/2509.24819": "papers:https://arxiv.org/abs/2509.24819",
@@ -1062,6 +1063,29 @@
     "papers:https://arxiv.org/abs/2612.48603": "papers:https://arxiv.org/abs/2612.48603",
     "papers:https://arxiv.org/abs/2612.48776": "papers:https://arxiv.org/abs/2612.48776",
     "papers:https://arxiv.org/abs/2612.48917": "papers:https://arxiv.org/abs/2612.48917",
+    "papers:https://arxiv.org/abs/2612.49213": "papers:https://arxiv.org/abs/2612.49213",
+    "papers:https://arxiv.org/abs/2612.49264": "papers:https://arxiv.org/abs/2612.49264",
+    "papers:https://arxiv.org/abs/2612.49351": "papers:https://arxiv.org/abs/2612.49351",
+    "papers:https://arxiv.org/abs/2612.49575": "papers:https://arxiv.org/abs/2612.49575",
+    "papers:https://arxiv.org/abs/2612.49614": "papers:https://arxiv.org/abs/2612.49614",
+    "papers:https://arxiv.org/abs/2612.49714": "papers:https://arxiv.org/abs/2612.49714",
+    "papers:https://arxiv.org/abs/2612.49777": "papers:https://arxiv.org/abs/2612.49777",
+    "papers:https://arxiv.org/abs/2612.49805": "papers:https://arxiv.org/abs/2612.49805",
+    "papers:https://arxiv.org/abs/2612.49867": "papers:https://arxiv.org/abs/2612.49867",
+    "papers:https://arxiv.org/abs/2612.49946": "papers:https://arxiv.org/abs/2612.49946",
+    "papers:https://arxiv.org/abs/2612.50180": "papers:https://arxiv.org/abs/2612.50180",
+    "papers:https://arxiv.org/abs/2612.50289": "papers:https://arxiv.org/abs/2612.50289",
+    "papers:https://arxiv.org/abs/2612.50303": "papers:https://arxiv.org/abs/2612.50303",
+    "papers:https://arxiv.org/abs/2612.50328": "papers:https://arxiv.org/abs/2612.50328",
+    "papers:https://arxiv.org/abs/2612.50420": "papers:https://arxiv.org/abs/2612.50420",
+    "papers:https://arxiv.org/abs/2612.50465": "papers:https://arxiv.org/abs/2612.50465",
+    "papers:https://arxiv.org/abs/2612.50644": "papers:https://arxiv.org/abs/2612.50644",
+    "papers:https://arxiv.org/abs/2612.50680": "papers:https://arxiv.org/abs/2612.50680",
+    "papers:https://arxiv.org/abs/2612.50837": "papers:https://arxiv.org/abs/2612.50837",
+    "papers:https://arxiv.org/abs/2612.50865": "papers:https://arxiv.org/abs/2612.50865",
+    "papers:https://arxiv.org/abs/2612.50975": "papers:https://arxiv.org/abs/2612.50975",
+    "papers:https://arxiv.org/abs/2612.50984": "papers:https://arxiv.org/abs/2612.50984",
+    "papers:https://arxiv.org/abs/2612.51004": "papers:https://arxiv.org/abs/2612.51004",
     "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119": "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
     "papers:https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": "papers:https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
     "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103": "papers:https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103",
@@ -25704,6 +25728,558 @@
       ],
       "2027-01-01": [
         {
+          "acquired_at": "2027-01-01T11:44:35.149080+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Jiawang Li",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2504.19221",
+          "kind": "프리프린트 초록",
+          "paper_id": "2504.19221",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Near-Field Collinear Dipole Array Design with Dual-Polarization Operation for Wireless Power Transfer",
+          "update": false,
+          "url": "https://arxiv.org/abs/2504.19221",
+          "version": "2"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:29.237384+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Yeseul E. Chang, Woosang Lim, Jaewoo Lee",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49213",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49213",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·이미지·영상 처리·평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49213",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:35.149080+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Parsa Rajabi, Pejman Moghayyad, Mohammad Reza Abedi, Paeiz Azmi, Nader Mokari",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49264",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49264",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에너지·전력 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Pilot Energy Allocation for Near-Field Physical-Layer Authentication and Range Sensing",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49264",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:29.237384+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Caio Theodoro, Jo\\~ao Vitor Basso Sberse, Matheus Theodoro",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49351",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49351",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 평가·비용·실행 효율 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49351",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:35.149080+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Yueyue Guo, Yuanhao Cui, Qiankai Shen, Xiaojun Jing, Jie Yang, Zhiyong Feng",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49575",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49575",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Wireless Sensing for Sleep Bruxism Monitoring: What Radar Measures and What Needs Validation",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49575",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:32.148909+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Tianqi Zhang, Jason Kong, Ryan Baum, Benjamin Scott, Yuyang Wang, Yue Pan, Junda Chen, Chien-Yi Yang, Mingu Kang, Alex Meng, Keren Bergman, Tajana Rosing",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49614",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49614",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·비용·실행 효율·통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49614",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:35.149080+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Yizhen Jia, Rong Fan, Wenqin Wang, Shunsheng Zhang, Limin Gui, Wenkai Jia",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49714",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49714",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "A Review of Interpretable AI for Anti-Jamming and Clutter Suppression in Digital Array Radar",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49714",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:32.148909+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Shafayat Mowla Anik, Byeong Kil Lee",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49777",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49777",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 비용·실행 효율 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "MLP-TAGE Hybrid: Why Larger Tables Beat a Learned Refinement of TAGE-SC-L",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49777",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:32.148909+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Hao Yang, Yuchao Liao, Nan Wu",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49805",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49805",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49805",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:32.148909+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Haoyue Yan",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49867",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49867",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에너지·전력·회로·디스플레이 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "A 5-MS/s 100-kHz-BW Noise-Shaping SAR ADC With a Bridged-Load Weighted Comparator in 130-nm CMOS",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49867",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:32.148909+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Juxin Niu, Yuxin Du, Zhe Jiang, Nan Guan",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.49946",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.49946",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Cyclith: Importing SystemVerilog RTL into Rocq with Certified Bit-Precise Cycle Semantics",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.49946",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:32.148909+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Chang Sun, Maria Spiropulu, Qibin Liu, Zehuan Zhang, Michael Chenxu Li, Wayne Luk, Jiangze Meng, Jiayang Li, Zhiqiang Que",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50180",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50180",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·비용·실행 효율 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "AQSpike: Efficient FPGA Hardware Generation for Spiking Neural Networks",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50180",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:32.148909+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "O\\u{g}uz Ergin (TOBB University of Economics,Technology, University of Sharjah)",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50289",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50289",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 프로세서·컴퓨터구조 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "\\c{C}evik: A Faster ChampSim with Byte-for-Byte Identical Output",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50289",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:35.149080+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "\\\"Ozlem Tu\\u{g}fe Demir",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50303",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50303",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 비용·실행 효율 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "How Many RF Chains Are Needed for Near-Field Beamfocusing? Beam Depth Analysis of Array-of-Subarray Architectures",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50303",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:32.148909+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Arnab Sanyal, Sandeep P. Chinchali, Gourav Datta",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AR/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50328",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50328",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 컴퓨터구조 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AR",
+          "summary_ko": "arXiv 컴퓨터구조 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·이미지·영상 처리·반도체·메모리·캐시 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "EntroMCU: A Hardware-Algorithm Vision for LLM Inference on Microcontrollers",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50328",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:29.237384+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Zhangcheng Qiang",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50420",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50420",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50420",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:35.149080+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Jonathan N. Gois, Wesley L. Passos, Marcel W. R. da Silva, Jos\\'e F. de Rezende, Valmir C. Barbosa",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50465",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50465",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 비용·실행 효율·프로세서·컴퓨터구조·통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Scalable two-stage power allocation for max-min fairness in multi-CPU cell-free massive MIMO",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50465",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:29.237384+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Hadi Al Khansa, Chaymaa Abbas, Mariette Awad",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50644",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50644",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 추론·평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50644",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:35.149080+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Alireza Shokrani, Mohammad M. Mojahedian, Rouhollah Amiri, Mohammad H. Yassaee",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50680",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50680",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 비용·실행 효율·통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Rate-Aware True-Time-Delay Design for Wideband Line-of-Sight MIMO",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50680",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:35.149080+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Jie Yang, Wanchen Hu, Yi Song, Shuangyang Li, Burak \\c{C}akmak, Lei Liu, Xin Wang, Giuseppe Caire",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/eess.SP/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50837",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50837",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv 신호처리·통신 논문",
+          "source_url": "https://rss.arxiv.org/rss/eess.SP",
+          "summary_ko": "arXiv 신호처리·통신 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 코딩·비용·실행 효율·통신·신호 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Achieving High Shaping Gain for MIMO-OFDM via Per-Layer Random Multiplexing with Compression",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50837",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:29.237384+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Konstantin Sturtzkopf, Jake Lyons, Miri Zilka",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50865",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50865",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 이미지·영상 처리 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Looking for Trouble: Review Suggestions Help People Catch AI-Generated Video, but Make Them Suspect Real Ones",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50865",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:29.237384+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Fan Yang, Junsong Wu, Yihui Cai, Chenyang Fu, Ruiyuan Zhang, Xianyang Liu, Ge Yan, Qian Feng, Xinyang Han, Jiankai Sun, Guanchu Wang, Boyi Li, Tianyu Shi,…",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50975",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50975",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·평가·로봇·모빌리티 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50975",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:29.237384+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Hongwei Zhang, Xixin Wu, Helen Meng",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.50984",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.50984",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 평가 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.50984",
+          "version": "1"
+        },
+        {
+          "acquired_at": "2027-01-01T11:44:29.237384+00:00",
+          "acquisition_method": "arXiv 공식 분야별 RSS의 제목·초록·공지일",
+          "author": "Tusher Bhomik, Soumik Bhattacharjee",
+          "author_label": "RSS·Atom 표기 작성자",
+          "date": "2027-01-01T05:00:00+00:00",
+          "date_label": "arXiv 공지일",
+          "first_seen": "2027-01-01T11:43:07.813259+00:00",
+          "group": "papers",
+          "homepage": "https://arxiv.org/list/cs.AI/recent",
+          "key": "papers:https://arxiv.org/abs/2612.51004",
+          "kind": "프리프린트 초록",
+          "paper_id": "2612.51004",
+          "published_kind": "arxiv_announcement",
+          "source_name": "arXiv AI 조사·평가 논문",
+          "source_url": "https://rss.arxiv.org/rss/cs.AI",
+          "summary_ko": "arXiv AI 조사·평가 논문에서 공개한 논문·연구 소개입니다. 공개 제목·소개에서 에이전트·도구 사용·세계 모형·시뮬레이션 주제를 다룹니다.",
+          "summary_mode": "제목·공개 정보에 따른 한국어 안내",
+          "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+          "update": false,
+          "url": "https://arxiv.org/abs/2612.51004",
+          "version": "1"
+        },
+        {
           "acquired_at": "2026-12-31T22:05:30.221057+00:00",
           "acquisition_method": "MIT News 공식 연구 소개 RSS",
           "author": "Zach Winn | MIT News",
@@ -34397,6 +34973,10 @@
       "group": "papers",
       "key": "papers:https://arxiv.org/abs/2308.07266"
     },
+    "arxiv:2504.19221": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2504.19221"
+    },
     "arxiv:2509.12748": {
       "group": "papers",
       "key": "papers:https://arxiv.org/abs/2509.12748"
@@ -38253,6 +38833,98 @@
       "group": "papers",
       "key": "papers:https://arxiv.org/abs/2612.48917"
     },
+    "arxiv:2612.49213": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49213"
+    },
+    "arxiv:2612.49264": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49264"
+    },
+    "arxiv:2612.49351": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49351"
+    },
+    "arxiv:2612.49575": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49575"
+    },
+    "arxiv:2612.49614": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49614"
+    },
+    "arxiv:2612.49714": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49714"
+    },
+    "arxiv:2612.49777": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49777"
+    },
+    "arxiv:2612.49805": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49805"
+    },
+    "arxiv:2612.49867": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49867"
+    },
+    "arxiv:2612.49946": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.49946"
+    },
+    "arxiv:2612.50180": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50180"
+    },
+    "arxiv:2612.50289": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50289"
+    },
+    "arxiv:2612.50303": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50303"
+    },
+    "arxiv:2612.50328": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50328"
+    },
+    "arxiv:2612.50420": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50420"
+    },
+    "arxiv:2612.50465": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50465"
+    },
+    "arxiv:2612.50644": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50644"
+    },
+    "arxiv:2612.50680": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50680"
+    },
+    "arxiv:2612.50837": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50837"
+    },
+    "arxiv:2612.50865": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50865"
+    },
+    "arxiv:2612.50975": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50975"
+    },
+    "arxiv:2612.50984": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.50984"
+    },
+    "arxiv:2612.51004": {
+      "group": "papers",
+      "key": "papers:https://arxiv.org/abs/2612.51004"
+    },
     "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update": {
       "group": "models",
       "key": "models:https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update"
@@ -40028,10 +40700,10 @@
       "Last-Modified": "Fri, 01 Jan 2027 01:41:49 GMT"
     },
     "https://api.github.com/repos/llvm/llvm-project/releases?per_page=20": {
-      "ETag": "W/\"638ad29c0bee5a87acf037ef578f32ad5f0ac49fdddf2aaf396f08f313e0d00a\""
+      "ETag": "W/\"0c44649d800145d1dd112cb76389563fd2cad78d9a96f26426f97dc9ed61709b\""
     },
     "https://api.github.com/repos/zephyrproject-rtos/zephyr/releases?per_page=20": {
-      "ETag": "W/\"010767c67310109215c44968db07864770e477137f943fbade834c989f4f08bb\""
+      "ETag": "W/\"ce112b8beba1d94c269a355519a424ea5273c0d6fe83219a16d57d8d10182dc0\""
     },
     "https://blog.google/intl/ko-kr/company-news/technology/genie-4-a-new-generation-of-world-simulation-kr": {},
     "https://blog.google/intl/ko-kr/rss": {},
@@ -40049,8 +40721,8 @@
       "Last-Modified": "Tue, 08 Dec 2026 16:11:28 GMT"
     },
     "https://blog.python.org/feeds/posts/default?alt=rss": {
-      "ETag": "\"6b3127dd-5e50\"",
-      "Last-Modified": "Sun, 27 Dec 2026 14:59:41 GMT"
+      "ETag": "\"6b3127da-5e50\"",
+      "Last-Modified": "Sun, 27 Dec 2026 14:59:38 GMT"
     },
     "https://blog.st.com/feed": {
       "Last-Modified": "Wed, 23 Dec 2026 14:08:48 GMT"
@@ -40078,7 +40750,7 @@
     "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {},
     "https://deepmind.google/blog/introducing-gemini-4-neon": {},
     "https://deepmind.google/blog/rss.xml": {
-      "ETag": "\"9kNl5w\""
+      "ETag": "\"N4AN1A\""
     },
     "https://deepmind.google/robots.txt": {
       "ETag": "\"9kNl5w\""
@@ -40096,10 +40768,10 @@
       "ETag": "W/\"35c14-RkRUu4HaF9eQ9Le9q/1IwWCbAuE\""
     },
     "https://huggingface.co/api/models?author=Qwen&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"34470-T3MYVDCsYzcVN/tmb9OXeP+hzwQ\""
+      "ETag": "W/\"3446f-b7ymivhdetHS3e65g6YZkRO3K1s\""
     },
     "https://huggingface.co/api/models?author=zai-org&direction=-1&full=true&limit=100&sort=createdAt": {
-      "ETag": "W/\"47c8f-+/Vow6WzJc7fdqK1y8eBJHtLHT4\""
+      "ETag": "W/\"47c8e-XSTB/jKrVChxJzQ3sbOTXzkSA00\""
     },
     "https://huggingface.co/robots.txt": {
       "ETag": "\"a321c5472b6190720296d70b219a0ec0\"",
@@ -40146,7 +40818,6 @@
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1579": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1580": {},
     "https://ksp.etri.re.kr/ksp/plan-report/read?id=1581": {},
-    "https://ksp.etri.re.kr/ksp/plan-report/search": {},
     "https://ksp.etri.re.kr/robots.txt": {
       "ETag": "\"675ff394-475\"",
       "Last-Modified": "Mon, 16 Dec 2024 09:32:04 GMT"
@@ -40156,12 +40827,12 @@
       "Last-Modified": "Fri, 01 Jan 2027 02:55:56 GMT"
     },
     "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-      "ETag": "\"1798772102\"",
-      "Last-Modified": "Fri, 01 Jan 2027 02:55:02 GMT"
+      "ETag": "\"1798802731\"",
+      "Last-Modified": "Fri, 01 Jan 2027 11:25:31 GMT"
     },
     "https://news.mit.edu/rss/topic/mitx": {
-      "ETag": "\"1798772298\"",
-      "Last-Modified": "Fri, 01 Jan 2027 02:58:18 GMT"
+      "ETag": "\"1798803408\"",
+      "Last-Modified": "Fri, 01 Jan 2027 11:36:48 GMT"
     },
     "https://openai.com/news/rss.xml": {},
     "https://openai.com/robots.txt": {
@@ -40169,13 +40840,13 @@
       "Last-Modified": "Wed, 28 Oct 2026 20:20:49 GMT"
     },
     "https://rss.arxiv.org/rss/cs.AI": {
-      "ETag": "6e9658fd576a79937f19c20cb9c5acbad3f57f46cc8fcf7ffd0edb7c6cb37323"
+      "ETag": "1a5e35c53e2dd89d28c6362b3776b7ef8c10500f8bc87e04f5e835502b360f52"
     },
     "https://rss.arxiv.org/rss/cs.AR": {
-      "ETag": "6c5ecf5041009a7856a309864bf25794ae604f8699c526d6154852d2b23ea609"
+      "ETag": "702c04f0e4b72f1909c2ebc3044026bfdffebc7089c5c6403c9a19a0cd5cf91b"
     },
     "https://rss.arxiv.org/rss/eess.SP": {
-      "ETag": "e567414c8293f065b650d92cb343312932648854b1daa235fc5e1a9068e21192"
+      "ETag": "979d854b0eba3792d16db5020078222f20fb60c44316bbda41d2040a2f3d20c8"
     },
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": {},
     "https://www.anthropic.com/claude-haiku-5-5": {},
@@ -40365,7 +41036,7 @@
       "Last-Modified": "Thu, 22 Jan 2026 05:13:02 GMT"
     },
     "https://www.kmooc.kr/": {
-      "ETag": "\"0abb4d279679f32b250db9130bc3a4440\""
+      "ETag": "\"0b30bdac8cb0585d35a20b432285f9ece\""
     },
     "https://www.kmooc.kr/robots.txt": {
       "ETag": "\"0f77c87f977e0fcce05a6df46c885a129\""
@@ -40495,6 +41166,10 @@
       "Last-Modified": "Fri, 27 Nov 2026 00:21:43 GMT"
     },
     "https://www.nasa.gov/robots.txt": {},
+    "https://www.nasa.gov/technology/feed": {
+      "ETag": "\"10812bbb90be5d552ed05996e777694e\"",
+      "Last-Modified": "Fri, 01 Jan 2027 05:40:13 GMT"
+    },
     "https://www.ocw-openmatters.org/feed": {
       "ETag": "\"288e545a72d61d49aa7b72236d55327f\"",
       "Last-Modified": "Thu, 12 Nov 2026 14:56:06 GMT"
@@ -40618,7 +41293,7 @@
       "rules": "User-agent: GoogleOther \r\nDisallow:/\r\n\r\nUser-agent: AionBot \r\nDisallow:/\r\n\r\nUser-agent: * \r\nDisallow:/sodamphew/\r\nDisallow:/sodamphew2/\r\nDisallow:/upload_private/\r\nDisallow:/upload/\r\nDisallow:/search/\r\nDisallow:/kor/webzine/\r\nDisallow:/daegu/wangpicheon/\r\nDisallow:/WEB-INF/jsp/mob/webzine/\r\nDisallow:/api/\r\nDisallow:/file/readDownloadFile.do\r\nDisallow:/file/readDownloadFile4.do\r\nDisallow:/*/readDownloadFile.do\r\nDisallow:/*/readDownloadFile1.do\r\nDisallow:/*/readDownloadFile2.do\r\nDisallow:/*/readDownloadFile3.do\r\nDisallow:/*/readDownloadFile4.do\r\nDisallow:/*/readDownloadFile5.do\r\nDisallow:/home/file/readDownloadFile\r\nDisallow:/m/file/readDownloadFile\r\nDisallow:/*newsRead.do\r\nDisallow:/*newsList.do\r\nDisallow:/*policy_data/\r\n#DaumWebMasterTool:d7c01b148661a8d96e8a6006131c5056bf9a23686f8968242790f354f0dfcfbf:SgQVtKE0+akmA+AR7suRxg=="
     },
     "https://www.nasa.gov/robots.txt": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "rules": "User-agent: usasearch\nCrawl-delay: 1\nAllow: /\n\nUser-agent: *\nAllow: /"
     },
     "https://www.ocw-openmatters.org/robots.txt": {
@@ -40659,6 +41334,10 @@
     "arxiv-ai-surveys:https://arxiv.org/abs/1607.02174": {
       "list_fingerprint": "4b3cf183f1b57548b820bb6cdada327bd75c7ba46757ed589925f305c4045816",
       "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2208.03315": {
+      "list_fingerprint": "0934f3877f6e99325ba662b01981d67de5840b2defd00033fa09502fb84f12b0",
+      "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2304.14659": {
       "list_fingerprint": "5431e3f3e9fb360cb01593c6c99a2048f1740de2b2dbd1c316c68d86cf8e3759",
@@ -41112,8 +41791,16 @@
       "list_fingerprint": "2a5a177844f89de41f9dc58c9a97f3b2ecd992b60e6248247dceae9b19ae26ba",
       "status": "selection_limit"
     },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2602.00811": {
+      "list_fingerprint": "5ffb38a436b0c8e80202a45ae943d9b48e620dc88dc57cbbfb84070da0fb5555",
+      "status": "selection_limit"
+    },
     "arxiv-ai-surveys:https://arxiv.org/abs/2602.02100": {
       "list_fingerprint": "df91e81bbb0e742206f7a594ab093b62b1af1a57cd79646b47e8f6e5739a67b4",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2602.03285": {
+      "list_fingerprint": "72cd817d47396fc2e157fb9c42ff67196401ed8dd3a4d910c065d723c28ee990",
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2602.07045": {
@@ -41220,6 +41907,10 @@
       "list_fingerprint": "0501461b6b305f172c908d7413184bac193414e96f66c99db2cd293256635c2e",
       "status": "selection_limit"
     },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2603.11987": {
+      "list_fingerprint": "f59dca9ed4fdcbc5f6d34260d8ba18911fbf12422297b3907c1d3e076852a8a8",
+      "status": "selection_limit"
+    },
     "arxiv-ai-surveys:https://arxiv.org/abs/2603.12310": {
       "list_fingerprint": "aa6ccbc59768a616a817822757d016ea6ea4100a577ca72418dcc6354aa8069a",
       "status": "selection_limit"
@@ -41288,6 +41979,10 @@
       "list_fingerprint": "f48f2d720e3b76ef1001eb9e552a8dd0bf0d3e4ce5a3a104d7e63d591bc337bd",
       "status": "selection_limit"
     },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2604.02729": {
+      "list_fingerprint": "8eaea4604b81e04268fd181dd9bb006d35de19640e0598bbd2c58fda5b0b0c4a",
+      "status": "selection_limit"
+    },
     "arxiv-ai-surveys:https://arxiv.org/abs/2604.03050": {
       "list_fingerprint": "255fbc7d3587a62d6b0218f32dd5feb1619c5a3a5e443ff4aa41d0782bb77576",
       "status": "selection_limit"
@@ -41298,6 +41993,10 @@
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2604.03454": {
       "list_fingerprint": "ed462c7246eff5325392831a87d822b2e6986e95f01546b547c219bad82715b3",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2604.05364": {
+      "list_fingerprint": "ae84d2deca399bf6b7e8ab3083082e1b405dcebc2bd8b33d6bb5f3735192154b",
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2604.06132": {
@@ -41442,6 +42141,10 @@
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2605.09636": {
       "list_fingerprint": "37a24d16e00a3984c7d98df2dba70c4a2c8275ae281bf7a3de754582d13f522e",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2605.09698": {
+      "list_fingerprint": "0058a342eb1119117579b27ae0368bfcc82302cb9bb7072e6203a2059f4f359b",
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2605.10576": {
@@ -41602,6 +42305,10 @@
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2606.01462": {
       "list_fingerprint": "b29458b8ff44d8ca615eaebf63e2d297f7088d98779a6c49ca97e13a16d1c441",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2606.03137": {
+      "list_fingerprint": "9f4b0fdf367afa400b94be4c8e705ef0d618a720a36c026eb779b3c8deba30a0",
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2606.03144": {
@@ -41882,6 +42589,10 @@
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2608.02672": {
       "list_fingerprint": "60a6183895702b4ea41b71270c977e5118fcf899153a2cfc0f55a3cb32c9a3ee",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2608.02677": {
+      "list_fingerprint": "9ca9df4010ee4b9c87ecb68d555211be812b6e0fce1e99effc24f324f20963ca",
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2608.03591": {
@@ -42314,6 +43025,10 @@
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2610.26787": {
       "list_fingerprint": "af295f874f4e456468ef64a23d57316e00f47c404fb0780ae6156b6f6f930946",
+      "status": "selection_limit"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2610.27913": {
+      "list_fingerprint": "a0ed22c90fb8b227696e226b1e8253cfd86b1529a9e2ebc79591ae752a139d65",
       "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2610.28416": {
@@ -45737,8 +46452,8 @@
       "status": "posted"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2612.40545": {
-      "list_fingerprint": "8f9da362b2e853010d3e995c24484980676ffe6734d8b5befec6f196d8a907c8",
-      "status": "posted"
+      "list_fingerprint": "1210865df2b366f446e1f0c33cf68bcbb3cdc6ef526633a06be962b06c56f35d",
+      "status": "selection_limit"
     },
     "arxiv-ai-surveys:https://arxiv.org/abs/2612.40633": {
       "list_fingerprint": "5a859a420e70ab27f330d30d9b1e2dd708e87fe7a6792b2a0bb41367b535004b",
@@ -45960,6 +46675,38 @@
       "list_fingerprint": "2ea0e5e2c0b3afaa605430db0a34d4653f3da339d745acf669841452334d0322",
       "status": "posted"
     },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.49213": {
+      "list_fingerprint": "0c30a2f698ab58a44720a10ce61628da0af00da5ef882c5e2333daf740b7986f",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.49351": {
+      "list_fingerprint": "41cd063493519740ce7174ea37e393128fb3f55d8e725c52f4cd536c9f837c8e",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.50420": {
+      "list_fingerprint": "cb277847504ded2b2611563c00889fdb728e4d430b1b341e795347591cc01a1d",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.50644": {
+      "list_fingerprint": "4703ed4277a9d06e312ef1ea435b1c53d225ef26a19197a71bc65aafb2ce923b",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.50865": {
+      "list_fingerprint": "fda7b29305ba1b8e9ec50c940d07087800af06074187786a25f82bb77cb11864",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.50975": {
+      "list_fingerprint": "f361c5981e1e0ec5b6030e59d3197a4e575ed985f78d6f8b8344c1435bb18091",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.50984": {
+      "list_fingerprint": "4ce8195c8b6cfd8a82ac88313fe51b3dd1827c523613e9f33a64d3d592e46153",
+      "status": "posted"
+    },
+    "arxiv-ai-surveys:https://arxiv.org/abs/2612.51004": {
+      "list_fingerprint": "cb2692c624d7af63d033c8ac05768b159e9f75c8d74d5ac10841f066b9d8ed08",
+      "status": "posted"
+    },
     "arxiv-architecture:https://arxiv.org/abs/1507.04300": {
       "list_fingerprint": "410075000a83fc5f27f9197635a13e69bb2035a9068fdac1926b41594a4381e3",
       "status": "posted"
@@ -46144,6 +46891,10 @@
       "list_fingerprint": "dd8c3d443dcee37c78fe1467aa60864713070a24e7ea6aa45cd0a6efd67da8a1",
       "status": "selection_limit"
     },
+    "arxiv-architecture:https://arxiv.org/abs/2603.08720": {
+      "list_fingerprint": "0c45d549f673c0e0bac28b330938911811d2b890a0d9116f70195ac7867ea68a",
+      "status": "selection_limit"
+    },
     "arxiv-architecture:https://arxiv.org/abs/2603.12435": {
       "list_fingerprint": "844127e4d2f9cc13d50520b9d3c6a98494c8096cbb6a448dc60102d231f697a5",
       "status": "selection_limit"
@@ -46154,6 +46905,14 @@
     },
     "arxiv-architecture:https://arxiv.org/abs/2603.18066": {
       "list_fingerprint": "32c2cf50a34263e9eb737c310cca4f6a232aad8bd1c06d36eef4161d7f611425",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2603.22598": {
+      "list_fingerprint": "f3ba46edf68b29c0f1ac6cd3ed1f82c6b7734b57b8921ef7119f1a9d132b9372",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2603.22605": {
+      "list_fingerprint": "0eb0481314ad72504206b77f4f0073d2d73ab2880ad8c54d5c296ec3093a3275",
       "status": "selection_limit"
     },
     "arxiv-architecture:https://arxiv.org/abs/2604.03290": {
@@ -46210,6 +46969,10 @@
     },
     "arxiv-architecture:https://arxiv.org/abs/2605.05607": {
       "list_fingerprint": "54bd4d7b4dde6a60c6207d51c52772b9a0c7c775eb4306ebcc867af5982cc230",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2605.05888": {
+      "list_fingerprint": "f847f78061658f43be322797e734b95c70512e345eed4e1d280a9a69f2ea717a",
       "status": "selection_limit"
     },
     "arxiv-architecture:https://arxiv.org/abs/2605.07881": {
@@ -49828,6 +50591,78 @@
       "list_fingerprint": "f4d1aa31794440c862d6637f849339906d7fa9db6b6065726c3d173702d3eb71",
       "status": "selection_limit"
     },
+    "arxiv-architecture:https://arxiv.org/abs/2612.49614": {
+      "list_fingerprint": "6991f9f6524f4deaf648ba1f4bbe9fa80c7dab3acdb68d72a7c39f9357b3094a",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.49615": {
+      "list_fingerprint": "12d0b6b950183993e5e05c005fb5d33f32e9c05f9bd593892a8b9791e1300b0d",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.49777": {
+      "list_fingerprint": "b14753299477e2b3ec20b6adadbec0cc5164f7f0ee17d473d61d63308cfbda3b",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.49805": {
+      "list_fingerprint": "ff5e168e924b79e976cca58ead98d5431e820c3ac9350783cc6fcfa6285d765c",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.49867": {
+      "list_fingerprint": "690afbfeedbacb6a2112e8be76869f64f00b95657327f9841b05ae2129f4d678",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.49946": {
+      "list_fingerprint": "63cbbe7282accc254eefbfb77ebac51bd35e39eafcd40cbea7bc59da04280c3e",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50180": {
+      "list_fingerprint": "6e94c1a9925fda05869d8ad2079ce4c98c9cb80a2002bf0b04d2bcf1703242dc",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50289": {
+      "list_fingerprint": "2113427e0934c4bdee5779afc8fca80a13e200c2da121e3155343db6cbd76683",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50328": {
+      "list_fingerprint": "ffa0a6edcade6af624eef4cc5d73b4af7dfd0516fc21b23a52931f40e20fc1fa",
+      "status": "posted"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50342": {
+      "list_fingerprint": "9fb49bf2697464eef9083d79ad8a72debbdf5fa4ecb4e86fa1679a9351df7f3e",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50466": {
+      "list_fingerprint": "00a30b25c31626a2f4df9606911e5329d963c4d1347eb026648511983b1960bc",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50550": {
+      "list_fingerprint": "79003bdd94f454a9dc998de5b3a59368e7d92f01512cdf0b24fda2a94b695bfb",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50566": {
+      "list_fingerprint": "e985c9703e8d9c3c520a2044f2c036f046ec14be39685f1cdc5466347eaeff47",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50573": {
+      "list_fingerprint": "26932501930c0acc2a1c6bc2f7696172b6a2f6a1332111c69f6d6aa62e90388b",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50579": {
+      "list_fingerprint": "b6418a47e265b7164957c186fedbbbaa475609a93faa27f94e39978668f00565",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50581": {
+      "list_fingerprint": "41ec1f8cf66a9f1222a8ec5ea7a28641ca5403a4361be58e1a7c5d92a80e41fb",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.50620": {
+      "list_fingerprint": "27470a35c6138d7e72c96961a12c173d00c3167f34779b2fd35da31794e962c6",
+      "status": "selection_limit"
+    },
+    "arxiv-architecture:https://arxiv.org/abs/2612.51023": {
+      "list_fingerprint": "ed4d45bd4d778e84d6e4e8366332ca092054f012190d2bf7253fcd835c6614b2",
+      "status": "selection_limit"
+    },
     "arxiv-signal-systems:https://arxiv.org/abs/2209.07689": {
       "list_fingerprint": "2c25d7bf8497ca6661d4a178e9ba594581f466b87bf033b62cfce3421704f837",
       "status": "posted"
@@ -49856,8 +50691,16 @@
       "list_fingerprint": "6c5a0ab25a131fdb83b6088c204aa7a2893404e272480d2c48e66f49d2afb5ee",
       "status": "selection_limit"
     },
+    "arxiv-signal-systems:https://arxiv.org/abs/2504.19221": {
+      "list_fingerprint": "2dec79b684bbda618796490d43e803dd283ef5e0b1d45e2d5a5c2a17e1d4638c",
+      "status": "posted"
+    },
     "arxiv-signal-systems:https://arxiv.org/abs/2506.01355": {
       "list_fingerprint": "b6389523ebd263e2335912be6b9e0b1a2de4a2b2ffdf73326566d76a64e8f46c",
+      "status": "selection_limit"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2506.07678": {
+      "list_fingerprint": "873d17d14d9ec56578531d48bf9ce3832c342067f80cccbd9fdaae6b19b36ad8",
       "status": "selection_limit"
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2507.01743": {
@@ -49923,6 +50766,10 @@
     "arxiv-signal-systems:https://arxiv.org/abs/2602.09419": {
       "list_fingerprint": "a6d5697cf787ed9cbcb5e6ab751c2f77d6d53ebe1a4486e371ccb4bec089a02c",
       "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2602.16244": {
+      "list_fingerprint": "81dc8638362a25088dd61be4305f66d6ccf72ee7a714c09dfbc262aa8eb9f9b2",
+      "status": "selection_limit"
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2602.18076": {
       "list_fingerprint": "7e6f1245c172ee7e260e465028bdc8714b7b0f709bf0654062e5b262a944d4cc",
@@ -50242,6 +51089,10 @@
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2610.21753": {
       "list_fingerprint": "76e0b715fc69b17417d6aa3a6dad08ba4a4b66f477b4e0fa473f95b16464291c",
+      "status": "selection_limit"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2610.21888": {
+      "list_fingerprint": "97e46bce8e90b605202a1f0f93666521ad684fedbe56f1deb7cf29a639fa2974",
       "status": "selection_limit"
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2610.22064": {
@@ -51578,6 +52429,34 @@
     },
     "arxiv-signal-systems:https://arxiv.org/abs/2612.48603": {
       "list_fingerprint": "ad5db1da653e4eb2e06b18659b888cd5342cbf99761a75f515a6a8c3034cd486",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.49264": {
+      "list_fingerprint": "228507b93c10876492daffddbb48458dc1dc6e39abfcee22158f8d447f69017a",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.49575": {
+      "list_fingerprint": "513feebcf9a5732a2f0fd3073be099a2f01161fcdad10e953c421e438c21750f",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.49714": {
+      "list_fingerprint": "73f1309df18459f96951568388e604bff857c6487de72727fcf01f561da8bcb9",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.50303": {
+      "list_fingerprint": "54083ce6bc56b7814863c756e33817d20a99de1ff6241d99cd46921cc3e33e0c",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.50465": {
+      "list_fingerprint": "448cf71ad840e88088d468078fbe07ab3b9637a3feae26d0af74754a133c72f0",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.50680": {
+      "list_fingerprint": "e3e251c9edace39cc9f46ea2b955d3c256387a46e81f26333cca9c7991fddc10",
+      "status": "posted"
+    },
+    "arxiv-signal-systems:https://arxiv.org/abs/2612.50837": {
+      "list_fingerprint": "658041f40e18c25b270ad055b00e6831aa72d841c336093259869f74db44d934",
       "status": "posted"
     },
     "deepseek:https://api-docs.deepseek.com/updates#deepseek-v4-flash-update": {
@@ -55097,6 +55976,12 @@
       "first_seen": "2026-11-02T08:07:09.272290+00:00",
       "language": "en",
       "url": "https://arxiv.org/abs/2308.07266"
+    },
+    "papers:https://arxiv.org/abs/2504.19221": {
+      "fingerprint": "2dec79b684bbda618796490d43e803dd283ef5e0b1d45e2d5a5c2a17e1d4638c",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2504.19221"
     },
     "papers:https://arxiv.org/abs/2509.12748": {
       "fingerprint": "a157a6980d0ae552bedb2b30cb9bcbf7279417079078202d24bf1d9469ce3a4d",
@@ -60881,6 +61766,144 @@
       "first_seen": "2026-12-31T07:07:26.874956+00:00",
       "language": "en",
       "url": "https://arxiv.org/abs/2612.48917"
+    },
+    "papers:https://arxiv.org/abs/2612.49213": {
+      "fingerprint": "0c30a2f698ab58a44720a10ce61628da0af00da5ef882c5e2333daf740b7986f",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49213"
+    },
+    "papers:https://arxiv.org/abs/2612.49264": {
+      "fingerprint": "228507b93c10876492daffddbb48458dc1dc6e39abfcee22158f8d447f69017a",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49264"
+    },
+    "papers:https://arxiv.org/abs/2612.49351": {
+      "fingerprint": "41cd063493519740ce7174ea37e393128fb3f55d8e725c52f4cd536c9f837c8e",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49351"
+    },
+    "papers:https://arxiv.org/abs/2612.49575": {
+      "fingerprint": "513feebcf9a5732a2f0fd3073be099a2f01161fcdad10e953c421e438c21750f",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49575"
+    },
+    "papers:https://arxiv.org/abs/2612.49614": {
+      "fingerprint": "6991f9f6524f4deaf648ba1f4bbe9fa80c7dab3acdb68d72a7c39f9357b3094a",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49614"
+    },
+    "papers:https://arxiv.org/abs/2612.49714": {
+      "fingerprint": "73f1309df18459f96951568388e604bff857c6487de72727fcf01f561da8bcb9",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49714"
+    },
+    "papers:https://arxiv.org/abs/2612.49777": {
+      "fingerprint": "b14753299477e2b3ec20b6adadbec0cc5164f7f0ee17d473d61d63308cfbda3b",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49777"
+    },
+    "papers:https://arxiv.org/abs/2612.49805": {
+      "fingerprint": "ff5e168e924b79e976cca58ead98d5431e820c3ac9350783cc6fcfa6285d765c",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49805"
+    },
+    "papers:https://arxiv.org/abs/2612.49867": {
+      "fingerprint": "690afbfeedbacb6a2112e8be76869f64f00b95657327f9841b05ae2129f4d678",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49867"
+    },
+    "papers:https://arxiv.org/abs/2612.49946": {
+      "fingerprint": "63cbbe7282accc254eefbfb77ebac51bd35e39eafcd40cbea7bc59da04280c3e",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.49946"
+    },
+    "papers:https://arxiv.org/abs/2612.50180": {
+      "fingerprint": "6e94c1a9925fda05869d8ad2079ce4c98c9cb80a2002bf0b04d2bcf1703242dc",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50180"
+    },
+    "papers:https://arxiv.org/abs/2612.50289": {
+      "fingerprint": "2113427e0934c4bdee5779afc8fca80a13e200c2da121e3155343db6cbd76683",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50289"
+    },
+    "papers:https://arxiv.org/abs/2612.50303": {
+      "fingerprint": "54083ce6bc56b7814863c756e33817d20a99de1ff6241d99cd46921cc3e33e0c",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50303"
+    },
+    "papers:https://arxiv.org/abs/2612.50328": {
+      "fingerprint": "ffa0a6edcade6af624eef4cc5d73b4af7dfd0516fc21b23a52931f40e20fc1fa",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50328"
+    },
+    "papers:https://arxiv.org/abs/2612.50420": {
+      "fingerprint": "cb277847504ded2b2611563c00889fdb728e4d430b1b341e795347591cc01a1d",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50420"
+    },
+    "papers:https://arxiv.org/abs/2612.50465": {
+      "fingerprint": "448cf71ad840e88088d468078fbe07ab3b9637a3feae26d0af74754a133c72f0",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50465"
+    },
+    "papers:https://arxiv.org/abs/2612.50644": {
+      "fingerprint": "4703ed4277a9d06e312ef1ea435b1c53d225ef26a19197a71bc65aafb2ce923b",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50644"
+    },
+    "papers:https://arxiv.org/abs/2612.50680": {
+      "fingerprint": "e3e251c9edace39cc9f46ea2b955d3c256387a46e81f26333cca9c7991fddc10",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50680"
+    },
+    "papers:https://arxiv.org/abs/2612.50837": {
+      "fingerprint": "658041f40e18c25b270ad055b00e6831aa72d841c336093259869f74db44d934",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50837"
+    },
+    "papers:https://arxiv.org/abs/2612.50865": {
+      "fingerprint": "fda7b29305ba1b8e9ec50c940d07087800af06074187786a25f82bb77cb11864",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50865"
+    },
+    "papers:https://arxiv.org/abs/2612.50975": {
+      "fingerprint": "f361c5981e1e0ec5b6030e59d3197a4e575ed985f78d6f8b8344c1435bb18091",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50975"
+    },
+    "papers:https://arxiv.org/abs/2612.50984": {
+      "fingerprint": "4ce8195c8b6cfd8a82ac88313fe51b3dd1827c523613e9f33a64d3d592e46153",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.50984"
+    },
+    "papers:https://arxiv.org/abs/2612.51004": {
+      "fingerprint": "cb2692c624d7af63d033c8ac05768b159e9f75c8d74d5ac10841f066b9d8ed08",
+      "first_seen": "2027-01-01T11:43:07.813259+00:00",
+      "language": "en",
+      "url": "https://arxiv.org/abs/2612.51004"
     },
     "papers:https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119": {
       "fingerprint": "553e2e56a332dee3b1852bc7f06e3da24fddc11f760e1488924633a4218d1440",
