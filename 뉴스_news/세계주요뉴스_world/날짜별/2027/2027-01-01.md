@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2027-01-01 09:36 KST
+갱신: 2027-01-01 17:20 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -10,17 +10,35 @@
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270101004900091>) · 2027-01-01 03:41 KST · 작성·제공: 권영전
 
+## 파키스탄 분리주의 무장단체, 치안초소 공격…군인 18명 사망
+
+> 분리주의 무장세력의 활동이 활발한 파키스탄 남서부 발루치스탄주에서 무인기\(드론\) 등으로 무장한 무장단체의 ...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270101055900084>) · 2027-01-01 16:58 KST · 작성·제공: 박진형
+
 ## 美 이란 재공격 가능성에…중재국 카타르·오만, 긴장 완화 논의
 
 > 미국이 이란에 대한 대규모 공격 재개를 검토 중이라는 미국 언론 보도가 나온 가운데 미국과 이란 사이...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270101004700099>) · 2027-01-01 03:30 KST · 작성·제공: 나확진
 
+## 美대법원장 "입법·사법·행정부 상호존중해야…각자 역할 있어"
+
+> 존 로버츠\(71\) 미국 연방대법원장이 입법·행정·사법 3부 간 상호 존중을 촉구하며 사법부의 독립과 이성적 논...
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270101053400009>) · 2027-01-01 16:49 KST · 작성·제공: 오수진
+
 ## 美 새 우주전략 "中·러의 적대활동 무력격퇴"…돈로주의 확장판
 
 > 미국이 지구와 달 사이, 그리고 그 너머의 심우주까지 자국의 영역으로 간주하고 중국과 러시아 등 적대국의 ...
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270101003800071>) · 2027-01-01 03:07 KST · 작성·제공: 홍정규
+
+## 인도령 카슈미르 눈사태로 최소 65명 사망·다수 실종
+
+> 인도 북부 인도령 카슈미르 지방에서 폭설로 발생한 대규모 눈사태의 사망자가 최소 65명으로 늘었다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270101044000084>) · 2027-01-01 13:46 KST · 작성·제공: 박진형
 
 ## 트럼프 "쿠바 연계세력 조사하라"…매카시즘 '반공법' 부활
 
@@ -56,6 +74,12 @@
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/cuba_russia_voa/8242258.html>) · 2027-01-01 00:53 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
 
+## 트럼프, 70년 전 '반공법' 꺼냈다…'쿠바 연계' 조사 지시
+
+> 도널드 트럼프 미국 대통령이 쿠바 공산 정권과 연계된 개인과 단체를 조사하기 위해 70여 년 전 제정된 반공법을 다시 꺼내 들었습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008919530&plink=RSSLINK&cooper=RSSREADER>) · 2027-01-01 17:18 KST · 작성·제공: hyeminan@sbs.co.kr\(안혜민 기자\)
+
 ## 세계 곳곳서 2027년 새해맞이…불꽃놀이·타종 행사 이어져
 
 > 세계 곳곳에서 2027년 새해를 맞이하고 있습니다.
@@ -67,6 +91,12 @@
 > 이란이 경제·군사·외교적 압박을 갈수록 크게 받고 있는 가운데, 12월 28일 미국이 쿠바를 공격하면서 테헤란이 중남미의 오랜 동맹국을 또 하나 잃을 가능성이 제기되고 있습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8242335.html>) · 2027-01-01 04:02 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 인도령 카슈미르 눈사태로 최소 65명 숨져…이례적 한파 계속
+
+> 인도 북부 인도령 카슈미르 지방에서 발생한 대규모 눈사태의 사망자가 최소 65명으로 늘었다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20270101/135302359/1>) · 2027-01-01 14:20 KST
 
 ## \[2026 북한\] ④ 헌법 고치고 유엔서 선언…핵보유국 굳히기
 
@@ -100,7 +130,12 @@
 
 ## 다른 매체의 원문
 
+- [Malawi: Mutharika's Silence Continues - New Year's Eve Speech Pushed Back](<https://allafrica.com/stories/202701010026.html>) · AllAfrica · allAfrica.com
+- [Uganda: Opposition, MPs Dismiss Museveni's End-of-Year Address As Out of Touch](<https://allafrica.com/stories/202701010009.html>) · AllAfrica · allAfrica.com
 - [In Greece, efforts grow to revive the craft of traditional wooden boat-building](<https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing>) · NPR
+- [Africa: Antonio Guterres Bids Farewell As UN Chief](<https://allafrica.com/stories/202701010024.html>) · AllAfrica · allAfrica.com
+- [UN peacekeepers' nearly 50-year mandate in Lebanon is ending, and other Mideast news](<https://abcnews.com/International/wireStory/peacekeepers-50-year-mandate-lebanon-ending-mideast-news-139278281>) · ABC News 미국
+- [The year ahead: What the world can expect in 2027](<https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027>) · NPR
 - [Macron says in farewell NYE address that 'history will judge' his 10 years in power](<https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021>) · ABC News 미국
 - [Pakistan says over 4,800 militants killed in past year, including 22 in most recent fighting](<https://abcnews.com/International/wireStory/pakistan-4800-militants-killed-past-year-including-22-139280607>) · ABC News 미국
 - [California storm disrupts New Year's plans. And, missed chances to investigate Epstein](<https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker>) · NPR
