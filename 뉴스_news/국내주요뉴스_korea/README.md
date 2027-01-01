@@ -1,8 +1,20 @@
 # 국내 주요뉴스
 
-갱신: 2027-01-02 02:25 KST
+갱신: 2027-01-02 08:38 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/국내주요뉴스_korea/날짜별>)
+
+## \[속보\] 트럼프 "현대전 유례 찾기 힘든 규모로 이란 타격"
+
+> 트럼프 "현대전 유례 찾기 힘든 규모로 이란 타격"
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008920020&plink=RSSLINK&cooper=RSSREADER>) · 2027-01-02 08:23 KST · 작성·제공: newsservice@sbs.co.kr\(SBS\)
+
+## 새해 첫 주말 매서운 한파…서해안 대설특보
+
+> 새해 첫날부터 몰아친 한파는 주말 내내 이어지겠습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008919866&plink=RSSLINK&cooper=RSSREADER>) · 2027-01-02 08:17 KST · 작성·제공: newsservice@sbs.co.kr\(SBS\)
 
 ## 하계유니버시아드-쇼트트랙 선수권 등 국내 개최
 
@@ -16,11 +28,35 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Society/article/all/20270101/135304515/2>) · 2027-01-02 01:40 KST
 
+## 조희대 탄핵심판에 '격려금·업추비' 수사기록도 증거로 쓰일까
+
+> 대법관 격려금 지급과 업무추진비 집행 논란에 대한 수사 기록이 조희대 대법원장 탄핵 심판의 증거로 쓰일지 관심...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20270101069400004>) · 2027-01-02 07:00 KST · 작성·제공: 최원정
+
 ## "직무 정지 멈춰달라" "시간 끌기"…새해 첫날부터 공방
 
 > 탄핵심판 2차 변론준비기일을 앞두고 새해 첫날부터 양측이 신경전을 이어갔습니다.
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008919710&plink=RSSLINK&cooper=RSSREADER>) · 2027-01-01 20:34 KST · 작성·제공: minq@sbs.co.kr\(권민규 기자\)
+
+## 장동혁, 오늘 충북 '曺탄핵' 규탄대회·서울 토요문화제 참석
+
+> 국민의힘 장동혁 대표는 새해 첫 토요일인 2일에도 조희대 대법원장에 대한 탄핵의 부당성을 알리는 여론전을 이어...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20270101046400001>) · 2027-01-02 05:00 KST · 작성·제공: 이율립
+
+## \[한국은 지금\] 2026년 기록적 수출 증대…중소기업 수익 개선에는 변화 없어
+
+> 한국 내 주요 뉴스를 전해 드리는 \`한국은 지금’ 시간입니다.
+
+출처: [VOA 한국어 · 한반도](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/korea-export/8242739.html>) · 2027-01-02 03:12 KST · 작성·제공: voadigital@voanews.com \(윤국한\)
+
+## 음주운전 중 시내버스 추돌해 동승자 사망…20대 입건
+
+> 술을 마신 채로 차량을 몰다가 시내버스를 추돌해 동승자를 숨지게 한 20대 남성이 경찰에 붙잡혔다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20270102016000065>) · 2027-01-02 08:15 KST · 작성·제공: 김상연
 
 ## 변압기부터 HBM까지…올해도 'AI 특수' 이어지나 보니
 
@@ -28,11 +64,35 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008919705&plink=RSSLINK&cooper=RSSREADER>) · 2027-01-01 21:25 KST · 작성·제공: noisycart@sbs.co.kr\(최승훈 기자\)
 
+## \[다음주 경제\] 수출 호황에 외환보유액 4천500억달러 넘었나
+
+> 다음 주\(1월 4∼10일\)에는 한국의 외환보유액이 공개된다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20270102010400002>) · 2027-01-02 07:49 KST · 작성·제공: 이대희
+
+## 충남 "공동선언부터" vs 대전 "총선 후 논의"…통합속도 입장차
+
+> 박수현 충남지사가 2차 공공기관 이전을 계기로 대전·충남 행정통합 의제를 다시 꺼내들었지만, 허태...
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261231127200063>) · 2027-01-02 07:00 KST · 작성·제공: 박주영
+
 ## 김민석, AI에 탄핵 질문…주진우 "논리 없는 민주당 현주소"
 
 > 더불어민주당 김민석 대표가 구글의 AI인 제미나이에 조희대 대법원장의 탄핵심판과 관련한 질문을 하는 장...
 
 출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20270101065400001>) · 2027-01-01 20:35 KST · 작성·제공: 박경준
+
+## 작년 국내기업 반덤핑 조사신청 15건 역대 최다…4년새 3배로
+
+> 지난해 수입 제품에 대한 한국 기업들의 반덤핑 조사 신청 건수가 역대 가장 많았던 것으로 나타났다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20261231163700003>) · 2027-01-02 06:31 KST · 작성·제공: 장보인
+
+## 전북 군산옥도면에 대설주의보
+
+> \(전주=연합뉴스\) 기상청은 2일 오전 8시 30분을 기해 군산옥도면\(어청도 제외\)에 대설주의보를 발효한다고 밝혔다.
+
+출처: [연합뉴스](<https://www.yna.co.kr/>) · [원문](<https://www.yna.co.kr/view/AKR20270102018300527>) · 2027-01-02 08:32 KST · 작성·제공: 기상뉴스
 
 ## \[속보\] 서울역 진입하던 KTX에 사상사고로 정차…"선로 무단진입"
 
