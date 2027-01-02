@@ -1,6 +1,6 @@
 # 세계 주요뉴스
 
-갱신: 2027-01-02 15:17 KST
+갱신: 2027-01-02 23:28 KST
 
 [뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news>) · [날짜별 뉴스](<https://github.com/yoonip/engineering-notes/tree/main/뉴스_news/세계주요뉴스_world/날짜별>)
 
@@ -27,6 +27,22 @@
 ## \[속보\] 이스라엘군 "美와 대이란 연합작전…핵프로그램 저지 목적"
 
 출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270102017300099>) · 2027-01-02 08:23 KST · 작성·제공: 나확진
+
+## \[美 이란 공격\] 이란 정부 "최소 97명 사망, 389명 다쳐"\(종합\)
+
+> 이란 보건부는 2일\(이란 현지시간.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270102069951009>) · 2027-01-02 22:58 KST · 작성·제공: 민경락
+
+## \[속보\] 이스라엘군 "이란 나탄즈 핵시설에 대규모 공습 중"
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270102069000109>) · 2027-01-02 20:22 KST · 작성·제공: 민경락
+
+## \[美 이란 공격\] 이란 고위 당국자들 속속 사망 확인\(종합\)
+
+> 미국·이스라엘의 이란 공격 재개로 이란 주요 인사들의 사망 확인이 이어지고 있다.
+
+출처: [연합뉴스 국제](<https://www.yna.co.kr/international/all>) · [원문](<https://www.yna.co.kr/view/AKR20270102068751009>) · 2027-01-02 22:40 KST · 작성·제공: 민경락
 
 ## \[美 이란공격 재개\] 이란, 중동 곳곳에 대대적 보복…8개월여만 전면 확전
 
@@ -64,6 +80,12 @@
 
 출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008920217&plink=RSSLINK&cooper=RSSREADER>) · 2027-01-02 14:37 KST · 작성·제공: rights@sbs.co.kr\(이태권\)
 
+## 새해 첫날 대규모 공습 재개…"하메네이 표적"
+
+> 오늘 8시 뉴스는 다시 불타오르고 있는 이란과 중동 국가들 소식으로 시작합니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008920437&plink=RSSLINK&cooper=RSSREADER>) · 2027-01-02 21:20 KST · 작성·제공: rights@sbs.co.kr\(이태권\)
+
 ## \[속보\]트럼프 지시로 미군과 이스라엘, 이란 내 대규모 공습 개시
 
 > 미국이 1일\(현지 시간\) 이스라엘과 함께 이란 내 여러 목표물에 대한 대규모 공습을 개시했다고 미 인터넷 매체 악시오스가 전했다.
@@ -88,6 +110,18 @@
 
 출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20270101/135304546/2>) · 2027-01-02 01:40 KST
 
+## '모든 폭탄의 어머니' 투하…단 1발로 '초토화'
+
+> 호르무즈 해협의 이란 해군 요충지에는 미군이 가진 것 중 핵폭탄을 빼고 가장 강력한 폭탄이 떨어졌습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008920439&plink=RSSLINK&cooper=RSSREADER>) · 2027-01-02 21:20 KST · 작성·제공: invictus@sbs.co.kr\(윤나라\)
+
+## 밤하늘에 '번쩍'…인터넷 끊기고 곳곳 사이렌
+
+> 이스라엘을 비롯해 이란의 반격 미사일이 향한 중동에선 한밤중 사이렌과 폭음이 울렸습니다.
+
+출처: [SBS 뉴스](<https://news.sbs.co.kr/>) · [원문](<https://news.sbs.co.kr/news/endPage.do?news_id=N1008920440&plink=RSSLINK&cooper=RSSREADER>) · 2027-01-02 21:20 KST · 작성·제공: chef@sbs.co.kr\(한성희\)
+
 ## 공습 재개하나? 관세도 인상?…'트럼프'에 달린 2027년
 
 > 쿠바 공습에 이어 이란에 대한 대규모 폭격 재개 가능성까지 거론되면서 전 세계의 시선은 미국으로 쏠리고 있습니다.
@@ -105,6 +139,12 @@
 > 미국과 이스라엘이 대이란 합동 공습을 재개한 가운데 미국 정가에서 엇갈린 반응이 나오고 있습니다.
 
 출처: [VOA 한국어 · 세계](<https://voakorea.com/>) · [원문](<https://www.voakorea.com/a/8243017.html>) · 2027-01-02 11:29 KST · 작성·제공: voadigital@voanews.com \(VOA 뉴스\)
+
+## 마차도, 23일 대선 일정 확정 시위 촉구…“올해는 해방의 해”
+
+> 베네수엘라 야권 지도자 마리아 코리나 마차도가 대통령 선거 실시와 구체적인 일정 확정을 요구하는 대규모 집회를 오는 1월23일 열자고 촉구했다.
+
+출처: [동아일보](<https://www.donga.com/>) · [원문](<https://www.donga.com/news/Inter/article/all/20270102/135305568/1>) · 2027-01-02 20:41 KST
 
 ## \[속보\]테헤란-마슈하드 폭발음…외신 “美-이스라엘, 이란 표적공습”
 
@@ -148,7 +188,10 @@
 - [Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026](<https://abcnews.com/International/wireStory/number-migrants-arriving-uk-after-crossing-english-channel-139298471>) · ABC News 미국
 - [New Year in the Netherlands started on a calmer note this year after fireworks ban](<https://abcnews.com/International/wireStory/new-year-netherlands-started-calmer-note-year-after-139298326>) · ABC News 미국
 - [Avalanches kill dozens in the Indian Himalayas](<https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas>) · NPR
+- [U.S. and Israel target Iran’s leaders. Tehran retaliates across the Gulf region.](<https://www.csmonitor.com/World/Middle-East/2027/0102/israel-iran-trump-war-tehran-gulf?icid=rss>) · The Christian Science Monitor
+- [Trump to hold news conference on renewed attacks on Iran](<https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference>) · NPR
 - [Cuba shows strike damage as U.S. intelligence offers cautious assessment](<https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana>) · NPR
+- [Venezuelans torn between hope and frustration a year after Maduro’s capture](<https://abcnews.com/International/wireStory/venezuelans-torn-hope-frustration-year-after-maduros-capture-139310406>) · ABC News 미국
 - [Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas](<https://allafrica.com/stories/202701020001.html>) · AllAfrica · allAfrica.com
 
 기사 개요는 각 매체가 공식 피드로 제공한 내용을 기준으로 합니다. 본문의 상세 내용과 정정 사항은 원문에서 확인하실 수 있습니다.
